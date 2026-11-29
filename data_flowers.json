@@ -632,7 +632,7 @@
     "company": "Q8 Group Limited",
     "color": "FF92D050",
     "clientName": "Dolina Agro (Цветы)",
-    "costFormula": "(48 000,00 × 1,0025 + 80) ÷ 0,892848144515 = 53 984,54",
+    "costFormula": "(48 000 ÷ 0,891 + 65) ÷ 0,9965 = 54 126",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
