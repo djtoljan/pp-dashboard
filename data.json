@@ -3155,12 +3155,12 @@
       "extra": null,
       "rubles_received": "102961.50 / 9814.42",
       "statementRef": null,
-      "sent_rubles_vdx": null,
-      "exchange_to": null,
-      "vdx_rate": null,
-      "received_usdt": null,
+      "sent_rubles_vdx": "105000",
+      "exchange_to": "Almeno",
+      "vdx_rate": 82.35,
+      "received_usdt": 1275.05,
       "sent_usdt": null,
-      "notes": "📄 17.11.2026 (📨 ВТС · t7639 · «1 245,00 USD / заявка 75562 (2ч)», файл «инвойс услуги Би трейд 75562 (2ч).pdf») — ИНВОЙС услуг ОсОО «БиТрейд Кей Джи» (ИНН/КПП 9909705572/772887001) № 75562 от 03.11.2026 по договору 27062025TК/1 от 24.06.2025 покупателю ООО «ВТС» (ИНН/КПП 7735171132/772601001): посреднические услуги по расчётам с иностранным поставщиком по курсу 82,7000 (сумма услуг — справочно в инвойсе, в денежные поля не идёт). Сумма сделки 1 245,00 USD — из сообщения по заявке 75562 (вторая часть); поручение и инвойс поставщика ещё не приходили, компания-плательщик не названа — 🔴. |  | 📄 17.11.2026 (📨 ВТС · t7639 · «1 245,00 USD / заявка 75562 (2ч)», файл «Поручение 75562.pdf») — ПОРУЧЕНИЕ № 75562 от 17.11.2026 (Приложение № 2 к договору № 27062025TК/1 от 24.06.2025): принципал ООО «ВТС» → агент ОсОО «БиТрейд Кей Джи»; платёж 1 245,00 USD по инвойсу PI261113IB06 от 13.11.2026; получатель HK INBRIGHT LIGHTING CO., LIMITED (8/F Building 2, No 442 Wuyi Road, Jianghai District, Jiangmen City, Guangdong 529000, China), China CITIC Bank International Limited, SWIFT KWHKHKHH, счёт 76212 7341 001, адрес банка 61-65 Des Voeux Road Central, Hong Kong; курс 82,7000; комиссия агента 1,5% + 100 USD. Сумма поручения совпала со строкой. |  | 📄 17.11.2026 (📨 ВТС · t7639, файл «【PI261113IB06】2026-11-13 PI to Natalya.pdf») — PROFORMA INVOICE № PI261113IB06 от 13.11.2026 (Jiangmen Inbright Lighting Co., Ltd / HK Inbright Lighting Co., Limited, Building 4, No.442, Wuyi Road, Jianghai District, Jiangmen City, Guangdong, PR China): To Q8 GROUP LIMITED (RM A22, 10/F, No.52 Hung To Road, Kwun Tong, Hong Kong); товар — LED Zoomable Track Light IBTC607D085 30W (SEMIB LED, 3000K-4000K, Ra.95, 10-50°, 220-240Vac, PF0.9 flicker-free, OKSUN driver, 0/1-10V dimming, IP20, matt white, H2 holder) и др. позиции; Quotation No. PI261113IB06, customer No. 11316, срок действия до 20.11.2026; итог 1 245,00 USD. Компания Q8 GROUP LIMITED — по полю To инвойса (предварительно), строка переведена 🔴→⬜. | 📄 18.11.2026 (📨 USD, FINIVEST AI msg 64039, файл «Proforma invoice PI261113IB06 HK Inbright 1245.00 USD.pdf») — PROFORMA INVOICE № PI261113IB06 от 13.11.2026 (действительна до 20.11.2026): seller Jiangmen Inbright Lighting Co.,Ltd / HK INBRIGHT LIGHTING CO., LIMITED (Building 4, No.442 Wuyi Road, Jianghai District, Jiangmen, Guangdong, China); покупатель Q8 GROUP LIMITED (RM A22, 10/F, No.52 Hung To Road, Kwun Tong, HK), Customer No. 11316; товар: LED Zoomable Track Light IBTC607D085 150 pcs × US$ 45,5 = 6 825; Honey comb IBZL4D90 150 × 6,5 = 975; Four-leaf cover IBZL1D90 150 × 10,3 = 1 545; Sub-total 450 pcs US$ 9 345; DEPOSIT −US$ 8 100 (аванс по PI261102IB08, Main строка 12); TOTAL US$ 1 245 — совпадает со строкой и поручением № 75562; условия EXW. | 📄 18.11.2026 (📨 Заявки/расчеты JP Morgan, msg 64048) — ORDER: плательщик Q8 GROUP LIMITED; бенефициар HK INBRIGHT LIGHTING CO., LIMITED (8/F Building 2, No 442 Wuyi Road, Jianghai District, Jiangmen City, Guangdong 529000, China); China CITIC Bank International Limited (61-65 Des Voeux Road Central, Hong Kong), SWIFT KWHKHKHH, счёт 762127341001; назначение «PAYMENT FOR PROFORMA INVOICE PI261113IB06»; USD 1 245,00. Компания подтверждена ордером (источник order); реквизиты совпадают с поручением № 75562. |  | 19.11.2026: 🟢 по JP Morgan Transaction Receipt TFR-SXVE2AS2 (status SUCCESS)  | 🧮 2026-11-20 (Scream, чистка расчёта): убрано из колонки себестоимости — (1 245,00 + 50,00 мин. комиссия); (JP Morgan, заявка 81); валюта: USDT.",
+      "notes": "📄 17.11.2026 (📨 ВТС · t7639 · «1 245,00 USD / заявка 75562 (2ч)», файл «инвойс услуги Би трейд 75562 (2ч).pdf») — ИНВОЙС услуг ОсОО «БиТрейд Кей Джи» (ИНН/КПП 9909705572/772887001) № 75562 от 03.11.2026 по договору 27062025TК/1 от 24.06.2025 покупателю ООО «ВТС» (ИНН/КПП 7735171132/772601001): посреднические услуги по расчётам с иностранным поставщиком по курсу 82,7000 (сумма услуг — справочно в инвойсе, в денежные поля не идёт). Сумма сделки 1 245,00 USD — из сообщения по заявке 75562 (вторая часть); поручение и инвойс поставщика ещё не приходили, компания-плательщик не названа — 🔴. |  | 📄 17.11.2026 (📨 ВТС · t7639 · «1 245,00 USD / заявка 75562 (2ч)», файл «Поручение 75562.pdf») — ПОРУЧЕНИЕ № 75562 от 17.11.2026 (Приложение № 2 к договору № 27062025TК/1 от 24.06.2025): принципал ООО «ВТС» → агент ОсОО «БиТрейд Кей Джи»; платёж 1 245,00 USD по инвойсу PI261113IB06 от 13.11.2026; получатель HK INBRIGHT LIGHTING CO., LIMITED (8/F Building 2, No 442 Wuyi Road, Jianghai District, Jiangmen City, Guangdong 529000, China), China CITIC Bank International Limited, SWIFT KWHKHKHH, счёт 76212 7341 001, адрес банка 61-65 Des Voeux Road Central, Hong Kong; курс 82,7000; комиссия агента 1,5% + 100 USD. Сумма поручения совпала со строкой. |  | 📄 17.11.2026 (📨 ВТС · t7639, файл «【PI261113IB06】2026-11-13 PI to Natalya.pdf») — PROFORMA INVOICE № PI261113IB06 от 13.11.2026 (Jiangmen Inbright Lighting Co., Ltd / HK Inbright Lighting Co., Limited, Building 4, No.442, Wuyi Road, Jianghai District, Jiangmen City, Guangdong, PR China): To Q8 GROUP LIMITED (RM A22, 10/F, No.52 Hung To Road, Kwun Tong, Hong Kong); товар — LED Zoomable Track Light IBTC607D085 30W (SEMIB LED, 3000K-4000K, Ra.95, 10-50°, 220-240Vac, PF0.9 flicker-free, OKSUN driver, 0/1-10V dimming, IP20, matt white, H2 holder) и др. позиции; Quotation No. PI261113IB06, customer No. 11316, срок действия до 20.11.2026; итог 1 245,00 USD. Компания Q8 GROUP LIMITED — по полю To инвойса (предварительно), строка переведена 🔴→⬜. | 📄 18.11.2026 (📨 USD, FINIVEST AI msg 64039, файл «Proforma invoice PI261113IB06 HK Inbright 1245.00 USD.pdf») — PROFORMA INVOICE № PI261113IB06 от 13.11.2026 (действительна до 20.11.2026): seller Jiangmen Inbright Lighting Co.,Ltd / HK INBRIGHT LIGHTING CO., LIMITED (Building 4, No.442 Wuyi Road, Jianghai District, Jiangmen, Guangdong, China); покупатель Q8 GROUP LIMITED (RM A22, 10/F, No.52 Hung To Road, Kwun Tong, HK), Customer No. 11316; товар: LED Zoomable Track Light IBTC607D085 150 pcs × US$ 45,5 = 6 825; Honey comb IBZL4D90 150 × 6,5 = 975; Four-leaf cover IBZL1D90 150 × 10,3 = 1 545; Sub-total 450 pcs US$ 9 345; DEPOSIT −US$ 8 100 (аванс по PI261102IB08, Main строка 12); TOTAL US$ 1 245 — совпадает со строкой и поручением № 75562; условия EXW. | 📄 18.11.2026 (📨 Заявки/расчеты JP Morgan, msg 64048) — ORDER: плательщик Q8 GROUP LIMITED; бенефициар HK INBRIGHT LIGHTING CO., LIMITED (8/F Building 2, No 442 Wuyi Road, Jianghai District, Jiangmen City, Guangdong 529000, China); China CITIC Bank International Limited (61-65 Des Voeux Road Central, Hong Kong), SWIFT KWHKHKHH, счёт 762127341001; назначение «PAYMENT FOR PROFORMA INVOICE PI261113IB06»; USD 1 245,00. Компания подтверждена ордером (источник order); реквизиты совпадают с поручением № 75562. |  | 19.11.2026: 🟢 по JP Morgan Transaction Receipt TFR-SXVE2AS2 (status SUCCESS)  | 🧮 2026-11-20 (Scream, чистка расчёта): убрано из колонки себестоимости — (1 245,00 + 50,00 мин. комиссия); (JP Morgan, заявка 81); валюта: USDT. | r85: ПП на Альмено №213 от 17.11.2026 (105 000,00 ₽ — номер из документа ПП) | 📄 17.11.2026 (📨 Отправки рублей ПП.: «С БиТрейд на Альмено, сумма 105 000,00, комплектующие для светоосвещения, заявка 53», папки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\АЛЬМЕНО и …\\ВТС\\вход 17.11.26_1) — ООО «ВТС», заявка 53, комплектующие для светоосвещения. Отправка с БиТрейда (ВТБ) на АЛЬМЕНО КО., ЛТД — 105 000,00 ₽; sent_rubles_vdx = 105000.00, exchange_to = Almeno. Сумма сделки в валюте и компания не названы — строка ведётся 🔵 без суммы; приход рублей ждём. | 📄 17.11.2026 (📨 Отправки рублей ПП., файл «213.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №213 от 17.11.2026: ОсОО «БиТрейд Кей Джи» (ИНН 9909705572, счёт 40807810525640000008, Филиал «Центральный» Банка ВТБ) → АЛЬМЕНО КО., ЛТД (АО БАНК «ЕРМАК»), 105 000,00 ₽, назначение: по агент.дог. № AL16062026-3 от 17.06.2026, согл. заяв. 53 от 17.11.2026 за комплектующие для освещения, НДС не облагается, {VO60081}; штамп «Исполнен» 17.11.2026 в 16:38:13. Отправка по заявке 53 подтверждена документом. | 🔗 2026-11-29 (Scream: «Scream: ООО ВТС — сделка 1 245,00 USD и её рубли: пришло 112 775,92, отправили 105 000,00 (разница осталась на комиссию банка)») — строки 85 объединены с этой: sum = 1245 USD; rubles_received = 102961.50 / 9814.42; sent_rubles_vdx = 105000; цвет = 🟢 (row 80 (выжившая), понижение запрещено). Полные notes прежних строк — в Main.removed-rows_main-000543-main-000553_2026-11-29.json.",
       "calc": null,
       "sumSource": {
         "source": "invoice",
@@ -3182,6 +3182,10 @@
       "costSourceRef": {
         "ref": "owner_instruction: JP Morgan, минимум 50 USD, msg 64079, 18.11.2026",
         "date": "2026-11-18"
+      },
+      "vdxRateSource": {
+        "kind": "scream-order",
+        "ref": "telegram:7206154434 склейка r83 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
       }
     },
     {
@@ -3282,12 +3286,12 @@
       "extra": null,
       "rubles_received": "2145072.60 / 40446.09",
       "statementRef": null,
-      "sent_rubles_vdx": null,
-      "exchange_to": null,
-      "vdx_rate": null,
-      "received_usdt": null,
+      "sent_rubles_vdx": "2185518.69",
+      "exchange_to": "Almeno",
+      "vdx_rate": 82.39,
+      "received_usdt": 26526.5,
       "sent_usdt": null,
-      "notes": "📄 17.11.2026 (📨 ВТС · t7658 · «25 938,00 USD / заявка 78632», файл «инвойс услуги Би трейд 78632.pdf») — ИНВОЙС услуг ОсОО «БиТрейд Кей Джи» (ИНН/КПП 9909705572/772887001) № 78632 от 17.11.2026 по договору 27062025TК/1 от 24.06.2025 покупателю ООО «ВТС» (ИНН/КПП 7735171132/772601001): посреднические услуги по расчётам с иностранным поставщиком по курсу 82,7000 (сумма услуг — справочно в инвойсе, в денежные поля не идёт). Сумма сделки 25 938,00 USD — из сообщения по заявке 78632; поручение и инвойс поставщика ещё не приходили, компания-плательщик не названа — 🔴. |  | 📄 17.11.2026 (📨 ВТС · t7658 · «25 938,00 USD / заявка 78632», файл «Поручение 78632.pdf») — ПОРУЧЕНИЕ № 78632 от 17.11.2026 (Приложение № 2 к договору № 27062025TК/1 от 24.06.2025): принципал ООО «ВТС» → агент ОсОО «БиТрейд Кей Джи»; платёж 25 938,00 USD по инвойсу HY26Z901 от 09.11.2026; получатель SUZHOU HANGYUN IMPORT AND EXPORT CO., LTD. (Room 4F023 Unit 9 Jinying Commercial Center, No 508, Tiyu Road, Songling Town, Wujiang District, Suzhou City, Jiangsu, China), Suzhou Rural Commercial Bank, SWIFT WJRBCNBWXXX, счёт 0706678981420100263493, адрес банка No 1777 South Zhongshan Road, Wujiang, Jiangsu. Сумма поручения совпала со строкой. |  | 📄 17.11.2026 (📨 ВТС · t7658 · «25 938,00 USD / заявка 78632», файл «ИНВОЙС +++.docx») — ИНВОЙС ПОСТАВЩИКА: seller SUZHOU HANGYUN IMP. & EXP. CO., LTD. (Room 4F023 Unit 9 Jinying Commercial Center, No 508 Tiyu Road, Songling Town, Wujiang District, Suzhou, Jiangsu, China), buyer EMT Ltd. (Staropetrovskiy proezd 7A, bldg 6, office 710, Moscow, 125130); Re: PURCHASE ORDER № 4362 dd 14.10.2026, дата инвойса 09.11.2026; эквивалент в USD — 25 938,00 («Say Twenty-Five Thousand Nine Hundred and Thirty-Eight in USD ONLY»), оплата T/T 100% предоплата, условия Ex-works Suzhou, отгрузка 7 недель после оплаты; получатель SUZHOU HANGYUN IMPORT AND EXPORT CO., LTD., счёт 0706678981420100263493, банк-корреспондент Citibank N.A. NEW YORK (SWIFT CITIUS33XXX), бенефициарный банк Suzhou Rural Commercial Bank (SWIFT WJRBCNBWXXX). Сумма совпала с поручением № 78632 и строкой; buyer EMT Ltd. — компания-плательщик в документах по-прежнему не названа. | 📄 17.11.2026 (📨 Платежи из Мира Привелегий (операционка), t23693, файл «f42d2471-…pdf») — ВЫПИСКА ВТБ по счёту 40807810525640000008 (ОсОО «БиТрейд Кей Джи») за 17.11.2026: кредиты от ООО «ВТС» — ПП №5189 (тело, 2 145 072,60 ₽ = 25 938,00 USD × 82,7000) и ПП №5190 (агентское вознаграждение, 40 446,09 ₽ = 489,07 USD: 1,5% + 100 USD). rubles_received = тело / агентское. | 📄 18.11.2026 (📨 USD, FINIVEST AI msg 64037, файл «Invoice HY26Z901 Suzhou Hangyun 25938 USD.pdf») — COMMERCIAL INVOICE № HY26Z901 от 09.11.2026: seller SUZHOU HANGYUN IMP. & EXP. CO., LTD. (Room 4F023 Unit 9 Jinying Commercial Center, No 508 Tiyu Road, Songling Town, Wujiang District, Suzhou, Jiangsu, China); BUYER: Q8 GROUP LIMITED (RM A22, 10/F, No. 52, Hung To Road, Kwun Tong, Hong Kong); PURCHASE ORDER № 4362 dd 14.10.2026; эквивалент в USD — 25 938,00; SWIFT BIC CITIUS33XXX. Компания строки приведена к покупателю Q8 GROUP LIMITED по инвойсу (в прежнем .docx покупателем значился EMT Ltd). Сумма строки не меняется. | 📄 18.11.2026 (📨 USD, FINIVEST AI msg 64038) — ORDER: плательщик Q8 GROUP LIMITED; бенефициар SUZHOU HANGYUN IMPORT AND EXPORT CO., LTD. (Room 4F023 Unit 9 Jinying Commercial Center, No 508, Tiyu Road, Songling Town, Wujiang District, Suzhou, Jiangsu, China); Suzhou Rural Commercial Bank (No 1777 South Zhongshan Road, Wujiang, Jiangsu), SWIFT WJRBCNBWXXX, счёт 0706678981420100263493; банк-посредник Citibank N.A. New York, SWIFT CITIUS33XXX; назначение «PAYMENT FOR PURCHASE ORDER 4362 DATED 14.10.2026»; USD 25 938,00. Компания подтверждена ордером (источник order; ранее была по инвойсу, предварительно). |  | 19.11.2026: 🟢 по JP Morgan Transaction Receipt TFR-VVY53EBK (status SUCCESS)  | 🧮 2026-11-20 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
+      "notes": "📄 17.11.2026 (📨 ВТС · t7658 · «25 938,00 USD / заявка 78632», файл «инвойс услуги Би трейд 78632.pdf») — ИНВОЙС услуг ОсОО «БиТрейд Кей Джи» (ИНН/КПП 9909705572/772887001) № 78632 от 17.11.2026 по договору 27062025TК/1 от 24.06.2025 покупателю ООО «ВТС» (ИНН/КПП 7735171132/772601001): посреднические услуги по расчётам с иностранным поставщиком по курсу 82,7000 (сумма услуг — справочно в инвойсе, в денежные поля не идёт). Сумма сделки 25 938,00 USD — из сообщения по заявке 78632; поручение и инвойс поставщика ещё не приходили, компания-плательщик не названа — 🔴. |  | 📄 17.11.2026 (📨 ВТС · t7658 · «25 938,00 USD / заявка 78632», файл «Поручение 78632.pdf») — ПОРУЧЕНИЕ № 78632 от 17.11.2026 (Приложение № 2 к договору № 27062025TК/1 от 24.06.2025): принципал ООО «ВТС» → агент ОсОО «БиТрейд Кей Джи»; платёж 25 938,00 USD по инвойсу HY26Z901 от 09.11.2026; получатель SUZHOU HANGYUN IMPORT AND EXPORT CO., LTD. (Room 4F023 Unit 9 Jinying Commercial Center, No 508, Tiyu Road, Songling Town, Wujiang District, Suzhou City, Jiangsu, China), Suzhou Rural Commercial Bank, SWIFT WJRBCNBWXXX, счёт 0706678981420100263493, адрес банка No 1777 South Zhongshan Road, Wujiang, Jiangsu. Сумма поручения совпала со строкой. |  | 📄 17.11.2026 (📨 ВТС · t7658 · «25 938,00 USD / заявка 78632», файл «ИНВОЙС +++.docx») — ИНВОЙС ПОСТАВЩИКА: seller SUZHOU HANGYUN IMP. & EXP. CO., LTD. (Room 4F023 Unit 9 Jinying Commercial Center, No 508 Tiyu Road, Songling Town, Wujiang District, Suzhou, Jiangsu, China), buyer EMT Ltd. (Staropetrovskiy proezd 7A, bldg 6, office 710, Moscow, 125130); Re: PURCHASE ORDER № 4362 dd 14.10.2026, дата инвойса 09.11.2026; эквивалент в USD — 25 938,00 («Say Twenty-Five Thousand Nine Hundred and Thirty-Eight in USD ONLY»), оплата T/T 100% предоплата, условия Ex-works Suzhou, отгрузка 7 недель после оплаты; получатель SUZHOU HANGYUN IMPORT AND EXPORT CO., LTD., счёт 0706678981420100263493, банк-корреспондент Citibank N.A. NEW YORK (SWIFT CITIUS33XXX), бенефициарный банк Suzhou Rural Commercial Bank (SWIFT WJRBCNBWXXX). Сумма совпала с поручением № 78632 и строкой; buyer EMT Ltd. — компания-плательщик в документах по-прежнему не названа. | 📄 17.11.2026 (📨 Платежи из Мира Привелегий (операционка), t23693, файл «f42d2471-…pdf») — ВЫПИСКА ВТБ по счёту 40807810525640000008 (ОсОО «БиТрейд Кей Джи») за 17.11.2026: кредиты от ООО «ВТС» — ПП №5189 (тело, 2 145 072,60 ₽ = 25 938,00 USD × 82,7000) и ПП №5190 (агентское вознаграждение, 40 446,09 ₽ = 489,07 USD: 1,5% + 100 USD). rubles_received = тело / агентское. | 📄 18.11.2026 (📨 USD, FINIVEST AI msg 64037, файл «Invoice HY26Z901 Suzhou Hangyun 25938 USD.pdf») — COMMERCIAL INVOICE № HY26Z901 от 09.11.2026: seller SUZHOU HANGYUN IMP. & EXP. CO., LTD. (Room 4F023 Unit 9 Jinying Commercial Center, No 508 Tiyu Road, Songling Town, Wujiang District, Suzhou, Jiangsu, China); BUYER: Q8 GROUP LIMITED (RM A22, 10/F, No. 52, Hung To Road, Kwun Tong, Hong Kong); PURCHASE ORDER № 4362 dd 14.10.2026; эквивалент в USD — 25 938,00; SWIFT BIC CITIUS33XXX. Компания строки приведена к покупателю Q8 GROUP LIMITED по инвойсу (в прежнем .docx покупателем значился EMT Ltd). Сумма строки не меняется. | 📄 18.11.2026 (📨 USD, FINIVEST AI msg 64038) — ORDER: плательщик Q8 GROUP LIMITED; бенефициар SUZHOU HANGYUN IMPORT AND EXPORT CO., LTD. (Room 4F023 Unit 9 Jinying Commercial Center, No 508, Tiyu Road, Songling Town, Wujiang District, Suzhou, Jiangsu, China); Suzhou Rural Commercial Bank (No 1777 South Zhongshan Road, Wujiang, Jiangsu), SWIFT WJRBCNBWXXX, счёт 0706678981420100263493; банк-посредник Citibank N.A. New York, SWIFT CITIUS33XXX; назначение «PAYMENT FOR PURCHASE ORDER 4362 DATED 14.10.2026»; USD 25 938,00. Компания подтверждена ордером (источник order; ранее была по инвойсу, предварительно). |  | 19.11.2026: 🟢 по JP Morgan Transaction Receipt TFR-VVY53EBK (status SUCCESS)  | 🧮 2026-11-20 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | r86: 📄 17.11.2026 (📨 Отправки рублей ПП.: «С БиТрейд на Альмено, заявка 55, оборудование», папки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\АЛЬМЕНО и …\\ВТС\\вход 17.11.26_2) — ООО «ВТС», заявка 55, оборудование. Отправка с БиТрейда (ВТБ) на АЛЬМЕНО КО., ЛТД; sent_rubles_vdx заполнен по сообщению, exchange_to = Almeno. Сумма сделки в валюте и компания не названы — строка ведётся 🔵 без суммы; приход рублей ждём. ⚠️ Не путать: заявка 55 есть и у Логолока (Main r38, комплектующие через Блэкшарк) — другая сделка и канал. | 📄 17.11.2026 (📨 Отправки рублей ПП.: «заявки 55 и 51 отправлены с ВТБ») — распоряжение владельца: отправка по заявке 55 проведена через ВТБ (основание для sent_rubles_vdx уже стоящей суммы); отдельных ПП в комплекте не было, номер ПП впишу при поступлении документа. | 📄 18.11.2026 (📨 Отправки рублей ПП., файл «215 216.pdf», пометка «исп») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №216 от 17.11.2026: ОсОО «БиТрейд Кей Джи» (счёт 40807810525640000008, ВТБ) → АЛЬМЕНО КО., ЛТД — 2 185 518,69 ₽, назначение «{VO60081} Оплата по агент.дог. № AL17062026-3 от 17.06.2026, согл. заяв. 55 от 17.11.2026 за оборудование»; исполнено 17.11.2026 18:19:22. Номер ПП закрыт документом, сумма совпадает с sent_rubles_vdx. | 🔗 2026-11-29 (Scream: «Scream: ООО ВТС — валютная сделка 25 938 USD и её рубли (приход 2 145 072,60/40 446,09 + отправка 2 185 518,69) — одна сделка, дубль») — строки 86 объединены с этой: sum = 25938 USD; rubles_received = 2145072.60 / 40446.09; sent_rubles_vdx = 2185518.69; цвет = 🟢 (row 83 (выжившая), понижение запрещено). Полные notes прежних строк — в Main.removed-rows_main-000551-main-000555_2026-11-29.json.",
       "calc": null,
       "sumSource": {
         "source": "invoice",
@@ -3309,7 +3313,12 @@
       "costSourceRef": {
         "ref": "owner_instruction: топик «Заявки/расчеты JP Morgan», msg 64070, 18.11.2026",
         "date": "2026-11-18"
-      }
+      },
+      "vdxRateSource": {
+        "kind": "scream-order",
+        "ref": "telegram:7206154434 склейка r85 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+      },
+      "pp_on_exchanger": "216"
     },
     {
       "row": 84,
@@ -3349,71 +3358,6 @@
     },
     {
       "row": 85,
-      "date": "2026-11-17",
-      "sum": null,
-      "currency": null,
-      "company": null,
-      "color": "FF4FC3F7",
-      "clientName": "ООО «ВТС»",
-      "costFormula": null,
-      "extra": null,
-      "rubles_received": null,
-      "statementRef": null,
-      "sent_rubles_vdx": 105000,
-      "exchange_to": "Almeno",
-      "vdx_rate": 82.35,
-      "received_usdt": 1275.05,
-      "sent_usdt": null,
-      "notes": "ПП на Альмено №213 от 17.11.2026 (105 000,00 ₽ — номер из документа ПП) | 📄 17.11.2026 (📨 Отправки рублей ПП.: «С БиТрейд на Альмено, сумма 105 000,00, комплектующие для светоосвещения, заявка 53», папки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\АЛЬМЕНО и …\\ВТС\\вход 17.11.26_1) — ООО «ВТС», заявка 53, комплектующие для светоосвещения. Отправка с БиТрейда (ВТБ) на АЛЬМЕНО КО., ЛТД — 105 000,00 ₽; sent_rubles_vdx = 105000.00, exchange_to = Almeno. Сумма сделки в валюте и компания не названы — строка ведётся 🔵 без суммы; приход рублей ждём. | 📄 17.11.2026 (📨 Отправки рублей ПП., файл «213.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №213 от 17.11.2026: ОсОО «БиТрейд Кей Джи» (ИНН 9909705572, счёт 40807810525640000008, Филиал «Центральный» Банка ВТБ) → АЛЬМЕНО КО., ЛТД (АО БАНК «ЕРМАК»), 105 000,00 ₽, назначение: по агент.дог. № AL16062026-3 от 17.06.2026, согл. заяв. 53 от 17.11.2026 за комплектующие для освещения, НДС не облагается, {VO60081}; штамп «Исполнен» 17.11.2026 в 16:38:13. Отправка по заявке 53 подтверждена документом.",
-      "calc": null,
-      "sumSource": {
-        "source": "scream",
-        "ref": "Заявка 53: с БиТрейд на Альмено 105 000,00 ₽ за комплектующие для светоосвещения",
-        "file": null,
-        "date": null,
-        "messageId": null
-      },
-      "rowId": "main-000553",
-      "vdxRateSource": {
-        "kind": "scream-order",
-        "ref": "telegram:7206154434 склейка r83 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-      },
-      "pp_on_exchanger": "213"
-    },
-    {
-      "row": 86,
-      "date": "2026-11-17",
-      "sum": null,
-      "currency": null,
-      "company": null,
-      "color": "FF4FC3F7",
-      "clientName": "ООО «ВТС»",
-      "costFormula": null,
-      "extra": null,
-      "rubles_received": null,
-      "statementRef": null,
-      "sent_rubles_vdx": 2185518.69,
-      "exchange_to": "Almeno",
-      "vdx_rate": 82.39,
-      "received_usdt": 26526.5,
-      "sent_usdt": null,
-      "notes": "📄 17.11.2026 (📨 Отправки рублей ПП.: «С БиТрейд на Альмено, заявка 55, оборудование», папки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\АЛЬМЕНО и …\\ВТС\\вход 17.11.26_2) — ООО «ВТС», заявка 55, оборудование. Отправка с БиТрейда (ВТБ) на АЛЬМЕНО КО., ЛТД; sent_rubles_vdx заполнен по сообщению, exchange_to = Almeno. Сумма сделки в валюте и компания не названы — строка ведётся 🔵 без суммы; приход рублей ждём. ⚠️ Не путать: заявка 55 есть и у Логолока (Main r38, комплектующие через Блэкшарк) — другая сделка и канал. | 📄 17.11.2026 (📨 Отправки рублей ПП.: «заявки 55 и 51 отправлены с ВТБ») — распоряжение владельца: отправка по заявке 55 проведена через ВТБ (основание для sent_rubles_vdx уже стоящей суммы); отдельных ПП в комплекте не было, номер ПП впишу при поступлении документа. | 📄 18.11.2026 (📨 Отправки рублей ПП., файл «215 216.pdf», пометка «исп») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №216 от 17.11.2026: ОсОО «БиТрейд Кей Джи» (счёт 40807810525640000008, ВТБ) → АЛЬМЕНО КО., ЛТД — 2 185 518,69 ₽, назначение «{VO60081} Оплата по агент.дог. № AL17062026-3 от 17.06.2026, согл. заяв. 55 от 17.11.2026 за оборудование»; исполнено 17.11.2026 18:19:22. Номер ПП закрыт документом, сумма совпадает с sent_rubles_vdx.",
-      "calc": null,
-      "sumSource": {
-        "source": "scream",
-        "ref": "Заявка 55: с БиТрейд на Альмено 2 185 518,69 ₽ за оборудование",
-        "file": null,
-        "date": null,
-        "messageId": null
-      },
-      "rowId": "main-000555",
-      "vdxRateSource": {
-        "kind": "scream-order",
-        "ref": "telegram:7206154434 склейка r85 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-      }
-    },
-    {
-      "row": 87,
       "date": "2026-11-18",
       "sum": null,
       "currency": null,
@@ -3436,7 +3380,7 @@
       "sendKind": "internal_transfer"
     },
     {
-      "row": 88,
+      "row": 86,
       "date": "2026-11-18",
       "sum": null,
       "currency": null,
@@ -3459,7 +3403,7 @@
       "sendKind": "internal_transfer"
     },
     {
-      "row": 89,
+      "row": 87,
       "date": "2026-11-18",
       "sum": 11000,
       "currency": "EUR",
@@ -3499,7 +3443,7 @@
       }
     },
     {
-      "row": 90,
+      "row": 88,
       "date": "2026-11-18",
       "sum": 15000,
       "currency": "EUR",
@@ -3532,7 +3476,7 @@
       }
     },
     {
-      "row": 91,
+      "row": 89,
       "date": "2026-11-18",
       "sum": 44286.5,
       "currency": "EUR",
@@ -3579,7 +3523,7 @@
       "pp_on_exchanger": "217"
     },
     {
-      "row": 92,
+      "row": 90,
       "date": "2026-11-18",
       "sum": 38017.01,
       "currency": "USD",
@@ -3612,7 +3556,7 @@
       "pp_on_exchanger": "218"
     },
     {
-      "row": 93,
+      "row": 91,
       "date": "2026-11-18",
       "sum": 33600,
       "currency": "USD",
@@ -3666,7 +3610,7 @@
       ]
     },
     {
-      "row": 94,
+      "row": 92,
       "date": "2026-11-18",
       "sum": 29100,
       "currency": "USD",
@@ -3720,7 +3664,7 @@
       ]
     },
     {
-      "row": 95,
+      "row": 93,
       "date": "2026-11-19",
       "sum": 149280,
       "currency": "USD",
@@ -3760,7 +3704,7 @@
       }
     },
     {
-      "row": 96,
+      "row": 94,
       "date": "2026-11-19",
       "sum": null,
       "currency": "",
@@ -3793,7 +3737,7 @@
       }
     },
     {
-      "row": 97,
+      "row": 95,
       "date": "2026-11-20",
       "sum": 172543.06,
       "currency": "EUR",
@@ -3834,7 +3778,7 @@
       }
     },
     {
-      "row": 98,
+      "row": 96,
       "date": "2026-11-20",
       "sum": 6435.07,
       "currency": "USD",
@@ -3842,15 +3786,15 @@
       "color": "FF92D050",
       "clientName": "ООО «ВТС»",
       "costFormula": "JP Morgan Q8-111: 6 435,07 + 50,00 = 6 485,07 + 50,00 / 0,9965 = 50,18 = 6 535,25",
-      "extra": null,
+      "extra": "📄 20.11.2026 (📨 «Отправки рублей ПП.»: «с БиТрейд ВТБ на Альмено, сумма 529 928,01 — оборудование, заявка 60», папки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\ВТС\\вход 20.11.26-1) — ООО «ВТС». Отправка с БиТрейда (ВТБ) на АЛЬМЕНО КО., ЛТД — 529 928,01 ₽, обменная заявка 60. Сумма сделки в валюте и компания не названы — строка 🔵 без суммы.",
       "rubles_received": "529928.01 / 16183.92",
-      "statementRef": null,
-      "sent_rubles_vdx": null,
-      "exchange_to": null,
-      "vdx_rate": null,
-      "received_usdt": null,
+      "statementRef": "Выписка ВТБ 20.11.2026: кредит 529928.01 от БиТрейд Кей Джи (ПП 5206 тело) плюс 16183.92 (ПП 5207 агентские)",
+      "sent_rubles_vdx": "529928.01",
+      "exchange_to": "Almeno",
+      "vdx_rate": 82.3,
+      "received_usdt": 6438.98,
       "sent_usdt": 6535.25,
-      "notes": "📄 20.11.2026 (📨 ВТС · t7915 · 6 435,07 USD / заявка 75506, файлы «Поручение 75506.pdf» и «инвойс услуги Би трейд 75506.pdf») — ПОРУЧЕНИЕ № 75506 от 20.11.2026 (ООО «ВТС» → ОсОО «БиТрейд Кей Джи»): сумма 6 435,07 USD; получатель Qingdao Jiakemu Machinery Manufacture CO.,LTD (West of No. 2 Tianshan Road, Tongji Sub District, Jimo-City Qingdao, China 266200); банк Bank of Qingdao, SWIFT QCCBCNBQ, счёт 802581200007138; назначение «PAYMENT BY INVOICE NO: PI-261016-A02 DATE: 2026.19.11»; курс 82,3500; к перечислению 529 928,01 ₽; комиссия агента 1,5% + 100 USD; срок 5–10 банковских дней. Инвойс услуг БиТрейда № 75506 от 20.11.2026: 196,53 USD × 82,35 = 16 183,92 ₽. Компания-плательщик не названа (агент БиТрейд) — 🔴. | 📄 19.11.2026 (📨 ВТС · t7915 · 6 435,07 USD / заявка 75506, файл «PI-261016-A02 PTS C400W-3200 BANK OF QINGDAO (2).pdf») — PROFORMA INVOICE № PI-261016-A02 от 19.11.2026: продавец Qingdao Jiakemu Machinery Manufacture CO.,LTD (Jimo City, Qingdao, China) → покупатель ООО «ВТС» (ИНН 7735171132); товар C400W-3200, HS 84659200, 1 шт, сумма CNY 42 976 по курсу 6,6784 = USD 6 435,07; условия 100% TT до отгрузки, EX-WORK. Банк: Bank of Qingdao, SWIFT QCCBCNBQ, счёт 802581200007138; корр. Citi N.A. New York, SWIFT CITIUS33. Сумма строки = 6 435,07 USD по заявке 75506. | 🏦 23.11.2026 (📨 Банковские выписки, «VTB_BankStatement_40807810525640000008_20.11.2026-23.11.pdf») — выписка ВТБ по счёту ОсОО «БиТрейд Кей Джи» 40807810525640000008 за 20.11–23.11.2026 подтверждает приход от ООО «ВТС»: ПП №5206 — 529 928,01 ₽ (тело) и ПП №5207 — 16 183,92 ₽ (агентские). Эти же суммы уже стоят в rubles_received. Дебет №221 от 21.11.2026 на 529 928,01 ₽ (АЛЬМЕНО КО., ЛТД) относится к заявке 60 — отдельная строка 107, не к этой. Комиссии банка по выписке: 19 583,37 ₽ и 646,51 ₽ (ВО 02). Сумма и цвет строки не менялись. | 📄 24.11.2026 (📨 Заявки/расчеты JP Morgan, файл «PI-261016-A02 PTS Q8 6,435.07 USD.pdf») — INVOICE / PI-261016-A02 от 19/11/2026, Qingdao Jiakemu Machinery Manufacture CO.,LTD (West of No. 2 Tianshan Road, Tongji Sub-District, Jimo-City Qingdao, China 266200): Buyer/Importer Q8 GROUP LIMITED (RM A22, 10/F, No. 52 Hung To Road, Kwun Tong, Hong Kong); позиция 1 — C400W-3200 станок (380V-50Hz, 4 кВт, sliding table 3200 мм, spindle moulder, tenoning, packing wooden box), CNY 42 976,00 = USD 6 435,07 (курс 6,6784); условия EX-WORK, 100% TT BEFORE LOADING; банк Bank of Qingdao (SWIFT QCCBCNBQ), счёт 8025812000070138 (в инвойсе 802581200007138), интермедиари Citi N.A. New York CITIUS33. Сумма строки 6 435,07 USD совпадает; компания Q8 — по инвойсу, цвет 🔴→⬜.  | 🧮 2026-11-24 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. |  | 🟢 25.11.2026 (📨 ПП банка JP Morgan, ORDER No Q80111, файл «TFR-FJNDNZ83 USD 6435.07.PDF») — TRANSACTION RECEIPT: payer Q8 GROUP LIMITED → beneficiary QINGDAO JIAKEMU MACHINERY MANUFACTURE CO. LTD (West of No. 2 Tianshan Road, Tongji Sub-District, Jimo-City, Qingdao 266200, China; BANK OF QINGDAO, счёт 802581200007138, SWIFT QCCBCNBQXXX), USD 6 435,07, Transaction Status SUCCESS, Remarks «PAYMENT FOR PROFORMA INVOICE PI-261016-A02 DD 19.11.2026», UETR a1eb2983-cfed-4464-85f6-86a6432d745f, generated 25 NOV 2026. Исполнение подтверждено: ⬜→🟢.",
+      "notes": "📄 20.11.2026 (📨 ВТС · t7915 · 6 435,07 USD / заявка 75506, файлы «Поручение 75506.pdf» и «инвойс услуги Би трейд 75506.pdf») — ПОРУЧЕНИЕ № 75506 от 20.11.2026 (ООО «ВТС» → ОсОО «БиТрейд Кей Джи»): сумма 6 435,07 USD; получатель Qingdao Jiakemu Machinery Manufacture CO.,LTD (West of No. 2 Tianshan Road, Tongji Sub District, Jimo-City Qingdao, China 266200); банк Bank of Qingdao, SWIFT QCCBCNBQ, счёт 802581200007138; назначение «PAYMENT BY INVOICE NO: PI-261016-A02 DATE: 2026.19.11»; курс 82,3500; к перечислению 529 928,01 ₽; комиссия агента 1,5% + 100 USD; срок 5–10 банковских дней. Инвойс услуг БиТрейда № 75506 от 20.11.2026: 196,53 USD × 82,35 = 16 183,92 ₽. Компания-плательщик не названа (агент БиТрейд) — 🔴. | 📄 19.11.2026 (📨 ВТС · t7915 · 6 435,07 USD / заявка 75506, файл «PI-261016-A02 PTS C400W-3200 BANK OF QINGDAO (2).pdf») — PROFORMA INVOICE № PI-261016-A02 от 19.11.2026: продавец Qingdao Jiakemu Machinery Manufacture CO.,LTD (Jimo City, Qingdao, China) → покупатель ООО «ВТС» (ИНН 7735171132); товар C400W-3200, HS 84659200, 1 шт, сумма CNY 42 976 по курсу 6,6784 = USD 6 435,07; условия 100% TT до отгрузки, EX-WORK. Банк: Bank of Qingdao, SWIFT QCCBCNBQ, счёт 802581200007138; корр. Citi N.A. New York, SWIFT CITIUS33. Сумма строки = 6 435,07 USD по заявке 75506. | 🏦 23.11.2026 (📨 Банковские выписки, «VTB_BankStatement_40807810525640000008_20.11.2026-23.11.pdf») — выписка ВТБ по счёту ОсОО «БиТрейд Кей Джи» 40807810525640000008 за 20.11–23.11.2026 подтверждает приход от ООО «ВТС»: ПП №5206 — 529 928,01 ₽ (тело) и ПП №5207 — 16 183,92 ₽ (агентские). Эти же суммы уже стоят в rubles_received. Дебет №221 от 21.11.2026 на 529 928,01 ₽ (АЛЬМЕНО КО., ЛТД) относится к заявке 60 — отдельная строка 107, не к этой. Комиссии банка по выписке: 19 583,37 ₽ и 646,51 ₽ (ВО 02). Сумма и цвет строки не менялись. | 📄 24.11.2026 (📨 Заявки/расчеты JP Morgan, файл «PI-261016-A02 PTS Q8 6,435.07 USD.pdf») — INVOICE / PI-261016-A02 от 19/11/2026, Qingdao Jiakemu Machinery Manufacture CO.,LTD (West of No. 2 Tianshan Road, Tongji Sub-District, Jimo-City Qingdao, China 266200): Buyer/Importer Q8 GROUP LIMITED (RM A22, 10/F, No. 52 Hung To Road, Kwun Tong, Hong Kong); позиция 1 — C400W-3200 станок (380V-50Hz, 4 кВт, sliding table 3200 мм, spindle moulder, tenoning, packing wooden box), CNY 42 976,00 = USD 6 435,07 (курс 6,6784); условия EX-WORK, 100% TT BEFORE LOADING; банк Bank of Qingdao (SWIFT QCCBCNBQ), счёт 8025812000070138 (в инвойсе 802581200007138), интермедиари Citi N.A. New York CITIUS33. Сумма строки 6 435,07 USD совпадает; компания Q8 — по инвойсу, цвет 🔴→⬜.  | 🧮 2026-11-24 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. |  | 🟢 25.11.2026 (📨 ПП банка JP Morgan, ORDER No Q80111, файл «TFR-FJNDNZ83 USD 6435.07.PDF») — TRANSACTION RECEIPT: payer Q8 GROUP LIMITED → beneficiary QINGDAO JIAKEMU MACHINERY MANUFACTURE CO. LTD (West of No. 2 Tianshan Road, Tongji Sub-District, Jimo-City, Qingdao 266200, China; BANK OF QINGDAO, счёт 802581200007138, SWIFT QCCBCNBQXXX), USD 6 435,07, Transaction Status SUCCESS, Remarks «PAYMENT FOR PROFORMA INVOICE PI-261016-A02 DD 19.11.2026», UETR a1eb2983-cfed-4464-85f6-86a6432d745f, generated 25 NOV 2026. Исполнение подтверждено: ⬜→🟢. | r102: 📄 20.11.2026 (📨 «Отправки рублей ПП.»: «с БиТрейд ВТБ на Альмено, сумма 529 928,01 — оборудование, заявка 60», папки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\ВТС\\вход 20.11.26-1) — ООО «ВТС». Отправка с БиТрейда (ВТБ) на АЛЬМЕНО КО., ЛТД — 529 928,01 ₽, обменная заявка 60. Сумма сделки в валюте и компания не названы — строка 🔵 без суммы. | ✔️ 20.11.2026 — по сообщению владельца в топике «Отправки рублей ПП.» («тут тоже отправлено») перевод 529 928,01 ₽ с БиТрейда (ВТБ) на АЛЬМЕНО по заявке 60 (оборудование) исполнен. | 🏦 23.11.2026 (📨 Банковские выписки, выписка ВТБ БиТрейд 20.11–23.11.2026) — снята неоднозначность по ПП №5206: кредит 529 928,01 ₽ от ООО «ВТС» относится к строке 100 (её тело: 6 435,07 USD × 82,35 = 529 928,01 ₽), а не к этой строке. Дебет ПП №221 от 21.11.2026 на 529 928,01 ₽ → АЛЬМЕНО КО., ЛТД подтверждает отправку по этой строке (заявка 60). Сумма и цвет не менялись. | 📄 23.11.2026 (📨 Отправки рублей ПП. «исп», файл «221.pdf») — ПП № 221 от 20.11.2026, ИСПОЛНЕНО 21.11.2026 00:03:01 (ВТБ): плательщик ОсОО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001, счёт 40807810525640000008, филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → получатель АЛЬМЕНО КО., ЛТД (ИНН 9909691746, счёт 40807810700300000030, АО БАНК «ЕРМАК» г. Нижневартовск, БИК 047102742); сумма 529 928,01 ₽; назначение «Оплата по агент.дог. № AL17062026-3 от 17.06.2026, согл. заяв. 60 от 20.11.2026 за оборудование. НДС не облагается». Подтверждает отправку строки (заявка 60). Сумма и цвет не менялись. | extra r102: 📄 20.11.2026 (📨 «Отправки рублей ПП.»: «с БиТрейд ВТБ на Альмено, сумма 529 928,01 — оборудование, заявка 60», папки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\ВТС\\вход 20.11.26-1) — ООО «ВТС». Отправка с БиТрейда (ВТБ) на АЛЬМЕНО КО., ЛТД — 529 928,01 ₽, обменная заявка 60. Сумма сделки в валюте и компания не названы — строка 🔵 без суммы. | 🔗 2026-11-29 (Scream: «Scream: ООО ВТС — сделка 6 435,07 USD (Q8-111) и её рубли: приход ПП 5206/5207, отправка на Альмено 529 928,01») — строки 102 объединены с этой: sum = 6435.07 USD; rubles_received = 529928.01 / 16183.92; sent_rubles_vdx = 529928.01; цвет = 🟢 (row 96 (выжившая), понижение запрещено). Полные notes прежних строк — в Main.removed-rows_main-000574-main-000581_2026-11-29.json.",
       "calc": null,
       "sumSource": {
         "source": "order",
@@ -3884,10 +3828,14 @@
           "amount": 6535.25,
           "rowId": "main-000574"
         }
-      ]
+      ],
+      "vdxRateSource": {
+        "kind": "scream-order",
+        "ref": "telegram:7206154434 msg 21272 @ 2026-11-23T15:06:43"
+      }
     },
     {
-      "row": 99,
+      "row": 97,
       "date": "2026-11-20",
       "sum": null,
       "currency": null,
@@ -3914,7 +3862,7 @@
       }
     },
     {
-      "row": 100,
+      "row": 98,
       "date": "2026-11-20",
       "sum": null,
       "currency": null,
@@ -3938,7 +3886,7 @@
       "sendKind": "internal_transfer"
     },
     {
-      "row": 101,
+      "row": 99,
       "date": "2026-11-20",
       "sum": null,
       "currency": "",
@@ -3971,7 +3919,7 @@
       "pp_on_exchanger": "734"
     },
     {
-      "row": 102,
+      "row": 100,
       "date": "2026-11-20",
       "sum": null,
       "currency": null,
@@ -3998,7 +3946,7 @@
       "pp_on_exchanger": "72"
     },
     {
-      "row": 103,
+      "row": 101,
       "date": "2026-11-20",
       "sum": null,
       "currency": null,
@@ -4025,34 +3973,7 @@
       }
     },
     {
-      "row": 104,
-      "date": "2026-11-20",
-      "sum": null,
-      "currency": null,
-      "company": null,
-      "color": "FF4FC3F7",
-      "clientName": "ООО «ВТС»",
-      "costFormula": null,
-      "extra": "📄 20.11.2026 (📨 «Отправки рублей ПП.»: «с БиТрейд ВТБ на Альмено, сумма 529 928,01 — оборудование, заявка 60», папки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\ВТС\\вход 20.11.26-1) — ООО «ВТС». Отправка с БиТрейда (ВТБ) на АЛЬМЕНО КО., ЛТД — 529 928,01 ₽, обменная заявка 60. Сумма сделки в валюте и компания не названы — строка 🔵 без суммы.",
-      "rubles_received": null,
-      "statementRef": null,
-      "sent_rubles_vdx": 529928.01,
-      "exchange_to": "Almeno",
-      "vdx_rate": 82.3,
-      "received_usdt": 6438.98,
-      "sent_usdt": null,
-      "notes": "📄 20.11.2026 (📨 «Отправки рублей ПП.»: «с БиТрейд ВТБ на Альмено, сумма 529 928,01 — оборудование, заявка 60», папки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\ВТС\\вход 20.11.26-1) — ООО «ВТС». Отправка с БиТрейда (ВТБ) на АЛЬМЕНО КО., ЛТД — 529 928,01 ₽, обменная заявка 60. Сумма сделки в валюте и компания не названы — строка 🔵 без суммы. | ✔️ 20.11.2026 — по сообщению владельца в топике «Отправки рублей ПП.» («тут тоже отправлено») перевод 529 928,01 ₽ с БиТрейда (ВТБ) на АЛЬМЕНО по заявке 60 (оборудование) исполнен. | 🏦 23.11.2026 (📨 Банковские выписки, выписка ВТБ БиТрейд 20.11–23.11.2026) — снята неоднозначность по ПП №5206: кредит 529 928,01 ₽ от ООО «ВТС» относится к строке 100 (её тело: 6 435,07 USD × 82,35 = 529 928,01 ₽), а не к этой строке. Дебет ПП №221 от 21.11.2026 на 529 928,01 ₽ → АЛЬМЕНО КО., ЛТД подтверждает отправку по этой строке (заявка 60). Сумма и цвет не менялись. | 📄 23.11.2026 (📨 Отправки рублей ПП. «исп», файл «221.pdf») — ПП № 221 от 20.11.2026, ИСПОЛНЕНО 21.11.2026 00:03:01 (ВТБ): плательщик ОсОО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001, счёт 40807810525640000008, филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → получатель АЛЬМЕНО КО., ЛТД (ИНН 9909691746, счёт 40807810700300000030, АО БАНК «ЕРМАК» г. Нижневартовск, БИК 047102742); сумма 529 928,01 ₽; назначение «Оплата по агент.дог. № AL17062026-3 от 17.06.2026, согл. заяв. 60 от 20.11.2026 за оборудование. НДС не облагается». Подтверждает отправку строки (заявка 60). Сумма и цвет не менялись.",
-      "calc": null,
-      "sumSource": null,
-      "rowId": "main-000581",
-      "pp_on_exchanger": "221",
-      "vdxRateSource": {
-        "kind": "scream-order",
-        "ref": "telegram:7206154434 msg 21272 @ 2026-11-23T15:06:43"
-      }
-    },
-    {
-      "row": 105,
+      "row": 102,
       "date": "2026-11-20",
       "sum": 42525.73,
       "currency": "EUR",
@@ -4093,7 +4014,7 @@
       }
     },
     {
-      "row": 106,
+      "row": 103,
       "date": "2026-11-23",
       "sum": 37402.84,
       "currency": "USD",
@@ -4133,7 +4054,7 @@
       "costSource": "operator"
     },
     {
-      "row": 107,
+      "row": 104,
       "date": "2026-11-23",
       "sum": 51422.37,
       "currency": "USD",
@@ -4185,7 +4106,7 @@
       }
     },
     {
-      "row": 108,
+      "row": 105,
       "date": "2026-11-24",
       "sum": 11998.48,
       "currency": "EUR",
@@ -4226,7 +4147,7 @@
       "costSource": "payout"
     },
     {
-      "row": 109,
+      "row": 106,
       "date": "2026-11-24",
       "sum": null,
       "currency": null,
@@ -4248,7 +4169,7 @@
       "rowId": "main-000591"
     },
     {
-      "row": 110,
+      "row": 107,
       "date": "2026-11-24",
       "sum": 5573.48,
       "currency": "EUR",
@@ -4301,7 +4222,7 @@
       ]
     },
     {
-      "row": 111,
+      "row": 108,
       "date": "2026-11-24",
       "sum": 9108,
       "currency": "EUR",
@@ -4334,7 +4255,7 @@
       }
     },
     {
-      "row": 112,
+      "row": 109,
       "date": "2026-11-24",
       "sum": 25894.3,
       "currency": "USD",
@@ -4375,7 +4296,7 @@
       "pp_on_exchanger": "223"
     },
     {
-      "row": 113,
+      "row": 110,
       "date": "2026-11-24",
       "sum": 36578.68,
       "currency": "EUR",
@@ -4386,12 +4307,12 @@
       "extra": null,
       "rubles_received": "3302378.10 / 57755.67",
       "statementRef": null,
-      "sent_rubles_vdx": null,
-      "exchange_to": null,
-      "vdx_rate": null,
-      "received_usdt": null,
+      "sent_rubles_vdx": "3360133.77",
+      "exchange_to": "Almeno",
+      "vdx_rate": 82.48,
+      "received_usdt": 40738.77,
       "sent_usdt": null,
-      "notes": "📄 24.11.2026 (📨 ВТС · t8144 · 36 578,68 EUR / заявка 79076 (1 платёж), файл «инвойс услуги Би трейд 79076.pdf») — ИНВОЙС № 79076 от 24.11.2026 (ОсОО «БиТрейд Кей Джи», ИНН/КПП 9909705572/772887001), договор 27062025TК/1 от 24.06.2025, покупатель ООО «ВТС» (ИНН/КПП 7735171132/772601001, Москва, Новоданиловская наб. 4А, пом. 11/2/6, ген. директор Бондарев А.П.), счёт РУБ 40702810700250001265 (ВТБ): посреднические услуги по расчётам с иностранным поставщиком — 548,68 EUR (курс 90,2815) = 49 535,67 ₽ и 100,00 USD (курс 82,2000) = 8 220,00 ₽; ИТОГО 57 755,67 ₽. Это комиссия БиТрейд по заявке 79076 (главный платёж 36 578,68 EUR — в строке). | 📄 24.11.2026 (📨 ВТС · t8144 · 36 578,68 EUR / заявка 79076, файл «Поручение 79076.pdf») — ПОРУЧЕНИЕ № 79076 от 24.11.2026 (Приложение № 2 к договору на оказание посреднических услуг № 27062025TК/1 от 24.06.2025): Принципал ООО «ВТС» (подпись Бондарев А.П.) → Агент ОсОО «БиТрейд Кей Джи» (Курьянов А.А.); платёж по инвойсу 79076 от 20.11.2026; сумма 36 578,68 EUR; получатель Itrix Co., Ltd. (725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand); банк Siam Commercial Bank PCL (Building 2, Rutchadapisek Road, Chatuchak, Bangkok 10900), SWIFT SICOTHBK, счёт 468-000094-6-978 (EUR); назначение «Sales Contract № 25-01/10 dd 01.10.2025, инвойс № 79076 dd 20.11.2026»; курс 90,2815 → 3 302 378,10 ₽; комиссия агента 1,5% + 100 USD; срок 5–10 банковских дней. | 📄 24.11.2026 (📨 ВТС · t8144 · 36 578,68 EUR / заявка 79076, файл «Itrix invoice евро 79076.xlsx») — INVOICE № 79076 от 20.11.2026, Itrix Co., Ltd. (725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand), валюта EUR, BILL TO/SHIP TO LLC «WTC» (117105, Moscow, Novodanilovskaya nab. 4A, room 11/2/6; info@vts-ved.ru), Sales Contract № 25-01/10 dd 01.10.2025: Fineamin 06 — 12 000 кг = 39 180,35 EUR; Fineamin 15 — 2 000 кг = 6 530,06 EUR; Fineamin 85 — 5 000 кг = 15 304,82 EUR; SUBTOTAL 61 015,23 EUR. Банк Siam Commercial Bank PCL (Building 2, Rutchadapisek Road, Chatuchak, Bangkok 10900), счёт EUR 468-000094-6-978 (USD 468-000093-8-840, CNY 468-000095-4-156), SWIFT SICOTHBK. Платёж по поручению № 79076 — 36 578,68 EUR (часть инвойса). | 🏦 24.11.2026 (📨 Банковские выписки, файл «VTB_битрейд 24.11.2026-25.11.2026_.pdf») — выписка ВТБ ОсОО «БиТрейд Кей Джи» (счёт 40807810525640000008): приходы от ООО «ВТС» ПП №5263 3 302 378,10 ₽ {VO11200} (тело по поручению №79076, 36 578,68 EUR × 90,2815) + ПП №5264 57 755,67 ₽ {VO21100} (агентское: 548,68 EUR × 90,2815 = 49 535,67 + 100 USD × 82,20 = 8 220,00, инвойс услуг 79076). rubles_received = 3302378.10 / 57755.67. Комиссия банка ПП №1055341 2 635,74 ₽ {VO80050} — только notes. | 📄 26.11.2026 (📨 Заявки PQ18, файл «Invoice 79076 Itrix 36578.66 EUR.pdf») — INVOICE № 79076 от 20.11.2026, Itrix Co., Ltd. (Bangkok, Thailand; Sales Contract 25-01/10 dd 01.10.2025): BILL TO/SHIP TO PQ18 LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); Fineamin 06 — 12 000 кг €23 488,64; Fineamin 15 — 2 000 кг €3 914,77; Fineamin 85 — 5 000 кг €9 175,25; TOTAL €36 578,66 (в строке 36 578,68 по поручению 79076 — разница 0,02 EUR). Банк Itrix: Siam Commercial Bank PCL, SWIFT SICOTHBK, EUR счёт 468-000094-6-978. | 📄 26.11.2026 (📨 Заявки PQ18, ордер ORDER без номера) — PAYMENT FOR INVOICE 79076: бенефициар Itrix Co., Ltd. (725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand), банк Siam Commercial Bank PCL (Building 2, Rutchadapisek Road, Chatuchak, Bangkok 10900; SWIFT SICOTHBK), EUR-счёт 468-000094-6-978; сумма 36 578,66 EUR, payer PQ18 LIMITED. В строке 36 578,68 (по поручению 79076) — разница 0,02 EUR. | 💱 26.11.2026 (📨 ПП компании Q8/Z-source, скрин Create FX Exchange: Sell 40 325,79 USD → Buy 36 602,26 EUR, DBS Bank (Hong Kong), delivery 26.11.2026, 1 USD = 0,907663951531 EUR) — расчёт PQ18/XFee по USD-эквиваленту: 36 578,68 EUR / 0,907663951531 = 40 299,80 USD × 1,003 + 30 = 40 450,70 USDT. sent_usdt не ставил — выплаты нет. | 💱 26.11.2026 (Scream, «под заявку 36 578,66»; FX Q8 26.11.2026: 1 USD = 0,907663951531 EUR, DBS HK) — 36 578,66 / 0,907663951531 = 40 299,78 USD × 1,003 + 30 = 40 450,68 USDT. В строке сумма 36 578,68 по поручению (разница 0,02 EUR). sent_usdt не ставил — выплаты нет. | 🏦 26.11.2026 (📨 ПП компании Q8/Z-source, файл «36578.66.pdf») — BONBILL LIMITED 付款电子凭证 / Payment Certificate: Transaction ID **O212589042970145587276**, Payment Time 2026-11-26 17:52:30, Payer PQ18 Limited → Payee Itrix Co., Ltd. (счёт 4680000946978, SIAM COMMERCIAL BANK PCL.), **EUR 36 578,66**, remarks «INVOICE79076DD01102926 For Water Treatment Chemicals». Подтверждение исполнения по строке → 🟢 (Тип 7, txid O212589042970145587276).",
+      "notes": "📄 24.11.2026 (📨 ВТС · t8144 · 36 578,68 EUR / заявка 79076 (1 платёж), файл «инвойс услуги Би трейд 79076.pdf») — ИНВОЙС № 79076 от 24.11.2026 (ОсОО «БиТрейд Кей Джи», ИНН/КПП 9909705572/772887001), договор 27062025TК/1 от 24.06.2025, покупатель ООО «ВТС» (ИНН/КПП 7735171132/772601001, Москва, Новоданиловская наб. 4А, пом. 11/2/6, ген. директор Бондарев А.П.), счёт РУБ 40702810700250001265 (ВТБ): посреднические услуги по расчётам с иностранным поставщиком — 548,68 EUR (курс 90,2815) = 49 535,67 ₽ и 100,00 USD (курс 82,2000) = 8 220,00 ₽; ИТОГО 57 755,67 ₽. Это комиссия БиТрейд по заявке 79076 (главный платёж 36 578,68 EUR — в строке). | 📄 24.11.2026 (📨 ВТС · t8144 · 36 578,68 EUR / заявка 79076, файл «Поручение 79076.pdf») — ПОРУЧЕНИЕ № 79076 от 24.11.2026 (Приложение № 2 к договору на оказание посреднических услуг № 27062025TК/1 от 24.06.2025): Принципал ООО «ВТС» (подпись Бондарев А.П.) → Агент ОсОО «БиТрейд Кей Джи» (Курьянов А.А.); платёж по инвойсу 79076 от 20.11.2026; сумма 36 578,68 EUR; получатель Itrix Co., Ltd. (725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand); банк Siam Commercial Bank PCL (Building 2, Rutchadapisek Road, Chatuchak, Bangkok 10900), SWIFT SICOTHBK, счёт 468-000094-6-978 (EUR); назначение «Sales Contract № 25-01/10 dd 01.10.2025, инвойс № 79076 dd 20.11.2026»; курс 90,2815 → 3 302 378,10 ₽; комиссия агента 1,5% + 100 USD; срок 5–10 банковских дней. | 📄 24.11.2026 (📨 ВТС · t8144 · 36 578,68 EUR / заявка 79076, файл «Itrix invoice евро 79076.xlsx») — INVOICE № 79076 от 20.11.2026, Itrix Co., Ltd. (725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand), валюта EUR, BILL TO/SHIP TO LLC «WTC» (117105, Moscow, Novodanilovskaya nab. 4A, room 11/2/6; info@vts-ved.ru), Sales Contract № 25-01/10 dd 01.10.2025: Fineamin 06 — 12 000 кг = 39 180,35 EUR; Fineamin 15 — 2 000 кг = 6 530,06 EUR; Fineamin 85 — 5 000 кг = 15 304,82 EUR; SUBTOTAL 61 015,23 EUR. Банк Siam Commercial Bank PCL (Building 2, Rutchadapisek Road, Chatuchak, Bangkok 10900), счёт EUR 468-000094-6-978 (USD 468-000093-8-840, CNY 468-000095-4-156), SWIFT SICOTHBK. Платёж по поручению № 79076 — 36 578,68 EUR (часть инвойса). | 🏦 24.11.2026 (📨 Банковские выписки, файл «VTB_битрейд 24.11.2026-25.11.2026_.pdf») — выписка ВТБ ОсОО «БиТрейд Кей Джи» (счёт 40807810525640000008): приходы от ООО «ВТС» ПП №5263 3 302 378,10 ₽ {VO11200} (тело по поручению №79076, 36 578,68 EUR × 90,2815) + ПП №5264 57 755,67 ₽ {VO21100} (агентское: 548,68 EUR × 90,2815 = 49 535,67 + 100 USD × 82,20 = 8 220,00, инвойс услуг 79076). rubles_received = 3302378.10 / 57755.67. Комиссия банка ПП №1055341 2 635,74 ₽ {VO80050} — только notes. | 📄 26.11.2026 (📨 Заявки PQ18, файл «Invoice 79076 Itrix 36578.66 EUR.pdf») — INVOICE № 79076 от 20.11.2026, Itrix Co., Ltd. (Bangkok, Thailand; Sales Contract 25-01/10 dd 01.10.2025): BILL TO/SHIP TO PQ18 LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); Fineamin 06 — 12 000 кг €23 488,64; Fineamin 15 — 2 000 кг €3 914,77; Fineamin 85 — 5 000 кг €9 175,25; TOTAL €36 578,66 (в строке 36 578,68 по поручению 79076 — разница 0,02 EUR). Банк Itrix: Siam Commercial Bank PCL, SWIFT SICOTHBK, EUR счёт 468-000094-6-978. | 📄 26.11.2026 (📨 Заявки PQ18, ордер ORDER без номера) — PAYMENT FOR INVOICE 79076: бенефициар Itrix Co., Ltd. (725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand), банк Siam Commercial Bank PCL (Building 2, Rutchadapisek Road, Chatuchak, Bangkok 10900; SWIFT SICOTHBK), EUR-счёт 468-000094-6-978; сумма 36 578,66 EUR, payer PQ18 LIMITED. В строке 36 578,68 (по поручению 79076) — разница 0,02 EUR. | 💱 26.11.2026 (📨 ПП компании Q8/Z-source, скрин Create FX Exchange: Sell 40 325,79 USD → Buy 36 602,26 EUR, DBS Bank (Hong Kong), delivery 26.11.2026, 1 USD = 0,907663951531 EUR) — расчёт PQ18/XFee по USD-эквиваленту: 36 578,68 EUR / 0,907663951531 = 40 299,80 USD × 1,003 + 30 = 40 450,70 USDT. sent_usdt не ставил — выплаты нет. | 💱 26.11.2026 (Scream, «под заявку 36 578,66»; FX Q8 26.11.2026: 1 USD = 0,907663951531 EUR, DBS HK) — 36 578,66 / 0,907663951531 = 40 299,78 USD × 1,003 + 30 = 40 450,68 USDT. В строке сумма 36 578,68 по поручению (разница 0,02 EUR). sent_usdt не ставил — выплаты нет. | 🏦 26.11.2026 (📨 ПП компании Q8/Z-source, файл «36578.66.pdf») — BONBILL LIMITED 付款电子凭证 / Payment Certificate: Transaction ID **O212589042970145587276**, Payment Time 2026-11-26 17:52:30, Payer PQ18 Limited → Payee Itrix Co., Ltd. (счёт 4680000946978, SIAM COMMERCIAL BANK PCL.), **EUR 36 578,66**, remarks «INVOICE79076DD01102926 For Water Treatment Chemicals». Подтверждение исполнения по строке → 🟢 (Тип 7, txid O212589042970145587276). | r116: 📄 26.11.2026 (📨 Отправки рублей ПП.) — с БиТрейд на Альмено **3 360 133,77 ₽** за реагент, заявка 64, ООО ВТС; доки на вход: O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\ВТС\\вход 24.11.26. Сделка/инвойс в таблицах не заведены — ждём основание. | 📄 26.11.2026 (📨 Отправки рублей ПП., файл «international_payments 226.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №226 от 26.11.2026: ООО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001, счёт 40807810525640000008, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, счёт 40807810700300000030, АО БАНК «ЕРМАК» г. Нижневартовск, БИК 047102742), 3 360 133,77 ₽, {VO60081} «Оплата по агент.дог. № AL17062026-3 от 17.06.2026, согл. заяв. 64 от 26.11.2026 за реагент. НДС не облагается»; ИСПОЛНЕН 26.11.2026 в 11:38:53. Подтверждает sent_rubles_vdx по строке. | 🔗 2026-11-29 (Scream: «Scream: ООО ВТС — валютная сделка 36 578,68 EUR (BONBILL) и её рубли: приход 3 302 378,10/57 755,67, отправка на Альмено 3 360 133,77») — строки 116 объединены с этой: sum = 36578.68 EUR; rubles_received = 3302378.10 / 57755.67; sent_rubles_vdx = 3360133.77; цвет = 🟢 (row 111 (выжившая), понижение запрещено). Полные notes прежних строк — в Main.removed-rows_main-000596-main-000605_2026-11-29.json.",
       "calc": null,
       "sumSource": {
         "source": "order",
@@ -4413,10 +4334,14 @@
       "costSourceRef": {
         "ref": "Scream 26.11.2026: FX 0,907663951531 под заявку 36 578,66 EUR",
         "date": "2026-11-26"
+      },
+      "vdxRateSource": {
+        "kind": "scream-order",
+        "ref": "telegram:7206154434 склейка r119 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
       }
     },
     {
-      "row": 114,
+      "row": 111,
       "date": "2026-11-25",
       "sum": 66342.54,
       "currency": "USD",
@@ -4457,7 +4382,7 @@
       "pp_on_exchanger": "224"
     },
     {
-      "row": 115,
+      "row": 112,
       "date": "2026-11-25",
       "sum": 90487.5,
       "currency": "USD",
@@ -4506,7 +4431,7 @@
       ]
     },
     {
-      "row": 116,
+      "row": 113,
       "date": "2026-11-26",
       "sum": 15000,
       "currency": "EUR",
@@ -4546,7 +4471,7 @@
       }
     },
     {
-      "row": 117,
+      "row": 114,
       "date": "2026-11-26",
       "sum": null,
       "currency": null,
@@ -4568,34 +4493,7 @@
       "rowId": "main-000604"
     },
     {
-      "row": 118,
-      "date": "2026-11-26",
-      "sum": null,
-      "currency": null,
-      "company": null,
-      "color": "FF4FC3F7",
-      "clientName": "ООО «ВТС»",
-      "costFormula": null,
-      "extra": null,
-      "rubles_received": null,
-      "statementRef": null,
-      "sent_rubles_vdx": 3360133.77,
-      "exchange_to": "Almeno",
-      "vdx_rate": 82.48,
-      "received_usdt": 40738.77,
-      "sent_usdt": null,
-      "notes": "📄 26.11.2026 (📨 Отправки рублей ПП.) — с БиТрейд на Альмено **3 360 133,77 ₽** за реагент, заявка 64, ООО ВТС; доки на вход: O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\ВТС\\вход 24.11.26. Сделка/инвойс в таблицах не заведены — ждём основание. | 📄 26.11.2026 (📨 Отправки рублей ПП., файл «international_payments 226.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №226 от 26.11.2026: ООО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001, счёт 40807810525640000008, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, счёт 40807810700300000030, АО БАНК «ЕРМАК» г. Нижневартовск, БИК 047102742), 3 360 133,77 ₽, {VO60081} «Оплата по агент.дог. № AL17062026-3 от 17.06.2026, согл. заяв. 64 от 26.11.2026 за реагент. НДС не облагается»; ИСПОЛНЕН 26.11.2026 в 11:38:53. Подтверждает sent_rubles_vdx по строке.",
-      "calc": null,
-      "sumSource": null,
-      "rowId": "main-000605",
-      "pp_on_exchanger": "226",
-      "vdxRateSource": {
-        "kind": "scream-order",
-        "ref": "telegram:7206154434 склейка r119 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-      }
-    },
-    {
-      "row": 119,
+      "row": 115,
       "date": "2026-11-26",
       "sum": 17468,
       "currency": "EUR",
@@ -4636,7 +4534,7 @@
       }
     },
     {
-      "row": 120,
+      "row": 116,
       "date": "2026-11-26",
       "sum": 12421.5,
       "currency": "EUR",
@@ -4669,7 +4567,7 @@
       }
     },
     {
-      "row": 121,
+      "row": 117,
       "date": "2026-11-27",
       "sum": 12160.5,
       "currency": "USD",
@@ -4697,7 +4595,7 @@
       "rowId": "main-000620"
     },
     {
-      "row": 122,
+      "row": 118,
       "date": "2026-11-27",
       "sum": 11094,
       "currency": "EUR",
@@ -4726,7 +4624,7 @@
       "pp_on_exchanger": "257"
     },
     {
-      "row": 123,
+      "row": 119,
       "date": "2026-11-27",
       "sum": 80000,
       "currency": "EUR",
@@ -4763,7 +4661,7 @@
       "pp_on_exchanger": "228"
     },
     {
-      "row": 124,
+      "row": 120,
       "date": "2026-11-27",
       "sum": null,
       "currency": null,
@@ -4791,7 +4689,7 @@
       "rowId": "main-000623"
     },
     {
-      "row": 125,
+      "row": 121,
       "date": "2026-11-27",
       "sum": 37698.94,
       "currency": "EUR",
@@ -4828,7 +4726,7 @@
       "pp_on_exchanger": "229"
     },
     {
-      "row": 126,
+      "row": 122,
       "date": "2026-11-27",
       "sum": null,
       "currency": null,
@@ -4850,7 +4748,7 @@
       "rowId": "main-000630"
     },
     {
-      "row": 127,
+      "row": 123,
       "date": "2026-11-27",
       "sum": null,
       "currency": null,
