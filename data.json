@@ -2,79 +2,6 @@
   "rows": [
     {
       "row": 1,
-      "date": "2026-10-26",
-      "sum": 16701.24,
-      "currency": "EUR",
-      "company": "ATB Service GmbH",
-      "color": "FF92D050",
-      "clientName": "Неско (ЭТБ)",
-      "costFormula": null,
-      "extra": null,
-      "rubles_received": null,
-      "statementRef": null,
-      "sent_rubles_vdx": null,
-      "exchange_to": null,
-      "vdx_rate": null,
-      "received_usdt": null,
-      "sent_usdt": null,
-      "notes": "📄 26.11.2026 (📨 Неско- Fininvest/ЭТБ, файл «doc-31753.pdf») — SEPA Credit transfer (немецкая платёжная компания): Von Konto ATB Service GmbH, Postbank Business Giro aktiv plus, IBAN DE86 1007 0399 0077 8100 00 → Global Marine Supply OÜ (Spınatı 16, Maardu 74117, Estonia), IBAN EE60 7700 7710 0553 7881, AS LHV PANK, BIC LHVBEE22XXX; Betrag 16 701,24 €; Verwendungszweck «Invoice Nr GLO-260874 dd 07.09.26»; PDF erstellt am 26.10.2026. Вид документа — подвешенное ПП (SEPA Überweisung немецкой платёжной компании), не подтверждение исполнения → строка 🟡, ждём банковский EXECUTED. Инвойса GLO-260874 в таблицах не было — строка заведена по этому платежу (Неско (ЭТБ), компания ATB). | ✏️ 26.11.2026 (уточнение Scream по файлу «doc-31753.pdf»: «Наверху написано наименование компании, у сепы нет отслеживания») — компания строки приведена к наименованию из шапки документа: ATB Service GmbH (было «ATB»). SEPA-переводы не имеют трекинга (в отличие от SWIFT gpi/UETR), поэтому статус «EXECUTED» по этому платежу не придёт — строка закрыта 🟢 по самому документу SEPA Credit transfer (26.10.2026, 16 701,24 EUR, Global Marine Supply OÜ, invoice GLO-260874 dd 07.09.26).",
-      "calc": null,
-      "sumSource": {
-        "source": "pp",
-        "ref": "GLO-260874 dd 07.09.26",
-        "file": "doc-31753.pdf",
-        "date": null,
-        "messageId": null
-      },
-      "rowId": "main-000613",
-      "companySource": {
-        "source": "owner_instruction",
-        "date": "2026-11-26",
-        "ref": null,
-        "messageId": "66378"
-      },
-      "companyProvisional": false,
-      "companyVerified": false
-    },
-    {
-      "row": 2,
-      "date": "2026-10-30",
-      "sum": 12000,
-      "currency": "EUR",
-      "company": "ATB Service GmbH",
-      "color": "FFFFFF00",
-      "clientName": "Дре Русланд",
-      "costFormula": "(12000*1.0025+80)*1.10023 = 13324",
-      "extra": null,
-      "rubles_received": null,
-      "statementRef": null,
-      "sent_rubles_vdx": null,
-      "exchange_to": null,
-      "vdx_rate": null,
-      "received_usdt": null,
-      "sent_usdt": 13324,
-      "notes": "📄 16.11.2026 (📨 ООО Дре русланд трейдинг - Fininvest/ЭТБ, файл «Поручение Блекшарк (1).docx») — ПОРУЧЕНИЕ №55 от 16.11.2026 (Приложение №1 к агентскому договору № 2701-27/1 от 27.01.2026): принципал ООО «ДРЕ РУСЛАНД ТРЕЙДИНГ» → агент ОсОО «Блэкшарк Трейд»; платёж 12 000,00 EUR (частичная оплата) по инвойсу №9 от 30.10.2026 за мебель; получатель UAB VEGRANA (LITHUANIA, LT-05120, VILNIUS, LAISVES PR.60), LUMINOR BANK AS, IBAN LT464010051005576874, SWIFT AGBLLT2X; курс конвертации 91,0322; сумма к перечислению в рублях 1 092 386,40 ₽ (справочно); комиссия агента 1,85% (20 209,15 ₽) + 100 USD × 85,1516 (8 515,16 ₽) = 28 724,31 ₽ (справочно); подпись — ген. директор Белоконев Е.Н. ⚠️ IBAN в поручении LT464010051005576874 отличается от инвойса (там LT4640010051005576874) — расхождение зафиксировано, сверить с получателем. Это платёж части суммы фактуры №9 (37 931,00 EUR) — сумму строки по инвойсу не меняю. | 📄 16.11.2026 (📨 ООО Дре русланд трейдинг - Fininvest/ЭТБ, файл «Поручение Блекшарк (1) (58).pdf») — ПОДПИСАННАЯ обеими сторонами версия ПОРУЧЕНИЯ №55 от 16.11.2026 (принципал Белоконев Е.Н. / агент Курьянов Т.А.): 12 000,00 EUR по инвойсу №9 от 30.10.2026 за мебель, UAB VEGRANA (LUMINOR BANK AS, IBAN LT464010051005576874, SWIFT AGBLLT2X), курс 91,0322, к перечислению 1 092 386,40 ₽ (справочно), комиссия 28 724,31 ₽ (справочно). Данные те же, что в первой версии; сумму и цвет строки не меняю. |  | 📄 17.11.2026 (📨 Ордера и Расчеты, ордер «Payment from ATB», файл «INV 12 000,00 EUR.pdf») — ОРДЕР на выплату по поручению №55: Payment from ATB → UAB VEGRANA (Lietuva, LT-05120 Vilnius, Laisvės pr. 60, LUMINOR BANK AS, SWIFT AGBLLT2X, счёт LT464010051005576874), payment details «INV 9 dd 30.09.26», 12 000,00 EUR, OUR. Новая строка не создавалась — оплата идёт по этой сделке. | 🛡️ 17.11.2026: движение OUT 13324 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row main:66). | 📄 18.11.2026 (📨 Платежные Поручения, файл «file.pdf») — SEPA ÜBERWEISUNG Commerzbank (скачано 18.11.2026 13:39): ATB Service GmbH (DE43 1004 0000 0453 3493 00, EUR) → UAB VEGRANA (LT46 4010 0510 0557 6874, LUMINOR BANK AS LIETVIOS SKYRIUS, SWIFT AGBLLT2XXXX) — 12 000,00 EUR; Verwendungszweck «INV 9 dd 30.09.26»; Referenznummer CCB.322.UE.POS00144402; Ausführungsdatum 18.11.2026; статус «Ihre Überweisung wird ausgeführt»; Empfängerprüfung: «Angaben stimmen überein». Сумма совпадает с базой расчёта строки (12 000). | 🛡️ 19.11.2026 (распоряжение Scream): sum изменена 37 931 → 12 000 EUR — по ПП №55/ордеру Payment from ATB (частичная оплата инвойса №9, итог 37 931 EUR справочно).  | 🧮 2026-11-20 (Scream, чистка расчёта): убрано из колонки себестоимости — (расчёт Scream 17.11.2026); валюта: USDT.",
-      "calc": null,
-      "sumSource": {
-        "source": "order",
-        "ref": "Ордер «Payment from ATB» (INV 12 000,00 EUR) 17.11.2026 / Поручение №55 от 16.11.2026",
-        "file": null,
-        "date": null,
-        "messageId": null
-      },
-      "rowId": "main-000529",
-      "companySource": {
-        "source": "foreign_pp",
-        "file": null,
-        "txid": null,
-        "ref": "CCB.322.UE.POS00144402",
-        "date": "18.11.2026"
-      },
-      "companyProvisional": false,
-      "companyVerified": true
-    },
-    {
-      "row": 3,
       "date": "2026-11-02",
       "sum": 18362.14,
       "currency": "EUR",
@@ -118,7 +45,7 @@
       "pp_on_exchanger": "240"
     },
     {
-      "row": 4,
+      "row": 2,
       "date": "2026-11-02",
       "sum": 9531.7,
       "currency": "EUR",
@@ -154,7 +81,7 @@
       "pp_on_exchanger": "176"
     },
     {
-      "row": 5,
+      "row": 3,
       "date": "2026-11-02",
       "sum": 20340.93,
       "currency": "USD",
@@ -180,7 +107,7 @@
       "pp_on_exchanger": "177"
     },
     {
-      "row": 6,
+      "row": 4,
       "date": "2026-11-02",
       "sum": null,
       "currency": null,
@@ -208,7 +135,7 @@
       "pp_on_exchanger": "688"
     },
     {
-      "row": 7,
+      "row": 5,
       "date": "2026-11-02",
       "sum": null,
       "currency": null,
@@ -234,7 +161,7 @@
       "pp_on_exchanger": "178"
     },
     {
-      "row": 8,
+      "row": 6,
       "date": "2026-11-03",
       "sum": 15947.02,
       "currency": "USD",
@@ -279,7 +206,7 @@
       "pp_on_exchanger": "245"
     },
     {
-      "row": 9,
+      "row": 7,
       "date": "2026-11-03",
       "sum": null,
       "currency": null,
@@ -304,7 +231,7 @@
       "ownTransfer": "true"
     },
     {
-      "row": 10,
+      "row": 8,
       "date": "2026-11-03",
       "sum": 34098.6,
       "currency": "EUR",
@@ -347,7 +274,7 @@
       "pp_on_exchanger": "242"
     },
     {
-      "row": 11,
+      "row": 9,
       "date": "2026-11-03",
       "sum": 152296.41,
       "currency": "EUR",
@@ -383,7 +310,7 @@
       "pp_on_exchanger": "181"
     },
     {
-      "row": 12,
+      "row": 10,
       "date": "2026-11-03",
       "sum": 42601.41,
       "currency": "USD",
@@ -444,7 +371,7 @@
       ]
     },
     {
-      "row": 13,
+      "row": 11,
       "date": "2026-11-03",
       "sum": 46242,
       "currency": "USD",
@@ -484,7 +411,7 @@
       "pp_on_exchanger": "179"
     },
     {
-      "row": 14,
+      "row": 12,
       "date": "2026-11-03",
       "sum": 8100,
       "currency": "USD",
@@ -518,7 +445,7 @@
       "payerInnSource": "выписка VTB_битрейд_03.11.2026-05.11.2026---e033aee8-60b6-4db3-a724-70de0fed7e17.pdf: счёт 40702810738000140608; дата 03.11.2026; № 4985"
     },
     {
-      "row": 15,
+      "row": 13,
       "date": "2026-11-03",
       "sum": 4037.5,
       "currency": "USD",
@@ -557,7 +484,7 @@
       "pp_on_exchanger": "184"
     },
     {
-      "row": 16,
+      "row": 14,
       "date": "2026-11-03",
       "sum": 6355,
       "currency": "USD",
@@ -596,7 +523,7 @@
       "pp_on_exchanger": "182"
     },
     {
-      "row": 17,
+      "row": 15,
       "date": "2026-11-03",
       "sum": 10950,
       "currency": "USD",
@@ -635,7 +562,7 @@
       "pp_on_exchanger": "183"
     },
     {
-      "row": 18,
+      "row": 16,
       "date": "2026-11-03",
       "sum": 7920,
       "currency": "USD",
@@ -674,7 +601,7 @@
       "pp_on_exchanger": "185"
     },
     {
-      "row": 19,
+      "row": 17,
       "date": "2026-11-03",
       "sum": 13860,
       "currency": "USD",
@@ -713,7 +640,7 @@
       "pp_on_exchanger": "186"
     },
     {
-      "row": 20,
+      "row": 18,
       "date": "2026-11-03",
       "sum": 7860,
       "currency": "USD",
@@ -747,7 +674,7 @@
       "payerInnSource": "выписка VTB_битрейд_09.11.2026-10.11.2026---6eaba1d4-466e-4b24-95ac-5850184b7326.pdf: счёт 40702810738000140608; дата 09.11.2026; № 5051"
     },
     {
-      "row": 21,
+      "row": 19,
       "date": "2026-11-03",
       "sum": 11000,
       "currency": "USD",
@@ -786,7 +713,7 @@
       "pp_on_exchanger": "187"
     },
     {
-      "row": 22,
+      "row": 20,
       "date": "2026-11-05",
       "sum": 35700,
       "currency": "EUR",
@@ -809,7 +736,7 @@
       "payerInnSource": "выписка Блэкшарк_Трейд_ПОЧТОБАНК_05_06_11_26---ab046faa-5987-465c-9325-5b5ac281cf44.pdf: счёт 40802810475000002003; дата 05.11.2026; № 105"
     },
     {
-      "row": 23,
+      "row": 21,
       "date": "2026-11-05",
       "sum": 20000,
       "currency": "EUR",
@@ -846,7 +773,7 @@
       "pp_on_exchanger": "243"
     },
     {
-      "row": 24,
+      "row": 22,
       "date": "2026-11-05",
       "sum": 9900,
       "currency": "EUR",
@@ -889,7 +816,7 @@
       "pp_on_exchanger": "693"
     },
     {
-      "row": 25,
+      "row": 23,
       "date": "2026-11-05",
       "sum": 24700,
       "currency": "USD",
@@ -945,7 +872,7 @@
       ]
     },
     {
-      "row": 26,
+      "row": 24,
       "date": "2026-11-06",
       "sum": 13505.49,
       "currency": "USD",
@@ -977,7 +904,7 @@
       "payment_system": "baxs"
     },
     {
-      "row": 27,
+      "row": 25,
       "date": "2026-11-06",
       "sum": 5200,
       "currency": "EUR",
@@ -1022,7 +949,7 @@
       "pp_on_exchanger": "244"
     },
     {
-      "row": 28,
+      "row": 26,
       "date": "2026-11-06",
       "sum": 33264,
       "currency": "EUR",
@@ -1061,7 +988,7 @@
       "payment_system": "baxs"
     },
     {
-      "row": 29,
+      "row": 27,
       "date": "2026-11-06",
       "sum": 12244.26,
       "currency": "EUR",
@@ -1105,7 +1032,7 @@
       "pp_on_exchanger": "190"
     },
     {
-      "row": 30,
+      "row": 28,
       "date": "2026-11-06",
       "sum": 32119.26,
       "currency": "EUR",
@@ -1166,7 +1093,7 @@
       ]
     },
     {
-      "row": 31,
+      "row": 29,
       "date": "2026-11-06",
       "sum": 40000,
       "currency": "USD",
@@ -1228,7 +1155,7 @@
       ]
     },
     {
-      "row": 32,
+      "row": 30,
       "date": "2026-11-06",
       "sum": 17635.5,
       "currency": "EUR",
@@ -1264,7 +1191,7 @@
       "companyVerified": false
     },
     {
-      "row": 33,
+      "row": 31,
       "date": "2026-11-06",
       "sum": 30000,
       "currency": "EUR",
@@ -1300,7 +1227,7 @@
       "companyVerified": false
     },
     {
-      "row": 34,
+      "row": 32,
       "date": "2026-11-06",
       "sum": 663963.3,
       "currency": "RUB",
@@ -1333,7 +1260,7 @@
       "pp_on_exchanger": "191"
     },
     {
-      "row": 35,
+      "row": 33,
       "date": "2026-11-06",
       "sum": null,
       "currency": null,
@@ -1365,7 +1292,7 @@
       "pp_on_exchanger": "701"
     },
     {
-      "row": 36,
+      "row": 34,
       "date": "2026-11-06",
       "sum": null,
       "currency": null,
@@ -1393,7 +1320,7 @@
       "ownTransfer": "true"
     },
     {
-      "row": 37,
+      "row": 35,
       "date": "2026-11-06",
       "sum": null,
       "currency": null,
@@ -1421,7 +1348,7 @@
       "ownTransfer": "true"
     },
     {
-      "row": 38,
+      "row": 36,
       "date": "2026-11-06",
       "sum": null,
       "currency": null,
@@ -1449,7 +1376,7 @@
       "ownTransfer": "true"
     },
     {
-      "row": 39,
+      "row": 37,
       "date": "2026-11-06",
       "sum": null,
       "currency": null,
@@ -1480,7 +1407,7 @@
       "payerInnSource": "выписка Блэкшарк_альсафи_06-09.11.26_руб---9c631c81-c1ed-460d-82d4-8e67ed3fc7bb.pdf: счёт —; дата 06.11.2026; № 1116245"
     },
     {
-      "row": 40,
+      "row": 38,
       "date": "2026-11-09",
       "sum": 46559.39,
       "currency": "USD",
@@ -1542,7 +1469,7 @@
       ]
     },
     {
-      "row": 41,
+      "row": 39,
       "date": "2026-11-09",
       "sum": 17292,
       "currency": "EUR",
@@ -1587,7 +1514,7 @@
       "pp_on_exchanger": "246"
     },
     {
-      "row": 42,
+      "row": 40,
       "date": "2026-11-09",
       "sum": null,
       "currency": null,
@@ -1615,7 +1542,7 @@
       "pp_on_exchanger": "192"
     },
     {
-      "row": 43,
+      "row": 41,
       "date": "2026-11-10",
       "sum": 59596.29,
       "currency": "USD",
@@ -1674,7 +1601,7 @@
       ]
     },
     {
-      "row": 44,
+      "row": 42,
       "date": "2026-11-10",
       "sum": 151420,
       "currency": "USD",
@@ -1712,7 +1639,7 @@
       "pp_on_exchanger": "709"
     },
     {
-      "row": 45,
+      "row": 43,
       "date": "2026-11-10",
       "sum": 157946.5,
       "currency": "EUR",
@@ -1749,7 +1676,7 @@
       "directToExchanger": true
     },
     {
-      "row": 46,
+      "row": 44,
       "date": "2026-11-10",
       "sum": 27216,
       "currency": "EUR",
@@ -1797,7 +1724,7 @@
       "pp_on_exchanger": "196"
     },
     {
-      "row": 47,
+      "row": 45,
       "date": "2026-11-10",
       "sum": 39912.2,
       "currency": "EUR",
@@ -1835,7 +1762,7 @@
       "pp_on_exchanger": "247"
     },
     {
-      "row": 48,
+      "row": 46,
       "date": "2026-11-10",
       "sum": 1664432.97,
       "currency": "RUB",
@@ -1866,7 +1793,7 @@
       "refundReason": "платёж не проведён получателю"
     },
     {
-      "row": 49,
+      "row": 47,
       "date": "2026-11-11",
       "sum": null,
       "currency": null,
@@ -1893,7 +1820,7 @@
       "ownTransfer": "true"
     },
     {
-      "row": 50,
+      "row": 48,
       "date": "2026-11-12",
       "sum": 45648.54,
       "currency": "EUR",
@@ -1940,7 +1867,7 @@
       "pp_on_exchanger": "197"
     },
     {
-      "row": 51,
+      "row": 49,
       "date": "2026-11-12",
       "sum": 159883,
       "currency": "USD",
@@ -1999,7 +1926,7 @@
       ]
     },
     {
-      "row": 52,
+      "row": 50,
       "date": "2026-11-12",
       "sum": 55985.07,
       "currency": "USD",
@@ -2058,7 +1985,7 @@
       ]
     },
     {
-      "row": 53,
+      "row": 51,
       "date": "2026-11-12",
       "sum": 12087.67,
       "currency": "EUR",
@@ -2099,7 +2026,7 @@
       }
     },
     {
-      "row": 54,
+      "row": 52,
       "date": "2026-11-12",
       "sum": 10087.91,
       "currency": "EUR",
@@ -2136,7 +2063,7 @@
       "companyVerified": true
     },
     {
-      "row": 55,
+      "row": 53,
       "date": "2026-11-12",
       "sum": 38506.87,
       "currency": "USD",
@@ -2195,7 +2122,7 @@
       ]
     },
     {
-      "row": 56,
+      "row": 54,
       "date": "2026-11-12",
       "sum": null,
       "currency": null,
@@ -2223,7 +2150,7 @@
       "ownTransfer": "true"
     },
     {
-      "row": 57,
+      "row": 55,
       "date": "2026-11-12",
       "sum": 1574562.87,
       "currency": "RUB",
@@ -2252,7 +2179,7 @@
       "sendKind": "invoice_payment"
     },
     {
-      "row": 58,
+      "row": 56,
       "date": "2026-11-12",
       "sum": 19111.59,
       "currency": "USD",
@@ -2302,7 +2229,7 @@
       "pp_on_exchanger": "201"
     },
     {
-      "row": 59,
+      "row": 57,
       "date": "2026-11-12",
       "sum": 20380.54,
       "currency": "EUR",
@@ -2350,7 +2277,7 @@
       ]
     },
     {
-      "row": 60,
+      "row": 58,
       "date": "2026-11-13",
       "sum": 9589.32,
       "currency": "USD",
@@ -2398,7 +2325,7 @@
       "pp_on_exchanger": "202"
     },
     {
-      "row": 61,
+      "row": 59,
       "date": "2026-11-13",
       "sum": 239962,
       "currency": "USD",
@@ -2448,7 +2375,7 @@
       "pp_on_exchanger": "205"
     },
     {
-      "row": 62,
+      "row": 60,
       "date": "2026-11-13",
       "sum": 17336,
       "currency": "USD",
@@ -2498,7 +2425,7 @@
       "pp_on_exchanger": "203"
     },
     {
-      "row": 63,
+      "row": 61,
       "date": "2026-11-13",
       "sum": 15950.22,
       "currency": "USD",
@@ -2560,7 +2487,7 @@
       "pp_on_exchanger": "204"
     },
     {
-      "row": 64,
+      "row": 62,
       "date": "2026-11-13",
       "sum": 96473,
       "currency": "USD",
@@ -2612,7 +2539,7 @@
       "pp_on_exchanger": "207"
     },
     {
-      "row": 65,
+      "row": 63,
       "date": "2026-11-13",
       "sum": null,
       "currency": null,
@@ -2634,7 +2561,7 @@
       "rowId": "main-000526"
     },
     {
-      "row": 66,
+      "row": 64,
       "date": "2026-11-13",
       "sum": 33948.38,
       "currency": "EUR",
@@ -2662,7 +2589,7 @@
       "rowId": "main-000527"
     },
     {
-      "row": 67,
+      "row": 65,
       "date": "2026-11-13",
       "sum": 37603.5,
       "currency": "EUR",
@@ -2690,7 +2617,7 @@
       "rowId": "main-000528"
     },
     {
-      "row": 68,
+      "row": 66,
       "date": "2026-11-16",
       "sum": 6958,
       "currency": "EUR",
@@ -2731,7 +2658,7 @@
       "pp_on_exchanger": "248"
     },
     {
-      "row": 69,
+      "row": 67,
       "date": "2026-11-16",
       "sum": 1191.78,
       "currency": "USD",
@@ -2776,7 +2703,7 @@
       }
     },
     {
-      "row": 70,
+      "row": 68,
       "date": "2026-11-16",
       "sum": 125390,
       "currency": "USD",
@@ -2808,7 +2735,7 @@
       }
     },
     {
-      "row": 71,
+      "row": 69,
       "date": "2026-11-16",
       "sum": 82520.25,
       "currency": "USD",
@@ -2854,7 +2781,7 @@
       "pp_on_exchanger": "209"
     },
     {
-      "row": 72,
+      "row": 70,
       "date": "2026-11-16",
       "sum": 42525.73,
       "currency": "EUR",
@@ -2900,7 +2827,7 @@
       "pp_on_exchanger": "210"
     },
     {
-      "row": 73,
+      "row": 71,
       "date": "2026-11-16",
       "sum": null,
       "currency": null,
@@ -2933,7 +2860,7 @@
       "pp_on_exchanger": "249"
     },
     {
-      "row": 74,
+      "row": 72,
       "date": "2026-11-16",
       "sum": 45200,
       "currency": "CNY",
@@ -2974,7 +2901,7 @@
       }
     },
     {
-      "row": 75,
+      "row": 73,
       "date": "2026-11-16",
       "sum": 18351,
       "currency": "USD",
@@ -3002,7 +2929,7 @@
       "rowId": "main-000538"
     },
     {
-      "row": 76,
+      "row": 74,
       "date": "2026-11-17",
       "sum": 16586.67,
       "currency": "EUR",
@@ -3038,7 +2965,7 @@
       "companyVerified": false
     },
     {
-      "row": 77,
+      "row": 75,
       "date": "2026-11-17",
       "sum": 28500,
       "currency": "CNY",
@@ -3066,7 +2993,7 @@
       "rowId": "main-000540"
     },
     {
-      "row": 78,
+      "row": 76,
       "date": "2026-11-17",
       "sum": 14940,
       "currency": "USD",
@@ -3111,7 +3038,7 @@
       }
     },
     {
-      "row": 79,
+      "row": 77,
       "date": "2026-11-17",
       "sum": null,
       "currency": null,
@@ -3144,7 +3071,7 @@
       "pp_on_exchanger": "250"
     },
     {
-      "row": 80,
+      "row": 78,
       "date": "2026-11-17",
       "sum": 1245,
       "currency": "USD",
@@ -3189,7 +3116,7 @@
       }
     },
     {
-      "row": 81,
+      "row": 79,
       "date": "2026-11-17",
       "sum": 64002,
       "currency": "EUR",
@@ -3225,7 +3152,7 @@
       "companyVerified": false
     },
     {
-      "row": 82,
+      "row": 80,
       "date": "2026-11-17",
       "sum": 12250,
       "currency": "USD",
@@ -3275,7 +3202,7 @@
       "pp_on_exchanger": "214"
     },
     {
-      "row": 83,
+      "row": 81,
       "date": "2026-11-17",
       "sum": 25938,
       "currency": "USD",
@@ -3321,7 +3248,7 @@
       "pp_on_exchanger": "216"
     },
     {
-      "row": 84,
+      "row": 82,
       "date": "2026-11-17",
       "sum": 2000,
       "currency": "EUR",
@@ -3357,7 +3284,7 @@
       "companyVerified": false
     },
     {
-      "row": 85,
+      "row": 83,
       "date": "2026-11-18",
       "sum": null,
       "currency": null,
@@ -3380,7 +3307,7 @@
       "sendKind": "internal_transfer"
     },
     {
-      "row": 86,
+      "row": 84,
       "date": "2026-11-18",
       "sum": null,
       "currency": null,
@@ -3403,7 +3330,7 @@
       "sendKind": "internal_transfer"
     },
     {
-      "row": 87,
+      "row": 85,
       "date": "2026-11-18",
       "sum": 11000,
       "currency": "EUR",
@@ -3443,7 +3370,7 @@
       }
     },
     {
-      "row": 88,
+      "row": 86,
       "date": "2026-11-18",
       "sum": 15000,
       "currency": "EUR",
@@ -3476,7 +3403,7 @@
       }
     },
     {
-      "row": 89,
+      "row": 87,
       "date": "2026-11-18",
       "sum": 44286.5,
       "currency": "EUR",
@@ -3523,7 +3450,7 @@
       "pp_on_exchanger": "217"
     },
     {
-      "row": 90,
+      "row": 88,
       "date": "2026-11-18",
       "sum": 38017.01,
       "currency": "USD",
@@ -3556,7 +3483,7 @@
       "pp_on_exchanger": "218"
     },
     {
-      "row": 91,
+      "row": 89,
       "date": "2026-11-18",
       "sum": 33600,
       "currency": "USD",
@@ -3610,7 +3537,7 @@
       ]
     },
     {
-      "row": 92,
+      "row": 90,
       "date": "2026-11-18",
       "sum": 29100,
       "currency": "USD",
@@ -3664,7 +3591,7 @@
       ]
     },
     {
-      "row": 93,
+      "row": 91,
       "date": "2026-11-19",
       "sum": 149280,
       "currency": "USD",
@@ -3704,7 +3631,7 @@
       }
     },
     {
-      "row": 94,
+      "row": 92,
       "date": "2026-11-19",
       "sum": null,
       "currency": "",
@@ -3737,7 +3664,7 @@
       }
     },
     {
-      "row": 95,
+      "row": 93,
       "date": "2026-11-20",
       "sum": 172543.06,
       "currency": "EUR",
@@ -3778,7 +3705,7 @@
       }
     },
     {
-      "row": 96,
+      "row": 94,
       "date": "2026-11-20",
       "sum": 6435.07,
       "currency": "USD",
@@ -3835,7 +3762,7 @@
       }
     },
     {
-      "row": 97,
+      "row": 95,
       "date": "2026-11-20",
       "sum": null,
       "currency": null,
@@ -3862,7 +3789,7 @@
       }
     },
     {
-      "row": 98,
+      "row": 96,
       "date": "2026-11-20",
       "sum": null,
       "currency": null,
@@ -3886,7 +3813,7 @@
       "sendKind": "internal_transfer"
     },
     {
-      "row": 99,
+      "row": 97,
       "date": "2026-11-20",
       "sum": null,
       "currency": "",
@@ -3919,7 +3846,7 @@
       "pp_on_exchanger": "734"
     },
     {
-      "row": 100,
+      "row": 98,
       "date": "2026-11-20",
       "sum": null,
       "currency": null,
@@ -3946,7 +3873,7 @@
       "pp_on_exchanger": "72"
     },
     {
-      "row": 101,
+      "row": 99,
       "date": "2026-11-20",
       "sum": null,
       "currency": null,
@@ -3973,7 +3900,7 @@
       }
     },
     {
-      "row": 102,
+      "row": 100,
       "date": "2026-11-20",
       "sum": 42525.73,
       "currency": "EUR",
@@ -4014,7 +3941,7 @@
       }
     },
     {
-      "row": 103,
+      "row": 101,
       "date": "2026-11-23",
       "sum": 37402.84,
       "currency": "USD",
@@ -4029,7 +3956,7 @@
       "exchange_to": "Almeno",
       "vdx_rate": 82.44,
       "received_usdt": 37911.16,
-      "sent_usdt": null,
+      "sent_usdt": 37584.39,
       "notes": "ПП на Almeno №735 от 23.11.2026 (3 125 396,37 ₽ — номер из документа ПП) | 📤 23.11.2026 (📨 Scream, «Отправки рублей ПП.») — ОТПРАВКА НА ОБМЕННИК: Блэкшарк (Почтабанк) → Альмено, 3 125 396,37 ₽, за комплектующие, обменная заявка 88. Документы: O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БлэкШарк\\АЛЬМЕНО; O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БлэкШарк\\Логолок\\вход 23.11.26. Клиент — ООО «ЛОГОЛОК». sent_rubles_vdx = 3 125 396,37, обменник Альмено. Сумма сделки в валюте и компания не названы — строка 🔵 без суммы. | 🏦 24.11.2026 (📨 Банковские выписки, файл «ОсОО_Блэкшарк_Трейд_,_ПОЧТОБАНК_iBank_для_Бизнеса.pdf», счёт 40807810100157518600) — приходы от ООО «ЛОГОЛОК» (ИНН 9718263556, счёт 40702810810001645207, ВТБ, БИК 044525974): ПП №297 от 23.11.2026 — 3 074 139,42 ₽ (тело, оплата по Агентскому договору №02-09/25 от 02.09.2025, Поручение №25 от 23.11.2026, контракт №HICC/2024-10-12 от 10.12.2024) и ПП №298 от 23.11.2026 — 51 256,95 ₽ (агентское вознаграждение по тому же договору, Поручение №25). Итого 3 125 396,37 ₽ = ровно отправке на Альмено (дебет ПП №735 от 24.11.2026, заяв.88). rubles_received = 3 074 139,42 / 51 256,95. | 📄 24.11.2026 (📨 Отправки рублей ПП. «исп», файл «735.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 735 от 23.11.2026, ИСПОЛНЕНО 24.11.2026 (АО АКИБ «Почтобанк» г. Пермь, БИК 045773705, ЭП ПОДЛИННА, ID 13566845): плательщик ОсОО «Блэкшарк Трейд» (ИНН 9909705614, счёт 40807810100157518600) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, счёт 40807810700300000030, АО БАНК «ЕРМАК», БИК 047102742), сумма 3 125 396,37 ₽, назначение «{VO60081} Оплата по агент.дог. № AL16062026-8 от 16.06.2026, согл. заяв.88 от 23.11.2026 за комплектующие». Совпадает с sent_rubles_vdx строки (3 125 396,37, Альмено, заяв.88). | r114: 📄 24.11.2026 (📨 Заявки/расчеты JP Morgan, файл «Wtron consolidated 37,402.84 USD Q8.pdf») — Wtron Electronic Technology (HK) CO., Ltd (Building 405 West Block, Room 406, Sangda Industrial Zone, Futian District, Shenzhen; Alice Lee) — INVOICE от 2026-11-24, CONSOLIDATED (6 PIs), Buyer/Company Q8 GROUP LIMITED (RM A22, 10/F, No. 52 Hung To Road, Kwun Tong, Hong Kong): 24 позиции электронных компонентов (AM1063-2 Atlanta, Microchip, MPS, TI/TE/Delphi/KET/KUM, MINI и др.), всего 293 920 шт на US$ 37 402,84. Оплата: промежуточный банк Mashreqbank PSC New York (SWIFT MSHQUS33), бенефициарный банк Zhejiang Chouzhou Commercial Bank (CZCBCN2X), счёт NRA15702002010590032281, получатель WTRON ELECTRONIC TECHNOLOGY (H.K.) CO., LIMITED. Внимание: в инвойсе запрет переводов из ряда стран, включая Россию и Беларусь. Клиент не назван — строка ⬜ без клиента. | 💳 24.11.2026 (📨 Заявки/расчеты JP Morgan, ордер без номера) — Payer Q8 GROUP LIMITED: BENEFICIARY WTRON ELECTRONIC TECHNOLOGY (H.K) CO., LIMITED (Building 405 West Block, Room 406, Sangda Industrial Zone, Futian District, Shenzhen); банк ZHEJIANG CHOUZHOU COMMERCIAL BANK (CZCBCN2X), счёт NRA15702002010590032281; интермедиари Mashreqbank PSC New York Branch (MSHQUS33); Remarks «PAYMENT FOR INVOICES W20260930 (50%), W20261009, W20261015, W20261027, W20261102-2, W20261102-3»; сумма 37 402,84 USD. Совпадает со строкой (эти же 6 PI). Сумма и цвет не менялись.  | 🧮 2026-11-24 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💳 24.11.2026 (📨 Заявки/расчеты JP Morgan, ордер без номера по Wtron) — Payer Q8 GROUP LIMITED: BENEFICIARY WTRON ELECTRONIC TECHNOLOGY HK CO LIMITED (Building 405 West Block, Room 406, Sangda Industrial Zone, Futian District, Shenzhen, China); банк JPMorgan Chase Bank N.A., Hong Kong Branch (16/F Tower 2 The Quayside, 77 Hoi Bun Road, Kwun Tong, Hong Kong), SWIFT CHASHKHH (CHASHKHHXXX), счёт 200000000528490, bank code 007, branch 863, clearing SWIFT/RTGS; Remarks «PAYMENT FOR INVOICES W20260930 (50%), W20261009, W20261015, W20261027, W20261102-2, W20261102-3»; сумма 37 402,84 USD. Маршрут по ордеру — JPMorgan HK (в инвойсе был Zhejiang Chouzhou/Mashreq); сумма и цвет не менялись.  | 🧮 2026-11-24 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 🔢 24.11.2026 (📨 Заявки/расчеты JP Morgan, Q8 - 113) — номер ордера по Wtron: Q8-113 (ранее в расчёте было ошибочно указано «Q8-112» — это номер по JIZAN 29 000 USD). Сумма 37 402,84 USD, расчёт 37 584,39 USDT не менялись; уточнена только пометка ордера. |  | 🟢 25.11.2026 (📨 ПП банка JP Morgan, ORDER No Q80113, файл «TFR-ZMNJMJYP USD 37402.84.PDF») — TRANSACTION RECEIPT: payer Q8 GROUP LIMITED → beneficiary WTRON ELECTRONIC TECHNOLOGY HK CO LIMITED (Building 405 West Block, Room 406, Sangda Industrial Zone, Futian District, Shenzhen, China; JPMORGAN CHASE BANK N.A. HONG KONG BRANCH, счёт 200000000528490, SWIFT CHASHKHHXXX), USD 37 402,84, Transaction Status SUCCESS, Remarks «W20260930, W20261009, W20261015, W20261027, W20261102», UETR 72ed8574-9754-44bd-9a6e-cde02c042625, generated 25 NOV 2026. Исполнение подтверждено: ⬜→🟢. | 🔗 2026-11-26 (Scream: «Scream 26.11.2026: r114 и r108 — одна сделка (Логолок → Альмено → Wtron), слить») — строки 114 объединены с этой: sum = 37402.84 USD; rubles_received = 3074139.42 / 51256.95; sent_rubles_vdx = 3125396.37; цвет = 🟢 (row 114 (удаляемая), понижение запрещено). Доказательства прежних строк: r114 (🟢): 📄 24.11.2026 (📨 Заявки/расчеты JP Morgan, файл «Wtron consolidated 37,402.84 USD Q8.pdf») — Wtron Electronic Technology (HK) CO., Ltd (Building 405 West Block, Room 406, Sangda Industrial Zone, Futian District, Shenzhen; Alice Lee) — INVOICE от 2026-11-24, CONSOLIDATED (6 PIs), Buyer/Company Q8 GROUP LIMITED (RM A22, 10/F, No. 52 Hung To Road, Kwun Tong, Hong Kong): 24 позиции электронных компон. Полные notes прежних строк — в Main.removed-rows_main-000586-main-000592_2026-11-26.json.",
       "calc": null,
       "sumSource": {
@@ -4054,7 +3981,7 @@
       "costSource": "operator"
     },
     {
-      "row": 104,
+      "row": 102,
       "date": "2026-11-23",
       "sum": 51422.37,
       "currency": "USD",
@@ -4106,7 +4033,7 @@
       }
     },
     {
-      "row": 105,
+      "row": 103,
       "date": "2026-11-24",
       "sum": 11998.48,
       "currency": "EUR",
@@ -4147,7 +4074,7 @@
       "costSource": "payout"
     },
     {
-      "row": 106,
+      "row": 104,
       "date": "2026-11-24",
       "sum": null,
       "currency": null,
@@ -4169,7 +4096,7 @@
       "rowId": "main-000591"
     },
     {
-      "row": 107,
+      "row": 105,
       "date": "2026-11-24",
       "sum": 5573.48,
       "currency": "EUR",
@@ -4222,7 +4149,7 @@
       ]
     },
     {
-      "row": 108,
+      "row": 106,
       "date": "2026-11-24",
       "sum": 9108,
       "currency": "EUR",
@@ -4255,7 +4182,7 @@
       }
     },
     {
-      "row": 109,
+      "row": 107,
       "date": "2026-11-24",
       "sum": 25894.3,
       "currency": "USD",
@@ -4270,7 +4197,7 @@
       "exchange_to": "Almeno",
       "vdx_rate": 82.39,
       "received_usdt": 26222.1,
-      "sent_usdt": null,
+      "sent_usdt": 26001.98,
       "notes": "📄 24.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «Поручение 32.pdf») — ПОРУЧЕНИЕ № 32 от 24.11.2026 (Приложение № 2 к договору на оказание посреднических услуг № 2026/05/29-1 от 29.05.2026): Принципал ООО «ЕТЕ» (подпись Сложеникин Н.А.) → Агент ОсОО «БиТрейд Кей Джи»; платёж в иностранной валюте по инвойсу 77508 от 03.11.2026; сумма 25 894,30 USD; получатель PT INNOVATIVE DATA FLOW (BENOA SQUARE, JALAN BYPASS I GUSTI NGURAH RAI NOMOR 21A, KEDONGANAN KUTA, BADUNG, BALI 80361); банк PT. Bank Mandiri (Persero) Tbk, SWIFT BMRIIDJA, счёт 1750003421038 (USD), bank code 008, branch 3292, Jl. Uluwatu II No. 112 X, Jimbaran, Badung-Bali; назначение «Оплата услуг по договору TRANSPORT EXPEDITION AGREEMENT 20-04/2026 dd 20.04.2026, инвойс № 77508 от 03.11.2026»; курс 82,20 → 2 128 511,46 ₽; комиссия агента 1,5%; срок 5–10 банковских дней с момента исполнения поручения. Компания-плательщик не указана — строка 🔴. | 🏦 24.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «rpp_5279.pdf»; сопроводительное: «25 894,30 дол отправлено на Би трейд») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ № 5279 от 24.11.2026, ИСПОЛНЕНО 24.11.2026 12:33:45 (филиал «Центральный» ВТБ): плательщик ООО «ЕТЕ» (ИНН 9728133429, КПП 772801001, счёт 40702810324760001500) → ООО «БиТрейд Кей Джи» (ИНН 9909705572, счёт 40807810525640000008), сумма 31 927,30 ₽, назначение «{VO21100} Оплата посреднических услуг по проведению расчётов с ин. поставщиком, договор № 2026/05/29-1 от 29.05.26, инв. 32 от 24.11.2026, поручение 32 от 24.11.2026». Это комиссия агента (1,5% от 2 128 511,46 ₽ ≈ 31 927 ₽); тело по поручению № 32 — 2 128 511,46 ₽ (по поручению). | 🏦 24.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «rpp_5278.pdf»; ранее: «25 894,30 дол отправлено на Би трейд») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ № 5278 от 24.11.2026, ИСПОЛНЕНО 24.11.2026 11:52:43 (филиал «Центральный» ВТБ): плательщик ООО «ЕТЕ» (ИНН 9728133429, КПП 772801001, счёт 40702810324760001500) → ООО «БиТрейд Кей Джи» (ИНН 9909705572, счёт 40807810525640000008), сумма 2 128 511,46 ₽, назначение «{VO21200} Оплата оказанных транспортных услуг по Дог. 20-04/2026 от 20.04.2026, инвойсу 77508 от 03.11.26. В рамках Дог. на ок. поср. услуг № 2026/05/29-1 от 29.05.26, пор.32 от 24.11.2026. НДС не облагается». Это тело по поручению № 32 (25 894,30 USD × 82,20); комиссия 1,5% — 31 927,30 ₽ (ПП № 5279). rubles_received = 2 128 511,46 / 31 927,30. | 📄 24.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «akt 25894.30USD.pdf») — АКТ ВЫПОЛНЕННЫХ РАБОТ / ACCEPTANCE ACT FOR SERVICE RENDERED по заявке № 77508 (Transport Order #77508), Москва, 20.11.2026: Экспедитор INNOVATIVE DATA FLOW PT и Заказчик ООО «ЕТЕ» по договору транспортной экспедиции № 20-04/2026 от 20.04.2026; работы по организации перевозки — 25 894,30 USD (Order for payment for transport services 77508 dd 03.11.2026), ИТОГО 25 894,30 USD. Совпадает с суммой поручения № 32 и строки. | 📄 24.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «Data Flow invoice 25894.30 USD.pdf») — PT INNOVATIVE DATA FLOW INVOICE № 77508 от 03.11.2026 (due date 08.11.2026), BENOA SQUARE, JALAN BYPASS I GUSTI NGURAH RAI NOMOR 21A, KEDONGANAN KUTA, BADUNG, BALI 80361 (idflowmail@gmail.com) → BILL TO ЕТЕ LLC (117246, Moscow, Proezd Nauchnii, d. 17, pomeshch. 37/15; ete-te@bk.ru); TRANSPORT EXPEDITION AGREEMENT NO. 20-04/2026 dd 20.04.2026; позиция «Order for payment for transport services 77508 dd 03.11.2026» — 1 × 25 894,30 USD; Subtotal 25 894,30 USD. Совпадает с поручением № 32, актом и суммой строки. | 📄 24.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «инвойс услуги Би трейд 388.41.pdf») — ИНВОЙС № 32 от 24.11.2026 (ОсОО «БиТрейд Кей Джи», ИНН/КПП 9909705572/772887001) покупателю ООО «ЕТЕ» (ИНН/КПП 9728133429/772801001, Москва, Проезд Научный, 17, пом. 37/15; ген. директор Сложеникин Н.А.), договор 2026/05/29-1 от 29.05.2026: посреднические услуги по проведению расчётов с иностранным поставщиком, курс 82,20 — 388,41 USD / 31 927,30 ₽. Соответствует комиссии агента по ПП № 5279 (31 927,30 ₽) и строке Main 117. | 📄 24.11.2026 (📨 ВТС · t191 «оплата на Flow от Q8, реквизиты получателя в банке Mandiri», файл «Data Flow invoice 25894.30 USD.xlsx») — PT INNOVATIVE DATA FLOW INVOICE № 77508 от 2026-11-03: BILL TO Q8 GROUP LIMITED (RM A22, 10/F, NO. 52, HUNG TO ROAD, KWUN TONG, HONG KONG); «Order for payment for transport services 77508 dd 03.11.2026» — 1 × 25 894,30 USD, TOTAL 25 894,30 USD (tax 0); PAYMENT DETAILS: Beneficiary PT INNOVATIVE DATA FLOW, BANK MANDIRI (Persero) PT, Jl. Uluwatu II No. 112 X, Jimbaran, Badung-Bali, SWIFT BMRIIDJA, Bank Code 008, Branch Code 3292, Account No (USD) 1750003421038. Оплата идёт от Q8 — компания Q8 Group Limited проставлена, цвет 🔴→⬜.  | 🧮 2026-11-24 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💸 24.11.2026 (📨 Отправки рублей ПП., текст: «С БиТрейд ВТБ на Альмено. Сумма 2 160 438,76 — транспортные услуги. Заявка 62. Доки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\АЛЬМЕНО; ВТС ЕТЕ\\вход 24.11.26. ООО ЕТЕ») — отправка с БиТрейд (ВТБ) на Альмено 2 160 438,76 ₽ за транспортные услуги, обменная заявка 62. Сумма = приход от ЕТЕ по поручению № 32 (тело 2 128 511,46 + комиссия 31 927,30). sent_rubles_vdx = 2 160 438,76, маршрут Альмено. | 📄 24.11.2026 (📨 Отправки рублей ПП. «исп», файл «223.pdf», скан) — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ № 223 от 24.11.2026, ИСПОЛНЕНО 24.11.2026 в 16:06:00 (ВТБ, филиал «Центральный», БИК 044525411, направлено ДБО): плательщик ОсОО «БиТрейд Кей Джи» (ИНН 9909705572, счёт 40807810525640000008) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, счёт 40807810700300000030, АО БАНК «ЕРМАК» г. Нижневартовск, БИК 047102742), сумма 2 160 438,76 ₽, назначение «{VO60081} Оплата по агент.дог. № AL 17062026-3 от 17.06.2026, согл. заяв. 62 от 24.11.2026 за транспортные услуги. НДС не облагается»; подпись Курьянов А.А. Маркер: ПП на Альмено № 223 от 24.11.2026. | 📄 26.11.2026 (📨 Заявки PQ18, файл «Invoice 77508 Data Flow 25894.30 USD.pdf») — INVOICE 77508 (PT INNOVATIVE DATA FLOW, BENOA SQUARE, JALAN BYPASS I GUSTI NGURAH RAI NOMOR 21A, KEDONGANAN KUTA, BADUNG, BALI 80361; BILL TO PQ18 LIMITED, RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong): «Order for payment for transport services 77308 dd 03.11.2026», 25 894,30 USD, VAT 0%; Bank Mandiri (Persero) PT, SWIFT BMRIIDJA, Bank Code 008, Branch Code 292, счёт USD по OCR «137 0300 3 2130 8» (в поручении 32 — 1750003421038 и branch 3292). Компания по инвойсу — PQ18 LIMITED; ранее в строке стояла Q8 Group Limited. | 🏦 26.11.2026 (📨 ПП компании Q8/Z-source, файл «25894.30.pdf») — BONBILL LIMITED 付款电子凭证 / Payment Certificate: Transaction ID **O212588913881631948886**, Payment Time 2026-11-26 17:47:22, Payer PQ18 Limited → Payee PT INNOVATIVE DATA FLOW (счёт 1750003421038, BANK MANDIRI (PERSERO), PT), **USD 25 894,30**, remarks «INVOICE77508DD03112026 For Transport Services». Подтверждение исполнения по строке → 🟢 (Тип 7, txid O212588913881631948886).",
       "calc": null,
       "sumSource": {
@@ -4296,7 +4223,7 @@
       "pp_on_exchanger": "223"
     },
     {
-      "row": 110,
+      "row": 108,
       "date": "2026-11-24",
       "sum": 36578.68,
       "currency": "EUR",
@@ -4311,7 +4238,7 @@
       "exchange_to": "Almeno",
       "vdx_rate": 82.48,
       "received_usdt": 40738.77,
-      "sent_usdt": null,
+      "sent_usdt": 40450.68,
       "notes": "📄 24.11.2026 (📨 ВТС · t8144 · 36 578,68 EUR / заявка 79076 (1 платёж), файл «инвойс услуги Би трейд 79076.pdf») — ИНВОЙС № 79076 от 24.11.2026 (ОсОО «БиТрейд Кей Джи», ИНН/КПП 9909705572/772887001), договор 27062025TК/1 от 24.06.2025, покупатель ООО «ВТС» (ИНН/КПП 7735171132/772601001, Москва, Новоданиловская наб. 4А, пом. 11/2/6, ген. директор Бондарев А.П.), счёт РУБ 40702810700250001265 (ВТБ): посреднические услуги по расчётам с иностранным поставщиком — 548,68 EUR (курс 90,2815) = 49 535,67 ₽ и 100,00 USD (курс 82,2000) = 8 220,00 ₽; ИТОГО 57 755,67 ₽. Это комиссия БиТрейд по заявке 79076 (главный платёж 36 578,68 EUR — в строке). | 📄 24.11.2026 (📨 ВТС · t8144 · 36 578,68 EUR / заявка 79076, файл «Поручение 79076.pdf») — ПОРУЧЕНИЕ № 79076 от 24.11.2026 (Приложение № 2 к договору на оказание посреднических услуг № 27062025TК/1 от 24.06.2025): Принципал ООО «ВТС» (подпись Бондарев А.П.) → Агент ОсОО «БиТрейд Кей Джи» (Курьянов А.А.); платёж по инвойсу 79076 от 20.11.2026; сумма 36 578,68 EUR; получатель Itrix Co., Ltd. (725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand); банк Siam Commercial Bank PCL (Building 2, Rutchadapisek Road, Chatuchak, Bangkok 10900), SWIFT SICOTHBK, счёт 468-000094-6-978 (EUR); назначение «Sales Contract № 25-01/10 dd 01.10.2025, инвойс № 79076 dd 20.11.2026»; курс 90,2815 → 3 302 378,10 ₽; комиссия агента 1,5% + 100 USD; срок 5–10 банковских дней. | 📄 24.11.2026 (📨 ВТС · t8144 · 36 578,68 EUR / заявка 79076, файл «Itrix invoice евро 79076.xlsx») — INVOICE № 79076 от 20.11.2026, Itrix Co., Ltd. (725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand), валюта EUR, BILL TO/SHIP TO LLC «WTC» (117105, Moscow, Novodanilovskaya nab. 4A, room 11/2/6; info@vts-ved.ru), Sales Contract № 25-01/10 dd 01.10.2025: Fineamin 06 — 12 000 кг = 39 180,35 EUR; Fineamin 15 — 2 000 кг = 6 530,06 EUR; Fineamin 85 — 5 000 кг = 15 304,82 EUR; SUBTOTAL 61 015,23 EUR. Банк Siam Commercial Bank PCL (Building 2, Rutchadapisek Road, Chatuchak, Bangkok 10900), счёт EUR 468-000094-6-978 (USD 468-000093-8-840, CNY 468-000095-4-156), SWIFT SICOTHBK. Платёж по поручению № 79076 — 36 578,68 EUR (часть инвойса). | 🏦 24.11.2026 (📨 Банковские выписки, файл «VTB_битрейд 24.11.2026-25.11.2026_.pdf») — выписка ВТБ ОсОО «БиТрейд Кей Джи» (счёт 40807810525640000008): приходы от ООО «ВТС» ПП №5263 3 302 378,10 ₽ {VO11200} (тело по поручению №79076, 36 578,68 EUR × 90,2815) + ПП №5264 57 755,67 ₽ {VO21100} (агентское: 548,68 EUR × 90,2815 = 49 535,67 + 100 USD × 82,20 = 8 220,00, инвойс услуг 79076). rubles_received = 3302378.10 / 57755.67. Комиссия банка ПП №1055341 2 635,74 ₽ {VO80050} — только notes. | 📄 26.11.2026 (📨 Заявки PQ18, файл «Invoice 79076 Itrix 36578.66 EUR.pdf») — INVOICE № 79076 от 20.11.2026, Itrix Co., Ltd. (Bangkok, Thailand; Sales Contract 25-01/10 dd 01.10.2025): BILL TO/SHIP TO PQ18 LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); Fineamin 06 — 12 000 кг €23 488,64; Fineamin 15 — 2 000 кг €3 914,77; Fineamin 85 — 5 000 кг €9 175,25; TOTAL €36 578,66 (в строке 36 578,68 по поручению 79076 — разница 0,02 EUR). Банк Itrix: Siam Commercial Bank PCL, SWIFT SICOTHBK, EUR счёт 468-000094-6-978. | 📄 26.11.2026 (📨 Заявки PQ18, ордер ORDER без номера) — PAYMENT FOR INVOICE 79076: бенефициар Itrix Co., Ltd. (725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand), банк Siam Commercial Bank PCL (Building 2, Rutchadapisek Road, Chatuchak, Bangkok 10900; SWIFT SICOTHBK), EUR-счёт 468-000094-6-978; сумма 36 578,66 EUR, payer PQ18 LIMITED. В строке 36 578,68 (по поручению 79076) — разница 0,02 EUR. | 💱 26.11.2026 (📨 ПП компании Q8/Z-source, скрин Create FX Exchange: Sell 40 325,79 USD → Buy 36 602,26 EUR, DBS Bank (Hong Kong), delivery 26.11.2026, 1 USD = 0,907663951531 EUR) — расчёт PQ18/XFee по USD-эквиваленту: 36 578,68 EUR / 0,907663951531 = 40 299,80 USD × 1,003 + 30 = 40 450,70 USDT. sent_usdt не ставил — выплаты нет. | 💱 26.11.2026 (Scream, «под заявку 36 578,66»; FX Q8 26.11.2026: 1 USD = 0,907663951531 EUR, DBS HK) — 36 578,66 / 0,907663951531 = 40 299,78 USD × 1,003 + 30 = 40 450,68 USDT. В строке сумма 36 578,68 по поручению (разница 0,02 EUR). sent_usdt не ставил — выплаты нет. | 🏦 26.11.2026 (📨 ПП компании Q8/Z-source, файл «36578.66.pdf») — BONBILL LIMITED 付款电子凭证 / Payment Certificate: Transaction ID **O212589042970145587276**, Payment Time 2026-11-26 17:52:30, Payer PQ18 Limited → Payee Itrix Co., Ltd. (счёт 4680000946978, SIAM COMMERCIAL BANK PCL.), **EUR 36 578,66**, remarks «INVOICE79076DD01102926 For Water Treatment Chemicals». Подтверждение исполнения по строке → 🟢 (Тип 7, txid O212589042970145587276). | r116: 📄 26.11.2026 (📨 Отправки рублей ПП.) — с БиТрейд на Альмено **3 360 133,77 ₽** за реагент, заявка 64, ООО ВТС; доки на вход: O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\ВТС\\вход 24.11.26. Сделка/инвойс в таблицах не заведены — ждём основание. | 📄 26.11.2026 (📨 Отправки рублей ПП., файл «international_payments 226.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №226 от 26.11.2026: ООО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001, счёт 40807810525640000008, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, счёт 40807810700300000030, АО БАНК «ЕРМАК» г. Нижневартовск, БИК 047102742), 3 360 133,77 ₽, {VO60081} «Оплата по агент.дог. № AL17062026-3 от 17.06.2026, согл. заяв. 64 от 26.11.2026 за реагент. НДС не облагается»; ИСПОЛНЕН 26.11.2026 в 11:38:53. Подтверждает sent_rubles_vdx по строке. | 🔗 2026-11-29 (Scream: «Scream: ООО ВТС — валютная сделка 36 578,68 EUR (BONBILL) и её рубли: приход 3 302 378,10/57 755,67, отправка на Альмено 3 360 133,77») — строки 116 объединены с этой: sum = 36578.68 EUR; rubles_received = 3302378.10 / 57755.67; sent_rubles_vdx = 3360133.77; цвет = 🟢 (row 111 (выжившая), понижение запрещено). Полные notes прежних строк — в Main.removed-rows_main-000596-main-000605_2026-11-29.json.",
       "calc": null,
       "sumSource": {
@@ -4341,7 +4268,7 @@
       }
     },
     {
-      "row": 111,
+      "row": 109,
       "date": "2026-11-25",
       "sum": 66342.54,
       "currency": "USD",
@@ -4356,7 +4283,7 @@
       "exchange_to": "Almeno",
       "vdx_rate": 82.75,
       "received_usdt": 67215.62,
-      "sent_usdt": null,
+      "sent_usdt": 66571.57,
       "notes": "📄 25.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «Поручение 33.pdf») — ПОРУЧЕНИЕ №33 от 25.11.2026 (Transfer request No 33; Приложение №2 к договору на оказание посреднических услуг № 2026/05/29-1 от 29.05.2026): Принципал ООО «ЕТЕ» → Агент ОсОО «БиТрейд Кей Джи»; платёж 66 342,54 USD по инвойсу №72724 от 19.11.2026; получатель PT INNOVATIVE DATA FLOW (BENOA SQUARE, JALAN BYPASS I GUSTI NGURAH RAI NOMOR 21A, KEDONGANAN KUTA, BADUNG, BALI 80361), банк PT. Bank Mandiri (Persero) Tbk, SWIFT BMRIIDJA, счёт 1750003421038 (USD), bank code 008, branch 3292, адрес банка Jl. Uluwatu II No. 112 X, Jimbaran, Badung-Bali; назначение «Оплата Услуг по Договору TRANSPORT EXPEDITION AGREEMENT 20-04/2026 dd 20.04.2026. Инвойс №: 72724 от 19.11.2026»; курс конвертации 82,60; сумма к перечислению в рублях 5 479 893,80 ₽; комиссия агента 1,5%; срок 5-10 банковских дней; подписи: Сложеникин Н.А. (ген. директор ЕТЕ) / Курьянов А.А. (директор). ⚠️ Файл пришёл в топике «ВТС · t191», но принципал в поручении — ООО «ЕТЕ»; компания-плательщик не указана — строка 🔴. | 🏦 25.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «rpp_5298.pdf») — ПП №5298 от 25.11.2026 ИСПОЛНЕНО: ООО «ЕТЕ» (ИНН 9728133429, КПП 772801001, счёт 40702810324760001500, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → ООО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001, счёт 40807810525640000008, ВТБ), 5 479 893,80 ₽, {VO21200} оплата оказанных транспортных услуг по Дог. 20-04/2026 от 20.04.2026, инвойсу 72724 от 19.11.26, в рамках Дог. на ок. поср. услуг № 2026/05/29-1 от 29.05.26, пор.33 от 25.11.2026; НДС не облагается; подпись Сложеникин Н.А. = тело поручения №33 (66 342,54 USD × 82,60 = 5 479 893,80 ₽ ✓). rubles_received = 5 479 893,80. Цвет не меняю (🔴, компания не указана). | 🏦 25.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «rpp_5299.pdf») — ПП №5299 от 25.11.2026 ИСПОЛНЕНО: ООО «ЕТЕ» (ИНН 9728133429, КПП 772801001, счёт 40702810324760001500, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → ООО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001, счёт 40807810525640000008, ВТБ), 82 198,56 ₽, {VO21100} оплата посреднических услуг по проведению расчётов с ин. поставщиком, Дог. на оказание поср. услуг № 2026/05/29-1 от 29.05.26, инв.33 от 25.11.2026, Поручение 33 от 25.11.2026; НДС не облагается = агентское вознаграждение 1,5% по поручению №33 (66 342,54 USD × 1,5% = 995,14 USD × 82,60 ≈ 82 198,56 ₽). rubles_received = 5 479 893,80 / 82 198,56. Цвет 🔴 не меняю (компания-плательщик не указана). | 📄 25.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «akt 66342.54 USD.pdf») — АКТ ВЫПОЛНЕННЫХ РАБОТ / ACCEPTANCE ACT FOR SERVICE RENDERED по заявке №72724 (Transport Order #72724), Moscow, 23.11.2026: Экспедитор/Перевозчик INNOVATIVE DATA FLOW PT сдал, Заказчик ООО «ЕТЕ» принял работы по организации перевозки груза по договору транспортной экспедиции № 20-04/2026 от 20.04.2026; заявка 72724 — «Order for payment for transport services 72724 dd 19.11.2026»; стоимость услуг 66 342,54 USD (ИТОГО 66 342,54 USD); подписи и печати сторон проставлены. Сумма совпадает со строкой 120 и поручением №33. Поля и цвет не меняю. | 📄 25.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «Data Flow invoice 66342.54 USD.pdf») — INVOICE №72724 от 19.11.2026 (due date 24.11.2026): PT INNOVATIVE DATA FLOW (BENOA SQUARE, JALAN BYPASS I GUSTI NGURAH RAI NOMOR 21A, KEDONGANAN KUTA, BADUNG, BALI 80361; +628 1339313418; idflowmail@gmail.com) → BILL TO ЕТЕ Limited Liability Company (117246, Russia, Moscow, Proezd Nauchnii, d. 17, pomeshch. 37/15; +7 926 426 57 28; ete-te@bk.ru), по TRANSPORT EXPEDITION AGREEMENT NO. 20-04/2026 dd 20.04.2026: «Order for payment for transport services 72724 dd 19.11.2026» — 1 set — 66 342,54 USD; Subtotal/TOTAL 66 342,54 USD, tax 0%; в счёте также указано 5 479 893,80 ₽. PAYMENT DETAILS: BANK MANDIRI (Persero) PT (Jl. Uluwatu II No. 112 X, Jimbaran, Badung-Bali), beneficiary PT INNOVATIVE DATA FLOW, SWIFT BMRIIDJA, счёт (USD) 1750003421038. Сумма совпадает со строкой 120 и поручением №33. Поля и цвет не меняю. | 📄 25.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «инвойс услуги Би трейд 995.14.pdf»; сообщение «отправлена оплата для перевода на Flow 66 342,54 дол., оплата от PQ18») — ИНВОЙС услуги ОсОО «БиТрейд Кей Джи» №33 от 25.11.2026 (договор 2026/05/29-1 от 29.05.2026): Покупатель ООО «ЕТЕ» (ИНН/КПП 9728133429/772801001, Москва, проезд Научный 17, пом. 37/15), посреднические услуги по проведению расчётов с иностранным поставщиком, курс 82,60 — 995,14 USD / 82 198,56 ₽ (соответствует ПП №5299). Компания-плательщик по указанию в чате — PQ18; PQ18/XFee расчёт: 66 342,54 + 0,3% + 30 = 66 571,57 USDT (costFormula). sent_usdt — по факту выплаты. Цвет 🔴→⬜ (компания известна). | 📄 25.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «Data Flow invoice 66342.54 USD.xlsx», «инвойс для PQ18») — INVOICE №72724 от 19.11.2026 (due 24.11.2026), PT INNOVATIVE DATA FLOW → BILL TO PQ18 Limited (RM 1710, 17/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, HONG KONG); «Order for payment for transport services 72724 dd 19.11.2026» — 1 set — 66 342,54 USD; Subtotal/TOTAL 66 342,54 USD, tax 0%; PAYMENT DETAILS: BANK MANDIRI (Persero) PT, SWIFT BMRIIDJA, Bank Code 008, Branch Code 3292, счёт (USD) 1750003421038. Это версия инвойса, выставленная на PQ18 Limited (в PDF-версии покупателем был ЕТЕ LLC) — подтверждает компанию PQ18 в строке 120. Суммы и цвет не меняю. | 🏦 25.11.2026 (📨 Платежи из Мира Привелегий (операционка) t23693, файл «VTB_битрейд_25.11.2026_427109.pdf») — выписка ВТБ ОсОО «БиТрейд Кей Джи» (счёт 40807810525640000008): 2 кредита, 0 дебетов — Кт ПП №5298 5 479 893,80 ₽ (тело поручения №33) и ПП №5299 82 198,56 ₽ (агентское 1,5%); оба уже отражены в rubles_received = 5 479 893,80 / 82 198,56. Подтверждение выписки, поля не меняются. | 💸 25.11.2026 (📨 Отправки рублей ПП., операционка): отправка с ООО «БиТрейд Кей Джи» (ВТБ) на Альмено — 5 562 092,36 ₽, транспортные услуги, заявка 63; доки O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\АЛЬМЕНО; доки прихода O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БиТрейдКейДжи\\ВТС ЕТЕ\\вход 25.11.26; клиент ООО ЕТЕ. Сумма = rubles_received 5 479 893,80 (тело) + 82 198,56 (агентское) = 5 562 092,36 ₽ (ровно, одной отправкой). sent_rubles_vdx = 5 562 092,36, exchange_to = Almeno. | 📄 25.11.2026 (📨 Отправки рублей ПП., файл «international_payments 224.pdf», «исп») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №224 от 25.11.2026 ИСПОЛНЕНО: плательщик ОсОО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001, счёт 40807810525640000008, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, счёт 40807810700300000030, АО БАНК «ЕРМАК» г. Нижневартовск, БИК 047102742), 5 562 092,36 ₽, {VO60081} оплата по агент.дог. № AL17062026-3 от 17.06.2026, согл. заяв.63 от 25.11.2026 за транспортные услуги, НДС не облагается; подпись Курьянов А.А. ПП на Альмено №224 от 25.11.2026 (5 562 092,36 ₽ — номер из документа ПП). Подтверждает sent_rubles_vdx = 5 562 092,36 (заявка 63).  | 🧮 2026-11-25 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 📄 26.11.2026 (📨 Заявки PQ18, ордер ORDER без номера) — PAYMENT FOR INVOICE 72724: бенефициар PT INNOVATIVE DATA FLOW (BENOA SQUARE, JALAN BYPASS I GUSTI NGURAH RAI NOMOR 21A, KEDONGANAN, KUTA, BADUNG, BALI 80361, Indonesia), банк BANK MANDIRI (Persero) PT (Jl. Uluwatu II No. 112 X, Jimbaran, Badung, Bali; SWIFT BMRIIDJA), счёт 1750003421038, Bank Code 008, Branch Code 3292; сумма 66 342,54 USD, payer PQ18 LIMITED. Совпадает со строкой (инвойс 72724, ЕТЕ). | 📄 26.11.2026 (📨 Заявки PQ18, файл «Invoice 72724 Data Flow 66342.54 USD.pdf») — INVOICE (PT INNOVATIVE DATA FLOW, BENOA SQUARE, JALAN BYPASS I GUSTI NGURAH RAI NOMOR 21A, KEDONGANAN KUTA, BADUNG, BALI 80361, Indonesia; idfloowmail@gmail.com) → BILL TO PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong): «Order for payment for transport services 72372 dd 19.11.2026», 1 × 66 342,54 USD, TOTAL 66 342,54 USD, VAT 0%. Реквизиты: BANK MANDIRI (Persero) PT, SWIFT BMRIIDJA, Bank Code 008; в инвойсе Branch Code прочитан «292», счёт USD «13750300 3 2130 8» — в ордере Branch 3292 и счёт 1750003421038 (расхождение OCR, требует сверки). | 🏦 26.11.2026 (📨 ПП компании Q8/Z-source, файл «66342.54.pdf») — BONBILL LIMITED 付款电子凭证 / Payment Certificate: Transaction ID **O2125889653985902592910**, Payment Time 2026-11-26 17:49:25, Payer PQ18 Limited → Payee PT INNOVATIVE DATA FLOW (счёт 1750003421038, BANK MANDIRI (PERSERO), PT), **USD 66 342,54**, remarks «INVOICE72724DD19112026 For Transport Services». Подтверждение исполнения по строке → 🟢 (Тип 7, txid O2125889653985902592910).",
       "calc": null,
       "sumSource": {
@@ -4382,7 +4309,7 @@
       "pp_on_exchanger": "224"
     },
     {
-      "row": 112,
+      "row": 110,
       "date": "2026-11-25",
       "sum": 90487.5,
       "currency": "USD",
@@ -4431,7 +4358,7 @@
       ]
     },
     {
-      "row": 113,
+      "row": 111,
       "date": "2026-11-26",
       "sum": 15000,
       "currency": "EUR",
@@ -4471,7 +4398,7 @@
       }
     },
     {
-      "row": 114,
+      "row": 112,
       "date": "2026-11-26",
       "sum": null,
       "currency": null,
@@ -4493,7 +4420,7 @@
       "rowId": "main-000604"
     },
     {
-      "row": 115,
+      "row": 113,
       "date": "2026-11-26",
       "sum": 17468,
       "currency": "EUR",
@@ -4534,7 +4461,7 @@
       }
     },
     {
-      "row": 116,
+      "row": 114,
       "date": "2026-11-26",
       "sum": 12421.5,
       "currency": "EUR",
@@ -4567,7 +4494,7 @@
       }
     },
     {
-      "row": 117,
+      "row": 115,
       "date": "2026-11-27",
       "sum": 12160.5,
       "currency": "USD",
@@ -4595,7 +4522,7 @@
       "rowId": "main-000620"
     },
     {
-      "row": 118,
+      "row": 116,
       "date": "2026-11-27",
       "sum": 11094,
       "currency": "EUR",
@@ -4624,7 +4551,7 @@
       "pp_on_exchanger": "257"
     },
     {
-      "row": 119,
+      "row": 117,
       "date": "2026-11-27",
       "sum": 80000,
       "currency": "EUR",
@@ -4661,7 +4588,7 @@
       "pp_on_exchanger": "228"
     },
     {
-      "row": 120,
+      "row": 118,
       "date": "2026-11-27",
       "sum": null,
       "currency": null,
@@ -4689,7 +4616,7 @@
       "rowId": "main-000623"
     },
     {
-      "row": 121,
+      "row": 119,
       "date": "2026-11-27",
       "sum": 37698.94,
       "currency": "EUR",
@@ -4726,7 +4653,7 @@
       "pp_on_exchanger": "229"
     },
     {
-      "row": 122,
+      "row": 120,
       "date": "2026-11-27",
       "sum": null,
       "currency": null,
@@ -4748,7 +4675,7 @@
       "rowId": "main-000630"
     },
     {
-      "row": 123,
+      "row": 121,
       "date": "2026-11-27",
       "sum": null,
       "currency": null,
