@@ -4696,6 +4696,42 @@
       "sumSource": null,
       "rowId": "main-000633",
       "pp_on_exchanger": "82"
+    },
+    {
+      "row": 122,
+      "date": "2026-11-29",
+      "sum": 21900,
+      "currency": "USD",
+      "company": "PQ18",
+      "color": "FFFFFFFF",
+      "clientName": "КГ бр (Аренда)",
+      "costFormula": null,
+      "extra": null,
+      "rubles_received": null,
+      "statementRef": null,
+      "sent_rubles_vdx": null,
+      "exchange_to": null,
+      "vdx_rate": null,
+      "received_usdt": null,
+      "sent_usdt": null,
+      "notes": null,
+      "calc": null,
+      "sumSource": {
+        "source": "order",
+        "ref": "ORDER Prodema inv 2600118 dd 07.10.2026",
+        "file": null,
+        "date": null,
+        "messageId": null
+      },
+      "rowId": "main-000635",
+      "companySource": {
+        "source": "order",
+        "date": null,
+        "ref": "ORDER Prodema inv 2600118 dd 07.10.2026",
+        "messageId": null
+      },
+      "companyProvisional": false,
+      "companyVerified": false
     }
   ]
 }
