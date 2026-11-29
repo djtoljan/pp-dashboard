@@ -645,35 +645,7 @@
   {
     "row": 17,
     "date": "2026-11-27",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": "36318.80",
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "🏦 27.11.2026 (📨 Платежи из Мира Привелегий · t23693, файл «ОсОО_Блэкшарк_Трейд_,_ПОЧТОБАНК_iBank_для_Бизнеса.pdf») — предварительная выписка АО АКИБ «Почтабанк», счёт 40807810100157518600: Кт ПП №3204 — 36 318,80 ₽ от ООО «Балтик Лэнд» (ИНН 7813456956, счёт 40702810217350005081), назначение «{VO21100} агентское вознаграждение по пор. 104 от 27.11.2026 к аг. договору 120525-B от 12.05.2025». Само поручение №104 и тело перевода ещё не поступали — строка 🔵, ждём документы.",
-    "calc": null,
-    "sumSource": {
-      "source": "scream",
-      "ref": "Почтабанк выписка 27.11.2026 (ПП 3204)",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "d78-000075"
-  },
-  {
-    "row": 18,
-    "date": "2026-11-27",
-    "sum": 17004,
+    "sum": 14484,
     "currency": "USD",
     "company": null,
     "color": "FFFF0000",
@@ -691,7 +663,7 @@
     "calc": null,
     "sumSource": {
       "source": "order",
-      "ref": "Поручение №104 от 27.11.2026",
+      "ref": "Application for transfer 14 484,00 USD (Движение 78 · t2089)",
       "file": null,
       "date": null,
       "messageId": null
