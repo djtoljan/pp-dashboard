@@ -4529,7 +4529,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 30.11.2026 (📨 Молодежь · t15224, файл «Инвойс SQT-ZQC20261115-60-3.pdf») — PROFORMA INVOICE ZQCHAIN PTE. LTD. №SQT-ZQC20261115-60-3 от 30.11.2026 по контракту SQT-ZQC20261115-60; покупатель Square Tech Limited; AS-5126GS-TNRT 60 × 598 350,00 = 35 901 000,00 USD, FINAL PAYMENT 3 150 000,00 USD; банк Standard Chartered Bank (Hong Kong) Limited, SWIFT SCBLHKHHXXX, счёт 47410614138. Сумма 3 150 000 USD совпадает с поручением №5; строка не менялась.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4557,7 +4557,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 30.11.2026 (📨 Молодежь · t15224, файл «Invoice No- XGQT-20261012-2.pdf») — PROFORMA INVOICE Xiang gang Qiaoyu Technology Co., Limited №XGQT-20261012-2 от 30.11.2026 по контракту STQ-XGQT20261012; покупатель Square Tech Limited; AS-5126GS-TNRT 28 × 598 350,00 = 16 753 800,00 USD, FINAL PAYMENT 9 103 800,00 USD (остаток к оплате); банк JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHHXXX, счёт 63000309889. Сумма совпадает с поручением №6; строка не менялась.",
     "calc": null,
     "sumSource": {
       "source": "order",
