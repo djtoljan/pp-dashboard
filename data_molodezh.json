@@ -4619,10 +4619,10 @@
     "date": "2026-11-30",
     "sum": 15683,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "15 683,00 + 0,3% + 30 = 15 760,05 USDT",
     "extra": "📄 30.11.2026 (📨 Молодежь · t15266 · 15 683 USD Welog, файл «PO 15683 USD SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI.docx») — PO (платёжные реквизиты): 15 683,00 USD; получатель SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 EASEY COMM BLDG 253-261 HENNESSY ROAD WANCHAI, HK), Standard Chartered Bank (Hong Kong) Ltd (32/F, 4-4A Des Voeux Road Central, HK), SWIFT SCBLHKHH, счёт 47413626978. Клиент Вилог; компания-плательщик и инвойс ещё не названы — 🔴.",
     "rubles_received": null,
     "statementRef": null,
@@ -4631,7 +4631,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 30.11.2026 (📨 Молодежь · t15266 · 15 683 USD Welog, файл «PO 15683 USD SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI.docx») — PO (платёжные реквизиты): 15 683,00 USD; получатель SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 EASEY COMM BLDG 253-261 HENNESSY ROAD WANCHAI, HK), Standard Chartered Bank (Hong Kong) Ltd (32/F, 4-4A Des Voeux Road Central, HK), SWIFT SCBLHKHH, счёт 47413626978. Клиент Вилог; компания-плательщик и инвойс ещё не названы — 🔴. | 📄 30.11.2026 (📨 Молодежь · t15266 · 15 683 USD Welog, файл «15683_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_1.pdf») — INVOICE № CL20261113001 от 13.11.2026 (SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI → Buyer PQ18 Limited): 15 позиций серверного железа (HDD EMC/IBM/HPE/Hitachi/WD/Lenovo, Cisco ASR-920-24SZ-M 2×2200, LTO-7 1×3140 и др.), Total USD $15 683,00. Банк Standard Chartered Bank (Hong Kong) Ltd, SWIFT SCBLHKHH, счёт 47413626978. ⚠️ Номер CL20261113001 уже стоит на строке r97 (10 090,00 USD, 🟢) — то же число на две суммы, требует сверки.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4640,6 +4640,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000367"
+    "rowId": "mol-000367",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "CL20261113001",
+      "file": "15683_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_1.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
