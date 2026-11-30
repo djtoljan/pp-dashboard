@@ -4164,7 +4164,7 @@
     "sum": 139000.45,
     "currency": "EUR",
     "company": null,
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
     "costFormula": "139 000,45 / 0,912714291695 × 1,003 + 30 = 152 780,38",
     "extra": null,
@@ -4466,9 +4466,9 @@
   {
     "row": 111,
     "date": "2026-11-03",
-    "sum": null,
-    "currency": null,
-    "company": null,
+    "sum": 215098.53,
+    "currency": "USD",
+    "company": "Z SOURCE",
     "color": "FF4FC3F7",
     "clientName": "ООО «СТРЕЛОЙ Е-КОММЕРЦ»",
     "costFormula": null,
@@ -4480,15 +4480,23 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 03.11.2026 (📨 Молодежь, «с Блэкшарк ВТБ на Альмено», от John, файл non-resident_order_63_03.11.2026.pdf) — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ № 63 от 03.11.2026: плательщик ОсОО «Блэкшарк Трейд» (ИНН 9909705614, КПП 772887001, счёт 40807810825640000009, ВТБ) → получатель АЛЬМЕНО КО., ЛТД (ИНН 9909691746), АО БАНК «ЕРМАК», счёт 40807810700300000030, БИК 047102742; сумма 23 481 228,15 ₽ («за электронные компоненты»), заявка 43 (O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БлэкШарк\\АЛЬМЕНО). Это ВТОРАЯ часть рублёвого захода в оплату Xinhang Micro Technology (invoice XHW110326): первая часть — строка 9 (ПП на Almeno №64, 17 554 046,71 ₽); 17 554 046,71 + 23 481 228,15 = 41 035 274,86 ₽ ≈ 215 098,53 USD × 81,65. sent_rubles_vdx по этой строке не проставлен — курс/доля по заявке 43 ждём от обменника.",
     "calc": null,
     "sumSource": {
       "source": "pp",
-      "ref": "PI USD Xinh 215 098,53 (invoice XHW110326 dd 03.11.2026; оплата по частям ПП 63 + ПП 64)",
+      "ref": "ПП 63 от 03.11.2026 (non-resident_order_63_03.11.2026.pdf)",
       "file": null,
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000363"
+    "rowId": "mol-000363",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "XHW110326",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
