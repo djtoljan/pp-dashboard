@@ -4673,7 +4673,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 30.11.2026 (📨 Молодежь · t15286, файл «payment order_3610000 JPY.docx») — PAYMENT ORDER от 30.11.2026: 3 610 000,00 JPY; получатель S.K TRADING CO., LTD (5-13-3 Yutaka-cho, Kasukabe-shi, Saitama-ken, Japan); банк MUFG BANK, LTD. (Saitama, Kasukabe), счёт 0900067, SWIFT BOTKJPJT; назначение «Payment Inv 360500 dd 27.11.2026, AD3011-1 dd 27.11.2026». Сумма строки — по ордеру 3 610 000 JPY. | 📄 30.11.2026 (📨 Молодежь · t15286, файл «Invoice_360500_Bill_To.pdf») — INVOICE #360500 от 27.11.2026 S.K Trading co.,Ltd: Bill To PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong; DBS Bank HK, счёт 79807119597, SWIFT DHBKHKHH); SUZUKI JIMNY, frame JB23W-771139, 1 шт — 510 000,00 JPY; TOTAL Due 510 000 JPY; due 30.12.2026, 100% advance; delivery 31.01.2027. ⚠️ Ордер на 3 610 000 JPY, а инвойс 360500 — 510 000 JPY; разница 3 100 000 — инвойс AD3011-1 (в ордере) не приложен, к уточнению. |  | 📄 30.11.2026 (📨 Молодежь · t15286, файл «Invoice_AD3011-1_Bill_To.pdf») — INVOICE #AD3011-1 от 27.11.2026 S.K Trading co.,Ltd: Bill To PQ18 Limited (DBS Bank HK, счёт 79807119597, SWIFT DHBKHKHH); TOYOTA PRIUS ZVW51-6235266 — 2 043 000 JPY; HONDA STEPWGN RP1-1109991 — 743 000 JPY; HONDA FIT GK3-3003573 — 314 000 JPY; TOTAL Due 3 100 000 JPY; due 30.12.2026, 100% advance; delivery 31.01.2027. ✅ Вместе с INV 360500 (510 000 JPY) = 3 610 000 JPY — совпадает с ордером и суммой строки.",
     "calc": null,
     "sumSource": {
       "source": "order",
