@@ -4539,5 +4539,33 @@
       "messageId": null
     },
     "rowId": "mol-000364"
+  },
+  {
+    "row": 113,
+    "date": "2026-11-30",
+    "sum": 9103800,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "СКВЭР ТЭХ ЛИМИТЕД",
+    "costFormula": null,
+    "extra": "📄 30.11.2026 (📨 Молодежь · t15224, файл «Поручение №6_301126 - usd v1 signed.pdf») — ПОРУЧЕНИЕ №6 от 30.11.2026 (Приложение №1 к Агентскому договору №1 от 13.11.2026): принципал СКВЭР ТЭХ ЛИМИТЕД (ген. дир. Хуанг Даю) → агент ООО «Блэкшарк Трейд» (Курьянов Т.А.); сумма платежа 9 103 800,00 USD; получатель Xiang gang Qiaoyu Technology Co., Limited (UNIT 9 1/F The Cloud 111 Tung Chau Street Tai Kok Tsui KL), JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHHXXX, счёт 63000309889; назначение «Payment for goods within Contract STQ-XGQT20261012 dd 2026/10/12»; инвойс XGQT-20261012-2 от 30.11.2026; курс конвертации 82,5871; сумма к перечислению в рублях 751 856 440,98 ₽; комиссия агента 0,5%; срок 2–3 банковских дня. Компания-плательщик не названа — 🔴. Сумма 9 103 800 + 3 150 000 (поручение №5) = 12 253 800 USD — совпадает с маркером сообщения.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №6 от 30.11.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000365"
   }
 ]
