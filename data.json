@@ -4759,6 +4759,34 @@
       },
       "companyProvisional": false,
       "companyVerified": false
+    },
+    {
+      "row": 123,
+      "date": "2026-11-30",
+      "sum": 32100.86,
+      "currency": "USD",
+      "company": null,
+      "color": "FFFF0000",
+      "clientName": "ООО ЕТЕ",
+      "costFormula": null,
+      "extra": "📄 30.11.2026 (📨 ВТС · t191 · транспорт оплата, файл «32100,86 USD inv.pdf») — INVOICE № 76670 от 19.11.2026 (Itrix Co., Ltd., 725 S Metro Building, 20th Floor, Sukhumvit Road, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand; Siam Commercial Bank PCL, SWIFT SICOTHBK, USD счёт 468-000093-8-840): Transport order 76670 от 19.11.2026; TOTAL 32 100,86 USD = 2 651 531,04 ₽; BILL TO ЕТЕ Limited Liability Company (117246, Москва, Проезд Научный, 17, пом. 37/15). | 🏦 ПП №5348 от 30.11.2026 ИСПОЛНЕН 15:35 (ВТБ): ООО «ЕТЕ» (ИНН 9728133429, счёт 40702810324760001500) → ООО «БиТрейд Кей Джи» (ИНН 9909705572, счёт 40807810525640000008) — 2 651 531,04 ₽ {VO21200} транспортные услуги ITRIX по инвойсу 76670 от 19.11.26, Дог. поср. услуг № 2026/05/29-1 от 29.05.26, пор.34 от 30.11.2026 = тело (32 100,86 USD × 82,60). | 🏦 ПП №5349 от 30.11.2026 ИСПОЛНЕН 15:17 (ВТБ): ООО «ЕТЕ» → ООО «БиТрейд Кей Джи» — 39 772,73 ₽ {VO21100} посреднические услуги, инв.34 от 30.11.2026, Поручение 34 = агентское вознаграждение (481,51 USD × 82,60). rubles_received = 2 651 531,04 / 39 772,73. | ⚠️ компания-плательщик не названа — ждём заявку/компанию.",
+      "rubles_received": "2651531.04 / 39772.73",
+      "statementRef": null,
+      "sent_rubles_vdx": null,
+      "exchange_to": null,
+      "vdx_rate": null,
+      "received_usdt": null,
+      "sent_usdt": null,
+      "notes": null,
+      "calc": null,
+      "sumSource": {
+        "source": "invoice",
+        "ref": "INVOICE 76670 от 19.11.2026",
+        "file": null,
+        "date": null,
+        "messageId": null
+      },
+      "rowId": "main-000639"
     }
   ]
 }
