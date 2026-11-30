@@ -4369,7 +4369,7 @@
     "date": "2026-11-27",
     "sum": 6315,
     "currency": "USD",
-    "company": null,
+    "company": "Z SOURCE",
     "color": "FFFF0000",
     "clientName": "Вилог",
     "costFormula": null,
@@ -4381,7 +4381,7 @@
     "vdx_rate": 82.325,
     "received_usdt": 6487.29,
     "sent_usdt": null,
-    "notes": "📄 27.11.2026 (📨 Молодежь · t15170 · 6 315 USD Welog, файл «rpp_703.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №703 от 27.11.2026, ИСПОЛНЕНО 27.11.2026 в 16:10:24 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, ЭП Евстратов Н.А.): плательщик ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 4070281071735002199) → получатель ВиДиИкс Сервисез - ФЗКО (ИНН 9909710068, КПП 712887001, счёт 40807810000000015414), сумма 534 102,49 ₽; назначение «{VO11100} Частичная оплата за товар по инвойсу №ENT-089-SHR-C2C20261123008M от 24.11.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000), по курсу 84,5768, НДС не облагается». Сумма = 6 315,00 USD × 84,5768 = 534 102,49 ₽ — рубли ушли напрямую обменнику VDX (клиент платил обменнику сам).",
+    "notes": "📄 27.11.2026 (📨 Молодежь · t15170 · 6 315 USD Welog, файл «rpp_703.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №703 от 27.11.2026, ИСПОЛНЕНО 27.11.2026 в 16:10:24 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, ЭП Евстратов Н.А.): плательщик ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 4070281071735002199) → получатель ВиДиИкс Сервисез - ФЗКО (ИНН 9909710068, КПП 712887001, счёт 40807810000000015414), сумма 534 102,49 ₽; назначение «{VO11100} Частичная оплата за товар по инвойсу №ENT-089-SHR-C2C20261123008M от 24.11.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000), по курсу 84,5768, НДС не облагается». Сумма = 6 315,00 USD × 84,5768 = 534 102,49 ₽ — рубли ушли напрямую обменнику VDX (клиент платил обменнику сам). | 📄 Proforma invoice Beijing Sihuaer Technology Co., Ltd №SHR-C2C20261123008M от 23.11.2026: Seller Beijing Sihuaer Technology Co., Ltd (Beijing, China), Buyer Z SOURCE LIMITED (RM 509 S/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); AirEngine 6760-X1 Access points 15 × 421,00 = 6 315,00 USD; банк JPMorgan Chase Bank N.A., Hong Kong Branch (CHASHKHH), счёт 200000001138171. Сумма совпадает с ПП №703 (534 102,49 ₽) — компания Z SOURCE. | 📄 PO 6315 USD Beijing Sihuaer Technology Co., Ltd. (📨 Молодежь · t15170): получатель Beijing Sihuaer Technology Co., Ltd., JPMorgan Chase Bank N.A., Hong Kong Branch (CHASHKHH), счёт 200000001138171; сумма 6 315,00 USD. Совпадает с инвойсом и ПП №703 — новая строка не создаётся.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -4391,7 +4391,15 @@
       "messageId": null
     },
     "rowId": "mol-000357",
-    "pp_on_exchanger": "703"
+    "pp_on_exchanger": "703",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "SHR-C2C20261123008M",
+      "file": "6315 USD INVOICE Beijing Sihuaer Technology Co., Ltd (2) (2).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 108,
