@@ -4511,5 +4511,33 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000361"
+  },
+  {
+    "row": 112,
+    "date": "2026-11-30",
+    "sum": 3150000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "СКВЭР ТЭХ ЛИМИТЕД",
+    "costFormula": null,
+    "extra": "📄 30.11.2026 (📨 Молодежь · t15224, файл «Поручение №5_301126 - usd v1 signed.pdf») — ПОРУЧЕНИЕ №5 от 30.11.2026 (Приложение №1 к Агентскому договору №1 от 13.11.2026): принципал СКВЭР ТЭХ ЛИМИТЕД (ген. дир. Хуанг Даю) → агент ООО «Блэкшарк Трейд» (Курьянов Т.А.); сумма платежа 3 150 000,00 USD; получатель ZQCHAIN PTE. LTD. (7500A Beach Road, #04-307, The Plaza, Singapore 199591), Standard Chartered Bank (Hong Kong) Limited, SWIFT SCBLHKHHXXX, счёт 47410614138; назначение «Payment for goods within Contract SQT-ZQC20261115-60 dd 2026/11/15»; инвойс SQT-ZQC20261115-60-3 от 30.11.2026; курс конвертации 82,5871; сумма к перечислению в рублях 260 149 365 ₽; комиссия агента 0,5%; срок 2–3 банковских дня. Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №5 от 30.11.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000364"
   }
 ]
