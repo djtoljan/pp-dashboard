@@ -434,15 +434,15 @@
     "sum": 215098.53,
     "currency": "USD",
     "company": "Z SOURCE",
-    "color": "FFFFFFFF",
+    "color": "FF4FC3F7",
     "clientName": "ООО «СТРЕЛОЙ Е-КОММЕРЦ»",
     "costFormula": null,
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
+    "sent_rubles_vdx": 23481228.15,
+    "exchange_to": "Almeno",
+    "vdx_rate": 81.58,
     "received_usdt": null,
     "sent_usdt": null,
     "notes": "📄 03.11.2026 (📨 Молодежь, «с Блэкшарк ВТБ на Альмено», от John, файл non-resident_order_63_03.11.2026.pdf) — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ № 63 от 03.11.2026: плательщик ОсОО «Блэкшарк Трейд» (ИНН 9909705614, КПП 772887001, счёт 40807810825640000009, ВТБ) → получатель АЛЬМЕНО КО., ЛТД (ИНН 9909691746), АО БАНК «ЕРМАК», счёт 40807810700300000030, БИК 047102742; сумма 23 481 228,15 ₽ («за электронные компоненты»), заявка 43 (O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БлэкШарк\\АЛЬМЕНО). Это ВТОРАЯ часть рублёвого захода в оплату Xinhang Micro Technology (invoice XHW110326): первая часть — строка 9 (ПП на Almeno №64, 17 554 046,71 ₽); 17 554 046,71 + 23 481 228,15 = 41 035 274,86 ₽ ≈ 215 098,53 USD × 81,65. sent_rubles_vdx по этой строке не проставлен — курс/доля по заявке 43 ждём от обменника.",
@@ -462,7 +462,12 @@
       "file": null
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "63",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434#23168"
+    }
   },
   {
     "row": 14,
