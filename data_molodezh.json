@@ -430,6 +430,42 @@
   },
   {
     "row": 13,
+    "date": "2026-11-03",
+    "sum": 215098.53,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FF4FC3F7",
+    "clientName": "ООО «СТРЕЛОЙ Е-КОММЕРЦ»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "📄 03.11.2026 (📨 Молодежь, «с Блэкшарк ВТБ на Альмено», от John, файл non-resident_order_63_03.11.2026.pdf) — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ № 63 от 03.11.2026: плательщик ОсОО «Блэкшарк Трейд» (ИНН 9909705614, КПП 772887001, счёт 40807810825640000009, ВТБ) → получатель АЛЬМЕНО КО., ЛТД (ИНН 9909691746), АО БАНК «ЕРМАК», счёт 40807810700300000030, БИК 047102742; сумма 23 481 228,15 ₽ («за электронные компоненты»), заявка 43 (O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БлэкШарк\\АЛЬМЕНО). Это ВТОРАЯ часть рублёвого захода в оплату Xinhang Micro Technology (invoice XHW110326): первая часть — строка 9 (ПП на Almeno №64, 17 554 046,71 ₽); 17 554 046,71 + 23 481 228,15 = 41 035 274,86 ₽ ≈ 215 098,53 USD × 81,65. sent_rubles_vdx по этой строке не проставлен — курс/доля по заявке 43 ждём от обменника.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП 63 от 03.11.2026 (non-resident_order_63_03.11.2026.pdf)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000363",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "XHW110326",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
+  },
+  {
+    "row": 14,
     "date": "2026-11-04",
     "sum": 11078.55,
     "currency": "USD",
@@ -474,7 +510,7 @@
     "pp_on_exchanger": "692"
   },
   {
-    "row": 14,
+    "row": 15,
     "date": "2026-11-05",
     "sum": 120852.85,
     "currency": "USD",
@@ -512,7 +548,7 @@
     "pp_on_exchanger": "66"
   },
   {
-    "row": 15,
+    "row": 16,
     "date": "2026-11-05",
     "sum": null,
     "currency": "",
@@ -549,7 +585,7 @@
     "pp_on_exchanger": "67"
   },
   {
-    "row": 16,
+    "row": 17,
     "date": "2026-11-05",
     "sum": 50000,
     "currency": "USD",
@@ -591,7 +627,7 @@
     "pp_on_exchanger": "659"
   },
   {
-    "row": 17,
+    "row": 18,
     "date": "2026-11-05",
     "sum": 84392.04,
     "currency": "USD",
@@ -627,7 +663,7 @@
     "pp_on_exchanger": "501 / 502 / 520 / 521 / 522"
   },
   {
-    "row": 18,
+    "row": 19,
     "date": "2026-11-05",
     "sum": 4225.47,
     "currency": "USD",
@@ -669,7 +705,7 @@
     "pp_on_exchanger": "13 / 14 / 15"
   },
   {
-    "row": 19,
+    "row": 20,
     "date": "2026-11-06",
     "sum": 153070,
     "currency": "USD",
@@ -701,7 +737,7 @@
     "payment_system": "baxs"
   },
   {
-    "row": 20,
+    "row": 21,
     "date": "2026-11-06",
     "sum": 149103.16,
     "currency": "USD",
@@ -744,7 +780,7 @@
     "payment_system": "baxs"
   },
   {
-    "row": 21,
+    "row": 22,
     "date": "2026-11-09",
     "sum": 215435.7,
     "currency": "USD",
@@ -792,7 +828,7 @@
     "pp_on_exchanger": "705"
   },
   {
-    "row": 22,
+    "row": 23,
     "date": "2026-11-10",
     "sum": 4901.55,
     "currency": "USD",
@@ -839,7 +875,7 @@
     "pp_on_exchanger": "704"
   },
   {
-    "row": 23,
+    "row": 24,
     "date": "2026-11-10",
     "sum": 9580,
     "currency": "USD",
@@ -885,7 +921,7 @@
     "pp_on_exchanger": "677"
   },
   {
-    "row": 24,
+    "row": 25,
     "date": "2026-11-10",
     "sum": 35372,
     "currency": "CNY",
@@ -922,7 +958,7 @@
     "costSource": "payout"
   },
   {
-    "row": 25,
+    "row": 26,
     "date": "2026-11-10",
     "sum": 8058,
     "currency": "USD",
@@ -965,7 +1001,7 @@
     "payment_system": "baxs"
   },
   {
-    "row": 26,
+    "row": 27,
     "date": "2026-11-10",
     "sum": 7614.4,
     "currency": "USD",
@@ -1008,7 +1044,7 @@
     "pp_on_exchanger": "282"
   },
   {
-    "row": 27,
+    "row": 28,
     "date": "2026-11-11",
     "sum": 34475,
     "currency": "USD",
@@ -1051,7 +1087,7 @@
     "payment_system": "baxs"
   },
   {
-    "row": 28,
+    "row": 29,
     "date": "2026-11-11",
     "sum": 9650,
     "currency": "USD",
@@ -1090,7 +1126,7 @@
     "payment_system": "baxs"
   },
   {
-    "row": 29,
+    "row": 30,
     "date": "2026-11-11",
     "sum": 13745,
     "currency": "USD",
@@ -1128,7 +1164,7 @@
     "payment_system": "baxs"
   },
   {
-    "row": 30,
+    "row": 31,
     "date": "2026-11-11",
     "sum": 23938,
     "currency": "USD",
@@ -1189,7 +1225,7 @@
     ]
   },
   {
-    "row": 31,
+    "row": 32,
     "date": "2026-11-11",
     "sum": 23087.14,
     "currency": "USD",
@@ -1232,7 +1268,7 @@
     "pp_on_exchanger": "853415 / 853416"
   },
   {
-    "row": 32,
+    "row": 33,
     "date": "2026-11-11",
     "sum": 25502.5,
     "currency": "USD",
@@ -1274,7 +1310,7 @@
     "pp_on_exchanger": "757 / 758"
   },
   {
-    "row": 33,
+    "row": 34,
     "date": "2026-11-11",
     "sum": 5165000,
     "currency": "JPY",
@@ -1317,7 +1353,7 @@
     "pp_on_exchanger": "190 / 192"
   },
   {
-    "row": 34,
+    "row": 35,
     "date": "2026-11-11",
     "sum": 28381.4,
     "currency": "USD",
@@ -1377,7 +1413,7 @@
     ]
   },
   {
-    "row": 35,
+    "row": 36,
     "date": "2026-11-11",
     "sum": 19248,
     "currency": "USD",
@@ -1422,7 +1458,7 @@
     "pp_on_exchanger": "678"
   },
   {
-    "row": 36,
+    "row": 37,
     "date": "2026-11-11",
     "sum": 6950,
     "currency": "USD",
@@ -1483,7 +1519,7 @@
     ]
   },
   {
-    "row": 37,
+    "row": 38,
     "date": "2026-11-12",
     "sum": 3361000,
     "currency": "JPY",
@@ -1525,7 +1561,7 @@
     "pp_on_exchanger": "197"
   },
   {
-    "row": 38,
+    "row": 39,
     "date": "2026-11-12",
     "sum": null,
     "currency": null,
@@ -1559,7 +1595,7 @@
     "pp_on_exchanger": "679"
   },
   {
-    "row": 39,
+    "row": 40,
     "date": "2026-11-12",
     "sum": 5087.56,
     "currency": "USD",
@@ -1606,7 +1642,7 @@
     "pp_on_exchanger": "74"
   },
   {
-    "row": 40,
+    "row": 41,
     "date": "2026-11-12",
     "sum": 19360.95,
     "currency": "EUR",
@@ -1648,7 +1684,7 @@
     "pp_on_exchanger": "5229 / 5228"
   },
   {
-    "row": 41,
+    "row": 42,
     "date": "2026-11-12",
     "sum": null,
     "currency": null,
@@ -1676,7 +1712,7 @@
     "pp_on_exchanger": "5231 / 5230"
   },
   {
-    "row": 42,
+    "row": 43,
     "date": "2026-11-12",
     "sum": 4783.72,
     "currency": "USD",
@@ -1723,7 +1759,7 @@
     "pp_on_exchanger": "5232 / 5233"
   },
   {
-    "row": 43,
+    "row": 44,
     "date": "2026-11-12",
     "sum": 26110,
     "currency": "EUR",
@@ -1763,7 +1799,7 @@
     }
   },
   {
-    "row": 44,
+    "row": 45,
     "date": "2026-11-13",
     "sum": 2679000,
     "currency": "JPY",
@@ -1797,7 +1833,7 @@
     "pp_on_exchanger": "200"
   },
   {
-    "row": 45,
+    "row": 46,
     "date": "2026-11-13",
     "sum": null,
     "currency": null,
@@ -1831,7 +1867,7 @@
     "pp_on_exchanger": "688 / 687 / 681"
   },
   {
-    "row": 46,
+    "row": 47,
     "date": "2026-11-13",
     "sum": 6208,
     "currency": "USD",
@@ -1879,7 +1915,7 @@
     "pp_on_exchanger": "680"
   },
   {
-    "row": 47,
+    "row": 48,
     "date": "2026-11-13",
     "sum": 10155,
     "currency": "USD",
@@ -1920,7 +1956,7 @@
     }
   },
   {
-    "row": 48,
+    "row": 49,
     "date": "2026-11-13",
     "sum": 57870.92,
     "currency": "EUR",
@@ -1967,7 +2003,7 @@
     "pp_on_exchanger": "5246"
   },
   {
-    "row": 49,
+    "row": 50,
     "date": "2026-11-13",
     "sum": 36877.05,
     "currency": "USD",
@@ -2008,7 +2044,7 @@
     }
   },
   {
-    "row": 50,
+    "row": 51,
     "date": "2026-11-13",
     "sum": 22400,
     "currency": "USD",
@@ -2055,7 +2091,7 @@
     "pp_on_exchanger": "682"
   },
   {
-    "row": 51,
+    "row": 52,
     "date": "2026-11-16",
     "sum": null,
     "currency": "USD",
@@ -2104,7 +2140,7 @@
     }
   },
   {
-    "row": 52,
+    "row": 53,
     "date": "2026-11-16",
     "sum": 72065,
     "currency": "USD",
@@ -2151,7 +2187,7 @@
     }
   },
   {
-    "row": 53,
+    "row": 54,
     "date": "2026-11-16",
     "sum": 3635000,
     "currency": "JPY",
@@ -2193,7 +2229,7 @@
     }
   },
   {
-    "row": 54,
+    "row": 55,
     "date": "2026-11-17",
     "sum": 5967.1,
     "currency": "USD",
@@ -2233,7 +2269,7 @@
     }
   },
   {
-    "row": 55,
+    "row": 56,
     "date": "2026-11-17",
     "sum": null,
     "currency": null,
@@ -2277,7 +2313,7 @@
     }
   },
   {
-    "row": 56,
+    "row": 57,
     "date": "2026-11-17",
     "sum": 87300,
     "currency": "CNY",
@@ -2335,7 +2371,7 @@
     "pp_on_exchanger": "208"
   },
   {
-    "row": 57,
+    "row": 58,
     "date": "2026-11-17",
     "sum": 26300,
     "currency": "CNY",
@@ -2377,7 +2413,7 @@
     "pp_on_exchanger": "141 / 140"
   },
   {
-    "row": 58,
+    "row": 59,
     "date": "2026-11-17",
     "sum": 41397.93,
     "currency": "USD",
@@ -2418,7 +2454,7 @@
     }
   },
   {
-    "row": 59,
+    "row": 60,
     "date": "2026-11-17",
     "sum": 20862,
     "currency": "USD",
@@ -2476,7 +2512,7 @@
     "pp_on_exchanger": "684"
   },
   {
-    "row": 60,
+    "row": 61,
     "date": "2026-11-17",
     "sum": null,
     "currency": null,
@@ -2509,7 +2545,7 @@
     "pp_on_exchanger": "685"
   },
   {
-    "row": 61,
+    "row": 62,
     "date": "2026-11-18",
     "sum": 23773.86,
     "currency": "USD",
@@ -2568,7 +2604,7 @@
     "pp_on_exchanger": "725"
   },
   {
-    "row": 62,
+    "row": 63,
     "date": "2026-11-18",
     "sum": 16009.66,
     "currency": "USD",
@@ -2596,7 +2632,7 @@
     "rowId": "mol-000303"
   },
   {
-    "row": 63,
+    "row": 64,
     "date": "2026-11-18",
     "sum": 4700,
     "currency": "USD",
@@ -2639,7 +2675,7 @@
     "pp_on_exchanger": "45 / 46"
   },
   {
-    "row": 64,
+    "row": 65,
     "date": "2026-11-19",
     "sum": 50000,
     "currency": "USD",
@@ -2697,7 +2733,7 @@
     }
   },
   {
-    "row": 65,
+    "row": 66,
     "date": "2026-11-19",
     "sum": 14714,
     "currency": "USD",
@@ -2755,7 +2791,7 @@
     }
   },
   {
-    "row": 66,
+    "row": 67,
     "date": "2026-11-19",
     "sum": 11632,
     "currency": "USD",
@@ -2797,7 +2833,7 @@
     "pp_on_exchanger": "691"
   },
   {
-    "row": 67,
+    "row": 68,
     "date": "2026-11-19",
     "sum": 1868.88,
     "currency": "USD",
@@ -2830,7 +2866,7 @@
     }
   },
   {
-    "row": 68,
+    "row": 69,
     "date": "2026-11-19",
     "sum": 12024,
     "currency": "EUR",
@@ -2888,7 +2924,7 @@
     ]
   },
   {
-    "row": 69,
+    "row": 70,
     "date": "2026-11-20",
     "sum": 5427,
     "currency": "USD",
@@ -2941,7 +2977,7 @@
     ]
   },
   {
-    "row": 70,
+    "row": 71,
     "date": "2026-11-20",
     "sum": 5380,
     "currency": "CNY",
@@ -2977,7 +3013,7 @@
     "companyVerified": false
   },
   {
-    "row": 71,
+    "row": 72,
     "date": "2026-11-20",
     "sum": 23869.09,
     "currency": "USD",
@@ -3019,7 +3055,7 @@
     }
   },
   {
-    "row": 72,
+    "row": 73,
     "date": "2026-11-20",
     "sum": 6965,
     "currency": "USD",
@@ -3055,7 +3091,7 @@
     "companyVerified": false
   },
   {
-    "row": 73,
+    "row": 74,
     "date": "2026-11-20",
     "sum": 31284,
     "currency": "USD",
@@ -3109,7 +3145,7 @@
     "pp_on_exchanger": "76"
   },
   {
-    "row": 74,
+    "row": 75,
     "date": "2026-11-20",
     "sum": 45733.86,
     "currency": "USD",
@@ -3151,7 +3187,7 @@
     }
   },
   {
-    "row": 75,
+    "row": 76,
     "date": "2026-11-20",
     "sum": 6050,
     "currency": "USD",
@@ -3192,7 +3228,7 @@
     }
   },
   {
-    "row": 76,
+    "row": 77,
     "date": "2026-11-23",
     "sum": 9597.02,
     "currency": "USD",
@@ -3220,7 +3256,7 @@
     "rowId": "mol-000322"
   },
   {
-    "row": 77,
+    "row": 78,
     "date": "2026-11-23",
     "sum": 7841.5,
     "currency": "USD",
@@ -3261,7 +3297,7 @@
     "pp_on_exchanger": "692"
   },
   {
-    "row": 78,
+    "row": 79,
     "date": "2026-11-23",
     "sum": 850000,
     "currency": "USD",
@@ -3289,7 +3325,7 @@
     "rowId": "mol-000324"
   },
   {
-    "row": 79,
+    "row": 80,
     "date": "2026-11-23",
     "sum": null,
     "currency": null,
@@ -3316,7 +3352,7 @@
     "pp_on_exchanger": "693"
   },
   {
-    "row": 80,
+    "row": 81,
     "date": "2026-11-23",
     "sum": null,
     "currency": null,
@@ -3343,7 +3379,7 @@
     "pp_on_exchanger": "694"
   },
   {
-    "row": 81,
+    "row": 82,
     "date": "2026-11-23",
     "sum": 108924.79,
     "currency": "EUR",
@@ -3401,7 +3437,7 @@
     "pp_on_exchanger": "5947"
   },
   {
-    "row": 82,
+    "row": 83,
     "date": "2026-11-24",
     "sum": 18500000,
     "currency": "USD",
@@ -3467,7 +3503,7 @@
     "pp_on_exchanger": "74"
   },
   {
-    "row": 83,
+    "row": 84,
     "date": "2026-11-24",
     "sum": 45600,
     "currency": "USD",
@@ -3496,7 +3532,7 @@
     "directToExchanger": true
   },
   {
-    "row": 84,
+    "row": 85,
     "date": "2026-11-24",
     "sum": null,
     "currency": null,
@@ -3523,7 +3559,7 @@
     }
   },
   {
-    "row": 85,
+    "row": 86,
     "date": "2026-11-24",
     "sum": 620230,
     "currency": "CNY",
@@ -3564,7 +3600,7 @@
     }
   },
   {
-    "row": 86,
+    "row": 87,
     "date": "2026-11-25",
     "sum": 41868.8,
     "currency": "USD",
@@ -3606,7 +3642,7 @@
     "pp_on_exchanger": "1094 / 1095"
   },
   {
-    "row": 87,
+    "row": 88,
     "date": "2026-11-25",
     "sum": 227295.9,
     "currency": "EUR",
@@ -3656,7 +3692,7 @@
     "pp_on_exchanger": "78"
   },
   {
-    "row": 88,
+    "row": 89,
     "date": "2026-11-25",
     "sum": 69485.38,
     "currency": "EUR",
@@ -3698,7 +3734,7 @@
     "costSource": "XFee"
   },
   {
-    "row": 89,
+    "row": 90,
     "date": "2026-11-25",
     "sum": 25388.64,
     "currency": "USD",
@@ -3745,7 +3781,7 @@
     }
   },
   {
-    "row": 90,
+    "row": 91,
     "date": "2026-11-25",
     "sum": 21600,
     "currency": "USD",
@@ -3783,7 +3819,7 @@
     "companyProvisional": false
   },
   {
-    "row": 91,
+    "row": 92,
     "date": "2026-11-25",
     "sum": null,
     "currency": null,
@@ -3811,7 +3847,7 @@
     "rowId": "mol-000339"
   },
   {
-    "row": 92,
+    "row": 93,
     "date": "2026-11-25",
     "sum": 2202.45,
     "currency": "USD",
@@ -3852,7 +3888,7 @@
     "companyVerified": false
   },
   {
-    "row": 93,
+    "row": 94,
     "date": "2026-11-25",
     "sum": 39780,
     "currency": "EUR",
@@ -3889,7 +3925,7 @@
     "companyVerified": false
   },
   {
-    "row": 94,
+    "row": 95,
     "date": "2026-11-25",
     "sum": 2565,
     "currency": "EUR",
@@ -3926,7 +3962,7 @@
     "companyVerified": false
   },
   {
-    "row": 95,
+    "row": 96,
     "date": "2026-11-26",
     "sum": 11500000,
     "currency": "USD",
@@ -3960,7 +3996,7 @@
     }
   },
   {
-    "row": 96,
+    "row": 97,
     "date": "2026-11-26",
     "sum": 10090,
     "currency": "USD",
@@ -3996,7 +4032,7 @@
     "companyVerified": false
   },
   {
-    "row": 97,
+    "row": 98,
     "date": "2026-11-26",
     "sum": 498100,
     "currency": "USD",
@@ -4025,7 +4061,7 @@
     "pp_on_exchanger": "81"
   },
   {
-    "row": 98,
+    "row": 99,
     "date": "2026-11-26",
     "sum": 7000,
     "currency": "USD",
@@ -4053,7 +4089,7 @@
     "rowId": "mol-000349"
   },
   {
-    "row": 99,
+    "row": 100,
     "date": "2026-11-26",
     "sum": 149500,
     "currency": "USD",
@@ -4106,7 +4142,7 @@
     ]
   },
   {
-    "row": 100,
+    "row": 101,
     "date": "2026-11-26",
     "sum": 81000,
     "currency": "USD",
@@ -4159,7 +4195,7 @@
     ]
   },
   {
-    "row": 101,
+    "row": 102,
     "date": "2026-11-26",
     "sum": 139000.45,
     "currency": "EUR",
@@ -4187,7 +4223,7 @@
     "rowId": "mol-000352"
   },
   {
-    "row": 102,
+    "row": 103,
     "date": "2026-11-26",
     "sum": 100135,
     "currency": "EUR",
@@ -4215,7 +4251,7 @@
     "rowId": "mol-000353"
   },
   {
-    "row": 103,
+    "row": 104,
     "date": "2026-11-26",
     "sum": 13300,
     "currency": "EUR",
@@ -4252,7 +4288,7 @@
     "companyVerified": false
   },
   {
-    "row": 104,
+    "row": 105,
     "date": "2026-11-27",
     "sum": 4840,
     "currency": "USD",
@@ -4288,7 +4324,7 @@
     "companyVerified": false
   },
   {
-    "row": 105,
+    "row": 106,
     "date": "2026-11-27",
     "sum": 3300,
     "currency": "USD",
@@ -4324,7 +4360,7 @@
     "companyVerified": false
   },
   {
-    "row": 106,
+    "row": 107,
     "date": "2026-11-27",
     "sum": 6315,
     "currency": "USD",
@@ -4353,7 +4389,7 @@
     "pp_on_exchanger": "703"
   },
   {
-    "row": 107,
+    "row": 108,
     "date": "2026-11-27",
     "sum": 170000,
     "currency": "CNY",
@@ -4389,7 +4425,7 @@
     "companyVerified": false
   },
   {
-    "row": 108,
+    "row": 109,
     "date": "2026-11-27",
     "sum": 10878,
     "currency": "EUR",
@@ -4418,7 +4454,7 @@
     "pp_on_exchanger": "39 / 40"
   },
   {
-    "row": 109,
+    "row": 110,
     "date": "2026-11-27",
     "sum": null,
     "currency": "EUR",
@@ -4442,7 +4478,7 @@
     "vdxRateSource": null
   },
   {
-    "row": 110,
+    "row": 111,
     "date": "2026-11-27",
     "sum": null,
     "currency": "EUR",
@@ -4462,41 +4498,5 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000361"
-  },
-  {
-    "row": 111,
-    "date": "2026-11-03",
-    "sum": 215098.53,
-    "currency": "USD",
-    "company": "Z SOURCE",
-    "color": "FFFFFFFF",
-    "clientName": "ООО «СТРЕЛОЙ Е-КОММЕРЦ»",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 03.11.2026 (📨 Молодежь, «с Блэкшарк ВТБ на Альмено», от John, файл non-resident_order_63_03.11.2026.pdf) — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ № 63 от 03.11.2026: плательщик ОсОО «Блэкшарк Трейд» (ИНН 9909705614, КПП 772887001, счёт 40807810825640000009, ВТБ) → получатель АЛЬМЕНО КО., ЛТД (ИНН 9909691746), АО БАНК «ЕРМАК», счёт 40807810700300000030, БИК 047102742; сумма 23 481 228,15 ₽ («за электронные компоненты»), заявка 43 (O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БлэкШарк\\АЛЬМЕНО). Это ВТОРАЯ часть рублёвого захода в оплату Xinhang Micro Technology (invoice XHW110326): первая часть — строка 9 (ПП на Almeno №64, 17 554 046,71 ₽); 17 554 046,71 + 23 481 228,15 = 41 035 274,86 ₽ ≈ 215 098,53 USD × 81,65. sent_rubles_vdx по этой строке не проставлен — курс/доля по заявке 43 ждём от обменника.",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "ПП 63 от 03.11.2026 (non-resident_order_63_03.11.2026.pdf)",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000363",
-    "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "XHW110326",
-      "file": null
-    },
-    "companyProvisional": true,
-    "companyVerified": false
   }
 ]
