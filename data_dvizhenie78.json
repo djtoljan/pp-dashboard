@@ -711,5 +711,33 @@
       "messageId": null
     },
     "rowId": "d78-000076"
+  },
+  {
+    "row": 19,
+    "date": "2026-11-30",
+    "sum": 22000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №105 от 30.11.2026 (тело 22 000,00 USD из 22 564,10 USD)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "d78-000081"
   }
 ]
