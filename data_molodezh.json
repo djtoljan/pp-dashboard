@@ -4613,5 +4613,33 @@
       "messageId": null
     },
     "rowId": "mol-000366"
+  },
+  {
+    "row": 115,
+    "date": "2026-11-30",
+    "sum": 15683,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": "📄 30.11.2026 (📨 Молодежь · t15266 · 15 683 USD Welog, файл «PO 15683 USD SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI.docx») — PO (платёжные реквизиты): 15 683,00 USD; получатель SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 EASEY COMM BLDG 253-261 HENNESSY ROAD WANCHAI, HK), Standard Chartered Bank (Hong Kong) Ltd (32/F, 4-4A Des Voeux Road Central, HK), SWIFT SCBLHKHH, счёт 47413626978. Клиент Вилог; компания-плательщик и инвойс ещё не названы — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PO 15683 USD SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI, 30.11.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000367"
   }
 ]
