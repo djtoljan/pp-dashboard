@@ -4537,5 +4537,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 112,
+    "date": "2026-12-01",
+    "sum": 31500,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "ООО ЕТЕ",
+    "costFormula": null,
+    "extra": "Поручение №35 от 01.12.2026 (ООО «ЕТЕ» → ОсОО «БиТрейд Кей Джи»): инвойсы VCA2026000000414 от 26.11.2026, VCA2026000000385 от 11.11.2026, VCA2026000000384 от 10.11.2026; 31 500,00 USD; CMV LoJiSTiK ULUS (T.VAKIFLAR BANKASI, SWIFT TVBATR2AXXX, счёт TR860001500158048023559420); курс 82,95 → 2 612 925,00 ₽; комиссия агента 1,5%. Поступление 1 700 475,00 / 39 193,88 (ПП 5352/5350/5353; неполное — третий инвойс VCA...385 ждём).",
+    "rubles_received": "1700475.00 / 39193.88",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №35",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000646",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Поручение №35 от 01.12.2026",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
