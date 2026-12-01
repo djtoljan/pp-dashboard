@@ -4500,7 +4500,7 @@
     "date": "2026-11-27",
     "sum": 10878,
     "currency": "EUR",
-    "company": "LEO",
+    "company": "JARI",
     "color": "FFFFFFFF",
     "clientName": "МД Лайн (Молодёжь)",
     "costFormula": null,
@@ -4524,10 +4524,10 @@
     "rowId": "mol-000359",
     "pp_on_exchanger": "39 / 40",
     "companySource": {
-      "source": "order",
+      "source": "owner_instruction",
       "date": null,
-      "ref": "Payment from LEO, invoice MDLT_2311, 30.11.2026",
-      "messageId": null
+      "ref": "telegram:7206154434#23644",
+      "messageId": "23644"
     },
     "companyProvisional": false,
     "companyVerified": false,
