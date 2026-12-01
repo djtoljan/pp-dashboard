@@ -4573,5 +4573,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 113,
+    "date": "2026-12-01",
+    "sum": 143055.16,
+    "currency": "EUR",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "ООО «ВТС»",
+    "costFormula": null,
+    "extra": "Поручение №77804 от 01.12.2026 (3-й платёж; ООО «ВТС» → ОсОО «БиТрейд Кей Джи»): инвойс 77804 от 30.10.2026, Sales Contract 19-09/01 dd 19.09.2025; 143 055,16 EUR; получатель PT INNOVATIVE DATA FLOW (BENOA SQUARE, Jalan Bypass I Gusti Ngurah Rai 21A, Kedonganan Kuta, Badung, Bali 80361), PT. Bank Mandiri (Persero) Tbk, SWIFT BMRIIDJA, EUR счёт 1750003425542; курс 90,2948 → 12 917 137,06 ₽; комиссия агента 1,3% = 1 859,72 EUR / 167 922,78 ₽. Третья часть заявки 77804 (1-я main row 9 — 152 296,41 EUR, 2-я main row 77 — 172 543,06 EUR); отдельная сделка, другая сумма и другой получатель.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №77804",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000647",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Поручение №77804 от 01.12.2026",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
