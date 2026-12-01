@@ -1404,5 +1404,41 @@
     "calc": null,
     "sumSource": null,
     "rowId": "flw-000234"
+  },
+  {
+    "row": 38,
+    "date": "2026-12-01",
+    "sum": 29698.39,
+    "currency": "USD",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
+    "clientName": "ModestoGroup (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE FL02/011226, Total USD 29 698,39",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000236",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE FL02/011226 от 01.12.2026 (ModestoGroup OU)",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
