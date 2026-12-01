@@ -136,28 +136,42 @@
   {
     "row": 5,
     "date": "2026-11-02",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FFFFFFFF",
+    "sum": 33264,
+    "currency": "EUR",
+    "company": "Q8",
+    "color": "FF92D050",
     "clientName": "ООО «ВТС»",
-    "costFormula": "",
-    "extra": "Приход на Альмено (БиТрейд Кей Джи → Альмено) — ингибитор коррозии, ВТС; заявка 19; оффер ООО ВТС, курс не получен",
+    "costFormula": "(33 264,00 / 0,887 + 65) ÷ 0,9965 = 37 699",
+    "extra": "Приход на Альмено (БиТрейд Кей Джи → Альмено) — ингибитор коррозии, ВТС; заявка 19; оффер ООО ВТС, курс не получен | 📄 06.11.2026 (📨 FINIVEST AI, Scream «33264 под заявку») — 2-я часть ПОРУЧЕНИЯ №77712 (заявка 77712, ВТС): платёж 33 264,00 EUR по инвойсу PFI 202603 от 22.10.2026, получатель MESTRO TREATMENT KIMYA SANAYI VE TICARET LIMITED SIRKETI (TÜRKİYE GARANTI BANKASI, IBAN TR38 0006 2000 7210 0009 0492 48); 2-я предоплата 50% по проформе (1-я оплачена строкой Main r117). Оплата в USDT: OUT 37 699 USDT c Рабочего 6 → TBfdEf7hMrRHeBxWsMMzsufbwuDT8F7hLw, txid ce0727a4eb81608a0b76438b11e6a6f4d915c75d530b0435092bece226c1ab52 (06.11.2026 06:45 UTC). Расчёт: (33 264/0,887 + 65)/0,9965 = 37 699 USDT.",
     "rubles_received": 3087291.95,
     "statementRef": "Выписка ВТБ БиТрейд счёт 40807810525640000008 02.11.2026 — два перевода от ООО ВТС ИНН 7735171132: тело 3033676.80 ₽ и агентское 53615.15 ₽; вместе 3087291.95 ₽ = отправке строки",
     "sent_rubles_vdx": 3087291.95,
     "exchange_to": "Almeno",
     "vdx_rate": 81.58,
     "received_usdt": 37843.74,
-    "sent_usdt": null,
-    "notes": "ПП на Almeno №178 от 03.11.2026 (3 087 291 95 ₽ — номер из документа ПП) | ⚠️ УТОЧНЕНИЕ ПРИХОДА (14.11.2026): сумма 3 092 072,65 ₽, стоявшая здесь приходом, — это НАША ОТПРАВКА по Цветы r6 (flw-000179, ООО ГЛОБАЛЦВЕТ, поручение 104 от 05.11.2026, ПП на VDX). В приходе этой строки её быть не могло: это исходящий платёж на обменник, а не получение денег. Поле прихода очищено по распоряжению владельца. | Выписка ВТБ БиТрейд счёт 40807810525640000008, 02.11.2026: два перевода от ООО ВТС (ИНН 7735171132) — 3 033 676,80 ₽ (тело) и 53 615,15 ₽ (агентское); вместе 3 087 291,95 ₽ = отправке строки. Подтверждённая пара «тело + агентское» | [перенесено из расчёта себестоимости] NONE",
-    "calc": null,
+    "sent_usdt": 37699,
+    "notes": "ПП на Almeno №178 от 03.11.2026 (3 087 291 95 ₽ — номер из документа ПП) | ⚠️ УТОЧНЕНИЕ ПРИХОДА (14.11.2026): сумма 3 092 072,65 ₽, стоявшая здесь приходом, — это НАША ОТПРАВКА по Цветы r6 (flw-000179, ООО ГЛОБАЛЦВЕТ, поручение 104 от 05.11.2026, ПП на VDX). В приходе этой строки её быть не могло: это исходящий платёж на обменник, а не получение денег. Поле прихода очищено по распоряжению владельца. | Выписка ВТБ БиТрейд счёт 40807810525640000008, 02.11.2026: два перевода от ООО ВТС (ИНН 7735171132) — 3 033 676,80 ₽ (тело) и 53 615,15 ₽ (агентское); вместе 3 087 291,95 ₽ = отправке строки. Подтверждённая пара «тело + агентское» | [перенесено из расчёта себестоимости] NONE | r25: 🛡️ 06.11.2026: движение OUT 37699 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row main:161). | факт движения 06.11.2026, кошелёк Рабочий 6 → TBfdEf7h… | 📄 06.11.2026 (📨 EUR, файл «33,264_00_EUR_MESTRO TREATMENT KIMYA…pdf») — платёжная квитанция BAXS PAY LIMITED: Q8 GROUP LIMITED → MESTRO TREATMENT KIMYA SANAYI VE TICARET SIRKETI (TURKIYE GARANTI BANKASI, счёт TR380006200072100009049248, SWIFT TGBATRISXXX), назначение «PAYMENT FOR INVOICE PFI 202603», 33 264,00 EUR, комиссии OUR, дата 2026-11-06, номер FO2611060831000001, статус Pending (в обработке). Статус не исполнен — строка 🟡. | [перенесено из расчёта себестоимости] валюта: USDT | 📄 16.11.2026 (📨 EUR, файл «33,264_00_EUR_MESTRO_TREATMENT_KIMYA_SANAYI_VE_TICARET_SIRKETI.pdf») — SWIFT Proof of Transfer, реф. PB2611061055000001-1, URGP, Settlement Date/Amount 08/11/2026 / 33 264,00 EUR: Ordering Customer Q8 GROUP LIMITED (No. 52, Hung To Road, Kwun Tong, KL, Hong Kong); Beneficiary MESTRO TREATMENT KIMYA SANAYI VE TICARET SIRKETI (Esentepe Mah. Buyukdere Cad. Loft Residence No. 20/140, Sisli, Istanbul, 34394, Turkey); Account With Institution TGBATRISXXX, счёт /TR380006200072100009049248; Remittance «PAYMENT FOR INVOICE PFI 202603»; UETR dcb58d10-7f73-4991-b707-4a52232b9bc9. Сумма совпадает со строкой. Подтверждает исполнение платежа Q8 по этой сделке → 🟡→🟢. | extra r25: 📄 06.11.2026 (📨 FINIVEST AI, Scream «33264 под заявку») — 2-я часть ПОРУЧЕНИЯ №77712 (заявка 77712, ВТС): платёж 33 264,00 EUR по инвойсу PFI 202603 от 22.10.2026, получатель MESTRO TREATMENT KIMYA SANAYI VE TICARET LIMITED SIRKETI (TÜRKİYE GARANTI BANKASI, IBAN TR38 0006 2000 7210 0009 0492 48); 2-я предоплата 50% по проформе (1-я оплачена строкой Main r117). Оплата в USDT: OUT 37 699 USDT c Рабочего 6 → TBfdEf7hMrRHeBxWsMMzsufbwuDT8F7hLw, txid ce0727a4eb81608a0b76438b11e6a6f4d915c75d530b0435092bece226c1ab52 (06.11.2026 06:45 UTC). Расчёт: (33 264/0,887 + 65)/0,9965 = 37 699 USDT. | 🔗 2026-12-01 (Scream: «Scream: строки 5 и 25 в Main — одна сделка (ВТС)») — строки 25 объединены с этой: sum = 33264 EUR; rubles_received = 3087291.95; sent_rubles_vdx = 3087291.95; цвет = 🟢 (row 25 (удаляемая), понижение запрещено). Доказательства прежних строк: r25 (🟢): 📄 06.11.2026 (📨 EUR, файл «33,264_00_EUR_MESTRO TREATMENT KIMYA…pdf») — платёжная квитанция BAXS PAY LIMITED: Q8 GROUP LIMITED → MESTRO TREATMENT KIMYA SANAYI VE TICARET SIRKETI (TURKIYE GARANTI BANKASI, счёт TR380006200072100009049248, SWIFT TGBATRISXXX), назначение «PAYMENT FOR INVOICE PFI 202603», 33 264,00 EUR, комиссии OUR, дата 2026-11-06, номер FO2611060831000001, статус Pending (в обрабо. Полные notes прежних строк — в Main.removed-rows_main-000439-main-000456_2026-12-01.json.",
+    "calc": "ТЕЗ",
     "rowId": "main-000439",
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 склейка r5 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     },
-    "pp_on_exchanger": "178"
+    "pp_on_exchanger": "178",
+    "sumSource": {
+      "source": "scream",
+      "ref": null,
+      "file": null,
+      "date": null,
+      "messageId": "telegram:7206154434#61010"
+    },
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "Поручение 77712 от 02.11.2026",
+      "messageId": null
+    },
+    "costSource": "payout"
   },
   {
     "row": 6,
@@ -647,15 +661,15 @@
     "color": "FF92D050",
     "clientName": "ВТС",
     "costFormula": "(7 860 + 65) / 0,9965 = 7 953",
-    "extra": "📄 03.11.2026 (📨 ВТС · t6720, файл «Peptide Balm invoice20261014-02 (1).pdf», заявка 77374) — INVOICE по контракту GM20261014-29 от 14.10.2026 (Goodly Cosmetics, Yiwu/Shanghai; покупатель WTC): Peptide Balm Rose Burt 3000 pcs + Smoothies 3000 pcs x 1,31 USD = 7 860,00 USD (депозит 3 930 / баланс 3 930; 50% депозит, баланс до отгрузки, EXW)",
-    "rubles_received": "644913 / 17878.70",
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
+    "extra": "📄 03.11.2026 (📨 ВТС · t6720, файл «Peptide Balm invoice20261014-02 (1).pdf», заявка 77374) — INVOICE по контракту GM20261014-29 от 14.10.2026 (Goodly Cosmetics, Yiwu/Shanghai; покупатель WTC): Peptide Balm Rose Burt 3000 pcs + Smoothies 3000 pcs x 1,31 USD = 7 860,00 USD (депозит 3 930 / баланс 3 930; 50% депозит, баланс до отгрузки, EXW) | Приход на Альмено (БиТрейд Кей Джи → Альмено) — косметическое средство, ВТС; заявка 34; ПП №191 от 06.11.2026 (исп. 18:13)",
+    "rubles_received": "644913 / 17878.70 / 1171.60",
+    "statementRef": "Выписка ВТБ БиТрейд счёт 40807810525640000008 03.11.2026 — два перевода от ООО ВТС ИНН 7735171132: тело 646113.60 ₽ и агентское 17849.70 ₽; вместе 663963.30 ₽ = отправке строки",
+    "sent_rubles_vdx": 663963.3,
+    "exchange_to": "Almeno",
+    "vdx_rate": 81.94,
+    "received_usdt": "8103.04",
     "sent_usdt": 7953,
-    "notes": "🛡️ 06.11.2026: движение OUT 7953 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row main:152). | 📄 06.11.2026 (📨 USD, файл «7,860.00 USD-GOODLY COSMETICS (YIWU) CO., LTD.pdf») — квитанция BAXS PAY LIMITED: получатель GOODLY COSMETICS (YIWU) CO., LTD, назначение «PAYMENT FOR INVOICE GM20261014-29», 7 860,00 USD, дата 06.11.2026, номер FO2611060949000001, статус Pending (в обработке). Не исполнение — строка 🟡. | ✏️ 09.11.2026 (build-all-xlsx): company=Q8 → Q8-расчёт проставлен автоматически, 7 860,00 + 0,3% + 30 = 7 913,58 USDT. | 🏦 09.11.2026 (📨 ВТС · t6720; файлы «9909705572_09.11.2026_5051.PDF» и «…5052.PDF») — ПЛАТЁЖНЫЕ ПОРУЧЕНИЯ ИСПОЛНЕНЫ 09.11.2026 (ПАО Сбербанк; ЭП): плательщик ООО «ВТС» (ИНН 7735171132; КПП 772601001; счёт 40702810738000140608) → получатель ООО «БиТрейд Кей Джи» (ИНН 9909705572; КПП 772887001; Филиал «Центральный» Банка ВТБ (ПАО); счёт 40807810525640000008). ПП №5051 — 644 913.00 ₽ {VO11100} оплата товара по договору ВТС/07/04/2026-01 от 07.04.2026; по инвойсу GM20261014-29 от 14.10.2026 (тело). ПП №5052 — 17 878.70 ₽ {VO21100} оплата за посреднические услуги по договору 27062025TК/1 от 24.06.2025; инвойс 77374 от 09.11.2026 (агентское). rubles_received = 644 913.00 / 17 878.70; заявка 77374. | 📄 09.11.2026 (📨 ВТС · t6720; файл «инвойс услуги Би трейд 77374.pdf») — ИНВОЙС №77374 от 09.11.2026 (ООО «БиТрейд Кей Джи» → ООО «ВТС»; договор 27062025TК/1 от 24.06.2025): посреднические услуги по проведению расчётов с иностранным поставщиком; 217.90 USD при курсе 82.0500 = 17 878.70 ₽ — агентское вознаграждение по заявке 77374; совпадает с ПП №5052. | 📄 09.11.2026 (📨 ВТС · t6720; файл «Поручение 77374.pdf») — ПОРУЧЕНИЕ №77374 от 09.11.2026 (Приложение №2 к договору 27062025TК/1 от 24.06.2025; Transfer request No 78374): принципал ООО «ВТС» → ОсОО «БиТрейд Кей Джи»; платёж 7 860.00 USD по инвойсу GM20261014-29 от 14.10.2026; получатель Goodly Cosmetics (Yiwu) Co., Ltd (26/F Tower One, Times Square, 1 Matheson Street, Causeway Bay, HK); банк CITIBANK N.A. HONG KONG BRANCH; SWIFT CITIHKHX; счёт 3996000396176; контракт ВТС/07/04/2026-01 от 07.04.2026; курс 82.0500; сумма в рублях 644 913.00 RUB; комиссия агента 1.5% + 100 USD = 217.90 USD (17 878.70 ₽). | Расчёт Q8 (baxs) от Scream 09.11.2026 | ✏️ 13.11.2026 (payout-link): прежняя формула «(7 860 + 65) / 0,9965 = 7 953 USDT» заменена фактом по выплате (5ff593a9392308579db175032cc60740e5678e7d4f8e07d07d3269e2023af0bb, 7953 USDT) — Scream. | ✏️ 09.11.2026 (build-all-xlsx): company=Q8 → Q8-расчёт проставлен автоматически, 7 860,00 + 0,3% + 30 = 7 913,58 USDT. | [перенесено из расчёта себестоимости] валюта: USDT | 📄 16.11.2026 (📨 USD, файл «7,860.00 USD-.GOODLY COSMETICS (YIWU) CO., LTDpdf.pdf») — SWIFT Proof of Transfer, реф. PB2611061051000006-1, URGP, Settlement Date/Amount 06/11/2026 / 7 860,00 USD: Ordering Customer Q8 GROUP LIMITED (No. 52, Hung To Road, Kwun Tong, KL, Hong Kong); Beneficiary GOODLY COSMETICS YIWU CO., LTD (26F, Tower One, Time Square, 1 Matheson Street, Causeway Bay, HK); Account With Institution CITIHKHX, счёт /3996000396176; Remittance «PAYMENT FOR INVOICE GM20261014-29»; UETR 19e18ff6-2e8c-4fdf-bc8c-e35541377ef0. Подтверждает исполнение платежа Q8 по этой сделке → 🟡→🟢.",
+    "notes": "🛡️ 06.11.2026: движение OUT 7953 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row main:152). | 📄 06.11.2026 (📨 USD, файл «7,860.00 USD-GOODLY COSMETICS (YIWU) CO., LTD.pdf») — квитанция BAXS PAY LIMITED: получатель GOODLY COSMETICS (YIWU) CO., LTD, назначение «PAYMENT FOR INVOICE GM20261014-29», 7 860,00 USD, дата 06.11.2026, номер FO2611060949000001, статус Pending (в обработке). Не исполнение — строка 🟡. | ✏️ 09.11.2026 (build-all-xlsx): company=Q8 → Q8-расчёт проставлен автоматически, 7 860,00 + 0,3% + 30 = 7 913,58 USDT. | 🏦 09.11.2026 (📨 ВТС · t6720; файлы «9909705572_09.11.2026_5051.PDF» и «…5052.PDF») — ПЛАТЁЖНЫЕ ПОРУЧЕНИЯ ИСПОЛНЕНЫ 09.11.2026 (ПАО Сбербанк; ЭП): плательщик ООО «ВТС» (ИНН 7735171132; КПП 772601001; счёт 40702810738000140608) → получатель ООО «БиТрейд Кей Джи» (ИНН 9909705572; КПП 772887001; Филиал «Центральный» Банка ВТБ (ПАО); счёт 40807810525640000008). ПП №5051 — 644 913.00 ₽ {VO11100} оплата товара по договору ВТС/07/04/2026-01 от 07.04.2026; по инвойсу GM20261014-29 от 14.10.2026 (тело). ПП №5052 — 17 878.70 ₽ {VO21100} оплата за посреднические услуги по договору 27062025TК/1 от 24.06.2025; инвойс 77374 от 09.11.2026 (агентское). rubles_received = 644 913.00 / 17 878.70; заявка 77374. | 📄 09.11.2026 (📨 ВТС · t6720; файл «инвойс услуги Би трейд 77374.pdf») — ИНВОЙС №77374 от 09.11.2026 (ООО «БиТрейд Кей Джи» → ООО «ВТС»; договор 27062025TК/1 от 24.06.2025): посреднические услуги по проведению расчётов с иностранным поставщиком; 217.90 USD при курсе 82.0500 = 17 878.70 ₽ — агентское вознаграждение по заявке 77374; совпадает с ПП №5052. | 📄 09.11.2026 (📨 ВТС · t6720; файл «Поручение 77374.pdf») — ПОРУЧЕНИЕ №77374 от 09.11.2026 (Приложение №2 к договору 27062025TК/1 от 24.06.2025; Transfer request No 78374): принципал ООО «ВТС» → ОсОО «БиТрейд Кей Джи»; платёж 7 860.00 USD по инвойсу GM20261014-29 от 14.10.2026; получатель Goodly Cosmetics (Yiwu) Co., Ltd (26/F Tower One, Times Square, 1 Matheson Street, Causeway Bay, HK); банк CITIBANK N.A. HONG KONG BRANCH; SWIFT CITIHKHX; счёт 3996000396176; контракт ВТС/07/04/2026-01 от 07.04.2026; курс 82.0500; сумма в рублях 644 913.00 RUB; комиссия агента 1.5% + 100 USD = 217.90 USD (17 878.70 ₽). | Расчёт Q8 (baxs) от Scream 09.11.2026 | ✏️ 13.11.2026 (payout-link): прежняя формула «(7 860 + 65) / 0,9965 = 7 953 USDT» заменена фактом по выплате (5ff593a9392308579db175032cc60740e5678e7d4f8e07d07d3269e2023af0bb, 7953 USDT) — Scream. | ✏️ 09.11.2026 (build-all-xlsx): company=Q8 → Q8-расчёт проставлен автоматически, 7 860,00 + 0,3% + 30 = 7 913,58 USDT. | [перенесено из расчёта себестоимости] валюта: USDT | 📄 16.11.2026 (📨 USD, файл «7,860.00 USD-.GOODLY COSMETICS (YIWU) CO., LTDpdf.pdf») — SWIFT Proof of Transfer, реф. PB2611061051000006-1, URGP, Settlement Date/Amount 06/11/2026 / 7 860,00 USD: Ordering Customer Q8 GROUP LIMITED (No. 52, Hung To Road, Kwun Tong, KL, Hong Kong); Beneficiary GOODLY COSMETICS YIWU CO., LTD (26F, Tower One, Time Square, 1 Matheson Street, Causeway Bay, HK); Account With Institution CITIHKHX, счёт /3996000396176; Remittance «PAYMENT FOR INVOICE GM20261014-29»; UETR 19e18ff6-2e8c-4fdf-bc8c-e35541377ef0. Подтверждает исполнение платежа Q8 по этой сделке → 🟡→🟢. | r28: ПП на Almeno №191 от 06.11.2026 ИСПОЛНЕН 18:13 (ВТБ, ЭП): ОсОО «БиТрейд Кей Джи» → АЛЬМЕНО КО., ЛТД (АО БАНК «ЕРМАК», сч. 40807810700300000030), 663 963,30 ₽ {VO60081} оплата по агент. дог. № AL17062026-3 от 17.06.2026, согл. заяв. 34 от 06.11.2026, за косметическое средство, НДС не облагается. | Выписка ВТБ БиТрейд счёт 40807810525640000008, 03.11.2026: два перевода от ООО ВТС (ИНН 7735171132) — 646 113,60 ₽ (тело) и 17 849,70 ₽ (агентское); вместе 663 963,30 ₽ = отправке строки. Подтверждённая пара «тело + агентское» | extra r28: Приход на Альмено (БиТрейд Кей Джи → Альмено) — косметическое средство, ВТС; заявка 34; ПП №191 от 06.11.2026 (исп. 18:13) | statementRef r28: Выписка ВТБ БиТрейд счёт 40807810525640000008 03.11.2026 — два перевода от ООО ВТС ИНН 7735171132: тело 646113.60 ₽ и агентское 17849.70 ₽; вместе 663963.30 ₽ = отправке строки | 🔗 2026-12-01 (Scream: «Scream: строки 18 и 28 в Main — одна сделка (ВТС)») — строки 28 объединены с этой: sum = 7860 USD; rubles_received = 644913 / 17878.70 / 1171.60; sent_rubles_vdx = 663963.3; цвет = 🟢 (row 18 (выжившая), понижение запрещено). Доказательства прежних строк: r28 (⬜). Полные notes прежних строк — в Main.removed-rows_main-000442-main-000464_2026-12-01.json.",
     "calc": "ТЕЗ",
     "rowId": "main-000442",
     "companySource": {
@@ -670,7 +684,18 @@
     "costSource": "payout",
     "payment_system": "baxs",
     "payerInn": "7735171132",
-    "payerInnSource": "выписка VTB_битрейд_09.11.2026-10.11.2026---6eaba1d4-466e-4b24-95ac-5850184b7326.pdf: счёт 40702810738000140608; дата 09.11.2026; № 5051"
+    "payerInnSource": "выписка VTB_битрейд_09.11.2026-10.11.2026---6eaba1d4-466e-4b24-95ac-5850184b7326.pdf: счёт 40702810738000140608; дата 09.11.2026; № 5051",
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП №191 от 06.11.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r33 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 19,
@@ -714,29 +739,6 @@
   {
     "row": 20,
     "date": "2026-11-05",
-    "sum": 35700,
-    "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
-    "clientName": "ИП Осипенко В.П.",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": "3331881.00 / 48141.57",
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 05.11.2026 (📨 Fininvest — ИП Осипенко В.П., файлы «Invoice — 2404388.pdf» + «Proforma Invoice 0002404388.pdf») — INVOICE №2404388 от 16.09.2026 к контракту №GUEL-23/07 от 23.07.2026: продавец ООО «GUEL» (Бишкек, Кыргызстан) → покупатель ИП Осипенко В.П. (Калининград, ИНН 391800053601), крахмал картофельный Emjel EP 300 (HS 1108130000), 21 т × 158 661,00 ₽ = 3 331 881,00 ₽ (35 700,00 EUR), аванс, FCA Pruszcz Gdański. Первоисточник — Proforma Invoice 2404388 от 16.09.2026 Emsland-Stärke GmbH (DE) для LLC «Guel»: 21 000 кг × 1 700,00 EUR = 35 700,00 EUR, payment in advance, FCA, IBAN DE22 2505 0000 0101 0573 05 (NOLA DE2H). Статус 🔴 — ждём заявку/ордер. | | 📄 05.11.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Поручение №20.pdf») — **ПОРУЧЕНИЕ №20 от 05.11.2026** (Transfer request No 20; Приложение №1 к агентскому договору №0503-26/1): ИП Осипенко Виталий Петрович → ОсОО «Блэкшарк Трейд» (Кыргызская Республика), платёж по инвойсу 2404388 от 16.09.2026, сумма и валюта платежа 35 700 EUR; получатель «GUEL» LLC (720011, Бишкек, Кыргызстан), рег. номер 19202-3301-ООО, ОКПО 23209895, ИНН 03001200310115, р/с 1285330003796709, CJCS KICB Bank, SWIFT KICBKG22, БИК 128001; курс конвертации 93,33; сумма к перечислению в рублях — как в инвойсе; комиссия агента 1,2% + 100 USD = 48 141,6 руб. Основание — контракт GUEL-23/07 от 23.07.2026. Статус 🔴 — компания-плательщик не названа. | | 📄 05.11.2026 — пришёл подписанный скан того же Поручения №20 от 05.11.2026 (файл «Поручение № 20.pdf»): подписи Осипенко В.П. и Курьянова Т.А.; данные совпадают — 35 700 EUR, GUEL LLC, курс 93,33, 3 331 881,00 ₽, комиссия 1,2% + 100 USD = 48 141,57 ₽. Новая строка не создавалась (r154). | 📄 12.11.2026 (📨 Fininvest — ИП Осипенко В.П., файл «мт 35700.pdf») — SWIFT MT103, реф. ASB1261111000013, дата валютирования 11.11.2026: FININVEST ULUSLARARASI TİCARET ANONİM ŞİRKETİ (KZ189990172EUR001370, банк отправителя AILSKZ2K) → EMSLAND-STARKE GMBH (EMSLANDSTRASSE 58, D-49824 EMLICHHEIM, DE; IBAN DE22250500000101057305, банк NOLADE2HXXX) — 35 700,00 EUR, назначение «PREPMT FOR MODIFIED STARCH EMFLO 991 CNTR.08/04-1 DD080425, INV.2404388 DD160926», комиссии OUR. Оплата инвойса №2404388 от 16.09.2026 (строка суммы 35 700 EUR) по контракту №08/04-1 от 08.04.2025 — подтверждает платёж по этой сделке; компания не названа, цвет не меняется. | 📄 12.11.2026 (📨 Fininvest — ИП Осипенко В.П., файл-скрин «Invoice — 2404388.pdf») — INVOICE №2404388: Potato starch EP 300, HS code 1108130000; Total for advance payment — «three million three hundred… rub» (сходится с 3 331 881,00 ₽ по строке); Terms of delivery FCA – Pruszcz; Country of origin Germany; подпись Director и печать ООО «ГУЭЛЬ» (ИНН 03001200310147). Подтверждает цепочку с MT103 ASB1261111000013: товар немецкого происхождения, оплата ушла в EMSLAND-STARKE GMBH по тому же инвойсу №2404388 от 16.09.2026.",
-    "calc": null,
-    "rowId": "main-000444",
-    "payerInn": "391800053601",
-    "payerInnSource": "выписка Блэкшарк_Трейд_ПОЧТОБАНК_05_06_11_26---ab046faa-5987-465c-9325-5b5ac281cf44.pdf: счёт 40802810475000002003; дата 05.11.2026; № 105"
-  },
-  {
-    "row": 21,
-    "date": "2026-11-05",
     "sum": 20000,
     "currency": "EUR",
     "company": "ATB",
@@ -772,7 +774,7 @@
     "pp_on_exchanger": "243"
   },
   {
-    "row": 22,
+    "row": 21,
     "date": "2026-11-05",
     "sum": 9900,
     "currency": "EUR",
@@ -815,7 +817,7 @@
     "pp_on_exchanger": "693"
   },
   {
-    "row": 23,
+    "row": 22,
     "date": "2026-11-05",
     "sum": 24700,
     "currency": "USD",
@@ -871,7 +873,7 @@
     ]
   },
   {
-    "row": 24,
+    "row": 23,
     "date": "2026-11-06",
     "sum": 13505.49,
     "currency": "USD",
@@ -903,7 +905,7 @@
     "payment_system": "baxs"
   },
   {
-    "row": 25,
+    "row": 24,
     "date": "2026-11-06",
     "sum": 5200,
     "currency": "EUR",
@@ -948,46 +950,7 @@
     "pp_on_exchanger": "244"
   },
   {
-    "row": 26,
-    "date": "2026-11-06",
-    "sum": 33264,
-    "currency": "EUR",
-    "company": "Q8",
-    "color": "FF92D050",
-    "clientName": "ВТС",
-    "costFormula": "(33 264,00 / 0,887 + 65) ÷ 0,9965 = 37 699",
-    "extra": "📄 06.11.2026 (📨 FINIVEST AI, Scream «33264 под заявку») — 2-я часть ПОРУЧЕНИЯ №77712 (заявка 77712, ВТС): платёж 33 264,00 EUR по инвойсу PFI 202603 от 22.10.2026, получатель MESTRO TREATMENT KIMYA SANAYI VE TICARET LIMITED SIRKETI (TÜRKİYE GARANTI BANKASI, IBAN TR38 0006 2000 7210 0009 0492 48); 2-я предоплата 50% по проформе (1-я оплачена строкой Main r117). Оплата в USDT: OUT 37 699 USDT c Рабочего 6 → TBfdEf7hMrRHeBxWsMMzsufbwuDT8F7hLw, txid ce0727a4eb81608a0b76438b11e6a6f4d915c75d530b0435092bece226c1ab52 (06.11.2026 06:45 UTC). Расчёт: (33 264/0,887 + 65)/0,9965 = 37 699 USDT.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": 37699,
-    "notes": "🛡️ 06.11.2026: движение OUT 37699 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row main:161). | факт движения 06.11.2026, кошелёк Рабочий 6 → TBfdEf7h… | 📄 06.11.2026 (📨 EUR, файл «33,264_00_EUR_MESTRO TREATMENT KIMYA…pdf») — платёжная квитанция BAXS PAY LIMITED: Q8 GROUP LIMITED → MESTRO TREATMENT KIMYA SANAYI VE TICARET SIRKETI (TURKIYE GARANTI BANKASI, счёт TR380006200072100009049248, SWIFT TGBATRISXXX), назначение «PAYMENT FOR INVOICE PFI 202603», 33 264,00 EUR, комиссии OUR, дата 2026-11-06, номер FO2611060831000001, статус Pending (в обработке). Статус не исполнен — строка 🟡. | [перенесено из расчёта себестоимости] валюта: USDT | 📄 16.11.2026 (📨 EUR, файл «33,264_00_EUR_MESTRO_TREATMENT_KIMYA_SANAYI_VE_TICARET_SIRKETI.pdf») — SWIFT Proof of Transfer, реф. PB2611061055000001-1, URGP, Settlement Date/Amount 08/11/2026 / 33 264,00 EUR: Ordering Customer Q8 GROUP LIMITED (No. 52, Hung To Road, Kwun Tong, KL, Hong Kong); Beneficiary MESTRO TREATMENT KIMYA SANAYI VE TICARET SIRKETI (Esentepe Mah. Buyukdere Cad. Loft Residence No. 20/140, Sisli, Istanbul, 34394, Turkey); Account With Institution TGBATRISXXX, счёт /TR380006200072100009049248; Remittance «PAYMENT FOR INVOICE PFI 202603»; UETR dcb58d10-7f73-4991-b707-4a52232b9bc9. Сумма совпадает со строкой. Подтверждает исполнение платежа Q8 по этой сделке → 🟡→🟢.",
-    "calc": "ТЕЗ",
-    "rowId": "main-000456",
-    "companySource": {
-      "source": "order",
-      "date": null,
-      "ref": "Поручение 77712 от 02.11.2026",
-      "messageId": null
-    },
-    "companyProvisional": false,
-    "companyVerified": false,
-    "sumSource": {
-      "source": "scream",
-      "ref": null,
-      "file": null,
-      "date": null,
-      "messageId": "telegram:7206154434#61010"
-    },
-    "payerSystem": "BAXS",
-    "costSource": "payout",
-    "payment_system": "baxs"
-  },
-  {
-    "row": 27,
+    "row": 25,
     "date": "2026-11-06",
     "sum": 12244.26,
     "currency": "EUR",
@@ -1031,7 +994,7 @@
     "pp_on_exchanger": "190"
   },
   {
-    "row": 28,
+    "row": 26,
     "date": "2026-11-06",
     "sum": 32119.26,
     "currency": "EUR",
@@ -1092,7 +1055,7 @@
     ]
   },
   {
-    "row": 29,
+    "row": 27,
     "date": "2026-11-06",
     "sum": 40000,
     "currency": "USD",
@@ -1154,112 +1117,7 @@
     ]
   },
   {
-    "row": 30,
-    "date": "2026-11-06",
-    "sum": 17635.5,
-    "currency": "EUR",
-    "company": "CH ER EZ LTD",
-    "color": "FFFFFFFF",
-    "clientName": "ИП Осипенко В.П.",
-    "costFormula": null,
-    "extra": "📄 06.11.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Поручение №18.pdf») — ПОРУЧЕНИЕ №18 от 23.09.2026 (Приложение №1 к агентскому договору 0503-26/1 от 05.03.2026): ИП Осипенко Виталий Петрович → ОсОО «Блэкшарк Трейд» на платёж 17 635,5 EUR по инвойсам 1000008632 от 08.09.2026 и 1000008628 от 07.09.2026 (контракт 09022026 от 06.03.2026); получатель CH ER EZ LTD (UniCredit Bulbank, IBAN BG03UNCR70001520072854, SWIFT UNCRBGSF, Blagoevgrad). Курс 96,52, к перечислению 1 702 178,46 ₽; комиссия агента 1,5% + 100 USD = 25 532,68 + 8 406,57 = 33 939,25 ₽. Срок 2-3 банковских дня.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "Поручение №18 от 23.09.2026",
-      "file": "Поручение №18.pdf",
-      "date": "23.09.2026",
-      "messageId": null
-    },
-    "rowId": "main-000462",
-    "companySource": {
-      "source": "order",
-      "date": "23.09.2026",
-      "ref": "Поручение №18 от 23.09.2026",
-      "messageId": null
-    },
-    "companyProvisional": false,
-    "companyVerified": false
-  },
-  {
-    "row": 31,
-    "date": "2026-11-06",
-    "sum": 30000,
-    "currency": "EUR",
-    "company": "CH ER EZ LTD",
-    "color": "FFFFFFFF",
-    "clientName": "ИП Осипенко В.П.",
-    "costFormula": null,
-    "extra": "📄 06.11.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Поручение №19.pdf») — ПОРУЧЕНИЕ №19 от 30.09.2026 (Приложение №1 к агентскому договору 0503-26/1 от 05.03.2026): ИП Осипенко Виталий Петрович → ОсОО «Блэкшарк Трейд» на платёж 30 000 EUR по инвойсу 82-2026 (контракт 09022026 от 06.03.2026); получатель CH ER EZ LTD (UniCredit Bulbank, IBAN BG03UNCR70001520072854, SWIFT UNCRBGSF, Blagoevgrad). Курс 96,0625, к перечислению 2 881 875 ₽; комиссия агента 1,5% + 100 USD = 43 228,13 + 8 442,83 = 51 670,96 ₽. Срок 2-3 банковских дня.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "Поручение №19 от 30.09.2026",
-      "file": "Поручение №19.pdf",
-      "date": "30.09.2026",
-      "messageId": null
-    },
-    "rowId": "main-000463",
-    "companySource": {
-      "source": "order",
-      "date": "30.09.2026",
-      "ref": "Поручение №19 от 30.09.2026",
-      "messageId": null
-    },
-    "companyProvisional": false,
-    "companyVerified": false
-  },
-  {
-    "row": 32,
-    "date": "2026-11-06",
-    "sum": 663963.3,
-    "currency": "RUB",
-    "company": null,
-    "color": "FFFFFFFF",
-    "clientName": "ООО «ВТС»",
-    "costFormula": null,
-    "extra": "Приход на Альмено (БиТрейд Кей Джи → Альмено) — косметическое средство, ВТС; заявка 34; ПП №191 от 06.11.2026 (исп. 18:13)",
-    "rubles_received": 663963.3,
-    "statementRef": "Выписка ВТБ БиТрейд счёт 40807810525640000008 03.11.2026 — два перевода от ООО ВТС ИНН 7735171132: тело 646113.60 ₽ и агентское 17849.70 ₽; вместе 663963.30 ₽ = отправке строки",
-    "sent_rubles_vdx": 663963.3,
-    "exchange_to": "Almeno",
-    "vdx_rate": 81.94,
-    "received_usdt": "8103.04",
-    "sent_usdt": null,
-    "notes": "ПП на Almeno №191 от 06.11.2026 ИСПОЛНЕН 18:13 (ВТБ, ЭП): ОсОО «БиТрейд Кей Джи» → АЛЬМЕНО КО., ЛТД (АО БАНК «ЕРМАК», сч. 40807810700300000030), 663 963,30 ₽ {VO60081} оплата по агент. дог. № AL17062026-3 от 17.06.2026, согл. заяв. 34 от 06.11.2026, за косметическое средство, НДС не облагается. | Выписка ВТБ БиТрейд счёт 40807810525640000008, 03.11.2026: два перевода от ООО ВТС (ИНН 7735171132) — 646 113,60 ₽ (тело) и 17 849,70 ₽ (агентское); вместе 663 963,30 ₽ = отправке строки. Подтверждённая пара «тело + агентское»",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "ПП №191 от 06.11.2026",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000464",
-    "vdxRateSource": {
-      "kind": "scream-order",
-      "ref": "telegram:7206154434 склейка r33 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    },
-    "pp_on_exchanger": "191"
-  },
-  {
-    "row": 33,
+    "row": 28,
     "date": "2026-11-06",
     "sum": null,
     "currency": null,
@@ -1291,7 +1149,7 @@
     "pp_on_exchanger": "701"
   },
   {
-    "row": 34,
+    "row": 29,
     "date": "2026-11-06",
     "sum": null,
     "currency": null,
@@ -1319,7 +1177,7 @@
     "ownTransfer": "true"
   },
   {
-    "row": 35,
+    "row": 30,
     "date": "2026-11-06",
     "sum": null,
     "currency": null,
@@ -1347,7 +1205,7 @@
     "ownTransfer": "true"
   },
   {
-    "row": 36,
+    "row": 31,
     "date": "2026-11-06",
     "sum": null,
     "currency": null,
@@ -1375,7 +1233,7 @@
     "ownTransfer": "true"
   },
   {
-    "row": 37,
+    "row": 32,
     "date": "2026-11-06",
     "sum": null,
     "currency": null,
@@ -1406,7 +1264,7 @@
     "payerInnSource": "выписка Блэкшарк_альсафи_06-09.11.26_руб---9c631c81-c1ed-460d-82d4-8e67ed3fc7bb.pdf: счёт —; дата 06.11.2026; № 1116245"
   },
   {
-    "row": 38,
+    "row": 33,
     "date": "2026-11-09",
     "sum": 46559.39,
     "currency": "USD",
@@ -1468,7 +1326,7 @@
     ]
   },
   {
-    "row": 39,
+    "row": 34,
     "date": "2026-11-09",
     "sum": 17292,
     "currency": "EUR",
@@ -1513,7 +1371,7 @@
     "pp_on_exchanger": "246"
   },
   {
-    "row": 40,
+    "row": 35,
     "date": "2026-11-09",
     "sum": null,
     "currency": null,
@@ -1541,7 +1399,7 @@
     "pp_on_exchanger": "192"
   },
   {
-    "row": 41,
+    "row": 36,
     "date": "2026-11-10",
     "sum": 59596.29,
     "currency": "USD",
@@ -1600,7 +1458,7 @@
     ]
   },
   {
-    "row": 42,
+    "row": 37,
     "date": "2026-11-10",
     "sum": 151420,
     "currency": "USD",
@@ -1638,7 +1496,7 @@
     "pp_on_exchanger": "709"
   },
   {
-    "row": 43,
+    "row": 38,
     "date": "2026-11-10",
     "sum": 157946.5,
     "currency": "EUR",
@@ -1675,7 +1533,7 @@
     "directToExchanger": true
   },
   {
-    "row": 44,
+    "row": 39,
     "date": "2026-11-10",
     "sum": 27216,
     "currency": "EUR",
@@ -1723,7 +1581,7 @@
     "pp_on_exchanger": "196"
   },
   {
-    "row": 45,
+    "row": 40,
     "date": "2026-11-10",
     "sum": 39912.2,
     "currency": "EUR",
@@ -1761,7 +1619,7 @@
     "pp_on_exchanger": "247"
   },
   {
-    "row": 46,
+    "row": 41,
     "date": "2026-11-10",
     "sum": 1664432.97,
     "currency": "RUB",
@@ -1792,7 +1650,7 @@
     "refundReason": "платёж не проведён получателю"
   },
   {
-    "row": 47,
+    "row": 42,
     "date": "2026-11-11",
     "sum": null,
     "currency": null,
@@ -1819,7 +1677,7 @@
     "ownTransfer": "true"
   },
   {
-    "row": 48,
+    "row": 43,
     "date": "2026-11-12",
     "sum": 45648.54,
     "currency": "EUR",
@@ -1866,7 +1724,7 @@
     "pp_on_exchanger": "197"
   },
   {
-    "row": 49,
+    "row": 44,
     "date": "2026-11-12",
     "sum": 159883,
     "currency": "USD",
@@ -1925,7 +1783,7 @@
     ]
   },
   {
-    "row": 50,
+    "row": 45,
     "date": "2026-11-12",
     "sum": 55985.07,
     "currency": "USD",
@@ -1984,7 +1842,7 @@
     ]
   },
   {
-    "row": 51,
+    "row": 46,
     "date": "2026-11-12",
     "sum": 12087.67,
     "currency": "EUR",
@@ -2025,7 +1883,7 @@
     }
   },
   {
-    "row": 52,
+    "row": 47,
     "date": "2026-11-12",
     "sum": 10087.91,
     "currency": "EUR",
@@ -2062,7 +1920,7 @@
     "companyVerified": true
   },
   {
-    "row": 53,
+    "row": 48,
     "date": "2026-11-12",
     "sum": 38506.87,
     "currency": "USD",
@@ -2121,7 +1979,7 @@
     ]
   },
   {
-    "row": 54,
+    "row": 49,
     "date": "2026-11-12",
     "sum": null,
     "currency": null,
@@ -2149,7 +2007,7 @@
     "ownTransfer": "true"
   },
   {
-    "row": 55,
+    "row": 50,
     "date": "2026-11-12",
     "sum": 1574562.87,
     "currency": "RUB",
@@ -2178,7 +2036,7 @@
     "sendKind": "invoice_payment"
   },
   {
-    "row": 56,
+    "row": 51,
     "date": "2026-11-12",
     "sum": 19111.59,
     "currency": "USD",
@@ -2228,7 +2086,7 @@
     "pp_on_exchanger": "201"
   },
   {
-    "row": 57,
+    "row": 52,
     "date": "2026-11-12",
     "sum": 20380.54,
     "currency": "EUR",
@@ -2276,7 +2134,7 @@
     ]
   },
   {
-    "row": 58,
+    "row": 53,
     "date": "2026-11-13",
     "sum": 9589.32,
     "currency": "USD",
@@ -2324,7 +2182,7 @@
     "pp_on_exchanger": "202"
   },
   {
-    "row": 59,
+    "row": 54,
     "date": "2026-11-13",
     "sum": 239962,
     "currency": "USD",
@@ -2374,7 +2232,7 @@
     "pp_on_exchanger": "205"
   },
   {
-    "row": 60,
+    "row": 55,
     "date": "2026-11-13",
     "sum": 17336,
     "currency": "USD",
@@ -2424,7 +2282,7 @@
     "pp_on_exchanger": "203"
   },
   {
-    "row": 61,
+    "row": 56,
     "date": "2026-11-13",
     "sum": 15950.22,
     "currency": "USD",
@@ -2486,7 +2344,7 @@
     "pp_on_exchanger": "204"
   },
   {
-    "row": 62,
+    "row": 57,
     "date": "2026-11-13",
     "sum": 96473,
     "currency": "USD",
@@ -2538,7 +2396,7 @@
     "pp_on_exchanger": "207"
   },
   {
-    "row": 63,
+    "row": 58,
     "date": "2026-11-13",
     "sum": null,
     "currency": null,
@@ -2560,7 +2418,7 @@
     "rowId": "main-000526"
   },
   {
-    "row": 64,
+    "row": 59,
     "date": "2026-11-13",
     "sum": 33948.38,
     "currency": "EUR",
@@ -2588,7 +2446,7 @@
     "rowId": "main-000527"
   },
   {
-    "row": 65,
+    "row": 60,
     "date": "2026-11-13",
     "sum": 37603.5,
     "currency": "EUR",
@@ -2616,7 +2474,7 @@
     "rowId": "main-000528"
   },
   {
-    "row": 66,
+    "row": 61,
     "date": "2026-11-16",
     "sum": 6958,
     "currency": "EUR",
@@ -2657,7 +2515,7 @@
     "pp_on_exchanger": "248"
   },
   {
-    "row": 67,
+    "row": 62,
     "date": "2026-11-16",
     "sum": 1191.78,
     "currency": "USD",
@@ -2702,7 +2560,7 @@
     }
   },
   {
-    "row": 68,
+    "row": 63,
     "date": "2026-11-16",
     "sum": 125390,
     "currency": "USD",
@@ -2734,7 +2592,7 @@
     }
   },
   {
-    "row": 69,
+    "row": 64,
     "date": "2026-11-16",
     "sum": 82520.25,
     "currency": "USD",
@@ -2780,7 +2638,7 @@
     "pp_on_exchanger": "209"
   },
   {
-    "row": 70,
+    "row": 65,
     "date": "2026-11-16",
     "sum": 42525.73,
     "currency": "EUR",
@@ -2826,7 +2684,7 @@
     "pp_on_exchanger": "210"
   },
   {
-    "row": 71,
+    "row": 66,
     "date": "2026-11-16",
     "sum": 12000,
     "currency": "EUR",
@@ -2867,7 +2725,7 @@
     "companyVerified": false
   },
   {
-    "row": 72,
+    "row": 67,
     "date": "2026-11-16",
     "sum": 45200,
     "currency": "CNY",
@@ -2908,7 +2766,7 @@
     }
   },
   {
-    "row": 73,
+    "row": 68,
     "date": "2026-11-16",
     "sum": 18351,
     "currency": "USD",
@@ -2936,7 +2794,7 @@
     "rowId": "main-000538"
   },
   {
-    "row": 74,
+    "row": 69,
     "date": "2026-11-17",
     "sum": 16586.67,
     "currency": "EUR",
@@ -2977,7 +2835,7 @@
     "pp_on_exchanger": "250"
   },
   {
-    "row": 75,
+    "row": 70,
     "date": "2026-11-17",
     "sum": 28500,
     "currency": "CNY",
@@ -3005,7 +2863,7 @@
     "rowId": "main-000540"
   },
   {
-    "row": 76,
+    "row": 71,
     "date": "2026-11-17",
     "sum": 14940,
     "currency": "USD",
@@ -3050,7 +2908,7 @@
     }
   },
   {
-    "row": 77,
+    "row": 72,
     "date": "2026-11-17",
     "sum": 1245,
     "currency": "USD",
@@ -3095,7 +2953,7 @@
     }
   },
   {
-    "row": 78,
+    "row": 73,
     "date": "2026-11-17",
     "sum": 64002,
     "currency": "EUR",
@@ -3131,7 +2989,7 @@
     "companyVerified": false
   },
   {
-    "row": 79,
+    "row": 74,
     "date": "2026-11-17",
     "sum": 12250,
     "currency": "USD",
@@ -3181,7 +3039,7 @@
     "pp_on_exchanger": "214"
   },
   {
-    "row": 80,
+    "row": 75,
     "date": "2026-11-17",
     "sum": 25938,
     "currency": "USD",
@@ -3227,7 +3085,7 @@
     "pp_on_exchanger": "216"
   },
   {
-    "row": 81,
+    "row": 76,
     "date": "2026-11-17",
     "sum": 2000,
     "currency": "EUR",
@@ -3263,7 +3121,7 @@
     "companyVerified": false
   },
   {
-    "row": 82,
+    "row": 77,
     "date": "2026-11-18",
     "sum": null,
     "currency": null,
@@ -3286,7 +3144,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 83,
+    "row": 78,
     "date": "2026-11-18",
     "sum": null,
     "currency": null,
@@ -3309,7 +3167,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 84,
+    "row": 79,
     "date": "2026-11-18",
     "sum": 11000,
     "currency": "EUR",
@@ -3349,7 +3207,7 @@
     }
   },
   {
-    "row": 85,
+    "row": 80,
     "date": "2026-11-18",
     "sum": 15000,
     "currency": "EUR",
@@ -3382,7 +3240,7 @@
     }
   },
   {
-    "row": 86,
+    "row": 81,
     "date": "2026-11-18",
     "sum": 44286.5,
     "currency": "EUR",
@@ -3429,7 +3287,7 @@
     "pp_on_exchanger": "217"
   },
   {
-    "row": 87,
+    "row": 82,
     "date": "2026-11-18",
     "sum": 38017.01,
     "currency": "USD",
@@ -3462,7 +3320,7 @@
     "pp_on_exchanger": "218"
   },
   {
-    "row": 88,
+    "row": 83,
     "date": "2026-11-18",
     "sum": 33600,
     "currency": "USD",
@@ -3516,7 +3374,7 @@
     ]
   },
   {
-    "row": 89,
+    "row": 84,
     "date": "2026-11-18",
     "sum": 29100,
     "currency": "USD",
@@ -3570,7 +3428,7 @@
     ]
   },
   {
-    "row": 90,
+    "row": 85,
     "date": "2026-11-19",
     "sum": 149280,
     "currency": "USD",
@@ -3610,7 +3468,7 @@
     }
   },
   {
-    "row": 91,
+    "row": 86,
     "date": "2026-11-19",
     "sum": null,
     "currency": null,
@@ -3643,7 +3501,7 @@
     }
   },
   {
-    "row": 92,
+    "row": 87,
     "date": "2026-11-20",
     "sum": 172543.06,
     "currency": "EUR",
@@ -3684,7 +3542,7 @@
     }
   },
   {
-    "row": 93,
+    "row": 88,
     "date": "2026-11-20",
     "sum": 6435.07,
     "currency": "USD",
@@ -3741,7 +3599,7 @@
     }
   },
   {
-    "row": 94,
+    "row": 89,
     "date": "2026-11-20",
     "sum": null,
     "currency": null,
@@ -3768,7 +3626,7 @@
     }
   },
   {
-    "row": 95,
+    "row": 90,
     "date": "2026-11-20",
     "sum": null,
     "currency": null,
@@ -3792,7 +3650,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 96,
+    "row": 91,
     "date": "2026-11-20",
     "sum": null,
     "currency": "",
@@ -3825,7 +3683,7 @@
     "pp_on_exchanger": "734"
   },
   {
-    "row": 97,
+    "row": 92,
     "date": "2026-11-20",
     "sum": null,
     "currency": null,
@@ -3852,7 +3710,7 @@
     "pp_on_exchanger": "72"
   },
   {
-    "row": 98,
+    "row": 93,
     "date": "2026-11-20",
     "sum": 42525.73,
     "currency": "EUR",
@@ -3893,7 +3751,7 @@
     }
   },
   {
-    "row": 99,
+    "row": 94,
     "date": "2026-11-23",
     "sum": 37402.84,
     "currency": "USD",
@@ -3933,7 +3791,7 @@
     "costSource": "operator"
   },
   {
-    "row": 100,
+    "row": 95,
     "date": "2026-11-23",
     "sum": 51422.37,
     "currency": "USD",
@@ -3985,7 +3843,7 @@
     }
   },
   {
-    "row": 101,
+    "row": 96,
     "date": "2026-11-24",
     "sum": 11998.48,
     "currency": "EUR",
@@ -4026,7 +3884,7 @@
     "costSource": "payout"
   },
   {
-    "row": 102,
+    "row": 97,
     "date": "2026-11-24",
     "sum": null,
     "currency": null,
@@ -4048,7 +3906,7 @@
     "rowId": "main-000591"
   },
   {
-    "row": 103,
+    "row": 98,
     "date": "2026-11-24",
     "sum": 5573.48,
     "currency": "EUR",
@@ -4101,7 +3959,7 @@
     ]
   },
   {
-    "row": 104,
+    "row": 99,
     "date": "2026-11-24",
     "sum": 9108,
     "currency": "EUR",
@@ -4142,7 +4000,7 @@
     "companyVerified": false
   },
   {
-    "row": 105,
+    "row": 100,
     "date": "2026-11-24",
     "sum": 25894.3,
     "currency": "USD",
@@ -4183,7 +4041,7 @@
     "pp_on_exchanger": "223"
   },
   {
-    "row": 106,
+    "row": 101,
     "date": "2026-11-24",
     "sum": 36578.68,
     "currency": "EUR",
@@ -4229,7 +4087,7 @@
     "pp_on_exchanger": "226"
   },
   {
-    "row": 107,
+    "row": 102,
     "date": "2026-11-25",
     "sum": 66342.54,
     "currency": "USD",
@@ -4270,7 +4128,7 @@
     "pp_on_exchanger": "224"
   },
   {
-    "row": 108,
+    "row": 103,
     "date": "2026-11-25",
     "sum": 90487.5,
     "currency": "USD",
@@ -4319,7 +4177,7 @@
     ]
   },
   {
-    "row": 109,
+    "row": 104,
     "date": "2026-11-26",
     "sum": 15000,
     "currency": "EUR",
@@ -4360,7 +4218,7 @@
     "pp_on_exchanger": "255"
   },
   {
-    "row": 110,
+    "row": 105,
     "date": "2026-11-26",
     "sum": null,
     "currency": null,
@@ -4382,7 +4240,7 @@
     "rowId": "main-000604"
   },
   {
-    "row": 111,
+    "row": 106,
     "date": "2026-11-26",
     "sum": 17468,
     "currency": "EUR",
@@ -4423,7 +4281,7 @@
     }
   },
   {
-    "row": 112,
+    "row": 107,
     "date": "2026-11-26",
     "sum": 12421.5,
     "currency": "EUR",
@@ -4456,7 +4314,7 @@
     }
   },
   {
-    "row": 113,
+    "row": 108,
     "date": "2026-11-27",
     "sum": 12160.5,
     "currency": "USD",
@@ -4482,10 +4340,14 @@
       "messageId": null
     },
     "rowId": "main-000620",
-    "pp_on_exchanger": "230"
+    "pp_on_exchanger": "230",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r109 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 114,
+    "row": 109,
     "date": "2026-11-27",
     "sum": 11094,
     "currency": "EUR",
@@ -4519,10 +4381,14 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r110 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 115,
+    "row": 110,
     "date": "2026-11-27",
     "sum": 80000,
     "currency": "EUR",
@@ -4556,10 +4422,14 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "228"
+    "pp_on_exchanger": "228",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r111 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 116,
+    "row": 111,
     "date": "2026-11-27",
     "sum": null,
     "currency": null,
@@ -4587,7 +4457,7 @@
     "rowId": "main-000623"
   },
   {
-    "row": 117,
+    "row": 112,
     "date": "2026-11-27",
     "sum": 37698.94,
     "currency": "EUR",
@@ -4621,10 +4491,14 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "pp_on_exchanger": "229"
+    "pp_on_exchanger": "229",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r113 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 118,
+    "row": 113,
     "date": "2026-11-27",
     "sum": null,
     "currency": null,
@@ -4644,10 +4518,14 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000633",
-    "pp_on_exchanger": "82"
+    "pp_on_exchanger": "82",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r114 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 119,
+    "row": 114,
     "date": "2026-11-29",
     "sum": 21900,
     "currency": "USD",
@@ -4683,7 +4561,7 @@
     "companyVerified": false
   },
   {
-    "row": 120,
+    "row": 115,
     "date": "2026-11-30",
     "sum": 397389.5,
     "currency": "CNY",
@@ -4717,10 +4595,14 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "pp_on_exchanger": "232"
+    "pp_on_exchanger": "232",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r116 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 121,
+    "row": 116,
     "date": "2026-11-30",
     "sum": 32100.86,
     "currency": "USD",
@@ -4754,10 +4636,14 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "231"
+    "pp_on_exchanger": "231",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r117 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 122,
+    "row": 117,
     "date": "2026-11-30",
     "sum": 22898,
     "currency": "USD",
@@ -4785,7 +4671,7 @@
     "rowId": "main-000641"
   },
   {
-    "row": 123,
+    "row": 118,
     "date": "2026-11-30",
     "sum": 1750,
     "currency": "USD",
