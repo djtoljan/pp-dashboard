@@ -4827,5 +4827,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 118,
+    "date": "2026-12-01",
+    "sum": 21000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Евразия Логистика",
+    "costFormula": null,
+    "extra": "PAYMENT ORDER от 01/12/2026: бенефициар Phuket Grande Resort Limited (390/1 Moo 1, Srisoonthorn Road, Cherngtalay, Thalang, Phuket 83110, Thailand); The Siam Commercial Bank Public Co., Ltd. (66 Moo 7, Radsada Rd., Talad Nua, Muang, Phuket 83000); счёт 537-2-94689-3; SWIFT SICOTHBK; PAYMENT PURPOSE PGRL-INV-2606-000303, LH/BGNLRL/4303/3684; 21 000,00 USD. Компания-плательщик не названа.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PAYMENT ORDER 01/12/2026, 21 000,00 USD (Phuket Grande Resort Limited)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000373"
   }
 ]
