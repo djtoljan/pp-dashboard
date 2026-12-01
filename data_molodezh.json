@@ -4781,7 +4781,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 01.12.2026 (📨 Молодежь · t15430 · 27 200 USD Welog, файл «PO 27200 USD PT SOLANTARA NIAGA GLOBAL LNR-061.docx») — PO LNR-061 на 27 200,00 USD: BENEFICIARY PT SOLANTARA NIAGA GLOBAL (Jalan Kebon Sirih No. 17-19, Kebon Sirih, Menteng, Jakarta Pusat, DKI Jakarta 10340, Indonesia); BANK PT Bank Mandiri (Persero) Tbk (Jl. Ir. H. Juanda No.18, Kb. Klp., Gambir, Jakarta Pusat 10120); SWIFT/BIC BMRIIDJAXXX; счёт 1190013014806. Компания-плательщик в документе не названа — 🔴, ждём ордер/ПП; сделка заведена по PO (сумма = 27 200,00 USD). | 🧾 01.12.2026 (📨 Молодежь · t15430 · 27 200 USD Welog, файл «27200 USD INVOICE PT SOLANTARA NIAGA GLOBAL.pdf») — INVOICE № SN/301126/WC от 30.11.2026: issuer PT SOLANTARA NIAGA GLOBAL (Jalan Kebon Sirih No. 17-19, Jakarta Pusat 10340, Indonesia; NIB 1607260032364, NPWP 1000 0000 1032 5505); BILL TO Whale Castle IT Consultant (Flat B, 12/F, Hang Seng Causeway Bay Building, 28 Yee Wo Street, Causeway Bay, HK); Software Development Services 170 hours × 160,00 USD = 27 200,00 USD; TOTAL DUE USD 27 200,00; подпись Farhan Armanda Danuwijaya (Director), 30.11.2026; реквизиты: PT Bank Mandiri (Persero) Tbk, Jakarta–Gambir, счёт (USD) 1190013014806, SWIFT BMRIIDJAXXX. Сумма совпадает с PO LNR-061 = суммой строки; компания-плательщик по-прежнему не названа (🔴).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4791,5 +4791,41 @@
       "messageId": null
     },
     "rowId": "mol-000371"
+  },
+  {
+    "row": 117,
+    "date": "2026-12-01",
+    "sum": 17250,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": "INVOICE WL001 от 01.12.2026: Freight 17 000,00 + E-seal 250,00 = 17 250,00 USD; бенефициар C AND H CHINA LIMITED (Room 605 6/F Fa Yuen Commercial Building, 75-77 Fa Yuen Street, Mongkok KL), CHIYU BANKING CORP., LTD SHENZHEN BRANCH, SWIFT CIYUCNBASZB, счёт NRA03930700013320 (USD); Payer Z SOURCE LIMITED.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE WL001, TOTAL USD 17 250,00",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000372",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE WL001 от 01.12.2026 (C AND H CHINA LIMITED)",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
