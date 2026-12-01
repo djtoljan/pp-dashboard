@@ -4685,8 +4685,8 @@
     "date": "2026-11-30",
     "sum": 3610000,
     "currency": "JPY",
-    "company": "PQ18 LIMITED",
-    "color": "FFFFFFFF",
+    "company": "PQ18",
+    "color": "FF92D050",
     "clientName": "Евразия Логистика",
     "costFormula": null,
     "extra": null,
@@ -4708,12 +4708,13 @@
     },
     "rowId": "mol-000369",
     "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "360500",
-      "file": null
+      "source": "foreign_pp",
+      "file": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-002667b7-9c39-4902-aa5c-5246ca8c324b/input-3610000.00---3874afb0-fca6-4aeb-a423-a8f221a91e23.pdf",
+      "txid": "O2127645736605712384373",
+      "ref": null,
+      "date": null
     },
-    "companyProvisional": true,
-    "companyVerified": false
+    "companyProvisional": false,
+    "companyVerified": true
   }
 ]
