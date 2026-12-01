@@ -1798,5 +1798,41 @@
         "rowId": "kon-000148"
       }
     ]
+  },
+  {
+    "row": 46,
+    "date": "2026-12-01",
+    "sum": 13650,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FFFFFFFF",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": "Invoice TE-361 от 26.10.2026 (TRANSPORTEUROPA SIA → ATB Service GmbH): International logistics services — 8 рейсов, 13 650,00 EUR; оплата Qonto ATB DE85100101232712691314; платит ATB.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "TE-361",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "kon-000149",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Invoice TE-361 от 26.10.2026",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
