@@ -1815,7 +1815,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": 15049.04,
-    "sent_usdt": null,
+    "sent_usdt": 14990.1,
     "notes": "📄 01.12.2026 (📨 Константин Просто Группа, файл «13 650 EUR (01.12.2026).xlsx») — ЗАЯВКА на платёж: сумма 13 650,00 EUR; бенефициар TRANSPORTEUROPA SIA (Bruknas street 14-84, Riga, LV-1058, Latvia), Paysera LT UAB (Latvia), IBAN LT293500010016545771, SWIFT EVIULT2VXXX; назначение Invoice no. ТЕ-361. Платит ATB. | 📄 01.12.2026 (📨 Ордера и Расчеты, файл «INV 13 650,00 EUR.pdf») — Payment from ATB: TRANSPORTEUROPA SIA (Bruknas street 14-84, Riga, LV-1058), Paysera LT UAB, SWIFT EVIULT2VXXX, счёт LT293500010016545771, payment details inv ТЕ-361 dd 26.10.2026, 13 650,00 EUR, OUR. ИНВОЙС-РЕКВИЗИТ ТЕ-361 от 26.10.2026: поставщик SIA TRANSPORTEUROPA (Reg. 40203383300, Raunas iela 35-29, Rīga, LV-1084, VAT LV40203383300), покупатель ATB Service GmbH (HRB 287502 B, Nonnendammallee 22, 13599 Berlin), 8 рейсов международной логистики, 13 650,00 EUR, PVN 0%. Сумма = сумме строки (ордер = инвойс), новая строка не создаётся. NB: адрес бенефициара в ордере (Bruknas 14-84, LV-1058) отличается от адреса в инвойсе (Raunas 35-29, LV-1084). | 🧮 01.12.2026 17:36 (📨 Ордера и Расчеты !) — РАСЧЁТ ОПЕРАТОРА (XE EUR/USD 1 EUR = 1,08907 USD): (13 650,00 × 1,0025 + 80) × 1,08907 = 14 990,10 USDT; выплата USDT на кошелёк TG5i5My5WWip6MufAAotgFfd4y6byV7VEH (итого по трём платежам ATB 86 731 USDT: 14 990,10 + 32 840,91 + 38 900,36).",
     "calc": null,
     "sumSource": {
@@ -1844,8 +1844,19 @@
         "direction": "IN",
         "amount": 15049.04,
         "rowId": "kon-000149"
+      },
+      {
+        "entryId": "OUT_86731_01.12.2026_1796142109852",
+        "ref": "a25e5ba1d75926b15a5cc8fc25564b89b78d0c85b2b7e0db1f62661d3ab23e48",
+        "txid": "a25e5ba1d75926b15a5cc8fc25564b89b78d0c85b2b7e0db1f62661d3ab23e48",
+        "bobrAlertId": null,
+        "date": "01.12.2026",
+        "direction": "OUT",
+        "amount": 14990.1,
+        "rowId": "kon-000149"
       }
-    ]
+    ],
+    "costSource": "payout"
   },
   {
     "row": 47,
@@ -1899,7 +1910,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": 32944.37,
-    "sent_usdt": null,
+    "sent_usdt": 32840.91,
     "notes": "📄 01.12.2026 (📨 Ордера и Расчеты, файл «INV 30 000,00 EUR (4).pdf») — Payment from ATB: Nebbia, s.r.o. (Dlhá 74/85, 01009 Žilina, IČO 52469718, DIČ 2121033893), UniCredit Bank, SWIFT UNCRSKBX, счёт/IBAN SK60 1111 0000 0015 7670 6000, payment details inv 225011869 dd 10.03.26, 30 000,00 EUR, OUR. ИНВОЙС 225011869 (Order -407613, дата на документе 19.03.2026): поставщик NEBBIA s.r.o., покупатель ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, VAT DE463202384); Training Shorts HERO 295 (M/L/XL/XXL, чёрный/серый/коричневый) и sweatpants, HS 62034290, VAT 0%. Сумма ордера 30 000,00 EUR = сумма строки, новая строка не создаётся. NB: в ордере дата инвойса 10.03.26, на самом инвойсе 19.03.2026. | 🧮 01.12.2026 17:36 (📨 Ордера и Расчеты !) — РАСЧЁТ ОПЕРАТОРА (XE EUR/USD 1 EUR = 1,08907 USD): (30 000,00 × 1,0025 + 80) × 1,08907 = 32 840,91 USDT; выплата USDT на кошелёк TG5i5My5WWip6MufAAotgFfd4y6byV7VEH (итого по трём платежам ATB 86 731 USDT: 14 990,10 + 32 840,91 + 38 900,36).",
     "calc": null,
     "sumSource": {
@@ -1928,8 +1939,19 @@
         "direction": "IN",
         "amount": 32944.37,
         "rowId": "kon-000151"
+      },
+      {
+        "entryId": "OUT_86731_01.12.2026_1796142109852",
+        "ref": "a25e5ba1d75926b15a5cc8fc25564b89b78d0c85b2b7e0db1f62661d3ab23e48",
+        "txid": "a25e5ba1d75926b15a5cc8fc25564b89b78d0c85b2b7e0db1f62661d3ab23e48",
+        "bobrAlertId": null,
+        "date": "01.12.2026",
+        "direction": "OUT",
+        "amount": 32840.91,
+        "rowId": "kon-000151"
       }
-    ]
+    ],
+    "costSource": "payout"
   },
   {
     "row": 49,
@@ -1947,7 +1969,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": 39018.93,
-    "sent_usdt": null,
+    "sent_usdt": 38899.99,
     "notes": "📄 01.12.2026 (📨 Константин Просто Группа, файл «Form 35550 Bista.docx») — ФОРМА на платёж: Amount EUR 35 550,00; Beneficiary Bista Standard Sp. z o.o. (ul. Smolenska 29, 5-871 Bydgoszcz, Poland); IBAN PL19109025900000000143076304, Erste Bank Polska S.A., SWIFT WBKPPLPP; Details: PayMENT for Filter cigarette tubes, INVOICE FPRO/0255/2026 DATED 12/11/2026. | 📄 01.12.2026 (📨 Ордера и Расчеты, файл «INV 35 550,00 EUR.pdf») — Payment from ATB: BISTA STANDARD SP. Z O.O. (UL. SMOLENSKA 29, 5-871 BYDGOSZCZ, POLAND), ERSTE BANK POLSKA S.A. (Poland), SWIFT WBKPPLPP, счёт PL19109025900000000143076304, payment details INVOICE FPRO/0255/2026 DATED 12/11/2026, 35 550,00 EUR, OUR. ИНВОЙС FPRO/0255/2026 (дата выставления 12.11.2026, дата продажи 11.11.2026, Order/№ 225011869?): Bista Standard Sp. z o.o., NIP 5542559901, BDO 000521665; Erste Bank Polska SA, SWIFT WBKPPLPP, PL19 1090 2590 0000 0001 4307 6304; Filter cigarette tubes T&T 1000 economy (18 000 master case, 19,75 kg), 35 550,00 EUR, VAT 0%; курс для пересчёта EUR = 4,3895 PLN (NBP, 10.11.2026); ANNEX #38 DATED 12.11.2026 к SUPPLY CONTRACT #34 от 27.11.2024. Сумма ордера = сумма строки, новая строка не создаётся. | ✏️ Уточнение: номер «225011869» в тексте выше — опечатка (это номер инвойса Nebbia, соседняя сделка); у Bista инвойс № FPRO/0255/2026 от 12.11.2026, Annex #38 к Supply Contract #34 от 27.11.2024. | 💬 01.12.2026 (📨 Ордера и Расчеты !: «частичная оплата») — по сообщению оператора этот платёж ATB — ЧАСТИЧНАЯ оплата по инвойсу FPRO/0255/2026 (35 550,00 EUR перечислено частично). | 🧮 01.12.2026 17:36 (📨 Ордера и Расчеты !) — РАСЧЁТ ОПЕРАТОРА (XE EUR/USD 1 EUR = 1,08907 USD): (35 550,00 × 1,0025 + 80) × 1,08907 = 38 900,36 USDT; выплата USDT на кошелёк TG5i5My5WWip6MufAAotgFfd4y6byV7VEH (итого по трём платежам ATB 86 731 USDT: 14 990,10 + 32 840,91 + 38 900,36).",
     "calc": null,
     "sumSource": {
@@ -1976,7 +1998,18 @@
         "direction": "IN",
         "amount": 39018.93,
         "rowId": "kon-000152"
+      },
+      {
+        "entryId": "OUT_86731_01.12.2026_1796142109852",
+        "ref": "a25e5ba1d75926b15a5cc8fc25564b89b78d0c85b2b7e0db1f62661d3ab23e48",
+        "txid": "a25e5ba1d75926b15a5cc8fc25564b89b78d0c85b2b7e0db1f62661d3ab23e48",
+        "bobrAlertId": null,
+        "date": "01.12.2026",
+        "direction": "OUT",
+        "amount": 38899.99,
+        "rowId": "kon-000152"
       }
-    ]
+    ],
+    "costSource": "payout"
   }
 ]
