@@ -1906,5 +1906,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 49,
+    "date": "2026-12-01",
+    "sum": 35550,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FFFFFFFF",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": "Invoice FPRO/0255/2026 от 12.11.2026 (BISTA STANDARD Sp. z o.o. → LLC «Nova», 42 Lenin Avenue, Vladimir region, 600015 Vladimir, Russia): cigarette filter tubes T&T 1000 economy, 10 000 tubes, 1800 master case, 19.75 EUR = 35 550,00 EUR; Erste Bank Polska S.A., SWIFT WBKPPLPP, PL 19 1090 2590 0000 0001 4307 6304; курс NBP 4,3895 PLN/EUR; ANNEX #38 к контракту #34 от 27.11.2024.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "FPRO/0255/2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "kon-000152",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Invoice FPRO/0255/2026 от 12.11.2026",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
