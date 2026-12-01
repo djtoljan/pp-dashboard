@@ -4408,5 +4408,42 @@
       "messageId": null
     },
     "rowId": "main-000642"
+  },
+  {
+    "row": 109,
+    "date": "2026-12-01",
+    "sum": 19041.22,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FFFFFFFF",
+    "clientName": "ООО «Балтмаркет»",
+    "costFormula": null,
+    "extra": "Mirtrans PI-131126 от 13.11.2026: AC MIRTRANS SP. Z O.O. → LLC BaltMarket, 19 041,22 EUR (18 447,30 товар + 593,92 упаковка), prepayment; PKO BANK POLSKI S.A., IBAN PL71 1020 1853 0000 9102 0609 2367, SWIFT BPKOPLPW; договор 10/26 от 01.10.2026.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PI-131126",
+      "file": null,
+      "date": "01.12.2026",
+      "messageId": "67317"
+    },
+    "rowId": "main-000643",
+    "companySource": {
+      "source": "topic",
+      "date": "01.12.2026",
+      "topic": "ООО Балтмаркет-Fininvest/ЭТБ",
+      "messageId": "67317",
+      "file": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
