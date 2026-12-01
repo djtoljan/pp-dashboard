@@ -791,5 +791,33 @@
       "messageId": null
     },
     "rowId": "d78-000082"
+  },
+  {
+    "row": 21,
+    "date": "2026-12-01",
+    "sum": 16010,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": "Application for transfer (Заявление о переводе): USD 16 010,00; beneficiary NINGBO FENDI INTERNATIONAL LOGISTICS CO.,LTD (28-1, Zijinghui Office Building, Yinzhou District, Ningbo City, Zhejiang Province, China), CHINA ZHESHANG BANK, ZHUHAI BRANCH (32/F YUHAI WORLD FINANCIAL CENTER, NO.1009 JIUZHOU AVENUE, XIANGZHOU DISTRICT, ZHUHAI 519000, CHINA), SWIFT ZJCBCN2N, счёт 3320020011420101247795; purpose PAYMENT INVOICE SHNBFD26100105 DATE: 2026-10-16; remark ООО «Балтик Лэнд».",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Application for transfer 16 010 / invoice SHNBFD26100105",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "d78-000083"
   }
 ]
