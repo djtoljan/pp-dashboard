@@ -4103,7 +4103,7 @@
     "sum": 80000,
     "currency": "EUR",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "ВТС",
     "costFormula": "80 000,00 / 0,912445278595 × 1,003 + 30 = 87 969,52",
     "extra": null,
