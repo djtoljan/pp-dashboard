@@ -4062,7 +4062,7 @@
     "sum": 11094,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Лукрум",
     "costFormula": "(11 094 × 1,0025 + 80) × 1,09017 = 12 211,80",
     "extra": null,
