@@ -1900,7 +1900,7 @@
     "sum": 30000,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Константин (Просто группа)",
     "costFormula": "(30 000,00 × 1,0025 + 80) × 1,08907 = 32 840,91",
     "extra": "Заявка на платёж 30 000,00 EUR: бенефициар Nebbia, s.r.o. (Dlhá 74/85, 01009 Žilina, Slovakia), UniCredit Bank (Slovakia), IBAN SK6011110000001576706000, SWIFT UNCRSKBX; назначение «Одежда для фитнеса»; платит ATB.",
@@ -1911,7 +1911,7 @@
     "vdx_rate": null,
     "received_usdt": 32944.37,
     "sent_usdt": 32840.91,
-    "notes": "📄 01.12.2026 (📨 Ордера и Расчеты, файл «INV 30 000,00 EUR (4).pdf») — Payment from ATB: Nebbia, s.r.o. (Dlhá 74/85, 01009 Žilina, IČO 52469718, DIČ 2121033893), UniCredit Bank, SWIFT UNCRSKBX, счёт/IBAN SK60 1111 0000 0015 7670 6000, payment details inv 225011869 dd 10.03.26, 30 000,00 EUR, OUR. ИНВОЙС 225011869 (Order -407613, дата на документе 19.03.2026): поставщик NEBBIA s.r.o., покупатель ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, VAT DE463202384); Training Shorts HERO 295 (M/L/XL/XXL, чёрный/серый/коричневый) и sweatpants, HS 62034290, VAT 0%. Сумма ордера 30 000,00 EUR = сумма строки, новая строка не создаётся. NB: в ордере дата инвойса 10.03.26, на самом инвойсе 19.03.2026. | 🧮 01.12.2026 17:36 (📨 Ордера и Расчеты !) — РАСЧЁТ ОПЕРАТОРА (XE EUR/USD 1 EUR = 1,08907 USD): (30 000,00 × 1,0025 + 80) × 1,08907 = 32 840,91 USDT; выплата USDT на кошелёк TG5i5My5WWip6MufAAotgFfd4y6byV7VEH (итого по трём платежам ATB 86 731 USDT: 14 990,10 + 32 840,91 + 38 900,36).",
+    "notes": "📄 01.12.2026 (📨 Ордера и Расчеты, файл «INV 30 000,00 EUR (4).pdf») — Payment from ATB: Nebbia, s.r.o. (Dlhá 74/85, 01009 Žilina, IČO 52469718, DIČ 2121033893), UniCredit Bank, SWIFT UNCRSKBX, счёт/IBAN SK60 1111 0000 0015 7670 6000, payment details inv 225011869 dd 10.03.26, 30 000,00 EUR, OUR. ИНВОЙС 225011869 (Order -407613, дата на документе 19.03.2026): поставщик NEBBIA s.r.o., покупатель ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, VAT DE463202384); Training Shorts HERO 295 (M/L/XL/XXL, чёрный/серый/коричневый) и sweatpants, HS 62034290, VAT 0%. Сумма ордера 30 000,00 EUR = сумма строки, новая строка не создаётся. NB: в ордере дата инвойса 10.03.26, на самом инвойсе 19.03.2026. | 🧮 01.12.2026 17:36 (📨 Ордера и Расчеты !) — РАСЧЁТ ОПЕРАТОРА (XE EUR/USD 1 EUR = 1,08907 USD): (30 000,00 × 1,0025 + 80) × 1,08907 = 32 840,91 USDT; выплата USDT на кошелёк TG5i5My5WWip6MufAAotgFfd4y6byV7VEH (итого по трём платежам ATB 86 731 USDT: 14 990,10 + 32 840,91 + 38 900,36). | Commerzbank Referenznummer CCB.335.UE.POS00465910",
     "calc": null,
     "sumSource": {
       "source": "invoice",
