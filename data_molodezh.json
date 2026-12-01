@@ -4800,7 +4800,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "17 250,00 + 0,3% + 30 = 17 331,75",
     "extra": "INVOICE WL001 от 01.12.2026: Freight 17 000,00 + E-seal 250,00 = 17 250,00 USD; бенефициар C AND H CHINA LIMITED (Room 605 6/F Fa Yuen Commercial Building, 75-77 Fa Yuen Street, Mongkok KL), CHIYU BANKING CORP., LTD SHENZHEN BRANCH, SWIFT CIYUCNBASZB, счёт NRA03930700013320 (USD); Payer Z SOURCE LIMITED.",
     "rubles_received": null,
     "statementRef": null,
@@ -4809,7 +4809,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "🧾 01.12.2026 (📨 Молодежь · t15431 · 17 250 USD Welog, файл «17250 USD INVOICE C AND H CHINA LIMITED (2).pdf») — INVOICE № WL001 от 01.12.2026: Payer Z SOURCE LIMITED (RM 509, 5/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); Origin Jiujiang City; Volume 1*FTL; Freight 1 × 17 000,00 USD + E-seal 1 × 250,00 USD = TOTAL USD 17 250,00; Beneficiary C AND H CHINA LIMITED (Room 605, 6/F, Fa Yuen Commercial Building, 75-77 Fa Yuen Street, Mongkok, KL), CHIYU BANKING CORP., LTD SHENZHEN BRANCH, SWIFT CIYUCNBASZB, счёт NRA03930700013320 (USD); корреспондент CHIYU BANKING CORP., LTD HONG KONG (CIYUHKHHXXX). Компания Z SOURCE — по инвойсу (Payer); расчёт Z SOURCE 17 250,00 + 0,3% + 30 = 17 331,75 USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
