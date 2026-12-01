@@ -4241,7 +4241,7 @@
     "date": "2026-11-26",
     "sum": 139000.45,
     "currency": "EUR",
-    "company": null,
+    "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
     "costFormula": "139 000,45 / 0,912714291695 × 1,003 + 30 = 152 780,38",
@@ -4262,7 +4262,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000352"
+    "rowId": "mol-000352",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER No 120 (JP Morgan), invoice SM261125-01, 139 000,45 EUR, payer Z SOURCE LIMITED",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 103,
