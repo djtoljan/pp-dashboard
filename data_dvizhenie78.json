@@ -763,5 +763,33 @@
     },
     "rowId": "d78-000081",
     "pp_on_exchanger": "745"
+  },
+  {
+    "row": 20,
+    "date": "2026-12-01",
+    "sum": 5850,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": "Application for transfer (Заявление о переводе): USD 5 850,00; beneficiary NEWCONT LOGISTICS LLC (SHAIKHA MHARA-AL QUSAIS BLDG Plot No 54-0, Al Qusais Second, Dubai, UAE), Emirates Islamic Bank PJSC (Al Nahda Road, Al Qusais 2, Dubai, UAE), IBAN AE410340003708461275802, account 3708461275802, SWIFT MEBLAEADXXX; purpose prepayment container provision INVOICE 1031 Dt. 12.11.2026; remark ООО «Балтик Лэнд».",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Application for transfer 5 850,00 / invoice 1031",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "d78-000082"
   }
 ]
