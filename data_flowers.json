@@ -1413,7 +1413,7 @@
     "company": "Q8 Group Limited",
     "color": "FFFFFFFF",
     "clientName": "ModestoGroup (Цветы)",
-    "costFormula": null,
+    "costFormula": "29 698,39 + 0,3% + 30 = 29 817,49",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -1422,7 +1422,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "🧾 01.12.2026 (📨 Цветы, файл «ModestoGroup_Q8_FL02_011226_29698_39_USD.pdf») — INVOICE № FL02/011226 от 01.12.2026: seller ModestoGroup OU (Reg. code 16203107, info@m-flowers.com, IBAN GB32TCCL04143483461312, BIC TCCLGB3L, THE CURRENCY CLOUD LIMITED, 1 Sheldon Square, London W2 6TT, UK); Bill to Q8 Group Limited (Company Number 80242882, Room A22, 10/F, No. 52, Hung To Road, Kwun Tong, Hong Kong); Flower products (Box AA, 1) — 29 698,39 USD; Total USD 29 698,39. Компания Q8 Group Limited (по инвойсу); Q8-расчёт 29 698,39 + 0,3% + 30 = 29 817,49 USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
