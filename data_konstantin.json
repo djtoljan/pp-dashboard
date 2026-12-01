@@ -1834,5 +1834,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 47,
+    "date": "2026-12-01",
+    "sum": 7431.54,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FFFFFFFF",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": "INVOICE N 225011869 от 19.03.2026 (NEBBIA, s.r.o. → ATB Service GmbH): training shorts/sweatpants HERO 295/296, 16 позиций; итог 7 431,54 EUR; IBAN SK60 1111 0000 0015 7670 6000, SWIFT UNCRSKBX; платит ATB.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "225011869",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "kon-000150",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Invoice 225011869 от 19.03.2026",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
