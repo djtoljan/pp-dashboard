@@ -1119,12 +1119,12 @@
   {
     "row": 28,
     "date": "2026-11-06",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 12087.67,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FF92D050",
     "clientName": "Ханлон Проджект Трейдинг",
-    "costFormula": null,
+    "costFormula": "(12 087,67 × 1,0025 + 80) × 1,10851 = 13 521,48",
     "extra": null,
     "rubles_received": 1161165.89,
     "statementRef": "Выписка АО АКИБ ПОЧТОБАНК счёт 40807810100157518600 операция №82 от 06.11.2026 — Ханлон Проджект Трейдинг ФЗЕ ЛЛС ИНН 9909680769; договор 01-06/26 от 01.06.2026 поручение №2 от 06.11.2026",
@@ -1132,10 +1132,16 @@
     "exchange_to": "VDX",
     "vdx_rate": 83.15,
     "received_usdt": 13950.75,
-    "sent_usdt": null,
-    "notes": "🏦 приход по выписке: Предварительная выписка АО АКИБ «ПОЧТОБАНК» г. Пермь, счёт 40807810100157518600, 06.11.2026–09.11.2026: ПП №82 от 06.11.2026, договор 01-06/26, поручение 2 |  | 🏦 06.11.2026 (📨 Платежи из Мира Привелегий (операционка) t23693, предварительная выписка Почтобанка 06.11–09.11.2026) — приход от «Ханлон Проджект Трейдинг ФЗЕ ЛЛС» (ИНН 9909680769, БИК 044030757, счёт 40807810800000357929): ПП №82 — 1 161 165,89 ₽ {VO60081} оплата по договору № 01-06/26 от 01.06.2026, согласно поручению № 2 от 06.11.2026, включая вознаграждение. rubles_received = 1 161 165.89. Строка 🔵 — ордер/заявка ещё не приходили. |  | 📄 10.11.2026 (📨 Отправки рублей ПП; файл «ЗАПРОС 2.pdf») — ЗАПРОС АО АКИБ «ПОЧТОБАНК» №315 от 10.11.2026 по счёту 40807810100157518600 (тема «пп 701»): просят предоставить инвойс №1035 и агентский договор 01-06/26 (в запросе дата 23.10.2026), указанные в Заявке №881 и Поручении №2. По строке: ПП №701 — 1 161 165.89 ₽ в ВиДиИкс (по данным выписки ПП №82 от 06.11.2026, договор 01-06/26 от 01.06.2026, поручение №2 от 06.11.2026). Инвойса 1035 и Заявки 881 в таблицах нет — нужны от клиента/из папки |  | ⚠️ 10.11.2026 (📨 Отправки рублей ПП) — Почтабанк вернул пакет по ПП №701: ошибки ОДНОВРЕМЕННО в поручении и в инвойсе (со слов клиента). В запросе №315 банк ссылается на инвойс №1035 и агентский договор 01-06/26 от 23.10.2026 (по нашим данным договор 01-06/26 от 01.06.2026, поручение №2 от 06.11.2026). До исправления документов ответ банку не отправляем; при получении финальных версий — сверить: № инвойса, дата договора, сумма 1 161 165.89 ₽ (ПП №82/701), покупатель Ханлон Проджект Трейдинг | ПП на VDX №701 от 09.11.2026 (1 161 165,89 ₽ — номер из документа ПП) | 📄 10.11.2026 (📨 Отправки рублей ПП., файл «пп 701.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №701 от 09.11.2026 ИСПОЛНЕНО 10.11.2026 (АО АКИБ «ПОЧТОБАНК», ЭП ПОДЛИННА, доставлено iBank 09.11.2026 18:22 GMT+05): ОсОО «Блэкшарк Трейд» (ИНН 9909705614, счёт 40807810100157518600) → ВиДиИкс Сервисез - ФЗКО (ИНН 9909710068, ПСБ, счёт 40807810000000015414) — 1 161 165,89 ₽ {VO60081} оплата по агентскому договору №4 от 31.03.2025 согласно заявке 881 от 09.11.2026 за керамогранит, НДС не облагается. ✅ Пакет, который Почтабанк ранее вернул с замечаниями к поручению и инвойсу, проведён после исправления. rubles_received = sent_rubles_vdx = 1 161 165,89 ₽, маршрут VDX.",
+    "sent_usdt": 13521.48,
+    "notes": "🏦 приход по выписке: Предварительная выписка АО АКИБ «ПОЧТОБАНК» г. Пермь, счёт 40807810100157518600, 06.11.2026–09.11.2026: ПП №82 от 06.11.2026, договор 01-06/26, поручение 2 |  | 🏦 06.11.2026 (📨 Платежи из Мира Привелегий (операционка) t23693, предварительная выписка Почтобанка 06.11–09.11.2026) — приход от «Ханлон Проджект Трейдинг ФЗЕ ЛЛС» (ИНН 9909680769, БИК 044030757, счёт 40807810800000357929): ПП №82 — 1 161 165,89 ₽ {VO60081} оплата по договору № 01-06/26 от 01.06.2026, согласно поручению № 2 от 06.11.2026, включая вознаграждение. rubles_received = 1 161 165.89. Строка 🔵 — ордер/заявка ещё не приходили. |  | 📄 10.11.2026 (📨 Отправки рублей ПП; файл «ЗАПРОС 2.pdf») — ЗАПРОС АО АКИБ «ПОЧТОБАНК» №315 от 10.11.2026 по счёту 40807810100157518600 (тема «пп 701»): просят предоставить инвойс №1035 и агентский договор 01-06/26 (в запросе дата 23.10.2026), указанные в Заявке №881 и Поручении №2. По строке: ПП №701 — 1 161 165.89 ₽ в ВиДиИкс (по данным выписки ПП №82 от 06.11.2026, договор 01-06/26 от 01.06.2026, поручение №2 от 06.11.2026). Инвойса 1035 и Заявки 881 в таблицах нет — нужны от клиента/из папки |  | ⚠️ 10.11.2026 (📨 Отправки рублей ПП) — Почтабанк вернул пакет по ПП №701: ошибки ОДНОВРЕМЕННО в поручении и в инвойсе (со слов клиента). В запросе №315 банк ссылается на инвойс №1035 и агентский договор 01-06/26 от 23.10.2026 (по нашим данным договор 01-06/26 от 01.06.2026, поручение №2 от 06.11.2026). До исправления документов ответ банку не отправляем; при получении финальных версий — сверить: № инвойса, дата договора, сумма 1 161 165.89 ₽ (ПП №82/701), покупатель Ханлон Проджект Трейдинг | ПП на VDX №701 от 09.11.2026 (1 161 165,89 ₽ — номер из документа ПП) | 📄 10.11.2026 (📨 Отправки рублей ПП., файл «пп 701.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №701 от 09.11.2026 ИСПОЛНЕНО 10.11.2026 (АО АКИБ «ПОЧТОБАНК», ЭП ПОДЛИННА, доставлено iBank 09.11.2026 18:22 GMT+05): ОсОО «Блэкшарк Трейд» (ИНН 9909705614, счёт 40807810100157518600) → ВиДиИкс Сервисез - ФЗКО (ИНН 9909710068, ПСБ, счёт 40807810000000015414) — 1 161 165,89 ₽ {VO60081} оплата по агентскому договору №4 от 31.03.2025 согласно заявке 881 от 09.11.2026 за керамогранит, НДС не облагается. ✅ Пакет, который Почтабанк ранее вернул с замечаниями к поручению и инвойсу, проведён после исправления. rubles_received = sent_rubles_vdx = 1 161 165,89 ₽, маршрут VDX. | r46: 📄 12.11.2026 (📨 Ордера и Расчеты !, «Payment from ATB❗️», файл «INV 12 087,67 EUR.pdf») — ОРДЕР: плательщик ATB; Beneficiary ERS LOGISTIK OOD (Kazbek n. 51 – Etaj 1a, 10618 Sofia, Bulgaria), Bulgarian American Credit Bank, SWIFT BGUSBGSF, счёт BG65BGUS91601412608400; Payment details «PROFORMA 1435 dd 23.10.26»; Amount 12 087,67 EUR; OUR. Вложенный INVOICE (PROFORMA 1435, DOC. DATE 23/10/2026): продавец ERS LOGISTIK OOD (VAT BG206887027, EORI BGC206887027ZZZZ1) → покупатель Hanlon Project Trading FZE LLC (BLB-624 Ajman Boulevard Commercial, Ajman, UAE, P.O. Box 1099); позиции RECT. 60*120 BEIGE/WHITE/GREY/BLACK — по 103,680 MQ × 28,00 € = 2 903,04 € каждая, OTHER COSTS 475,51 €; HS 69072100; Total 12 087,67 €. Клиент проставлен по аналогии с предыдущей сделкой ERS LOGISTIK (стр. 112, принципал Hanlon Project Trading FZE LLC); компания ATB — по ордеру. | ⏳ ждём расчёт оператора | 📄 13.11.2026 (📨 Платежные Поручения, «12 087.pdf») — ÜBERWEISUNG COMMERZBANK: ATB Service GmbH → ERS LOGISTIK OOD (BG65 BGUS 9160 1412 6084 00, BULGARIAN-AMERICAN CREDIT BANK, BGUSBGSFXXX), 12 087,67 EUR, назначение «PROFORMA 1435 dd 23.10.26», Referenznummer CCB.317.UE.POS00292049, Ausführungsdatum 13.11.2026, статус «Ihre Überweisung wird ausgeführt» → подвешенная ПП, ⬜→🟡, ждём исполнения → 🟢 | [перенесено из расчёта себестоимости] (XE EUR/USD 1,10887, 12.11.2026 14:55); валюта: USDT | 📌 18.11.2026 (📨 Ордера и Расчеты !) — по платежу ATB Service GmbH → ERS LOGISTIK OOD (12 087,67 EUR, PROFORMA 1435 dd 23.10.26) исполнение Т+2; строка остаётся 🟡 до подтверждения фактического исполнения (см. r51). | 🏦 20.11.2026 (📨 Платежные Поручения, файл «Umsatzdetails ATB Service GmbH (4) (2).pdf») — Commerzbank, счёт ATB Service GmbH DE43 1004 0000 0453 3493 00 (COBADEFFXXX), бухгалтерская дата 16.11.2026: перевод в **ERS LOGISTIK OOD** (BGUSBGSF, BG65BGUS91601412608400) — **-12 087,67 EUR**, PROFORMA 1435 dd 23.10.26, ref CCB.263.UE.POS23393373. Совпадает с суммой строки (12 087,67 EUR) — оплата исполнена. | 🔗 2026-12-01 (Scream: «Scream: строки 28 и 46 в Main — одна сделка, клиент Ханлон Проджект Трейдинг, расчёт подтверждён») — строки 46 объединены с этой: sum = 12087.67 EUR; rubles_received = 1161165.89; sent_rubles_vdx = 1161165.89; цвет = 🟢 (row 46 (удаляемая), понижение запрещено). Доказательства прежних строк: r46 (🟢): 📄 12.11.2026 (📨 Ордера и Расчеты !, «Payment from ATB❗️», файл «INV 12 087,67 EUR.pdf») — ОРДЕР: плательщик ATB; Beneficiary ERS LOGISTIK OOD (Kazbek n. 51 – Etaj 1a, 10618 Sofia, Bulgaria), Bulgarian American Credit Bank, SWIFT BGUSBGSF, счёт BG65BGUS91601412608400; Payment details «PROFORMA 1435 dd 23.10.26»; Amount 12 087,67 EUR; OUR. Вложенный INVOICE (PROFORMA 1435, DOC. DATE 23/10/2026): п. Полные notes прежних строк — в Main.removed-rows_main-000466-main-000494_2026-12-01.json.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PROFORMA 1435 dd 23.10.2026 (ERS LOGISTIK)",
+      "file": "input-INV_12_087_67_EUR---c19b0555-93af-42fd-8ed8-5f5bd4457a76.pdf",
+      "date": null,
+      "messageId": null
+    },
     "rowId": "main-000466",
     "vdxRateSource": {
       "kind": "scream-order",
@@ -1146,7 +1152,14 @@
     "payerInn": "9909680769",
     "payerInnSource": "выписка Блэкшарк_Трейд_ПОЧТОБАНК_06_09_11_26---40c9ed52-ce0f-4354-baea-6aac0a183c0c.pdf: счёт 40807810800000357929; дата 06.11.2026; № 82",
     "ownTransfer": "true",
-    "pp_on_exchanger": "701"
+    "pp_on_exchanger": "701",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "PROFORMA 1435",
+      "messageId": null
+    },
+    "costSource": "formula"
   },
   {
     "row": 29,
@@ -1234,37 +1247,6 @@
   },
   {
     "row": 32,
-    "date": "2026-11-06",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF9C27B0",
-    "clientName": "ООО «ВТС»",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": 636165.58,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "Приход ВТС 636165.58 руб на счет Al Safi KZ889990172RUB000778 документ 1116245 от 06.11.2026. Контракт VTS/19/10/2026-01 от 19.10.2026 инвойс 4772 от 19.10.2026 — поставка посудомоечные машины. ВНИМАНИЕ контракта VTS/19/10/2026-01 в наших таблицах больше нигде нет; обычный договор с ВТС — 27062025ТК/1 от 24.06.2025. Отдельная линия поставка товара не обмен — обменника отправки на обменник курса и USDT у строки нет и не будет.",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "INV 4772 от 19.10.2026",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000522",
-    "line": "Б",
-    "payerInn": "221140900335",
-    "payerInnSource": "выписка Блэкшарк_альсафи_06-09.11.26_руб---9c631c81-c1ed-460d-82d4-8e67ed3fc7bb.pdf: счёт —; дата 06.11.2026; № 1116245"
-  },
-  {
-    "row": 33,
     "date": "2026-11-09",
     "sum": 46559.39,
     "currency": "USD",
@@ -1326,7 +1308,7 @@
     ]
   },
   {
-    "row": 34,
+    "row": 33,
     "date": "2026-11-09",
     "sum": 17292,
     "currency": "EUR",
@@ -1371,7 +1353,7 @@
     "pp_on_exchanger": "246"
   },
   {
-    "row": 35,
+    "row": 34,
     "date": "2026-11-09",
     "sum": null,
     "currency": null,
@@ -1399,7 +1381,7 @@
     "pp_on_exchanger": "192"
   },
   {
-    "row": 36,
+    "row": 35,
     "date": "2026-11-10",
     "sum": 59596.29,
     "currency": "USD",
@@ -1458,7 +1440,7 @@
     ]
   },
   {
-    "row": 37,
+    "row": 36,
     "date": "2026-11-10",
     "sum": 151420,
     "currency": "USD",
@@ -1496,7 +1478,7 @@
     "pp_on_exchanger": "709"
   },
   {
-    "row": 38,
+    "row": 37,
     "date": "2026-11-10",
     "sum": 157946.5,
     "currency": "EUR",
@@ -1533,7 +1515,7 @@
     "directToExchanger": true
   },
   {
-    "row": 39,
+    "row": 38,
     "date": "2026-11-10",
     "sum": 27216,
     "currency": "EUR",
@@ -1581,7 +1563,7 @@
     "pp_on_exchanger": "196"
   },
   {
-    "row": 40,
+    "row": 39,
     "date": "2026-11-10",
     "sum": 39912.2,
     "currency": "EUR",
@@ -1619,7 +1601,7 @@
     "pp_on_exchanger": "247"
   },
   {
-    "row": 41,
+    "row": 40,
     "date": "2026-11-10",
     "sum": 1664432.97,
     "currency": "RUB",
@@ -1650,7 +1632,7 @@
     "refundReason": "платёж не проведён получателю"
   },
   {
-    "row": 42,
+    "row": 41,
     "date": "2026-11-11",
     "sum": null,
     "currency": null,
@@ -1677,7 +1659,7 @@
     "ownTransfer": "true"
   },
   {
-    "row": 43,
+    "row": 42,
     "date": "2026-11-12",
     "sum": 45648.54,
     "currency": "EUR",
@@ -1724,7 +1706,7 @@
     "pp_on_exchanger": "197"
   },
   {
-    "row": 44,
+    "row": 43,
     "date": "2026-11-12",
     "sum": 159883,
     "currency": "USD",
@@ -1783,7 +1765,7 @@
     ]
   },
   {
-    "row": 45,
+    "row": 44,
     "date": "2026-11-12",
     "sum": 55985.07,
     "currency": "USD",
@@ -1842,85 +1824,7 @@
     ]
   },
   {
-    "row": 46,
-    "date": "2026-11-12",
-    "sum": 12087.67,
-    "currency": "EUR",
-    "company": "ATB",
-    "color": "FF92D050",
-    "clientName": "Спринт Импорт (Платежи по паспортам)",
-    "costFormula": "(12 087,67 × 1,0025 + 80) × 1,10851 = 13 521,48",
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": 13521.48,
-    "notes": "📄 12.11.2026 (📨 Ордера и Расчеты !, «Payment from ATB❗️», файл «INV 12 087,67 EUR.pdf») — ОРДЕР: плательщик ATB; Beneficiary ERS LOGISTIK OOD (Kazbek n. 51 – Etaj 1a, 10618 Sofia, Bulgaria), Bulgarian American Credit Bank, SWIFT BGUSBGSF, счёт BG65BGUS91601412608400; Payment details «PROFORMA 1435 dd 23.10.26»; Amount 12 087,67 EUR; OUR. Вложенный INVOICE (PROFORMA 1435, DOC. DATE 23/10/2026): продавец ERS LOGISTIK OOD (VAT BG206887027, EORI BGC206887027ZZZZ1) → покупатель Hanlon Project Trading FZE LLC (BLB-624 Ajman Boulevard Commercial, Ajman, UAE, P.O. Box 1099); позиции RECT. 60*120 BEIGE/WHITE/GREY/BLACK — по 103,680 MQ × 28,00 € = 2 903,04 € каждая, OTHER COSTS 475,51 €; HS 69072100; Total 12 087,67 €. Клиент проставлен по аналогии с предыдущей сделкой ERS LOGISTIK (стр. 112, принципал Hanlon Project Trading FZE LLC); компания ATB — по ордеру. | ⏳ ждём расчёт оператора | 📄 13.11.2026 (📨 Платежные Поручения, «12 087.pdf») — ÜBERWEISUNG COMMERZBANK: ATB Service GmbH → ERS LOGISTIK OOD (BG65 BGUS 9160 1412 6084 00, BULGARIAN-AMERICAN CREDIT BANK, BGUSBGSFXXX), 12 087,67 EUR, назначение «PROFORMA 1435 dd 23.10.26», Referenznummer CCB.317.UE.POS00292049, Ausführungsdatum 13.11.2026, статус «Ihre Überweisung wird ausgeführt» → подвешенная ПП, ⬜→🟡, ждём исполнения → 🟢 | [перенесено из расчёта себестоимости] (XE EUR/USD 1,10887, 12.11.2026 14:55); валюта: USDT | 📌 18.11.2026 (📨 Ордера и Расчеты !) — по платежу ATB Service GmbH → ERS LOGISTIK OOD (12 087,67 EUR, PROFORMA 1435 dd 23.10.26) исполнение Т+2; строка остаётся 🟡 до подтверждения фактического исполнения (см. r51). | 🏦 20.11.2026 (📨 Платежные Поручения, файл «Umsatzdetails ATB Service GmbH (4) (2).pdf») — Commerzbank, счёт ATB Service GmbH DE43 1004 0000 0453 3493 00 (COBADEFFXXX), бухгалтерская дата 16.11.2026: перевод в **ERS LOGISTIK OOD** (BGUSBGSF, BG65BGUS91601412608400) — **-12 087,67 EUR**, PROFORMA 1435 dd 23.10.26, ref CCB.263.UE.POS23393373. Совпадает с суммой строки (12 087,67 EUR) — оплата исполнена.",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "PROFORMA 1435 dd 23.10.2026 (ERS LOGISTIK)",
-      "file": "input-INV_12_087_67_EUR---c19b0555-93af-42fd-8ed8-5f5bd4457a76.pdf",
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000494",
-    "companySource": {
-      "source": "order",
-      "date": null,
-      "ref": "PROFORMA 1435",
-      "messageId": null
-    },
-    "companyProvisional": false,
-    "companyVerified": false,
-    "costSource": "не подтверждено оператором",
-    "costSourceRef": {
-      "ref": "telegram:7206154434#62929",
-      "date": "2026-11-13"
-    }
-  },
-  {
-    "row": 47,
-    "date": "2026-11-12",
-    "sum": 10087.91,
-    "currency": "EUR",
-    "company": "ATB",
-    "color": "FF92D050",
-    "clientName": null,
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "🏦 12.11.2026 (📨 Платежные Поручения, файл «file (31).pdf») — Commerzbank: «Ihre Überweisung wird ausgeführt» (подвешенное ПП, ещё НЕ исполнено): отправитель ATB Service GmbH (DE43 1004 0000 0453 3493 00, EUR, PremiumGeschäftskonto Plus) → WORLDWIDE HOTEL LINK SRL (IBAN IT50 N050 3402 0700 0000 0030 039, BANCO BPM S.P.A., BIC BAPPIT21709); Betrag 10 087,91 EUR; Verwendungszweck «INV. 000082,000680 dd 10-11.2026, AG 03.08-26 dd.03.08.26»; Referenznummer CCB.316.UE.POS00140707; Ausführungsdatum 12.11.2026; Empfängerprüfung «Angaben stimmen überein». Компания строки ATB (foreign_pp по документу), статус 🟡 (INITIATED). Клиент не определён — требует уточнения. | 🏦 20.11.2026 (📨 Платежные Поручения, файл «Umsatzdetails ATB Service GmbH (3) (2).pdf») — Commerzbank, счёт ATB Service GmbH DE43 1004 0000 0453 3493 00 (COBADEFFXXX), бухгалтерская дата 13.11.2026: перевод в **WORLDWIDE HOTEL LINK SRL** (BAPPIT21709, IT50N0503402070000000030039) — **-10 087,91 EUR**, INV. 000082,000680 dd 10-11.2026, AG 03.08-26 dd 03.08.26, ref CCB.061.UE.POS24510255. Совпадает с суммой строки (10 087,91 EUR) — оплата исполнена.",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "Commerzbank Überweisung ATB → WORLDWIDE HOTEL LINK SRL, 10 087,91 EUR (ref CCB.316.UE.POS00140707)",
-      "file": "input-file_31---1ae0ae01-5e69-44f3-8fce-5f87dbccb3b2.pdf",
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000497",
-    "companySource": {
-      "source": "foreign_pp",
-      "file": "input-file_31---1ae0ae01-5e69-44f3-8fce-5f87dbccb3b2.pdf",
-      "txid": null,
-      "ref": "CCB.316.UE.POS00140707",
-      "date": null
-    },
-    "companyProvisional": false,
-    "companyVerified": true
-  },
-  {
-    "row": 48,
+    "row": 45,
     "date": "2026-11-12",
     "sum": 38506.87,
     "currency": "USD",
@@ -1979,7 +1883,7 @@
     ]
   },
   {
-    "row": 49,
+    "row": 46,
     "date": "2026-11-12",
     "sum": null,
     "currency": null,
@@ -2007,36 +1911,7 @@
     "ownTransfer": "true"
   },
   {
-    "row": 50,
-    "date": "2026-11-12",
-    "sum": 1574562.87,
-    "currency": "RUB",
-    "company": null,
-    "color": "FFFF0000",
-    "clientName": "",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "💸 12.11.2026 (📨 Отправки рублей ПП.: с Блэкшарк ВТБ на ИП Фараджев — 1 574 562,87 ₽ за услуги по продвижению продукции, агентский дог. № А01-2026 от 19.03.2026, Счет № 12-БШ от 11.11.26; папка БлэкШарк FININVEST-БШ-Цветы вход 12.11.26) — получатель ИП Фараджев Валентин Игоревич, ОГРНИП 324774600003285, ИНН 773306457594, ОКПО 2028886964, 125445 Москва Ленинградское ш. 112/1 кор.1 кв.174; р/с 40802810424450001694 ФИЛИАЛ ЦЕНТРАЛЬНЫЙ БАНКА ВТБ (ПАО), к/с 30101810145250000411, БИК 044525411. | 🏦 12.11.2026 (📨 Отправки рублей ПП., файл «Платёжное поручение № 68 от 12.11.2026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №68 от 12.11.2026, EXECUTED: плательщик ОсОО «Блэкшарк Трейд» (ИНН 9909705614, счёт 40807810825640000009, ВТБ) → получатель ИП Фараджев Валентин Игоревич (ИНН 773306457594, счёт 40802810424450001694, ВТБ); назначение {VO20200} «Оплата по счету 12-БШ от 11.11.2026 за услуги по продвижению продукции»; НДС 5%.",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "Счет 12-БШ от 11.11.26",
-      "file": "telegram:62560",
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000500",
-    "sendKind": "invoice_payment"
-  },
-  {
-    "row": 51,
+    "row": 47,
     "date": "2026-11-12",
     "sum": 19111.59,
     "currency": "USD",
@@ -2086,7 +1961,7 @@
     "pp_on_exchanger": "201"
   },
   {
-    "row": 52,
+    "row": 48,
     "date": "2026-11-12",
     "sum": 20380.54,
     "currency": "EUR",
@@ -2134,7 +2009,7 @@
     ]
   },
   {
-    "row": 53,
+    "row": 49,
     "date": "2026-11-13",
     "sum": 9589.32,
     "currency": "USD",
@@ -2182,7 +2057,7 @@
     "pp_on_exchanger": "202"
   },
   {
-    "row": 54,
+    "row": 50,
     "date": "2026-11-13",
     "sum": 239962,
     "currency": "USD",
@@ -2232,7 +2107,7 @@
     "pp_on_exchanger": "205"
   },
   {
-    "row": 55,
+    "row": 51,
     "date": "2026-11-13",
     "sum": 17336,
     "currency": "USD",
@@ -2282,7 +2157,7 @@
     "pp_on_exchanger": "203"
   },
   {
-    "row": 56,
+    "row": 52,
     "date": "2026-11-13",
     "sum": 15950.22,
     "currency": "USD",
@@ -2344,7 +2219,7 @@
     "pp_on_exchanger": "204"
   },
   {
-    "row": 57,
+    "row": 53,
     "date": "2026-11-13",
     "sum": 96473,
     "currency": "USD",
@@ -2396,7 +2271,7 @@
     "pp_on_exchanger": "207"
   },
   {
-    "row": 58,
+    "row": 54,
     "date": "2026-11-13",
     "sum": null,
     "currency": null,
@@ -2418,7 +2293,7 @@
     "rowId": "main-000526"
   },
   {
-    "row": 59,
+    "row": 55,
     "date": "2026-11-13",
     "sum": 33948.38,
     "currency": "EUR",
@@ -2446,7 +2321,7 @@
     "rowId": "main-000527"
   },
   {
-    "row": 60,
+    "row": 56,
     "date": "2026-11-13",
     "sum": 37603.5,
     "currency": "EUR",
@@ -2474,7 +2349,7 @@
     "rowId": "main-000528"
   },
   {
-    "row": 61,
+    "row": 57,
     "date": "2026-11-16",
     "sum": 6958,
     "currency": "EUR",
@@ -2515,7 +2390,7 @@
     "pp_on_exchanger": "248"
   },
   {
-    "row": 62,
+    "row": 58,
     "date": "2026-11-16",
     "sum": 1191.78,
     "currency": "USD",
@@ -2560,7 +2435,7 @@
     }
   },
   {
-    "row": 63,
+    "row": 59,
     "date": "2026-11-16",
     "sum": 125390,
     "currency": "USD",
@@ -2592,7 +2467,7 @@
     }
   },
   {
-    "row": 64,
+    "row": 60,
     "date": "2026-11-16",
     "sum": 82520.25,
     "currency": "USD",
@@ -2638,7 +2513,7 @@
     "pp_on_exchanger": "209"
   },
   {
-    "row": 65,
+    "row": 61,
     "date": "2026-11-16",
     "sum": 42525.73,
     "currency": "EUR",
@@ -2684,7 +2559,7 @@
     "pp_on_exchanger": "210"
   },
   {
-    "row": 66,
+    "row": 62,
     "date": "2026-11-16",
     "sum": 12000,
     "currency": "EUR",
@@ -2725,7 +2600,7 @@
     "companyVerified": false
   },
   {
-    "row": 67,
+    "row": 63,
     "date": "2026-11-16",
     "sum": 45200,
     "currency": "CNY",
@@ -2766,7 +2641,7 @@
     }
   },
   {
-    "row": 68,
+    "row": 64,
     "date": "2026-11-16",
     "sum": 18351,
     "currency": "USD",
@@ -2794,7 +2669,7 @@
     "rowId": "main-000538"
   },
   {
-    "row": 69,
+    "row": 65,
     "date": "2026-11-17",
     "sum": 16586.67,
     "currency": "EUR",
@@ -2835,7 +2710,7 @@
     "pp_on_exchanger": "250"
   },
   {
-    "row": 70,
+    "row": 66,
     "date": "2026-11-17",
     "sum": 28500,
     "currency": "CNY",
@@ -2863,7 +2738,7 @@
     "rowId": "main-000540"
   },
   {
-    "row": 71,
+    "row": 67,
     "date": "2026-11-17",
     "sum": 14940,
     "currency": "USD",
@@ -2908,7 +2783,7 @@
     }
   },
   {
-    "row": 72,
+    "row": 68,
     "date": "2026-11-17",
     "sum": 1245,
     "currency": "USD",
@@ -2953,7 +2828,7 @@
     }
   },
   {
-    "row": 73,
+    "row": 69,
     "date": "2026-11-17",
     "sum": 64002,
     "currency": "EUR",
@@ -2989,7 +2864,7 @@
     "companyVerified": false
   },
   {
-    "row": 74,
+    "row": 70,
     "date": "2026-11-17",
     "sum": 12250,
     "currency": "USD",
@@ -3039,7 +2914,7 @@
     "pp_on_exchanger": "214"
   },
   {
-    "row": 75,
+    "row": 71,
     "date": "2026-11-17",
     "sum": 25938,
     "currency": "USD",
@@ -3085,7 +2960,7 @@
     "pp_on_exchanger": "216"
   },
   {
-    "row": 76,
+    "row": 72,
     "date": "2026-11-17",
     "sum": 2000,
     "currency": "EUR",
@@ -3121,7 +2996,7 @@
     "companyVerified": false
   },
   {
-    "row": 77,
+    "row": 73,
     "date": "2026-11-18",
     "sum": null,
     "currency": null,
@@ -3144,7 +3019,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 78,
+    "row": 74,
     "date": "2026-11-18",
     "sum": null,
     "currency": null,
@@ -3167,7 +3042,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 79,
+    "row": 75,
     "date": "2026-11-18",
     "sum": 11000,
     "currency": "EUR",
@@ -3207,7 +3082,7 @@
     }
   },
   {
-    "row": 80,
+    "row": 76,
     "date": "2026-11-18",
     "sum": 15000,
     "currency": "EUR",
@@ -3240,7 +3115,7 @@
     }
   },
   {
-    "row": 81,
+    "row": 77,
     "date": "2026-11-18",
     "sum": 44286.5,
     "currency": "EUR",
@@ -3287,7 +3162,7 @@
     "pp_on_exchanger": "217"
   },
   {
-    "row": 82,
+    "row": 78,
     "date": "2026-11-18",
     "sum": 38017.01,
     "currency": "USD",
@@ -3320,7 +3195,7 @@
     "pp_on_exchanger": "218"
   },
   {
-    "row": 83,
+    "row": 79,
     "date": "2026-11-18",
     "sum": 33600,
     "currency": "USD",
@@ -3374,7 +3249,7 @@
     ]
   },
   {
-    "row": 84,
+    "row": 80,
     "date": "2026-11-18",
     "sum": 29100,
     "currency": "USD",
@@ -3428,7 +3303,7 @@
     ]
   },
   {
-    "row": 85,
+    "row": 81,
     "date": "2026-11-19",
     "sum": 149280,
     "currency": "USD",
@@ -3468,7 +3343,7 @@
     }
   },
   {
-    "row": 86,
+    "row": 82,
     "date": "2026-11-19",
     "sum": null,
     "currency": null,
@@ -3501,7 +3376,7 @@
     }
   },
   {
-    "row": 87,
+    "row": 83,
     "date": "2026-11-20",
     "sum": 172543.06,
     "currency": "EUR",
@@ -3542,7 +3417,7 @@
     }
   },
   {
-    "row": 88,
+    "row": 84,
     "date": "2026-11-20",
     "sum": 6435.07,
     "currency": "USD",
@@ -3599,7 +3474,7 @@
     }
   },
   {
-    "row": 89,
+    "row": 85,
     "date": "2026-11-20",
     "sum": null,
     "currency": null,
@@ -3626,7 +3501,7 @@
     }
   },
   {
-    "row": 90,
+    "row": 86,
     "date": "2026-11-20",
     "sum": null,
     "currency": null,
@@ -3650,7 +3525,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 91,
+    "row": 87,
     "date": "2026-11-20",
     "sum": null,
     "currency": "",
@@ -3683,7 +3558,7 @@
     "pp_on_exchanger": "734"
   },
   {
-    "row": 92,
+    "row": 88,
     "date": "2026-11-20",
     "sum": null,
     "currency": null,
@@ -3710,7 +3585,7 @@
     "pp_on_exchanger": "72"
   },
   {
-    "row": 93,
+    "row": 89,
     "date": "2026-11-20",
     "sum": 42525.73,
     "currency": "EUR",
@@ -3751,7 +3626,7 @@
     }
   },
   {
-    "row": 94,
+    "row": 90,
     "date": "2026-11-23",
     "sum": 37402.84,
     "currency": "USD",
@@ -3791,7 +3666,7 @@
     "costSource": "operator"
   },
   {
-    "row": 95,
+    "row": 91,
     "date": "2026-11-23",
     "sum": 51422.37,
     "currency": "USD",
@@ -3843,7 +3718,7 @@
     }
   },
   {
-    "row": 96,
+    "row": 92,
     "date": "2026-11-24",
     "sum": 11998.48,
     "currency": "EUR",
@@ -3884,7 +3759,7 @@
     "costSource": "payout"
   },
   {
-    "row": 97,
+    "row": 93,
     "date": "2026-11-24",
     "sum": null,
     "currency": null,
@@ -3906,7 +3781,7 @@
     "rowId": "main-000591"
   },
   {
-    "row": 98,
+    "row": 94,
     "date": "2026-11-24",
     "sum": 5573.48,
     "currency": "EUR",
@@ -3959,7 +3834,7 @@
     ]
   },
   {
-    "row": 99,
+    "row": 95,
     "date": "2026-11-24",
     "sum": 9108,
     "currency": "EUR",
@@ -4000,7 +3875,7 @@
     "companyVerified": false
   },
   {
-    "row": 100,
+    "row": 96,
     "date": "2026-11-24",
     "sum": 25894.3,
     "currency": "USD",
@@ -4041,7 +3916,7 @@
     "pp_on_exchanger": "223"
   },
   {
-    "row": 101,
+    "row": 97,
     "date": "2026-11-24",
     "sum": 36578.68,
     "currency": "EUR",
@@ -4087,7 +3962,7 @@
     "pp_on_exchanger": "226"
   },
   {
-    "row": 102,
+    "row": 98,
     "date": "2026-11-25",
     "sum": 66342.54,
     "currency": "USD",
@@ -4128,7 +4003,7 @@
     "pp_on_exchanger": "224"
   },
   {
-    "row": 103,
+    "row": 99,
     "date": "2026-11-25",
     "sum": 90487.5,
     "currency": "USD",
@@ -4177,7 +4052,7 @@
     ]
   },
   {
-    "row": 104,
+    "row": 100,
     "date": "2026-11-26",
     "sum": 15000,
     "currency": "EUR",
@@ -4218,7 +4093,7 @@
     "pp_on_exchanger": "255"
   },
   {
-    "row": 105,
+    "row": 101,
     "date": "2026-11-26",
     "sum": null,
     "currency": null,
@@ -4240,7 +4115,7 @@
     "rowId": "main-000604"
   },
   {
-    "row": 106,
+    "row": 102,
     "date": "2026-11-26",
     "sum": 17468,
     "currency": "EUR",
@@ -4281,7 +4156,7 @@
     }
   },
   {
-    "row": 107,
+    "row": 103,
     "date": "2026-11-26",
     "sum": 12421.5,
     "currency": "EUR",
@@ -4314,7 +4189,7 @@
     }
   },
   {
-    "row": 108,
+    "row": 104,
     "date": "2026-11-27",
     "sum": 12160.5,
     "currency": "USD",
@@ -4347,7 +4222,7 @@
     }
   },
   {
-    "row": 109,
+    "row": 105,
     "date": "2026-11-27",
     "sum": 11094,
     "currency": "EUR",
@@ -4388,7 +4263,7 @@
     }
   },
   {
-    "row": 110,
+    "row": 106,
     "date": "2026-11-27",
     "sum": 80000,
     "currency": "EUR",
@@ -4429,7 +4304,7 @@
     }
   },
   {
-    "row": 111,
+    "row": 107,
     "date": "2026-11-27",
     "sum": null,
     "currency": null,
@@ -4457,7 +4332,7 @@
     "rowId": "main-000623"
   },
   {
-    "row": 112,
+    "row": 108,
     "date": "2026-11-27",
     "sum": 37698.94,
     "currency": "EUR",
@@ -4498,7 +4373,7 @@
     }
   },
   {
-    "row": 113,
+    "row": 109,
     "date": "2026-11-27",
     "sum": null,
     "currency": null,
@@ -4525,7 +4400,7 @@
     }
   },
   {
-    "row": 114,
+    "row": 110,
     "date": "2026-11-29",
     "sum": 21900,
     "currency": "USD",
@@ -4561,7 +4436,7 @@
     "companyVerified": false
   },
   {
-    "row": 115,
+    "row": 111,
     "date": "2026-11-30",
     "sum": 397389.5,
     "currency": "CNY",
@@ -4602,7 +4477,7 @@
     }
   },
   {
-    "row": 116,
+    "row": 112,
     "date": "2026-11-30",
     "sum": 32100.86,
     "currency": "USD",
@@ -4643,7 +4518,7 @@
     }
   },
   {
-    "row": 117,
+    "row": 113,
     "date": "2026-11-30",
     "sum": 22898,
     "currency": "USD",
@@ -4671,7 +4546,7 @@
     "rowId": "main-000641"
   },
   {
-    "row": 118,
+    "row": 114,
     "date": "2026-11-30",
     "sum": 1750,
     "currency": "USD",
