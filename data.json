@@ -4501,5 +4501,41 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 111,
+    "date": "2026-12-01",
+    "sum": 16273.5,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "ВТС",
+    "costFormula": null,
+    "extra": "Заявка 78976 — 16 273,50 USD; согласованный плательщик Z SOURCE LIMITED (DBS Bank (Hong Kong) Limited, счёт 79807112001, SWIFT DHBKHKHH; Account Confirmation от 14.09.2026).",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Заявка 78976",
+      "file": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-a337d523-59d1-44e0-b9f0-735354124c64/input-Z_SOURCE_LIMITED_11---94dbffd3-a4fb-4cf4-94b5-9584be8b92ce.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000645",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Account Confirmation Z SOURCE LIMITED 14.09.2026",
+      "file": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-a337d523-59d1-44e0-b9f0-735354124c64/input-Z_SOURCE_LIMITED_11---94dbffd3-a4fb-4cf4-94b5-9584be8b92ce.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
