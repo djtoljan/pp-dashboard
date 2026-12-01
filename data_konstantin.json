@@ -1805,7 +1805,7 @@
     "sum": 13650,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Константин (Просто группа)",
     "costFormula": "(13 650,00 × 1,0025 + 80) × 1,08907 = 14 990,10",
     "extra": "Invoice TE-361 от 26.10.2026 (TRANSPORTEUROPA SIA → ATB Service GmbH): International logistics services — 8 рейсов, 13 650,00 EUR; оплата Qonto ATB DE85100101232712691314; платит ATB.",
@@ -1816,7 +1816,7 @@
     "vdx_rate": null,
     "received_usdt": 15049.04,
     "sent_usdt": 14990.1,
-    "notes": "📄 01.12.2026 (📨 Константин Просто Группа, файл «13 650 EUR (01.12.2026).xlsx») — ЗАЯВКА на платёж: сумма 13 650,00 EUR; бенефициар TRANSPORTEUROPA SIA (Bruknas street 14-84, Riga, LV-1058, Latvia), Paysera LT UAB (Latvia), IBAN LT293500010016545771, SWIFT EVIULT2VXXX; назначение Invoice no. ТЕ-361. Платит ATB. | 📄 01.12.2026 (📨 Ордера и Расчеты, файл «INV 13 650,00 EUR.pdf») — Payment from ATB: TRANSPORTEUROPA SIA (Bruknas street 14-84, Riga, LV-1058), Paysera LT UAB, SWIFT EVIULT2VXXX, счёт LT293500010016545771, payment details inv ТЕ-361 dd 26.10.2026, 13 650,00 EUR, OUR. ИНВОЙС-РЕКВИЗИТ ТЕ-361 от 26.10.2026: поставщик SIA TRANSPORTEUROPA (Reg. 40203383300, Raunas iela 35-29, Rīga, LV-1084, VAT LV40203383300), покупатель ATB Service GmbH (HRB 287502 B, Nonnendammallee 22, 13599 Berlin), 8 рейсов международной логистики, 13 650,00 EUR, PVN 0%. Сумма = сумме строки (ордер = инвойс), новая строка не создаётся. NB: адрес бенефициара в ордере (Bruknas 14-84, LV-1058) отличается от адреса в инвойсе (Raunas 35-29, LV-1084). | 🧮 01.12.2026 17:36 (📨 Ордера и Расчеты !) — РАСЧЁТ ОПЕРАТОРА (XE EUR/USD 1 EUR = 1,08907 USD): (13 650,00 × 1,0025 + 80) × 1,08907 = 14 990,10 USDT; выплата USDT на кошелёк TG5i5My5WWip6MufAAotgFfd4y6byV7VEH (итого по трём платежам ATB 86 731 USDT: 14 990,10 + 32 840,91 + 38 900,36).",
+    "notes": "📄 01.12.2026 (📨 Константин Просто Группа, файл «13 650 EUR (01.12.2026).xlsx») — ЗАЯВКА на платёж: сумма 13 650,00 EUR; бенефициар TRANSPORTEUROPA SIA (Bruknas street 14-84, Riga, LV-1058, Latvia), Paysera LT UAB (Latvia), IBAN LT293500010016545771, SWIFT EVIULT2VXXX; назначение Invoice no. ТЕ-361. Платит ATB. | 📄 01.12.2026 (📨 Ордера и Расчеты, файл «INV 13 650,00 EUR.pdf») — Payment from ATB: TRANSPORTEUROPA SIA (Bruknas street 14-84, Riga, LV-1058), Paysera LT UAB, SWIFT EVIULT2VXXX, счёт LT293500010016545771, payment details inv ТЕ-361 dd 26.10.2026, 13 650,00 EUR, OUR. ИНВОЙС-РЕКВИЗИТ ТЕ-361 от 26.10.2026: поставщик SIA TRANSPORTEUROPA (Reg. 40203383300, Raunas iela 35-29, Rīga, LV-1084, VAT LV40203383300), покупатель ATB Service GmbH (HRB 287502 B, Nonnendammallee 22, 13599 Berlin), 8 рейсов международной логистики, 13 650,00 EUR, PVN 0%. Сумма = сумме строки (ордер = инвойс), новая строка не создаётся. NB: адрес бенефициара в ордере (Bruknas 14-84, LV-1058) отличается от адреса в инвойсе (Raunas 35-29, LV-1084). | 🧮 01.12.2026 17:36 (📨 Ордера и Расчеты !) — РАСЧЁТ ОПЕРАТОРА (XE EUR/USD 1 EUR = 1,08907 USD): (13 650,00 × 1,0025 + 80) × 1,08907 = 14 990,10 USDT; выплата USDT на кошелёк TG5i5My5WWip6MufAAotgFfd4y6byV7VEH (итого по трём платежам ATB 86 731 USDT: 14 990,10 + 32 840,91 + 38 900,36). | 📄 01.12.2026 (📨 Платежные Поручения, файл «13650.pdf») — подвешенная ПП Commerzbank: ATB Service GmbH → TRANSPORTEUROPA SIA (Paysera LT UAB), 13 650,00 EUR, purpose inv TE 361 dd 26.10.2026, Referenznummer CCB.335.UE.POS00465492, Ausführungsdatum 01.12.2026; проводки по счёту нет.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
