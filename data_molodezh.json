@@ -4721,5 +4721,41 @@
       "ref": "Scream, FINIVEST AI #67307, кросс-курс 158.791, 01.12.2026",
       "date": "2026-12-01"
     }
+  },
+  {
+    "row": 115,
+    "date": "2026-12-01",
+    "sum": 30461.88,
+    "currency": "USD",
+    "company": "PT GLOBAL CREATION NUSANTARA",
+    "color": "FFFFFFFF",
+    "clientName": "Кристал Джет",
+    "costFormula": null,
+    "extra": "PAYMENT ORDER 01122026 / Proforma ST261201-01 от 01.12.2026: Airport services and refueling 01.12.2026; beneficiary FUJIA AUTOMAT LIMITED (305-7, Laford Centre, 838 Lai Chi Kok Road, Cheung Sha Wan Kowloon, Hong Kong), Citibank, N.A., Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road Central HKG), account 390205798, SWIFT CITIHKHXXXX, bank code 006, branch 391; invoice ST261201-01.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "ST261201-01",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000370",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Proforma ST261201-01 от 01.12.2026",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
