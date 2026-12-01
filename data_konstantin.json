@@ -520,7 +520,7 @@
     "sum": 180000,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Константин (Просто группа)",
     "costFormula": "(180 000,00 × 1,0025 + 80) × 1,11874 = 201 966,13",
     "extra": null,
