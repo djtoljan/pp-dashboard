@@ -1924,7 +1924,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 01.12.2026 (📨 Константин Просто Группа, файл «Form 35550 Bista.docx») — ФОРМА на платёж: Amount EUR 35 550,00; Beneficiary Bista Standard Sp. z o.o. (ul. Smolenska 29, 5-871 Bydgoszcz, Poland); IBAN PL19109025900000000143076304, Erste Bank Polska S.A., SWIFT WBKPPLPP; Details: PayMENT for Filter cigarette tubes, INVOICE FPRO/0255/2026 DATED 12/11/2026.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
