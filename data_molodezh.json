@@ -3906,7 +3906,7 @@
     "sum": 39780,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": "39780 * 1.0025 + 80 = 39959.45; 39959.45 * 1.09757 = 43858.29 USDT",
     "extra": null,
