@@ -4833,8 +4833,8 @@
     "date": "2026-12-01",
     "sum": 21000,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PT GLOBAL CREATION NUSANTARA",
+    "color": "FFFFFFFF",
     "clientName": "Евразия Логистика",
     "costFormula": null,
     "extra": "PAYMENT ORDER от 01/12/2026: бенефициар Phuket Grande Resort Limited (390/1 Moo 1, Srisoonthorn Road, Cherngtalay, Thalang, Phuket 83110, Thailand); The Siam Commercial Bank Public Co., Ltd. (66 Moo 7, Radsada Rd., Talad Nua, Muang, Phuket 83000); счёт 537-2-94689-3; SWIFT SICOTHBK; PAYMENT PURPOSE PGRL-INV-2606-000303, LH/BGNLRL/4303/3684; 21 000,00 USD. Компания-плательщик не названа.",
@@ -4845,7 +4845,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 01.12.2026 (📨 Молодежь · t15409 · 21 000 USD Евразия логистика, файл «payment order_21000 USD.docx») — PAYMENT ORDER от 01/12/2026: AMOUNT 21 000,00 USD; BENEFICIARY Phuket Grande Resort Limited (390/1 Moo 1, Srisoonthorn Road, Cherngtalay, Thalang, Phuket 83110, Thailand); BANK The Siam Commercial Bank Public Co., Ltd. (66 Moo 7, Radsada Rd., Talad Nua, Muang, Phuket 83000); ACCOUNT 537-2-94689-3; SWIFT SICOTHBK; PAYMENT PURPOSE PGRL-INV-2606-000303, LH/BGNLRL/4303/3684. Компания-плательщик в документе не названа — 🔴, ждём ордер/ПП. | 🧾 01.12.2026 (📨 Молодежь · t15409 · 21 000 USD Евразия логистика, файл «Invoice_PGRL-INV-2606-000303_edited (1).pdf») — INVOICE № PGRL-INV-2606-000303 (Laguna Phuket / Phuket Grande Resort Limited, Tax ID 0105526027138): Invoice Date 12/06/2026, Due Date 27/07/2026; CUSTOMER NO LH/BGNLRL/4303/3684; REFERENCE NO LRL-BUE-35HL-13532; Bill To PT GLOBAL CREATION NUSANTARA (Jalan Udayana No.164, Bali, Indonesia; JP Morgan Chase Hong Kong, SWIFT CHASUS33XXX); 1st Deposit (20% upon signing contract) — 3 517 600,00 THB; TOTAL / GRAND TOTAL 3 517 600,00 THB; эквивалент EUR 97 711,00 / CNY 879 400,00 / USD 113 471,00; оплата: Phuket Grande Resort Limited, счёт 537-2-94689-3, The Siam Commercial Bank, Phuket. Компания-плательщик PT GLOBAL CREATION NUSANTARA — по инвойсу (Bill To). Строка 21 000,00 USD — частичный платёж по этому инвойсу (PO от 01.12.2026).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4854,6 +4854,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000373"
+    "rowId": "mol-000373",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE PGRL-INV-2606-000303 от 12.06.2026, Bill To PT GLOBAL CREATION NUSANTARA",
+      "file": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-c37f1750-439e-4443-9fc9-04fff4d53315/input-Invoice_PGRL-INV-2606-000303_edited_1---9ce14a34-ad6f-4e26-b2c5-c33522d92b37.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
