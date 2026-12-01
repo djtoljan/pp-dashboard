@@ -4763,5 +4763,33 @@
     "companyProvisional": true,
     "companyVerified": false,
     "pp_on_exchanger": "715 / 717 / 716"
+  },
+  {
+    "row": 116,
+    "date": "2026-12-01",
+    "sum": 27200,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": "PO LNR-061: платёж 27 200,00 USD бенефициару PT SOLANTARA NIAGA GLOBAL (Jalan Kebon Sirih No. 17-19, Menteng, Jakarta Pusat 10340, Indonesia), PT Bank Mandiri (Persero) Tbk, SWIFT BMRIIDJAXXX, счёт 1190013014806. Компания-плательщик в документе не названа — ждём ордер/ПП.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PO LNR-061 (PT SOLANTARA NIAGA GLOBAL), 27 200,00 USD",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000371"
   }
 ]
