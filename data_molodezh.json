@@ -4688,7 +4688,7 @@
     "company": "PQ18",
     "color": "FF92D050",
     "clientName": "Евразия Логистика",
-    "costFormula": null,
+    "costFormula": "3 610 000,00 / 158,791 × 1,003 + 30 = 22 832,49",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4715,6 +4715,11 @@
       "date": null
     },
     "companyProvisional": false,
-    "companyVerified": true
+    "companyVerified": true,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Scream, FINIVEST AI #67307, кросс-курс 158.791, 01.12.2026",
+      "date": "2026-12-01"
+    }
   }
 ]
