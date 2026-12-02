@@ -4777,8 +4777,8 @@
     "date": "2026-12-01",
     "sum": 27200,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "WHALE CASTLE IT CONSULTANT",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
     "costFormula": null,
     "extra": "PO LNR-061: платёж 27 200,00 USD бенефициару PT SOLANTARA NIAGA GLOBAL (Jalan Kebon Sirih No. 17-19, Menteng, Jakarta Pusat 10340, Indonesia), PT Bank Mandiri (Persero) Tbk, SWIFT BMRIIDJAXXX, счёт 1190013014806. Компания-плательщик в документе не названа — ждём ордер/ПП.",
@@ -4798,7 +4798,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000371"
+    "rowId": "mol-000371",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 117,
