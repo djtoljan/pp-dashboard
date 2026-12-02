@@ -5123,10 +5123,10 @@
     "date": "2026-12-02",
     "sum": 90000,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "90 000,00 + 0,3% + 30 = 90 300,00 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5135,7 +5135,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 02.12.2026 (📨 Молодежь · t15480 · «90 000 USD Welog», файл «PO 90000 USD Foshan Xubao Import And Export CO.,LTD.docx») — PAYMENT ORDER/PO: Beneficiary Foshan Xubao Import And Export CO.,LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA); bank AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH (NO.3-4 BLDG NO.2 TONGXING ROAD, CHANCHENG, FOSHAN, GUANGDONG, CHINA), SWIFT ABOCCNBJ190, account 44423301040014020; amount 90 000,00 USD. Компания-плательщик не названа — 🔴; сумма 90 000 USD из PO/сообщения.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -5144,6 +5144,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000383"
+    "rowId": "mol-000383",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-10-30",
+      "ref": null,
+      "file": "90000_USD_INVOICE_Foshan_Xubao_Import_And_Export_CO_,LTD_1.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
