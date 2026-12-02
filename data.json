@@ -4664,5 +4664,41 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000650"
+  },
+  {
+    "row": 116,
+    "date": "2026-12-02",
+    "sum": 24000,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "КГ бр (Аренда)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "2600122",
+      "file": "1 inv Prodema PQ18 SCB 16-11-26 2600122.pdf",
+      "date": "2026-11-16",
+      "messageId": null
+    },
+    "rowId": "main-000651",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-11-16",
+      "ref": "2600122",
+      "file": "1 inv Prodema PQ18 SCB 16-11-26 2600122.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
