@@ -1492,7 +1492,7 @@
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 19918.9,
     "sent_usdt": null,
     "notes": "📄 02.12.2026 (📨 Цветы, файлы «UNIFLOR_Proforma_26-2026_USD_19700.pdf» + «UNIFLOR L.L.C-FZ 19700.doc») — PROFORMA INVOICE №26/2026 от 02.12.2026: Seller UNIFLOR L.L.C-FZ (License 2538917.01, Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, UAE; TRN 105336460800001), Buyer PQ18 LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); Supply of fresh-cut flowers of Ethiopia origin — 19 700,00 USD; payment bank transfer; Emirates Islamic, branch EI SHK ZAYED RD AL WASL TOWER, BIC MEBLAEADXXX, account 3708515772902, IBAN AE530340003708515772902; pay within 7 calendar days. .doc — платёжная форма: USD 19 700,00, beneficiary UNIFLOR L.L.C-FZ, Emirates Islamic, SWIFT MEBLAEADXXX, IBAN AE530340003708515772902, счёт 3708515772902.  | 🧮 2026-12-02 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
@@ -1511,6 +1511,18 @@
       "file": "UNIFLOR_Proforma_26-2026_USD_19700.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "payment_facts": [
+      {
+        "entryId": "IN_19918.9_02.12.2026_1796216543965",
+        "ref": "d9fdbee6ed3be8d702055026bff9437a06f0be372abd63fe59b435fbbb5a3577",
+        "txid": "d9fdbee6ed3be8d702055026bff9437a06f0be372abd63fe59b435fbbb5a3577",
+        "bobrAlertId": null,
+        "date": "02.12.2026",
+        "direction": "IN",
+        "amount": 19918.9,
+        "rowId": "flw-000238"
+      }
+    ]
   }
 ]
