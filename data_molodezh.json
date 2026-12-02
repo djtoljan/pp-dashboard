@@ -5084,10 +5084,10 @@
   {
     "row": 126,
     "date": "2026-12-02",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 9776,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFF0000",
     "clientName": "Вилог",
     "costFormula": null,
     "extra": null,
@@ -5102,12 +5102,20 @@
     "calc": null,
     "sumSource": {
       "source": "pp",
-      "ref": "ПП №707 от 02.12.2026, инвойс ENT-095-SHR-C2C20261130010M, 9 776 USD",
+      "ref": "ПП №707 от 02.12.2026, 9 776 USD (831 764,56 ₽ / 85,0823)",
       "file": null,
       "date": null,
       "messageId": null
     },
     "rowId": "mol-000382",
-    "pp_on_exchanger": 707
+    "pp_on_exchanger": 707,
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-11-30",
+      "ref": null,
+      "file": "9776 USD INVOICE Beijing Sihuaer Technology Co., Ltd (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
