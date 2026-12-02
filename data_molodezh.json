@@ -5080,5 +5080,34 @@
     },
     "rowId": "mol-000381",
     "pp_on_exchanger": "98 / 99"
+  },
+  {
+    "row": 126,
+    "date": "2026-12-02",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": 831764.56,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "📄 02.12.2026 (📨 Молодежь · t15518 · «9 776 USD Welog», файл «rpp_707.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №707 от 02.12.2026, ИСПОЛНЕНО 14:28:43 (Филиал «Центральный» Банка ВТБ (ПАО), ДБО, ЭП Евстратов Н.А.): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → ВиДиИкс Сервисез - ФЗКО (ИНН 9909710068, КПП 712887001, ПАО «Банк ПСБ», счёт 40807810000000015414), 831 764,56 ₽; {VO11100} частичная оплата за товар по инвойсу №ENT-095-SHR-C2C20261130010M от 02.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) по курсу 85,0823. Расчёт: 831 764,56 / 85,0823 = 9 776,00 USD. Маршрут VDX, sent_rubles_vdx = 831 764,56 ₽; заявки нет — 🔵.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП №707 от 02.12.2026, инвойс ENT-095-SHR-C2C20261130010M, 9 776 USD",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000382",
+    "pp_on_exchanger": 707
   }
 ]
