@@ -5022,5 +5022,33 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000379"
+  },
+  {
+    "row": 124,
+    "date": "2026-12-02",
+    "sum": 153500,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Архимед",
+    "costFormula": null,
+    "extra": "📄 02.12.2026 (📨 Молодежь · t15494 · 153 500 EUR Архимед, файл «поручение № 5.pdf») — ПОРУЧЕНИЕ №5 от 02.12.2026 (Transfer request No. 5, Приложение №1 к Агентскому договору №260424-003 от 24.04.2026): принципал ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840) → агент ООО «VDX SERVICES - FZCO». Сумма 153 500,00 EUR; получатель TEHGAZ URUNLERI NAKLIYAT IC DIS TICARET VE SANAYI LIMITED SIRKETI (Cumhuriyet blv Bati A-B Blok No 77/A/95, Izmit/Kocaeli, Turkey); банк Garanti Bankasi, IBAN TR87 0006 2001 1480 0009 0811 51, SWIFT TGBATRISXXX; назначение Invoice № 0016 dd 01.12.2026; курс 90,4654 → 13 886 438,90 ₽; комиссия агента 138 864,39 ₽; срок 2–3 банковских дня. ⚠️ Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №5 от 02.12.2026 / инвойс 0016 от 01.12.2026, 153 500 EUR",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000380"
   }
 ]
