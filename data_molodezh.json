@@ -4285,7 +4285,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "100135 ÷ 0,910425 = 109987,09 + 50 ÷ 0,9965 = 50,18 = 110037,27",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4294,7 +4294,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 26.11.2026 (📨 Молодежь · t15008 · 100 135,00 EUR Акварайм, файл «PAYMENT_ORDER 26.11.2026 100 135.00 EUR.pdf») — PAYMENT ORDER от 26.11.2026: Amount 100 135,00 EUR, бенефициар SMARTSISTEMS PTE. LTD. (16 Raffles Quay #33-03 Hong Leong Building, Singapore 048581), банк Citibank, N.A., Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central, HKG), счёт 006-391-390205005, SWIFT CITIHKHXXXX; назначение «invoice No SM261126-01». Компания-плательщик не названа → строка 🔴. Отдельная сделка от r101 (SM261125-01, 139 000,45 EUR) — другой номер инвойса. | 📄 26.11.2026 (📨 Молодежь · t15008 · 100 135,00 EUR Акварайм, файл «inv SM261126-01 - Smart - BS - 100 135.00 EUR.pdf») — PROFORMA INVOICE № SM261126-01 от 26.11.2026: Sender Z SOURCE LIMITED (RM 509, 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL, Hong Kong) → Recipient SMARTSISTEMS PTE. LTD. (16 Raffles Quay #33-03 Hong Leong Building, Singapore 048581; UEN 201828649R): Semi-Assembled STRO Skid Parts, производитель Xiamen Jiarong Technology Corp., Ltd — 1 шт × 100 135,00 EUR = 100 135,00 EUR. Реквизиты: Citibank, N.A., Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central), счёт 006-391-390205005, SWIFT CITIHKHX, bank code 006, branch 391. Совпадает с payment order на 100 135,00 EUR — та же сделка. | 💱 02.12.2026 07:55 MSK (📨 Заявки/расчеты JP Morgan, XE.com mid-market): EUR/USD 1.08630563 (USD/EUR 0.92055125; USD/CNY 6.66193065, CNY/USD 0.15010664) — справочно для EUR-расчёта; себестоимость маршрута JP Morgan — от оператора.",
+    "notes": "📄 26.11.2026 (📨 Молодежь · t15008 · 100 135,00 EUR Акварайм, файл «PAYMENT_ORDER 26.11.2026 100 135.00 EUR.pdf») — PAYMENT ORDER от 26.11.2026: Amount 100 135,00 EUR, бенефициар SMARTSISTEMS PTE. LTD. (16 Raffles Quay #33-03 Hong Leong Building, Singapore 048581), банк Citibank, N.A., Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central, HKG), счёт 006-391-390205005, SWIFT CITIHKHXXXX; назначение «invoice No SM261126-01». Компания-плательщик не названа → строка 🔴. Отдельная сделка от r101 (SM261125-01, 139 000,45 EUR) — другой номер инвойса. | 📄 26.11.2026 (📨 Молодежь · t15008 · 100 135,00 EUR Акварайм, файл «inv SM261126-01 - Smart - BS - 100 135.00 EUR.pdf») — PROFORMA INVOICE № SM261126-01 от 26.11.2026: Sender Z SOURCE LIMITED (RM 509, 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL, Hong Kong) → Recipient SMARTSISTEMS PTE. LTD. (16 Raffles Quay #33-03 Hong Leong Building, Singapore 048581; UEN 201828649R): Semi-Assembled STRO Skid Parts, производитель Xiamen Jiarong Technology Corp., Ltd — 1 шт × 100 135,00 EUR = 100 135,00 EUR. Реквизиты: Citibank, N.A., Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central), счёт 006-391-390205005, SWIFT CITIHKHX, bank code 006, branch 391. Совпадает с payment order на 100 135,00 EUR — та же сделка. | 💱 02.12.2026 07:55 MSK (📨 Заявки/расчеты JP Morgan, XE.com mid-market): EUR/USD 1.08630563 (USD/EUR 0.92055125; USD/CNY 6.66193065, CNY/USD 0.15010664) — справочно для EUR-расчёта; себестоимость маршрута JP Morgan — от оператора. | 🧮 Расчёт оператора 02.12.2026 (JP Morgan, Q8-123): 100 135,00 EUR ÷ 0,910425 = 109 987,09 + 50,00 ÷ 0,9965 = 50,18 = 110 037,27 USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -4311,7 +4311,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Заявки/расчеты JP Morgan, msg 67660, 02.12.2026 — Q8-123",
+      "date": "2026-12-02"
+    }
   },
   {
     "row": 104,
@@ -4780,7 +4785,7 @@
     "company": "WHALE CASTLE IT CONSULTANT",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "27200 ÷ 0,9965 = 27295,53 + 50 ÷ 0,9965 = 50,18 = 27345,71",
     "extra": "PO LNR-061: платёж 27 200,00 USD бенефициару PT SOLANTARA NIAGA GLOBAL (Jalan Kebon Sirih No. 17-19, Menteng, Jakarta Pusat 10340, Indonesia), PT Bank Mandiri (Persero) Tbk, SWIFT BMRIIDJAXXX, счёт 1190013014806. Компания-плательщик в документе не названа — ждём ордер/ПП.",
     "rubles_received": null,
     "statementRef": null,
@@ -4789,7 +4794,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 01.12.2026 (📨 Молодежь · t15430 · 27 200 USD Welog, файл «PO 27200 USD PT SOLANTARA NIAGA GLOBAL LNR-061.docx») — PO LNR-061 на 27 200,00 USD: BENEFICIARY PT SOLANTARA NIAGA GLOBAL (Jalan Kebon Sirih No. 17-19, Kebon Sirih, Menteng, Jakarta Pusat, DKI Jakarta 10340, Indonesia); BANK PT Bank Mandiri (Persero) Tbk (Jl. Ir. H. Juanda No.18, Kb. Klp., Gambir, Jakarta Pusat 10120); SWIFT/BIC BMRIIDJAXXX; счёт 1190013014806. Компания-плательщик в документе не названа — 🔴, ждём ордер/ПП; сделка заведена по PO (сумма = 27 200,00 USD). | 🧾 01.12.2026 (📨 Молодежь · t15430 · 27 200 USD Welog, файл «27200 USD INVOICE PT SOLANTARA NIAGA GLOBAL.pdf») — INVOICE № SN/301126/WC от 30.11.2026: issuer PT SOLANTARA NIAGA GLOBAL (Jalan Kebon Sirih No. 17-19, Jakarta Pusat 10340, Indonesia; NIB 1607260032364, NPWP 1000 0000 1032 5505); BILL TO Whale Castle IT Consultant (Flat B, 12/F, Hang Seng Causeway Bay Building, 28 Yee Wo Street, Causeway Bay, HK); Software Development Services 170 hours × 160,00 USD = 27 200,00 USD; TOTAL DUE USD 27 200,00; подпись Farhan Armanda Danuwijaya (Director), 30.11.2026; реквизиты: PT Bank Mandiri (Persero) Tbk, Jakarta–Gambir, счёт (USD) 1190013014806, SWIFT BMRIIDJAXXX. Сумма совпадает с PO LNR-061 = суммой строки; компания-плательщик по-прежнему не названа (🔴).",
+    "notes": "📄 01.12.2026 (📨 Молодежь · t15430 · 27 200 USD Welog, файл «PO 27200 USD PT SOLANTARA NIAGA GLOBAL LNR-061.docx») — PO LNR-061 на 27 200,00 USD: BENEFICIARY PT SOLANTARA NIAGA GLOBAL (Jalan Kebon Sirih No. 17-19, Kebon Sirih, Menteng, Jakarta Pusat, DKI Jakarta 10340, Indonesia); BANK PT Bank Mandiri (Persero) Tbk (Jl. Ir. H. Juanda No.18, Kb. Klp., Gambir, Jakarta Pusat 10120); SWIFT/BIC BMRIIDJAXXX; счёт 1190013014806. Компания-плательщик в документе не названа — 🔴, ждём ордер/ПП; сделка заведена по PO (сумма = 27 200,00 USD). | 🧾 01.12.2026 (📨 Молодежь · t15430 · 27 200 USD Welog, файл «27200 USD INVOICE PT SOLANTARA NIAGA GLOBAL.pdf») — INVOICE № SN/301126/WC от 30.11.2026: issuer PT SOLANTARA NIAGA GLOBAL (Jalan Kebon Sirih No. 17-19, Jakarta Pusat 10340, Indonesia; NIB 1607260032364, NPWP 1000 0000 1032 5505); BILL TO Whale Castle IT Consultant (Flat B, 12/F, Hang Seng Causeway Bay Building, 28 Yee Wo Street, Causeway Bay, HK); Software Development Services 170 hours × 160,00 USD = 27 200,00 USD; TOTAL DUE USD 27 200,00; подпись Farhan Armanda Danuwijaya (Director), 30.11.2026; реквизиты: PT Bank Mandiri (Persero) Tbk, Jakarta–Gambir, счёт (USD) 1190013014806, SWIFT BMRIIDJAXXX. Сумма совпадает с PO LNR-061 = суммой строки; компания-плательщик по-прежнему не названа (🔴). | 🧮 Расчёт оператора 02.12.2026 (JP Morgan, Q8-125): 27 200,00 USD ÷ 0,9965 = 27 295,53 + 50,00 ÷ 0,9965 = 50,18 = 27 345,71 USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4806,7 +4811,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Заявки/расчеты JP Morgan, msg 67664, 02.12.2026 — Q8-125",
+      "date": "2026-12-02"
+    }
   },
   {
     "row": 117,
@@ -4852,7 +4862,7 @@
     "company": "PT GLOBAL CREATION NUSANTARA",
     "color": "FFFFFFFF",
     "clientName": "Евразия Логистика",
-    "costFormula": null,
+    "costFormula": "21000 ÷ 0,9965 = 21073,76 + 50 ÷ 0,9965 = 50,18 = 21123,94",
     "extra": "PAYMENT ORDER от 01/12/2026: бенефициар Phuket Grande Resort Limited (390/1 Moo 1, Srisoonthorn Road, Cherngtalay, Thalang, Phuket 83110, Thailand); The Siam Commercial Bank Public Co., Ltd. (66 Moo 7, Radsada Rd., Talad Nua, Muang, Phuket 83000); счёт 537-2-94689-3; SWIFT SICOTHBK; PAYMENT PURPOSE PGRL-INV-2606-000303, LH/BGNLRL/4303/3684; 21 000,00 USD. Компания-плательщик не названа.",
     "rubles_received": null,
     "statementRef": null,
@@ -4861,7 +4871,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 01.12.2026 (📨 Молодежь · t15409 · 21 000 USD Евразия логистика, файл «payment order_21000 USD.docx») — PAYMENT ORDER от 01/12/2026: AMOUNT 21 000,00 USD; BENEFICIARY Phuket Grande Resort Limited (390/1 Moo 1, Srisoonthorn Road, Cherngtalay, Thalang, Phuket 83110, Thailand); BANK The Siam Commercial Bank Public Co., Ltd. (66 Moo 7, Radsada Rd., Talad Nua, Muang, Phuket 83000); ACCOUNT 537-2-94689-3; SWIFT SICOTHBK; PAYMENT PURPOSE PGRL-INV-2606-000303, LH/BGNLRL/4303/3684. Компания-плательщик в документе не названа — 🔴, ждём ордер/ПП. | 🧾 01.12.2026 (📨 Молодежь · t15409 · 21 000 USD Евразия логистика, файл «Invoice_PGRL-INV-2606-000303_edited (1).pdf») — INVOICE № PGRL-INV-2606-000303 (Laguna Phuket / Phuket Grande Resort Limited, Tax ID 0105526027138): Invoice Date 12/06/2026, Due Date 27/07/2026; CUSTOMER NO LH/BGNLRL/4303/3684; REFERENCE NO LRL-BUE-35HL-13532; Bill To PT GLOBAL CREATION NUSANTARA (Jalan Udayana No.164, Bali, Indonesia; JP Morgan Chase Hong Kong, SWIFT CHASUS33XXX); 1st Deposit (20% upon signing contract) — 3 517 600,00 THB; TOTAL / GRAND TOTAL 3 517 600,00 THB; эквивалент EUR 97 711,00 / CNY 879 400,00 / USD 113 471,00; оплата: Phuket Grande Resort Limited, счёт 537-2-94689-3, The Siam Commercial Bank, Phuket. Компания-плательщик PT GLOBAL CREATION NUSANTARA — по инвойсу (Bill To). Строка 21 000,00 USD — частичный платёж по этому инвойсу (PO от 01.12.2026).",
+    "notes": "📄 01.12.2026 (📨 Молодежь · t15409 · 21 000 USD Евразия логистика, файл «payment order_21000 USD.docx») — PAYMENT ORDER от 01/12/2026: AMOUNT 21 000,00 USD; BENEFICIARY Phuket Grande Resort Limited (390/1 Moo 1, Srisoonthorn Road, Cherngtalay, Thalang, Phuket 83110, Thailand); BANK The Siam Commercial Bank Public Co., Ltd. (66 Moo 7, Radsada Rd., Talad Nua, Muang, Phuket 83000); ACCOUNT 537-2-94689-3; SWIFT SICOTHBK; PAYMENT PURPOSE PGRL-INV-2606-000303, LH/BGNLRL/4303/3684. Компания-плательщик в документе не названа — 🔴, ждём ордер/ПП. | 🧾 01.12.2026 (📨 Молодежь · t15409 · 21 000 USD Евразия логистика, файл «Invoice_PGRL-INV-2606-000303_edited (1).pdf») — INVOICE № PGRL-INV-2606-000303 (Laguna Phuket / Phuket Grande Resort Limited, Tax ID 0105526027138): Invoice Date 12/06/2026, Due Date 27/07/2026; CUSTOMER NO LH/BGNLRL/4303/3684; REFERENCE NO LRL-BUE-35HL-13532; Bill To PT GLOBAL CREATION NUSANTARA (Jalan Udayana No.164, Bali, Indonesia; JP Morgan Chase Hong Kong, SWIFT CHASUS33XXX); 1st Deposit (20% upon signing contract) — 3 517 600,00 THB; TOTAL / GRAND TOTAL 3 517 600,00 THB; эквивалент EUR 97 711,00 / CNY 879 400,00 / USD 113 471,00; оплата: Phuket Grande Resort Limited, счёт 537-2-94689-3, The Siam Commercial Bank, Phuket. Компания-плательщик PT GLOBAL CREATION NUSANTARA — по инвойсу (Bill To). Строка 21 000,00 USD — частичный платёж по этому инвойсу (PO от 01.12.2026). | 🧮 Расчёт оператора 02.12.2026 (JP Morgan, Q8-124): 21 000,00 USD ÷ 0,9965 = 21 073,76 + 50,00 ÷ 0,9965 = 50,18 = 21 123,94 USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4878,7 +4888,12 @@
       "file": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-c37f1750-439e-4443-9fc9-04fff4d53315/input-Invoice_PGRL-INV-2606-000303_edited_1---9ce14a34-ad6f-4e26-b2c5-c33522d92b37.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Заявки/расчеты JP Morgan, msg 67662, 02.12.2026 — Q8-124",
+      "date": "2026-12-02"
+    }
   },
   {
     "row": 119,
