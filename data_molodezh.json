@@ -5050,5 +5050,33 @@
       "messageId": null
     },
     "rowId": "mol-000380"
+  },
+  {
+    "row": 125,
+    "date": "2026-12-02",
+    "sum": 34500,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Архимед",
+    "costFormula": null,
+    "extra": "📄 02.12.2026 (📨 Молодежь · t15495 · 34 500 USD Архимед, файл «поручение № 6.pdf») — ПОРУЧЕНИЕ №6 от 02.12.2026 (Transfer request No. 6, Приложение №1 к Агентскому договору №260424-003 от 24.04.2026): принципал ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840) → агент ООО «VDX SERVICES - FZCO». Сумма 34 500,00 USD; получатель CAN TECHNOMED TRADING LTD (1025-11111 Twigg Pl Richmond BC V6V 0B7, Canada); банк Royal Bank of Canada (RBC), SWIFT ROYCCAT2, счёт 4004875; назначение Invoice № PI 202608-259 from 01.09.2026; курс 83,0415 → 2 864 931,75 ₽; комиссия агента 34 379,18 ₽; срок 2–3 банковских дня. ⚠️ Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №6 от 02.12.2026 / инвойс PI 202608-259 от 01.09.2026, 34 500 USD",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000381"
   }
 ]
