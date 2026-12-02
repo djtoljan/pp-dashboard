@@ -5203,8 +5203,8 @@
     "date": "2026-12-02",
     "sum": 5834000,
     "currency": "JPY",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Евразия Логистика",
     "costFormula": null,
     "extra": null,
@@ -5215,7 +5215,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 02.12.2026 (📨 Молодежь · t15549 · «5 834 000 JPY Евразия логистика», файл «payment order_5834000 JPY.docx») — PAYMENT ORDER DATE 02/12/2026: AMOUNT 5 834 000,00 JPY; получатель S.K TRADING CO., LTD (5-13-3, Yutaka-cho, Kasukabe-shi, Saitama-ken, Japan); банк MUFG BANK, LTD. (Saitama-ken, Kasukabe-shi, Japan), SWIFT BOTKJPJT, счёт 0900067; назначение «Payment inv AD0212-1 dd 02.12.2026». Компания-плательщик не названа — 🔴; расчёт себестоимости от оператора (JPY — нужен кросс-курс).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -5224,6 +5224,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000385"
+    "rowId": "mol-000385",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-02",
+      "ref": null,
+      "file": "AD0212-1_93.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
