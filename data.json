@@ -4910,5 +4910,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 123,
+    "date": "2026-12-02",
+    "sum": 20586.09,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ВТС",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Заявка 77662 от 02.12.2026 (📨 ВТС · t8879)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000658"
   }
 ]
