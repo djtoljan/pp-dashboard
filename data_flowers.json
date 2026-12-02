@@ -1476,5 +1476,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 40,
+    "date": "2026-12-02",
+    "sum": 19700,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "UNIFLOR (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Proforma Invoice 26/2026 от 02.12.2026, 19 700 USD",
+      "file": "UNIFLOR_Proforma_26-2026_USD_19700.pdf",
+      "date": "2026-12-02",
+      "messageId": null
+    },
+    "rowId": "flw-000238",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-02",
+      "ref": null,
+      "file": "UNIFLOR_Proforma_26-2026_USD_19700.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
