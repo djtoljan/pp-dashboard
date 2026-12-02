@@ -4282,8 +4282,8 @@
     "date": "2026-11-26",
     "sum": 100135,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
     "costFormula": null,
     "extra": null,
@@ -4303,7 +4303,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000353"
+    "rowId": "mol-000353",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 104,
