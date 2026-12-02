@@ -4843,8 +4843,8 @@
     "date": "2026-12-02",
     "sum": 33511.8,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "ВТС",
     "costFormula": null,
     "extra": null,
@@ -4855,7 +4855,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 02.12.2026 (📨 ВТС · t8865 · «33 511,80 EUR / заявка 76904», файл «инвойс услуги Би трейд 76904.pdf») — ИНВОЙС услуг ООО «БиТрейд Кей Джи» №76904 от 02.12.2026 покупателю ООО «ВТС» (ИНН/КПП 7735171132/772601001), договор 27062025ТК/1 от 24.06.2025: посреднические услуги по расчётам с иностранным поставщиком — 502,68 EUR по курсу 90,5000 + 100,00 USD по курсу 83,1000; итого в рублях — в документе. Комиссия 1,5% от 33 511,80 EUR = 502,68 EUR; сумма сделки 33 511,80 EUR — из сообщения по заявке 76904; компания-плательщик не названа — 🔴. | 📄 02.12.2026 (📨 ВТС · t8865 · «33 511,80 EUR / заявка 76904», файл «Поручение 76904.pdf») — ПОРУЧЕНИЕ №76904 от 02.12.2026 (Transfer request No 76904; Приложение №2 к договору на оказание посреднических услуг №27062025ТК/1 от 24.06.2025): принципал ООО «ВТС» → агент ОсОО «БиТрейд Кей Джи»; платёж 33 511,80 EUR по инвойсу 061-011226-FIT от 01.12.2026; получатель FININVEST ULUSLARARASI TICARET ANONIM SIRKETI (ATATURK MAH. ERTUGRUL GAZI SK. METROPOL ISTANBUL C1 BLOK No: 2 B Daire: 376 ATASEHIR/Istanbul); банк KUVEYT TURK KATILIM BANKASI A.S. (Yusufpasa Branch), SWIFT KTEFTRIS, счёт TR27 0020 5000 0982 4616 8001 02; назначение Sales Contract № FI-070825-1 dd 07.08.2025, инвойс 061-011226-FIT от 01.12.2026; курс 90,5000 (рублёвая сумма — в поручении); комиссия агента 1,5% + 100 USD (502,68 EUR + 100 USD); срок 5–10 банковских дней. Сумма 33 511,80 EUR подтверждена ордером. | 📄 01.12.2026 (📨 ВТС · t8865 · «33 511,80 EUR / заявка 76904», файл «61-Proforma Invoice-61-PQ18-FIT-011226 (1).pdf») — PROFORMA INVOICE Nr. 061-011226-FIT от 01.12.2026, Istanbul: Seller FININVEST ULUSLARARASI TICARET ANONIM SIRKETI (Kuveyt Türk, SWIFT KTEFTRIS, EUR IBAN TR27 0020 5000 0982 4616 8001 02), Buyer PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK; Tax 81383443); товар TD2.5 500-85 16G D47V24 HU 8 units + wooden box; итого 33 511,80 EUR; EXW Modena, Italy. Сумма подтверждена; компания PQ18. Расчёт PQ18 не проставлен — нужен FX EUR→USD.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4864,6 +4864,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "main-000656"
+    "rowId": "main-000656",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-01",
+      "ref": null,
+      "file": "61-Proforma Invoice-61-PQ18-FIT-011226 (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
