@@ -4700,5 +4700,42 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 117,
+    "date": "2026-12-02",
+    "sum": 25228.02,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FFFFFFFF",
+    "clientName": "ООО «Балтмаркет»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "Поручение № 2 от 02.12.2026 / инвойс PI-021126",
+      "file": "IMG_0001 (7) (2).pdf",
+      "date": "02.12.2026",
+      "messageId": "67751"
+    },
+    "rowId": "main-000652",
+    "companySource": {
+      "source": "topic",
+      "date": "02.12.2026",
+      "topic": "ООО Балтмаркет-Fininvest/ЭТБ",
+      "messageId": "67751",
+      "file": "IMG_0001 (7) (2).pdf"
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
