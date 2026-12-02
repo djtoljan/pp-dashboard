@@ -5135,7 +5135,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 02.12.2026 (📨 Молодежь · t15480 · «90 000 USD Welog», файл «PO 90000 USD Foshan Xubao Import And Export CO.,LTD.docx») — PAYMENT ORDER/PO: Beneficiary Foshan Xubao Import And Export CO.,LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA); bank AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH (NO.3-4 BLDG NO.2 TONGXING ROAD, CHANCHENG, FOSHAN, GUANGDONG, CHINA), SWIFT ABOCCNBJ190, account 44423301040014020; amount 90 000,00 USD. Компания-плательщик не названа — 🔴; сумма 90 000 USD из PO/сообщения.",
+    "notes": "📄 02.12.2026 (📨 Молодежь · t15480 · «90 000 USD Welog», файл «PO 90000 USD Foshan Xubao Import And Export CO.,LTD.docx») — PAYMENT ORDER/PO: Beneficiary Foshan Xubao Import And Export CO.,LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA); bank AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH (NO.3-4 BLDG NO.2 TONGXING ROAD, CHANCHENG, FOSHAN, GUANGDONG, CHINA), SWIFT ABOCCNBJ190, account 44423301040014020; amount 90 000,00 USD. Компания-плательщик не названа — 🔴; сумма 90 000 USD из PO/сообщения. | 📄 30.10.2026 (📨 Молодежь · t15480 · «90 000 USD Welog», файл «90000_USD_INVOICE_Foshan_Xubao_Import_And_Export_CO_,LTD_1.pdf») — PROFORMA INVOICE EXP M10-2026-025 от 30.10.2026: Buyer PQ18 Limited, Seller Foshan Xubao Import And Export CO.,LTD; товары (ручки/профили, 18 000 pcs), итого 90 000,00 USD; банк AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH, SWIFT ABOCCNBJ190, счёт 44423301040014020, CNAPS 103588042208. Сумма совпадает со строкой; компания PQ18.",
     "calc": null,
     "sumSource": {
       "source": "order",
