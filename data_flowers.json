@@ -1440,5 +1440,33 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 39,
+    "date": "2026-12-02",
+    "sum": 184817.6,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Gulf Flowers FZCO (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Заявка 184 817,60 USD, договор GF-EXG/2025/10/20 dd 20.10.2025",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000237"
   }
 ]
