@@ -5168,7 +5168,7 @@
     "sum": 42852,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
     "costFormula": "42 852,00 + 0,3% + 30 = 43 010,56",
     "extra": null,
