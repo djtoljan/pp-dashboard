@@ -4755,7 +4755,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 02.12.2026 (📨 ВТС · t8826 · «25 346,00 USD / заявка 78816», файлы «Peptide Balm And Blush invoice20261201-01.pdf» + «инвойс услуги Би трейд 78816.pdf») — INVOICE (контракт GM20261201-31 от 01.12.2026, Goodly Cosmetics (Yiwu) Co., Ltd, Yiwu/Shanghai), покупатель WTC (Hebe): Vanilla Cake 4 500 × 1,39 = 6 255,00; Ristretto 5 000 × 1,39 = 6 950,00; Sugar Milk 4 500 × 1,39 = 6 255,00; Longberry 5 000 × 1,39 = 6 950,00; Peptide Balm Set 2 500 × 7,70 = 19 250,00; Cream Blush Mousse 3 600 × 1,52 = 5 472,00; скидка 440,00; итого по инвойсу 51 132,00 USD, депозит 50% = 25 346,00, баланс 25 346,00; EXW, 50% deposit / balance before shipment. | ИНВОЙС услуг ОсОО «БиТрейд Кей Джи» (ИНН/КПП 9909705572/772887001) №78816 от 02.12.2026 по договору 27062025TК/1 от 24.06.2025 покупателю ООО «ВТС» (ИНН/КПП 7735171132/772601001): посреднические услуги по расчётам с иностранным поставщиком, 480,19 USD по курсу 83,1000 (сумма услуг — справочно, в rubles_received не идёт). Сумма сделки 25 346,00 USD — из сообщения по заявке 78816; компания-плательщик не названа — 🔴. | 📄 02.12.2026 (📨 ВТС · t8826 · «25 346,00 USD / заявка 78816», файл «Поручение 78816.pdf») — ПОРУЧЕНИЕ № 78816 от 02.12.2026 (Transfer request No 78816; Приложение № 2 к договору на оказание посреднических услуг № 27062025ТК/1 от 24.06.2025): принципал ООО «ВТС» → агент ОсОО «БиТрейд Кей Джи»; платёж 25 346,00 USD по инвойсу GM20261201-31 от 01.12.2026; получатель Goodly Cosmetics (Yiwu) Co., Ltd. (26/F Tower One, Times Square, 1 Matheson Street, Causeway Bay, HK); банк CITIBANK N.A., HONG KONG BRANCH, SWIFT CITIHKHX, счёт 3996000396176; назначение «PAYMENT BY INVOICE: GM20261201-31 DATE: 01.12.2026, contract ВТС/07/04/2026-01 dd 07.04.2026»; курс 83,1000 → сумма к перечислению 2 106 252,60 RUB; комиссия агента 1,5% + 100 USD (= инвойс услуг 78816, 480,19 USD); срок 5–10 банковских дней. Сумма 25 346,00 USD подтверждена ордером.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -4765,5 +4765,27 @@
       "messageId": null
     },
     "rowId": "main-000653"
+  },
+  {
+    "row": 119,
+    "date": "2026-12-02",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ООО ЕТЕ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "4783458.95 / 71752.02",
+    "statementRef": "Выписка ВТБ (БиТрейд, счёт 40807810525640000008) 02.12.2026, Кт №5359/5360",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Выписка ВТБ (БиТрейд, счёт 40807810525640000008) 02.12.2026, Кт №5359/5360",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000654"
   }
 ]
