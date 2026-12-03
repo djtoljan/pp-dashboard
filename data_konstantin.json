@@ -2111,7 +2111,7 @@
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 5132.86,
     "sent_usdt": null,
     "notes": " | 📄 03.12.2026 (📨 Ордера и Расчеты, «Payment from ATB❗️», файл «INV 4 590,00 EUR.pdf») — ордер на платёж: Payment from ATB; beneficiary Dolphintendency - Unipessoal, Lda. (Rua da Alfândega n.º 10, «Alfândega Doze», 4.º A, 9000-059 Funchal, Portugal; NIF PT515647519); Banco Comercial Português, S.A., счёт PT50 0033 0000 45578775840 05, SWIFT BCOMPTPL; payment details inv FT 2026/80 dd 01.12.26; amount 4 590,00 EUR; OUR. Инвойс FT 2026/80 от 01.12.2026: client ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, Germany; VAT DE463202384; HRB 287502 B); consulting services 1 × 4 590,00 EUR, VAT 0 (reverse charge); total 4 590,00 EUR. Сумма ордера = итогу инвойса; компания ATB подтверждена.  | 🧮 2026-12-03 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. |  | 📨 03.12.2026 13:26 (Ордера и Расчеты; XE.com EUR/USD: 1 EUR = 1,08382 USD) — расчёт по строке: (4 590,00 × 1,0025 + 80) × 1,08382 = 5 073,88 USDT. Всего по ордеру: 27 497,69 + 5 073,88 + 98 646,84 = 131 218,41 (в ордере 131 218) USDT; кошелёк TJkPXHsjGpnJQ7ii7oPLxUHtLSycjADhwq. Расчёт оператора проставлен, цвет не меняю — это ордер/расчёт, а не исполнение.",
     "calc": null,
