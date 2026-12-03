@@ -1411,7 +1411,7 @@
     "sum": 29698.39,
     "currency": "USD",
     "company": "Z SOURCE",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "ModestoGroup (Цветы)",
     "costFormula": "29 698,39 ÷ 0,9965 + 50,00 ÷ 0,9965 = 29 852,88",
     "extra": null,
