@@ -5346,5 +5346,33 @@
       "messageId": null
     },
     "rowId": "mol-000389"
+  },
+  {
+    "row": 134,
+    "date": "2026-12-03",
+    "sum": 8000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Бьюти Брендз",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №5 от 03.12.2026 (контракт 111 от 21.07.2026), ПП №160 — вознаграждение 29 895,30 ₽",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000390"
   }
 ]
