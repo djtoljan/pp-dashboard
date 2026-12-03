@@ -2063,7 +2063,7 @@
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 50351.26,
     "sent_usdt": null,
     "notes": " | 📄 03.12.2026 (📨 Константин Просто Группа, файл «EL261203TP - PQ18 Limited.pdf», подпись «Платит PQ18»; заявка «50 000.00 USD (03.12.2026) - EuroLink.xlsx») — INVOICE № EL261203TP от 03.12.2026, Shanghai EuroLink Supply Chain Management Co., Ltd. (Room 1313, Tianhong Business Building, No.682 Shuidian Road, Hongkou District, Shanghai, China; USCC 91310110MAKNRPM85Q) → PQ18 Limited (Hong Kong); due date 06.12.2026; contract FRW260928 dd 28.09.2026; freight forwarding services 1 × 50 000,00 USD; VAT 0. Банк INDUSTRIAL BANK CO., LTD., SHANGHAI BRANCH (No.168 Jiangning Rd., Shanghai), USD счёт 216221400100134359, SWIFT FJIBCNBA600, CNAPS 3092 9000 0199. Заявка клиента подтверждает: 50 000,00 USD, USD, тот же бенефициар/банк/счёт/SWIFT, назначение «Payment for freight forwarding services, invoice EL261203TP dated 03.12.2026, contract FRW260928 dated 28.09.2026». Платит PQ18. Сумма строки — 50 000,00 USD.",
     "calc": null,
@@ -2082,7 +2082,19 @@
       "file": "EL261203TP - PQ18 Limited.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "payment_facts": [
+      {
+        "entryId": "IN_50351.26_03.12.2026_1796302450288",
+        "ref": "8f9df2f3fd50f14b502fbd3ceba2c8e4e7a2853b2b7b4557a41d5cf7c2e5cdb0",
+        "txid": "8f9df2f3fd50f14b502fbd3ceba2c8e4e7a2853b2b7b4557a41d5cf7c2e5cdb0",
+        "bobrAlertId": null,
+        "date": "03.12.2026",
+        "direction": "IN",
+        "amount": 50351.26,
+        "rowId": "kon-000156"
+      }
+    ]
   },
   {
     "row": 52,
