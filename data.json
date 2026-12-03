@@ -5081,5 +5081,33 @@
       "messageId": null
     },
     "rowId": "main-000662"
+  },
+  {
+    "row": 128,
+    "date": "2026-12-03",
+    "sum": 32000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ВТС",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Заявка 79764 от 03.12.2026 (📨 ВТС · t8978)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000663"
   }
 ]
