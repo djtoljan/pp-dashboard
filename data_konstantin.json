@@ -2131,5 +2131,41 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 53,
+    "date": "2026-12-03",
+    "sum": 100000,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "INVOICE EL261130TP от 30.11.2026 (Shanghai EuroLink → PQ18 Limited), контракт FRW260928 от 28.09.2026",
+      "file": "EL261130TP - PQ18 Limited.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "kon-000160",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "EL261130TP от 30.11.2026",
+      "file": "EL261130TP - PQ18 Limited.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
