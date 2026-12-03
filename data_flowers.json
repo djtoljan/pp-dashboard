@@ -1529,5 +1529,41 @@
       "ref": "JP Morgan Q8-126, 02.12.2026",
       "date": "2026-12-02"
     }
+  },
+  {
+    "row": 41,
+    "date": "2026-12-03",
+    "sum": 77892,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FFFFFFFF",
+    "clientName": "A-BLOEMEN EN PLANTEN EXPORT B.V. (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Заявка ATB A BLOEMEN 77 892,00 EUR от 03.12.2026",
+      "file": "ATB A BLOEMEN 77'892",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000239",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "Заявка A-BLOEMEN 77 892",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
