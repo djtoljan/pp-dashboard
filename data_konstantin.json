@@ -2039,5 +2039,33 @@
       "messageId": null
     },
     "rowId": "kon-000154"
+  },
+  {
+    "row": 51,
+    "date": "2026-12-03",
+    "sum": 50000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "EL261203TP",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "kon-000156"
   }
 ]
