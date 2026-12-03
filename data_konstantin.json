@@ -2017,8 +2017,8 @@
     "date": "2026-12-03",
     "sum": 90710.96,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "ATB",
+    "color": "FFFFFFFF",
     "clientName": "Константин (Просто группа)",
     "costFormula": null,
     "extra": "📄 03.12.2026 (📨 Константин Просто Группа, файл «Laurastar_90_710_96_EUR_1031740.xlsx») — Laurastar payment instruction: Details of payment — Payment for Proforma-Invoice 1031740 dd 01.12.2026, payer N 1437635; Amount 90 710,96 EUR. Beneficiary Laurastar SA, Rte de Montreux 149, CH-1618 Chatel-St-Denis, Switzerland; Beneficiary bank UBS Switzerland AG, CH-1630 Bulle, Switzerland, SWIFT UBSWCHZH80A; IBAN CH16 0026 6266 3500 7464 D. Компания-плательщик в сообщении не названа.",
@@ -2038,7 +2038,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "kon-000154"
+    "rowId": "kon-000154",
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-03",
+      "ref": "Payment from ATB / Proforma-Invoice 1031740",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 51,
