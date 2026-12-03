@@ -4966,5 +4966,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 124,
+    "date": "2026-12-03",
+    "sum": 16743541.6,
+    "currency": "RUB",
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ФИНИНВЕСТ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "16743541.60",
+    "statementRef": "Предварительная выписка АО АКИБ «ПОЧТОБАНК» г. Пермь, счёт 40807810100157518600, 03.12.2026, Кт ПП №115 — 16 743 541, 60 ₽ от АО «ФИНИНВЕСТ УЛУСЛАРАРАСЫ ТИДЖАРЕТ АНОНИМ ШИРКЕТИ»",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Предварительная выписка АО АКИБ «ПОЧТОБАНК» г. Пермь, счёт 40807810100157518600, 03.12.2026, Кт ПП №115 — 16 743 541, 60 ₽ от АО «ФИНИНВЕСТ УЛУСЛАРАРАСЫ ТИДЖАРЕТ АНОНИМ ШИРКЕТИ»",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "Выписка Почтобанк 03.12.2026, Кт ПП №115",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000659"
   }
 ]
