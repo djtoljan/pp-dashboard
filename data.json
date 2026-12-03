@@ -5157,7 +5157,7 @@
     "sum": 4590,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Tez iz",
     "costFormula": "(4 590,00 × 1,0025 + 80) × 1,08382 = 5 073,88",
     "extra": null,
