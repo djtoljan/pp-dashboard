@@ -4752,10 +4752,10 @@
     "date": "2026-12-02",
     "sum": 25346,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "ВТС",
-    "costFormula": null,
+    "costFormula": "25 346,00 + 0,3% + 30 = 25 452,04 USDT",
     "extra": null,
     "rubles_received": "2106252.60 / 39903.79",
     "statementRef": null,
@@ -4774,7 +4774,15 @@
       "messageId": null
     },
     "rowId": "main-000653",
-    "pp_on_exchanger": "238"
+    "pp_on_exchanger": "238",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-01",
+      "ref": "GM20261201-31",
+      "file": "Invoice_GM20261201-31_Goodly_25346_USD.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 119,
