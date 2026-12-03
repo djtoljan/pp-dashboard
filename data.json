@@ -5115,5 +5115,41 @@
       "messageId": null
     },
     "rowId": "main-000663"
+  },
+  {
+    "row": 129,
+    "date": "2026-12-03",
+    "sum": 4590,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FFFFFFFF",
+    "clientName": "Tez iz",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "INV 4 590,00 EUR, payment details inv FT 2026/80 dd 01.12.26 (восстановление перенесённой строки kon-000157)",
+      "file": "INV 4 590",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000664",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "FT 2026/80 dd 01.12.26",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
