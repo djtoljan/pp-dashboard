@@ -5070,10 +5070,10 @@
     "date": "2026-12-02",
     "sum": 34500,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FF92D050",
     "clientName": "Архимед",
-    "costFormula": null,
+    "costFormula": "34500.00 × 1.003 + 30 = 34633.50",
     "extra": "📄 02.12.2026 (📨 Молодежь · t15495 · 34 500 USD Архимед, файл «поручение № 6.pdf») — ПОРУЧЕНИЕ №6 от 02.12.2026 (Transfer request No. 6, Приложение №1 к Агентскому договору №260424-003 от 24.04.2026): принципал ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840) → агент ООО «VDX SERVICES - FZCO». Сумма 34 500,00 USD; получатель CAN TECHNOMED TRADING LTD (1025-11111 Twigg Pl Richmond BC V6V 0B7, Canada); банк Royal Bank of Canada (RBC), SWIFT ROYCCAT2, счёт 4004875; назначение Invoice № PI 202608-259 from 01.09.2026; курс 83,0415 → 2 864 931,75 ₽; комиссия агента 34 379,18 ₽; срок 2–3 банковских дня. ⚠️ Компания-плательщик не названа — 🔴.",
     "rubles_received": null,
     "statementRef": null,
@@ -5081,8 +5081,8 @@
     "exchange_to": "VDX",
     "vdx_rate": "83.15 / 83.15",
     "received_usdt": "34012.38 / 408.15",
-    "sent_usdt": null,
-    "notes": "ПП на VDX №98 от 02.12.2026 (2 864 931,75 ₽ — номер из документа ПП) — 📄 ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №98 от 02.12.2026, ИСПОЛНЕНО 02.12.2026 (ПАО Сбербанк, БИК 045354601, ЭП Бухара Е.А.): ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840, счёт 40702810246000015069) → ООО «VDX SERVICES - FZCO» (ИНН 9909710068, ПАО «Банк ПСБ», БИК 044525555, счёт 40807810000000015414), 2 864 931,75 ₽; {VO11100} «Оплата по агентскому договору № 260424-003 от 24.04.2026 для исполнения Поручения № 6 от 02.12.2026 (тело платежа согл. инвойсу № Pl-202608-259 от 01.09.2026 за оборудование)», НДС не облагается. = тело. ПП на VDX №99 от 02.12.2026 (34 379,18 ₽ — номер из документа ПП) — 📄 ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №99 от 02.12.2026, ИСПОЛНЕНО 02.12.2026 (ПАО Сбербанк, БИК 045354601, ЭП Бухара Е.А.): ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840, счёт 40702810246000015069) → ООО «VDX SERVICES - FZCO» (ИНН 9909710068, ПАО «Банк ПСБ», БИК 044525555, счёт 40807810000000015414), 34 379,18 ₽; {VO21100} «Оплата по агентскому договору № 260424-003 от 24.04.2026 для исполнения Поручения № 6 от 02.12.2026 (вознаграждение агента)», НДС не облагается. = агентское 1,2% (2 864 931,75 × 1,2%). | 📄 02.12.2026 (📨 Молодежь · t15495 · 34 500 USD Архимед, файл «payment order 34500 USD.docx») — PAYMENT ORDER: сумма 34 500 USD; получатель CAN TECHNOMED TRADING LTD. (1025-11111 Twigg Pl, Richmond BC V6V 0B7, Canada); банк Royal Bank of Canada (RBC), 1789 Lonsdale AVE., North Vancouver, BC, V7M 2J6, Canada, SWIFT ROYCCAT2, счёт 4004875; назначение «Payment for invoice Pl-202608-259 from 01/09/2026». Совпадает с поручением №6 и строкой r125; реквизиты подтверждены. | 📄 01.09.2026 (📨 Молодежь · t15495 · 34 500 USD Архимед, файл «Estimate PI-202608-259 (3).pdf») — PROFORMA INVOICE PI-202608-259 от 01.09.2026 (exp. 08.09.2026): CAN TECHNOMED TRADING LTD. (1025-11111 Twigg Pl, Richmond BC V6V 0B7; GST/HST 857737878; accounting@technomed-medical.com), SHIP TO PQ8 GROUP LIMITED; Transmitter high-frequency TBX-2 series 5T for MRI scanner by Siemens Medical Solutions, OEM 10683697, ref 9906975 — 1 × 34 500,00 USD; итого USD 34 500,00; 100% in advance, EXW Toronto; Wire: CAN TECHNOMED TRADING LTD., Royal Bank of Canada, SWIFT ROYCCAT2, institution 003, transit 04000, account 4004875, 1789 Lonsdale AVE., North Vancouver, BC, V7M 2J6, Canada. Совпадает с поручением №6 и строкой r125; SHIP TO — PQ8 GROUP LIMITED (компания-плательщик в строке не подтверждена).",
+    "sent_usdt": 34633.5,
+    "notes": "ПП на VDX №98 от 02.12.2026 (2 864 931,75 ₽ — номер из документа ПП) — 📄 ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №98 от 02.12.2026, ИСПОЛНЕНО 02.12.2026 (ПАО Сбербанк, БИК 045354601, ЭП Бухара Е.А.): ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840, счёт 40702810246000015069) → ООО «VDX SERVICES - FZCO» (ИНН 9909710068, ПАО «Банк ПСБ», БИК 044525555, счёт 40807810000000015414), 2 864 931,75 ₽; {VO11100} «Оплата по агентскому договору № 260424-003 от 24.04.2026 для исполнения Поручения № 6 от 02.12.2026 (тело платежа согл. инвойсу № Pl-202608-259 от 01.09.2026 за оборудование)», НДС не облагается. = тело. ПП на VDX №99 от 02.12.2026 (34 379,18 ₽ — номер из документа ПП) — 📄 ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №99 от 02.12.2026, ИСПОЛНЕНО 02.12.2026 (ПАО Сбербанк, БИК 045354601, ЭП Бухара Е.А.): ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840, счёт 40702810246000015069) → ООО «VDX SERVICES - FZCO» (ИНН 9909710068, ПАО «Банк ПСБ», БИК 044525555, счёт 40807810000000015414), 34 379,18 ₽; {VO21100} «Оплата по агентскому договору № 260424-003 от 24.04.2026 для исполнения Поручения № 6 от 02.12.2026 (вознаграждение агента)», НДС не облагается. = агентское 1,2% (2 864 931,75 × 1,2%). | 📄 02.12.2026 (📨 Молодежь · t15495 · 34 500 USD Архимед, файл «payment order 34500 USD.docx») — PAYMENT ORDER: сумма 34 500 USD; получатель CAN TECHNOMED TRADING LTD. (1025-11111 Twigg Pl, Richmond BC V6V 0B7, Canada); банк Royal Bank of Canada (RBC), 1789 Lonsdale AVE., North Vancouver, BC, V7M 2J6, Canada, SWIFT ROYCCAT2, счёт 4004875; назначение «Payment for invoice Pl-202608-259 from 01/09/2026». Совпадает с поручением №6 и строкой r125; реквизиты подтверждены. | 📄 01.09.2026 (📨 Молодежь · t15495 · 34 500 USD Архимед, файл «Estimate PI-202608-259 (3).pdf») — PROFORMA INVOICE PI-202608-259 от 01.09.2026 (exp. 08.09.2026): CAN TECHNOMED TRADING LTD. (1025-11111 Twigg Pl, Richmond BC V6V 0B7; GST/HST 857737878; accounting@technomed-medical.com), SHIP TO PQ8 GROUP LIMITED; Transmitter high-frequency TBX-2 series 5T for MRI scanner by Siemens Medical Solutions, OEM 10683697, ref 9906975 — 1 × 34 500,00 USD; итого USD 34 500,00; 100% in advance, EXW Toronto; Wire: CAN TECHNOMED TRADING LTD., Royal Bank of Canada, SWIFT ROYCCAT2, institution 003, transit 04000, account 4004875, 1789 Lonsdale AVE., North Vancouver, BC, V7M 2J6, Canada. Совпадает с поручением №6 и строкой r125; SHIP TO — PQ8 GROUP LIMITED (компания-плательщик в строке не подтверждена). | 🧾 04.12.2026 (📨 ПП компании Q8/Z-source, файл «34500.00.pdf») — BONBILL Payment Certificate: PQ18 Limited → CAN TECHNOMED TRADING LTD., USD 34 500,00, инвойс PI202608259 (InvoicePl202608259DD01092026ForMedGoods), Royal Bank of Canada, счёт 4004875; Payment Time 04.12.2026 15:50:03; Transaction ID O2128758719071256576729. Исполнение по строке 125 (поручение №6); строка 🟢.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -5092,7 +5092,16 @@
       "messageId": null
     },
     "rowId": "mol-000381",
-    "pp_on_exchanger": "98 / 99"
+    "pp_on_exchanger": "98 / 99",
+    "companySource": {
+      "source": "foreign_pp",
+      "file": null,
+      "txid": "O2128758719071256576729",
+      "ref": "183e67ffbfd8f551c1eb56febf4ec48918823bbe7002d13713ca713411eb3290",
+      "date": null
+    },
+    "companyVerified": true,
+    "companyProvisional": false
   },
   {
     "row": 126,
@@ -5137,7 +5146,7 @@
     "sum": 90000,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Вилог",
     "costFormula": "90 000,00 + 0,3% + 30 = 90 300,00 USDT",
     "extra": null,
