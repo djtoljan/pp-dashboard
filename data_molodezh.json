@@ -5434,7 +5434,7 @@
     "sum": 496500,
     "currency": "JPY",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Евразия Логистика",
     "costFormula": "496 500,00 / 160,496296345055 (FX Q8 04.12.2026: 1 USD = 160,496296345055 JPY) + 0,3% + 30 = 3 132,81",
     "extra": null,
