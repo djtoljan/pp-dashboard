@@ -5646,5 +5646,41 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000399"
+  },
+  {
+    "row": 143,
+    "date": "2026-12-04",
+    "sum": 3370,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PI-PRM 20261201",
+      "file": "input-3370_USD_INVOICE_BEIJING_YATAI_HUAHENG_TECHNOLOGY_CO_LTD_1_1.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000404",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PI-PRM 20261201",
+      "file": "input-3370_USD_INVOICE_BEIJING_YATAI_HUAHENG_TECHNOLOGY_CO_LTD_1_1.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
