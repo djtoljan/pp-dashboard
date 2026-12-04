@@ -5325,10 +5325,10 @@
     "date": "2026-12-04",
     "sum": 72000,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "ООО «ВТС»",
-    "costFormula": null,
+    "costFormula": "72 000,00 + 0,3% + 30 = 72 246,00 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5337,7 +5337,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": " 📄 04.12.2026 (📨 ВТС · t9088 · 72 000,00 USD / заявка 79942) — сумма 72 000,00 USD из сообщения оператора; поручение с реквизитами поставщика будет позже. | 📄 04.12.2026 (файл «инвойс услуги Би трейд 79942.pdf») — ИНВОЙС услуг ОсОО «БиТрейд Кей Джи» №79942 от 04.12.2026 (договор 27062025TК/1): покупатель ООО «ВТС», посреднические услуги по расчётам с иностранным поставщиком, 1 080,00 USD = 90 018,00 ₽, курс USD 83,3500. Ждём поручение с реквизитами поставщика — компания и цвет будут уточнены.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -5346,6 +5346,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "main-000670"
+    "rowId": "main-000670",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "Поручение №79942 от 04.12.2026",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
