@@ -4995,7 +4995,7 @@
     "vdx_rate": 83.15,
     "received_usdt": 13122.83,
     "sent_usdt": null,
-    "notes": "📄 01.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «JS INTERNATIONAL KOREA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5464 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 13 063,12 USD; ПП на VDX №5464 (1 092 255,80 ₽ — номер из документа ПП). Назначение {VO21400}: перечисление JS INTERNATIONAL KOREA по invoice 54210387624SVO (справочно) от 26.11.2026, поручение №36, агентский договор 09-02-3/26. Агентское вознаграждение — отдельная строка (row 121). | 💳 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «payment order 7.docx») — PAYMENT ORDER DATE 04/12/26: AMOUNT 13 063,12 USD, 100% afterpayment; BENEFICIARY JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238); KEB HANA BANK (35 Eulji-ro, Jung-gu, Seoul), SWIFT KOEXKRSE, счёт 756-910002-27038; PAYMENT PURPOSE: Payment for transport service under invoice 54210387624SVO dd 2026-11-26. Совпадает со строкой 122 (13 063,12 USD); новой строки нет.",
+    "notes": "📄 01.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «JS INTERNATIONAL KOREA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5464 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 13 063,12 USD; ПП на VDX №5464 (1 092 255,80 ₽ — номер из документа ПП). Назначение {VO21400}: перечисление JS INTERNATIONAL KOREA по invoice 54210387624SVO (справочно) от 26.11.2026, поручение №36, агентский договор 09-02-3/26. Агентское вознаграждение — отдельная строка (row 121). | 💳 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «payment order 7.docx») — PAYMENT ORDER DATE 04/12/26: AMOUNT 13 063,12 USD, 100% afterpayment; BENEFICIARY JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238); KEB HANA BANK (35 Eulji-ro, Jung-gu, Seoul), SWIFT KOEXKRSE, счёт 756-910002-27038; PAYMENT PURPOSE: Payment for transport service under invoice 54210387624SVO dd 2026-11-26. Совпадает со строкой 122 (13 063,12 USD); новой строки нет. | 📄 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «DEBIT NOTE 542-1038 7624.pdf») — DEBIT NOTE JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238): TO PQ18 LIMITED; INV(CR/DR) NO 54210387624SVO от 26.11.2026; DEBIT USD 13 063,12; состав: AIR FREIGHT 5,81 × 2 176 = 12 642,56; PER MAWB 50,00; HANDLING 0,06 × 2 176 = 130,56; AIR WAYBILL FEE 10,00; PICK UP 160,00; AIR PROFIT SHARE 70,00; SUBTOTAL/GRAND TOTAL 13 063,12; банк KEB HANA BANK, счёт 756-910002-27038, SWIFT KOEXKRSE. Сумма совпадает со строкой 122; новой строки нет.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -5491,5 +5491,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 138,
+    "date": "2026-12-03",
+    "sum": 3785000,
+    "currency": "JPY",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Евразия Логистика",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "💳 04.12.2026 (📨 Молодежь · t15673 · 3 785 000 JPY+496 500 JPY Евразия логистика, файл «payment order_3785000 JPY.docx») — PAYMENT ORDER DATE 03/12/2026: AMOUNT 3 785 000,00 JPY; BENEFICIARY S.K TRADING CO., LTD (5-13-3, Yutaka-cho, Kasukabe-shi, Saitama-ken, Japan); банк MUFG BANK, LTD. (Saitama-ken, Kasukabe-shi), SWIFT BOTKJPJT, счёт 0900067; PAYMENT PURPOSE: Payment inv 360505 dd 02.12.2026. Клиент Евразия Логистика; компания-плательщик не названа — 🔴; инвойс 360505 ждём.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "payment order_3785000 JPY.docx от 03.12.2026 (инв. 360505)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000394"
   }
 ]
