@@ -5401,5 +5401,27 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000672"
+  },
+  {
+    "row": 136,
+    "date": "2026-12-04",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ООО ЕТЕ",
+    "costFormula": null,
+    "extra": "💸 04.12.2026 (📨 Отправки рублей ПП.) — задание: с БиТрейд (ВТБ) на Альмено 2 240 000,00 ₽ — транспортные услуги, заявка 85, доки на вход O:\\\\_обмен\\\\СВЕРКИ\\\\СВЕРКИ ОКСАНЫ\\\\ВЭД\\\\БиТрейдКейДжи\\\\ВТС ЕТЕ\\\\вход 01.12.26. Отправка не подтверждена — sent_rubles_vdx/exchange_to не ставил, 🔵, ждём ПП/выписку.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000673"
   }
 ]
