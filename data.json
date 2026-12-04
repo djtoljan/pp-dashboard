@@ -4721,7 +4721,7 @@
     "sum": 25228.02,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "ООО «Балтмаркет»",
     "costFormula": "(25 228,02 × 1,0025 + 80) × 1,08382 = 27 497,69",
     "extra": null,
