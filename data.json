@@ -5319,5 +5319,33 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 133,
+    "date": "2026-12-04",
+    "sum": 72000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ООО «ВТС»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "t9088 · заявка 79942 · сообщение 68519: 72 000,00 USD; поручение с реквизитами поставщика ожидается",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000670"
   }
 ]
