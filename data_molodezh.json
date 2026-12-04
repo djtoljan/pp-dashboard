@@ -5033,8 +5033,8 @@
     "date": "2026-12-02",
     "sum": 153500,
     "currency": "EUR",
-    "company": "Q8 Group Limited",
-    "color": "FFFFFFFF",
+    "company": "PQ18",
+    "color": "FF92D050",
     "clientName": "Архимед",
     "costFormula": "153 500,00 / 0,921857265129 (FX Q8 BONBILL 04.12.2026 15:39:45: 1 USD = 0,921857265129 EUR) + 0,3% + 30 = 167 041,21",
     "extra": "📄 02.12.2026 (📨 Молодежь · t15494 · 153 500 EUR Архимед, файл «поручение № 5.pdf») — ПОРУЧЕНИЕ №5 от 02.12.2026 (Transfer request No. 5, Приложение №1 к Агентскому договору №260424-003 от 24.04.2026): принципал ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840) → агент ООО «VDX SERVICES - FZCO». Сумма 153 500,00 EUR; получатель TEHGAZ URUNLERI NAKLIYAT IC DIS TICARET VE SANAYI LIMITED SIRKETI (Cumhuriyet blv Bati A-B Blok No 77/A/95, Izmit/Kocaeli, Turkey); банк Garanti Bankasi, IBAN TR87 0006 2001 1480 0009 0811 51, SWIFT TGBATRISXXX; назначение Invoice № 0016 dd 01.12.2026; курс 90,4654 → 13 886 438,90 ₽; комиссия агента 138 864,39 ₽; срок 2–3 банковских дня. ⚠️ Компания-плательщик не названа — 🔴.",
@@ -5057,13 +5057,14 @@
     "rowId": "mol-000380",
     "pp_on_exchanger": "96 / 97",
     "companySource": {
-      "source": "invoice",
-      "date": "2026-12-01",
+      "source": "foreign_pp",
+      "file": "153500.00.pdf",
+      "txid": "O2128757478983335936685",
       "ref": null,
-      "file": "INVOICE 153500 К EUR на агента.docx"
+      "date": null
     },
-    "companyProvisional": true,
-    "companyVerified": false
+    "companyProvisional": false,
+    "companyVerified": true
   },
   {
     "row": 125,
@@ -5157,7 +5158,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 02.12.2026 (📨 Молодежь · t15480 · «90 000 USD Welog», файл «PO 90000 USD Foshan Xubao Import And Export CO.,LTD.docx») — PAYMENT ORDER/PO: Beneficiary Foshan Xubao Import And Export CO.,LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA); bank AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH (NO.3-4 BLDG NO.2 TONGXING ROAD, CHANCHENG, FOSHAN, GUANGDONG, CHINA), SWIFT ABOCCNBJ190, account 44423301040014020; amount 90 000,00 USD. Компания-плательщик не названа — 🔴; сумма 90 000 USD из PO/сообщения. | 📄 30.10.2026 (📨 Молодежь · t15480 · «90 000 USD Welog», файл «90000_USD_INVOICE_Foshan_Xubao_Import_And_Export_CO_,LTD_1.pdf») — PROFORMA INVOICE EXP M10-2026-025 от 30.10.2026: Buyer PQ18 Limited, Seller Foshan Xubao Import And Export CO.,LTD; товары (ручки/профили, 18 000 pcs), итого 90 000,00 USD; банк AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH, SWIFT ABOCCNBJ190, счёт 44423301040014020, CNAPS 103588042208. Сумма совпадает со строкой; компания PQ18.",
+    "notes": "📄 02.12.2026 (📨 Молодежь · t15480 · «90 000 USD Welog», файл «PO 90000 USD Foshan Xubao Import And Export CO.,LTD.docx») — PAYMENT ORDER/PO: Beneficiary Foshan Xubao Import And Export CO.,LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA); bank AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH (NO.3-4 BLDG NO.2 TONGXING ROAD, CHANCHENG, FOSHAN, GUANGDONG, CHINA), SWIFT ABOCCNBJ190, account 44423301040014020; amount 90 000,00 USD. Компания-плательщик не названа — 🔴; сумма 90 000 USD из PO/сообщения. | 📄 30.10.2026 (📨 Молодежь · t15480 · «90 000 USD Welog», файл «90000_USD_INVOICE_Foshan_Xubao_Import_And_Export_CO_,LTD_1.pdf») — PROFORMA INVOICE EXP M10-2026-025 от 30.10.2026: Buyer PQ18 Limited, Seller Foshan Xubao Import And Export CO.,LTD; товары (ручки/профили, 18 000 pcs), итого 90 000,00 USD; банк AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH, SWIFT ABOCCNBJ190, счёт 44423301040014020, CNAPS 103588042208. Сумма совпадает со строкой; компания PQ18. | 🧾 04.12.2026 (📨 ПП компании Q8/Z-source, файл «90000.00.pdf») — BONBILL Payment Certificate: PQ18 Limited → Foshan Xubao Import And Export CO.,LTD, USD 90 000,00, инвойс EXPM102026025 (InvoiceEXPM102026025DD30102026ForFurnitureFitting), Agricultural Bank of China, счёт 44423301040014020; Payment Time 04.12.2026 15:47:50; Transaction ID O2128758161136549888776. Исполнение по строке 127; 🟢.",
     "calc": null,
     "sumSource": {
       "source": "order",
