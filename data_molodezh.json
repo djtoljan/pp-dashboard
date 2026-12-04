@@ -4933,7 +4933,7 @@
     "date": "2026-12-01",
     "sum": 40000,
     "currency": "EUR",
-    "company": null,
+    "company": "ATB",
     "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": null,
@@ -4945,7 +4945,7 @@
     "vdx_rate": 83.15,
     "received_usdt": 44120.74,
     "sent_usdt": null,
-    "notes": "📄 01.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «M&M Militzer & Muench Latvia SIA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5466 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 40 000 EUR (курс ≈ 91,81 ₽/EUR), ПП на VDX №5466 (3 672 312,00 ₽ — номер из документа ПП). Назначение: перечисление M&M Militzer & Muench Latvia SIA по invoice № A11.26/285 (справочно) от 23.11.2026, контракт № FLK011026, агентский договор № 09-02-3/26. | 📄 04.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «InvoiceNoA11.26_285 _ 40000 EUR.pdf») — инвойс № A11.26/285 от 23.11.2026, DUE 08.12.2026: поставщик M&M Militzer & Muench Latvia SIA (Rīga; VAT LV40003878585; Commerzbank AG Hof, SWIFT COBADEFFXXX, IBAN DE93780400810789106200 EUR) → плательщик ATB Service GmbH (Berlin; VAT DE463202384); Freight charges 40 000,00 EUR, reverse charge EU VAT; Sequence OZOA11.26/285. Подтверждает сделку 40 000 EUR (ПП на VDX №5466); новой строки нет. | 💳 04.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «Payment_Order_37.docx») — payment order DATE 01/12/26: AMOUNT 40 000,00 EUR, BENEFICIARY M&M Militzer & Muench Latvia SIA (Zemitāna iela 9, LV-1012 Rīga), Commerzbank AG Hof branch, SWIFT COBADEFFXXX, IBAN DE93780400810789106200; PAYMENT PURPOSE: payment under invoice A11.26/285 dd 2026-11-23. Подтверждает сделку 40 000 EUR (ПП на VDX №5466); новой строки нет.",
+    "notes": "📄 01.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «M&M Militzer & Muench Latvia SIA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5466 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 40 000 EUR (курс ≈ 91,81 ₽/EUR), ПП на VDX №5466 (3 672 312,00 ₽ — номер из документа ПП). Назначение: перечисление M&M Militzer & Muench Latvia SIA по invoice № A11.26/285 (справочно) от 23.11.2026, контракт № FLK011026, агентский договор № 09-02-3/26. | 📄 04.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «InvoiceNoA11.26_285 _ 40000 EUR.pdf») — инвойс № A11.26/285 от 23.11.2026, DUE 08.12.2026: поставщик M&M Militzer & Muench Latvia SIA (Rīga; VAT LV40003878585; Commerzbank AG Hof, SWIFT COBADEFFXXX, IBAN DE93780400810789106200 EUR) → плательщик ATB Service GmbH (Berlin; VAT DE463202384); Freight charges 40 000,00 EUR, reverse charge EU VAT; Sequence OZOA11.26/285. Подтверждает сделку 40 000 EUR (ПП на VDX №5466); новой строки нет. | 💳 04.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «Payment_Order_37.docx») — payment order DATE 01/12/26: AMOUNT 40 000,00 EUR, BENEFICIARY M&M Militzer & Muench Latvia SIA (Zemitāna iela 9, LV-1012 Rīga), Commerzbank AG Hof branch, SWIFT COBADEFFXXX, IBAN DE93780400810789106200; PAYMENT PURPOSE: payment under invoice A11.26/285 dd 2026-11-23. Подтверждает сделку 40 000 EUR (ПП на VDX №5466); новой строки нет. | 💳 04.12.2026 (📨 Ордера и Расчеты, файл «INV 40 000,00 EUR (2).pdf», текст «Payment from ATB») — ПЛАТЁЖНЫЙ ОРДЕР: Payment from ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, DE463202384); получатель M&M Militzer & Muench Latvia SIA (Zemitāna iela 9, LV-1012 Rīga, ID 40003878585, VAT LV40003878585); банк Commerzbank AG Hof branch, SWIFT COBADEFFXXX, IBAN DE93780400810789106200; Payment details: Payment under invoice A11.26/285 dd 2026-11-23; Amount 40 000,00 EUR; OUR. Инвойс A11.26/285 от 23.11.2026 (Freight charges 40 000,00 EUR, reverse charge EU VAT, due 08.12.2026) подтверждён; компания ATB по ордеру.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -4954,7 +4954,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000376"
+    "rowId": "mol-000376",
+    "companySource": {
+      "source": "order",
+      "date": "04.12.2026",
+      "ref": "Payment from ATB",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 121,
