@@ -5292,7 +5292,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "ООО «ВТС»",
-    "costFormula": null,
+    "costFormula": "63 897,00 + 0,3% + 30 = 64 118,69",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5301,7 +5301,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 04.12.2026 (📨 ВТС · t9063 · 63 897,00 USD / заявка 79286 (2 ч), 5 поставщиков, файл «Поручение 79286 2ч.pdf») — ПОРУЧЕНИЕ №79286 от 04.12.2026 (Transfer request, приложение №2 к договору 27062025TК/1 от 24.06.2025): ООО «ВТС» → ОсОО «БиТрейд Кей Джи»; 63 897,00 USD; получатель PQ18 LIMITED (DBS Bank (Hong Kong) Limited, счёт 79807119597, SWIFT DHBKHKHH; 18/F, The Center, 99 Queen's Road Central, Hong Kong); назначение — инвойс №79286 от 30.11.2026, Sales Contract №301126 dd 30.11.2026; курс 83,3500 → 5 325 814,95 ₽; комиссия агента 1,5% + 500 USD = 1 458,46 USD / 121 562,22 ₽. Общее поручение на 5 поставщиков. | 📄 04.12.2026 (файл «инвойс услуги Би трейд 79286 2ч.pdf») — ИНВОЙС услуг ОсОО «БиТрейд Кей Джи» №79286 от 04.12.2026 (договор 27062025TК/1): покупатель ООО «ВТС», посреднические услуги по расчётам с иностранным поставщиком, 1 458,46 USD = 121 562,22 ₽, курс USD 83,3500 (1,5% от 63 897 + 500 USD за 5 поставщиков). | 📄 04.12.2026 (файл «PIQ102026112705.pdf») — PROFORMA INVOICE Shenzhen Pilot Tech Dev Ltd (PI/Q10/2026112705 от 27.11.2026) → PQ18 Limited: CP-7841-K9 Cisco 4×100=400; HUSMR3232ASS204 HGST 2×700=1 400; CP-7821-K9 Cisco 150×110=16 500; итого 18 300,00 USD. Один из 5 поставщиков по заявке 79286; бенефициар Shenzhen Pilot Tech Dev Ltd, JPMorgan Chase Bank N.A., Hong Kong Branch, счёт 63001215662, SWIFT CHASHKHHXXX. |  | 📄 04.12.2026 (файл «PITA-41-112526.pdf») — COMMERCIAL INVOICE TOPSTAR TECH LIMITED (PITA-41-112526 от 25.11.2026) → PQ18 Limited: HDD/SSD/RAM (P49034-B21 7×945=6 615; 601778-002 115; ST4000NM0025 125; P06187-001 120; MTA36ASF8G72PZ-3G2E1 610; 842783-003 480; доставка SF 5); итого 8 070,00 USD, оплата ALIPAY. Один из 5 поставщиков по заявке 79286; бенефициар TOPSTAR TECH LIMITED, OCBC Bank (HK) Limited, счёт 888000163075720, SWIFT WIHBHKHHXXX. |  | 📄 04.12.2026 (файл «PI-XMY-SET261126-01.pdf») — PROFORMA INVOICE Beijing Xinmingyuan Technology CO., LTD (PI-XMY-SET261126-01 от 26.11.2026) → PQ18 Limited: C1300-8FP-2G 2×675=1 350; C9200-NM-4X= 3×600=1 800; CP-8845-K9 4×220=880; C9300-NM-8X 1×652=652; итого 4 682,00 USD, оплата TT; бенефициар Beijing Xinmingyuan Technology Co.,Ltd, DBS Bank (Hong Kong) Limited, счёт 79807122214, SWIFT DHBKHKHH. Третий из 5 поставщиков по заявке 79286.",
     "calc": null,
     "sumSource": {
       "source": "order",
