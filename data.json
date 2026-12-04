@@ -4950,7 +4950,7 @@
     "date": "2026-12-02",
     "sum": 48639.03,
     "currency": "USD",
-    "company": "PQ18",
+    "company": "TOMO",
     "color": "FFFFFF00",
     "clientName": "ВТС",
     "costFormula": "(48 639,03 + 100) × 1,005 = 48 983,00",
@@ -4973,13 +4973,14 @@
     },
     "rowId": "main-000657",
     "companySource": {
-      "source": "invoice",
-      "date": "2026-12-01",
-      "ref": null,
-      "file": "RTB26-02HK.pdf"
+      "source": "foreign_pp",
+      "file": "48639.03_USD_85012.pdf",
+      "txid": null,
+      "ref": "202612031957519294",
+      "date": null
     },
-    "companyProvisional": true,
-    "companyVerified": false,
+    "companyProvisional": false,
+    "companyVerified": true,
     "pp_on_exchanger": "240",
     "costSource": "operator",
     "costSourceRef": {
