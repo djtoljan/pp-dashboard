@@ -5233,7 +5233,7 @@
     "currency": "EUR",
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
-    "clientName": null,
+    "clientName": "Tez Iz",
     "costFormula": null,
     "extra": "ORDER (PAYMENT FOR INVOICE 96004366): Beneficiary ELANTAS Europe S.r.l. (Strada Antolini 1, 43044 Collecchio (PR), Italy); Intesa Sanpaolo S.p.A. (Piazza Cesare Battisti 1, 43121 Parma, Italy), SWIFT BCITITMM, счёт IT04Q0306912765100000003909; Remarks PAYMENT FOR INVOICE 96004366; EUR 111 132,00; Payer Z SOURCE LIMITED. PROFORMA INVOICE 96004366 от 19.11.2026: FORMVAR 2440-3500 15 120 KG × 5,35 = 80 892,00 EUR; N35 A 3 360 KG × 9,00 = 30 240,00 EUR; итого 111 132,00 EUR; payment in advance, срок до 19.11.2026. Клиент не назван — Main.",
     "rubles_received": null,
