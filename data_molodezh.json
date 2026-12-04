@@ -4991,10 +4991,10 @@
     "date": "2026-12-01",
     "sum": 13063.12,
     "currency": "USD",
-    "company": null,
-    "color": "FFFFFFFF",
+    "company": "PQ18",
+    "color": "FF92D050",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "13063.12 × 1.003 + 30 = 13132.31",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5002,8 +5002,8 @@
     "exchange_to": "VDX",
     "vdx_rate": 83.15,
     "received_usdt": 13122.83,
-    "sent_usdt": null,
-    "notes": "📄 01.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «JS INTERNATIONAL KOREA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5464 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 13 063,12 USD; ПП на VDX №5464 (1 092 255,80 ₽ — номер из документа ПП). Назначение {VO21400}: перечисление JS INTERNATIONAL KOREA по invoice 54210387624SVO (справочно) от 26.11.2026, поручение №36, агентский договор 09-02-3/26. Агентское вознаграждение — отдельная строка (row 121). | 💳 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «payment order 7.docx») — PAYMENT ORDER DATE 04/12/26: AMOUNT 13 063,12 USD, 100% afterpayment; BENEFICIARY JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238); KEB HANA BANK (35 Eulji-ro, Jung-gu, Seoul), SWIFT KOEXKRSE, счёт 756-910002-27038; PAYMENT PURPOSE: Payment for transport service under invoice 54210387624SVO dd 2026-11-26. Совпадает со строкой 122 (13 063,12 USD); новой строки нет. | 📄 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «DEBIT NOTE 542-1038 7624.pdf») — DEBIT NOTE JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238): TO PQ18 LIMITED; INV(CR/DR) NO 54210387624SVO от 26.11.2026; DEBIT USD 13 063,12; состав: AIR FREIGHT 5,81 × 2 176 = 12 642,56; PER MAWB 50,00; HANDLING 0,06 × 2 176 = 130,56; AIR WAYBILL FEE 10,00; PICK UP 160,00; AIR PROFIT SHARE 70,00; SUBTOTAL/GRAND TOTAL 13 063,12; банк KEB HANA BANK, счёт 756-910002-27038, SWIFT KOEXKRSE. Сумма совпадает со строкой 122; новой строки нет.",
+    "sent_usdt": 13132.31,
+    "notes": "📄 01.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «JS INTERNATIONAL KOREA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5464 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 13 063,12 USD; ПП на VDX №5464 (1 092 255,80 ₽ — номер из документа ПП). Назначение {VO21400}: перечисление JS INTERNATIONAL KOREA по invoice 54210387624SVO (справочно) от 26.11.2026, поручение №36, агентский договор 09-02-3/26. Агентское вознаграждение — отдельная строка (row 121). | 💳 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «payment order 7.docx») — PAYMENT ORDER DATE 04/12/26: AMOUNT 13 063,12 USD, 100% afterpayment; BENEFICIARY JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238); KEB HANA BANK (35 Eulji-ro, Jung-gu, Seoul), SWIFT KOEXKRSE, счёт 756-910002-27038; PAYMENT PURPOSE: Payment for transport service under invoice 54210387624SVO dd 2026-11-26. Совпадает со строкой 122 (13 063,12 USD); новой строки нет. | 📄 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «DEBIT NOTE 542-1038 7624.pdf») — DEBIT NOTE JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238): TO PQ18 LIMITED; INV(CR/DR) NO 54210387624SVO от 26.11.2026; DEBIT USD 13 063,12; состав: AIR FREIGHT 5,81 × 2 176 = 12 642,56; PER MAWB 50,00; HANDLING 0,06 × 2 176 = 130,56; AIR WAYBILL FEE 10,00; PICK UP 160,00; AIR PROFIT SHARE 70,00; SUBTOTAL/GRAND TOTAL 13 063,12; банк KEB HANA BANK, счёт 756-910002-27038, SWIFT KOEXKRSE. Сумма совпадает со строкой 122; новой строки нет. | 🧾 04.12.2026 (📨 ПП компании Q8/Z-source, файл «13063.12.pdf») — BONBILL Payment Certificate: PQ18 Limited → JS INTERNATIONAL KOREA, USD 13 063,12, инвойс 54210387624SVO (Invoice54210387624SVODD26112026ForTransportServices), KEB HANA BANK, счёт 75691000227038; Payment Time 04.12.2026 17:19:44; Transaction ID O2128781288348450816574. Исполнение по строке 122; 🟢.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -5012,7 +5012,16 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000378"
+    "rowId": "mol-000378",
+    "companySource": {
+      "source": "foreign_pp",
+      "file": "13063.12.pdf",
+      "txid": "O2128781288348450816574",
+      "ref": null,
+      "date": null
+    },
+    "companyVerified": true,
+    "companyProvisional": false
   },
   {
     "row": 123,
@@ -5506,7 +5515,7 @@
     "sum": 3785000,
     "currency": "JPY",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Евразия Логистика",
     "costFormula": "3 785 000,00 / 160,486431950114 (FX Q8 04.12.2026: 1 USD = 160,486431950114 JPY) + 0,3% + 30 = 23 685,30",
     "extra": null,
