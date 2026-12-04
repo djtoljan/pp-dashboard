@@ -5497,8 +5497,8 @@
     "date": "2026-12-03",
     "sum": 3785000,
     "currency": "JPY",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Евразия Логистика",
     "costFormula": null,
     "extra": null,
@@ -5509,7 +5509,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "💳 04.12.2026 (📨 Молодежь · t15673 · 3 785 000 JPY+496 500 JPY Евразия логистика, файл «payment order_3785000 JPY.docx») — PAYMENT ORDER DATE 03/12/2026: AMOUNT 3 785 000,00 JPY; BENEFICIARY S.K TRADING CO., LTD (5-13-3, Yutaka-cho, Kasukabe-shi, Saitama-ken, Japan); банк MUFG BANK, LTD. (Saitama-ken, Kasukabe-shi), SWIFT BOTKJPJT, счёт 0900067; PAYMENT PURPOSE: Payment inv 360505 dd 02.12.2026. Клиент Евразия Логистика; компания-плательщик не названа — 🔴; инвойс 360505 ждём.",
+    "notes": "💳 04.12.2026 (📨 Молодежь · t15673 · 3 785 000 JPY+496 500 JPY Евразия логистика, файл «payment order_3785000 JPY.docx») — PAYMENT ORDER DATE 03/12/2026: AMOUNT 3 785 000,00 JPY; BENEFICIARY S.K TRADING CO., LTD (5-13-3, Yutaka-cho, Kasukabe-shi, Saitama-ken, Japan); банк MUFG BANK, LTD. (Saitama-ken, Kasukabe-shi), SWIFT BOTKJPJT, счёт 0900067; PAYMENT PURPOSE: Payment inv 360505 dd 02.12.2026. Клиент Евразия Логистика; компания-плательщик не названа — 🔴; инвойс 360505 ждём. | 📄 04.12.2026 (📨 Заявки PQ18, файл «106 AD0312-1_invoice.pdf») — инвойс S.K Trading #360505 от 02.12.2026, due 15.12.2026, 100% advance: Bill To PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK; счёт 79807119597, DBS Bank HK DHBKHKHH); SUBARU FORESTER SKE-151075, 1 × 3 785 000 JPY; Subtotal/TOTAL ¥3 785 000; банк MUFG BANK, LTD., Kasukabe branch (630), счёт 0900067, SWIFT BOTKJPJT. Сумма совпадает со строкой 138; компания PQ18 по инвойсу предварительно.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -5518,6 +5518,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000394"
+    "rowId": "mol-000394",
+    "companySource": {
+      "source": "invoice",
+      "date": "02.12.2026",
+      "ref": "360505",
+      "file": "106 AD0312-1_invoice.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
