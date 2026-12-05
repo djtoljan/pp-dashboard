@@ -5422,10 +5422,10 @@
     "date": "2026-12-03",
     "sum": 20705.88,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "20 705,88 + 0,3% + 30 = 20 798,00 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5434,7 +5434,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №711 от 03.12.2026 (1 747 694,92 ₽ — номер из документа ПП) ИСПОЛНЕН 03.12.2026 19:20:18 (Филиал «Центральный» Банка ВТБ): ООО «ВИЛОГ» (ИНН 7842215200, счёт 40702810717350002199) → ВиДиИкс Сервисез - ФЗКО (ИНН 9909710068, ПАО ПСБ Ярославль, счёт 40807810000000015414), 1 747 694,92 ₽. {VO11100} Частичная оплата за товар по инвойсу №MSP-012-DD2610338 от 02.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000), по курсу 84,4052 ≈ 20 705,88 USD. НДС не облагается. ⚠️ заявки нет — 🔵 отправка на VDX без заявки.",
+    "notes": "ПП на VDX №711 от 03.12.2026 (1 747 694,92 ₽ — номер из документа ПП) ИСПОЛНЕН 03.12.2026 19:20:18 (Филиал «Центральный» Банка ВТБ): ООО «ВИЛОГ» (ИНН 7842215200, счёт 40702810717350002199) → ВиДиИкс Сервисез - ФЗКО (ИНН 9909710068, ПАО ПСБ Ярославль, счёт 40807810000000015414), 1 747 694,92 ₽. {VO11100} Частичная оплата за товар по инвойсу №MSP-012-DD2610338 от 02.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000), по курсу 84,4052 ≈ 20 705,88 USD. НДС не облагается. ⚠️ заявки нет — 🔵 отправка на VDX без заявки. | 📄 05.12.2026 (📨 Молодежь · t15724 · 20 705,88 USD Вилог, файл «20705,88_USD_INVOICE_XINJIAYEHK_ELECTRONICS_TECHNOLOGY_CO_,LIMITED.pdf») — Proforma Invoice PI NO. DD2610338 (order date 21.10.2026): XINJIAYE(HK) ELECTRONICS TECHNOLOGY CO., LIMITED (HSBC Hong Kong, счёт 561-722117-838, SWIFT HSBCHKHHHKH) → PQ18 Limited; печатные платы (PCB), TOTAL(USD) 20 705,88. Совпадает с инвойсом № MSP-012-DD2610338 от 02.12.2026 из ПП на VDX № 711 — та же сделка строки 135, отдельная строка не создаётся.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -5443,7 +5443,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000391"
+    "rowId": "mol-000391",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Proforma Invoice PI NO. DD2610338",
+      "file": "20705,88_USD_INVOICE_XINJIAYEHK.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 136,
