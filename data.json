@@ -5442,8 +5442,8 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
-    "calc": null,
+    "notes": "📄 06.12.2026 (📨 Заявки Z-Source): PROFORMA INVOICE UA Packaging PI №EU920-0001-9406 dd 01.12.2026 (PO EU920-26022026) — 10 000 флаконов PL058-PE3264-50, итого 8 000,00 USD; beneficiary UA Packaging (Hong Kong) Co., Ltd, Nanyang Commercial Bank Ltd., SWIFT NYCBHKHH, счёт 04347692074385; payment order dd 03.12.2026 подтверждает реквизиты. Клиент не указан — строка в Main до уточнения.",
+    "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
       "ref": "EU920-0001-9406",
