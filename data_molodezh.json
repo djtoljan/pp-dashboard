@@ -4926,7 +4926,8 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000375"
+    "rowId": "mol-000375",
+    "pp_on_exchanger": "5467"
   },
   {
     "row": 120,
@@ -4962,7 +4963,8 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "5466"
   },
   {
     "row": 121,
@@ -4984,7 +4986,8 @@
     "notes": "📄 01.12.2026 (📨 Молодежь · t15448 · файл «VDX.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5465 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль) — агентское вознаграждение по поручению № 36 от 01.12.2026 (агентский договор, дата 09.02.2026); ПП на VDX №5465 (24 745,21 ₽ — номер из документа ПП). Тело сделки 13 063,12 USD (справочно) — придёт отдельным ПП. | ✅ Тело пришло отдельным ПП №5464 от 01.12.2026 (1 092 255,80 ₽) — см. r122; сделка 13 063,12 USD (справочно).",
     "calc": null,
     "sumSource": null,
-    "rowId": "mol-000377"
+    "rowId": "mol-000377",
+    "pp_on_exchanger": "5465"
   },
   {
     "row": 122,
@@ -5021,7 +5024,8 @@
       "date": null
     },
     "companyVerified": true,
-    "companyProvisional": false
+    "companyProvisional": false,
+    "pp_on_exchanger": "5464"
   },
   {
     "row": 123,
@@ -5043,7 +5047,8 @@
     "notes": "ПП на VDX №712 от 01.12.2026 (7 623 000 ₽ — номер из документа ПП) | ПП №712 от 01.12.2026 ИСПОЛНЕН 01.12.2026 в 18:42:22 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411): ООО «АВЛОГ» (ИНН 7805808900, счёт 40702810326710001396) → LLC «VDX SERVICES - FZCO» (ИНН 9909710068, ПАО «Банк ПСБ» Ярославль, счёт 40807810000000015414), 7 623 000,00 ₽. {VO11100} Предоплата по контракту №AL26-001 от 29.09.2026 за профиль алюминиевый, НДС не облагается. Эквивалент ≈90 000 USD по курсу 84,70 (из ПП + сообщения). ⚠️ заявки нет — 🔵 отправка на VDX без заявки.",
     "calc": null,
     "sumSource": null,
-    "rowId": "mol-000379"
+    "rowId": "mol-000379",
+    "pp_on_exchanger": "712"
   },
   {
     "row": 124,
@@ -5228,7 +5233,8 @@
       "file": "42852 USD MAPLELEAF INFORMATION TECHNOLOGY LIMITED (1).pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "708"
   },
   {
     "row": 129,
@@ -5396,7 +5402,7 @@
     "companyProvisional": true,
     "companyVerified": false,
     "directToExchanger": true,
-    "pp_on_exchanger": "29"
+    "pp_on_exchanger": "30 / 29 / 31"
   },
   {
     "row": 134,
@@ -5461,7 +5467,8 @@
       "file": "20705,88_USD_INVOICE_XINJIAYEHK.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "711"
   },
   {
     "row": 136,
@@ -5605,7 +5612,8 @@
       "file": null
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "714"
   },
   {
     "row": 140,
@@ -5633,7 +5641,8 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000397"
+    "rowId": "mol-000397",
+    "pp_on_exchanger": "326"
   },
   {
     "row": 141,
@@ -5655,7 +5664,8 @@
     "notes": "ПП на VDX №327 от 04.12.2026 (22 820,13 ₽ — номер из документа ПП) | 📄 04.12.2026 (📨 Молодежь · t15793, файл «162735.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №327 от 04.12.2026, электронно, проведено 04.12.2026 (АО ЮНИКРЕДИТ БАНК Г МОСКВА, БИК 044525545): ООО «Смарт-Агент» (ИНН 5074093111, КПП 507401001, счёт 40702810320010015552) → VDXSERVICES-FZCO (ИНН 9909710068, КПП 772887001, счёт 40807810000000015414, ПАО «Банк ПСБ» Г Ярославль, БИК 044525555), 22 820,13 ₽, {VO21100} оплата вознаграждения агента согласно заявке №4 от 04.12.2026 на основании Агентского договора №09-02-5/26 от 09.02.2026, без НДС. Агентское вознаграждение по сделке (тело — ПП №326, строка 140). ⚠️ заявки нет — 🔵 отправка на VDX без заявки.",
     "calc": null,
     "sumSource": null,
-    "rowId": "mol-000398"
+    "rowId": "mol-000398",
+    "pp_on_exchanger": "327"
   },
   {
     "row": 142,
