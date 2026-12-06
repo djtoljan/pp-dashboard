@@ -5424,5 +5424,41 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000673"
+  },
+  {
+    "row": 137,
+    "date": "2026-12-06",
+    "sum": 8000,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": "8 000,00 + 0,3% + 30 = 8 054,00",
+    "extra": "📄 06.12.2026 (📨 Заявки Z-Source, файл «100% payment PI for EU920-0001-9406 updated.pdf») — PROFORMA INVOICE PI №EU920-0001-9406 от 01.12.2026 (PO №EU920-26022026): поставщик UA Packaging (Hong Kong) Co., Ltd (11/F Cheung Hing Industrial Building, 12-P Smithfield Road, Kennedy Town, Hong Kong); покупатель Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); товар: флакон PL058-PE3264-50 (колпачок PP, редуктор PE, флакон PE soft touch), 10 000 шт × 0,80 = 8 000,00 USD, 100% предоплата, FCA Jiangmen; банк Nanyang Commercial Bank Ltd. (86 Belcher's Street, Kennedy Town Branch, Hong Kong), SWIFT NYCBHKHH, счёт 04347692074385. Клиент в документе не указан — строка в Main до уточнения. Расчёт Z SOURCE: 8 000,00 + 0,3% + 30 = 8 054,00 USDT.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "EU920-0001-9406",
+      "file": "100% payment PI for EU920-0001-9406 updated.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000675",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "EU920-0001-9406",
+      "file": "100% payment PI for EU920-0001-9406 updated.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
