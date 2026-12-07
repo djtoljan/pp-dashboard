@@ -5306,7 +5306,7 @@
     "sum": 42000,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Вилог",
     "costFormula": "42 000,00 + 0,3% + 30 = 42 156,00 USDT",
     "extra": null,
@@ -5719,7 +5719,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "💳 04.12.2026 (📨 Молодежь · t15787, файл «3370_USD_INVOICE_BEIJING_YATAI_HUAHENG_TECHNOLOGY_CO.,LTD_1_1.pdf») — инвойс PI-PRM 20261201 dd 2026/12/01; продавец/бенефициар BEIJING YATAI HUAHENG TECHNOLOGY CO., LTD (STAR HOUSE, NO.3 SAUSBURY ROAD, TSIM SHA TSUL, HONG KONG); покупатель PQ18 Limited; товар: S5735-L8P4X-A1 2×365=730; S5736-S48S4XC (2*PAC150S12-R) 2×855=1 710; SFP-10G-CU3M 10×18=180; SFP-10G-CU5M 10×21=210; 0SX010000 20×16=320; SFP-GE-LX-SM1310 20×11=220; TOTAL 3 370 USD; банк STANDARD CHARTERED BANK (HONG KONG) LIMITED, FLOOR 32, BUILDING 4-4A DES VOEUX ROAD, CENTRAL, Hong Kong, SWIFT SCBLBLKHHXXX, счёт 36896576937. | 📄 04.12.2026 (тот же топик, файл «PO 3370 USD BEIJING YATAI HUAHENG TECHNOLOGY CO.,LTD (1).docx») — PO: бенефициар, банк, SWIFT и счёт совпадают, Amount 3 370 USD — тот же платёж, второй строки нет. | ✏️ 04.12.2026 — SWIFT бенефициара верно SCBLHKHHXXX (в первой пометке опечатка SCBLBLKHHXXX), счёт 36896576937, STANDARD CHARTERED BANK (HONG KONG) LIMITED.",
+    "notes": "💳 04.12.2026 (📨 Молодежь · t15787, файл «3370_USD_INVOICE_BEIJING_YATAI_HUAHENG_TECHNOLOGY_CO.,LTD_1_1.pdf») — инвойс PI-PRM 20261201 dd 2026/12/01; продавец/бенефициар BEIJING YATAI HUAHENG TECHNOLOGY CO., LTD (STAR HOUSE, NO.3 SAUSBURY ROAD, TSIM SHA TSUL, HONG KONG); покупатель PQ18 Limited; товар: S5735-L8P4X-A1 2×365=730; S5736-S48S4XC (2*PAC150S12-R) 2×855=1 710; SFP-10G-CU3M 10×18=180; SFP-10G-CU5M 10×21=210; 0SX010000 20×16=320; SFP-GE-LX-SM1310 20×11=220; TOTAL 3 370 USD; банк STANDARD CHARTERED BANK (HONG KONG) LIMITED, FLOOR 32, BUILDING 4-4A DES VOEUX ROAD, CENTRAL, Hong Kong, SWIFT SCBLBLKHHXXX, счёт 36896576937. | 📄 04.12.2026 (тот же топик, файл «PO 3370 USD BEIJING YATAI HUAHENG TECHNOLOGY CO.,LTD (1).docx») — PO: бенефициар, банк, SWIFT и счёт совпадают, Amount 3 370 USD — тот же платёж, второй строки нет. | ✏️ 04.12.2026 — SWIFT бенефициара верно SCBLHKHHXXX (в первой пометке опечатка SCBLBLKHHXXX), счёт 36896576937, STANDARD CHARTERED BANK (HONG KONG) LIMITED. | 📄 07.12.2026 (📨 ПП компании Q8/Z-source, файл «3370.00.pdf») — BONBILL LIMITED Payment Certificate: Transaction ID O2129821382194888704792, 2026-12-07 14:12:42; Payer PQ18 Limited → Payee BEIJING YATAI HUAHENG TECHNOLOGY CO.,LTD, счёт 36896576937, STANDARD CHARTERED BANK (HONG KONG) LIMITED; 3 370,00 USD; invoice PIPRM20261201 DD 01.12.2026 «For El Goods» (это PI-PRM 20261201 dd 01.12.2026). Это исполнение заявки — строка 🟢 (Тип 7 BONBILL).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
