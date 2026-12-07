@@ -5896,8 +5896,8 @@
   {
     "row": 148,
     "date": "2026-12-07",
-    "sum": null,
-    "currency": null,
+    "sum": 65175.98,
+    "currency": "USD",
     "company": null,
     "color": "FF4FC3F7",
     "clientName": "ООО «ВИВАС»",
@@ -5905,14 +5905,20 @@
     "extra": "ПП на VDX №332 от 07.12.2026 — предоплата по инвойсам VIVAS20261130, VIVAS20261130-2, VIVAS20261130-3 (Вилог, договор 2V09/2025)",
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": 5551290.29,
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №332 от 07.12.2026 ИСПОЛНЕН 15:28:07 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411): ООО «ВИВАС» (ИНН 9703208866, счёт 40702810100810051750) → ВиДиИкс Сервисез - ФЗКО (ИНН 9909710068, счёт 40807810000000015414, ПАО «Банк ПСБ» Ярославль), 5 551 290,29 ₽; {VO11100} предоплата за товар по инвойсам VIVAS20261130, VIVAS20261130-2, VIVAS20261130-3 от 30.11.2026, договор 2V09/2025 от 08.09.2025, HS 8504502000, по курсу 12.8081, НДС не облагается. Сумма сделки по сообщению оператора 65 175,98 USD — справочно (заявка/поручение ожидается). ⚠️ заявки нет — 🔵 отправка на VDX без заявки. | 📄 07.12.2026 (переслано Alex (@KL1M3NT); файл «65175,982 USD VIVAS TECHNOLOGY LIMITED.pdf») — PROFORMA INVOICE VIVAS20261130 от 30.11.2026: продавец VIVAS TECHNOLOGY LIMITED (Hong Kong), покупатель Z SOURCE LIMITED; Total Amount USD 65 175,982 — сумма совпадает со строкой (65 175,98 USD); 39 позиций (электронные компоненты, PCB); бенефициар VIVAS TECHNOLOGY LIMITED, OCBC BANK LIMITED, счёт 7590077286, SWIFT OCBCCNSHXXX; договор 2V09/2025. Инвойс подтверждает сумму сделки по заявке Вивас (Вилог). | 💳 07.12.2026 (переслано Alex (@KL1M3NT); файл «PO 65175,982 USD VIVAS TECHNOLOGY LIMITED.docx») — PAYMENT ORDER (реквизиты): бенефициар VIVAS TECHNOLOGY LIMITED (S239, 2/F, Capitol Plaza, 61-65 Chatham Road South, Tsim Sha Tsui, Kowloon, Hong Kong), банк OCBC BANK LIMITED (OCBC Bank Tower No.1155 Yuan Shen Road, Pudong, Shanghai), SWIFT OCBCCNSHXXX, счёт 7590077286; сумма USD 65 175,982 — совпадает со строкой и инвойсом VIVAS20261130.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Proforma Invoice VIVAS20261130 от 30.11.2026, продавец VIVAS TECHNOLOGY LIMITED, покупатель Z SOURCE LIMITED, Total Amount 65 175,982 USD",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
     "rowId": "mol-000409"
   }
 ]
