@@ -5686,7 +5686,7 @@
     "sum": 350000,
     "currency": "CNY",
     "company": "PQ18",
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": null,
     "extra": null,
@@ -5697,7 +5697,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 07.12.2026 (📨 Молодежь · t15796 · 350 000 CNY Фрилайнс; PAYMENT ORDER Invoice_98.docx) — PAYMENT ORDER от 07/12/26: 350 000,00 CNY, 100% afterpayment; beneficiary C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; назначение «Payment under Invoice #98 dated 20/11/2026». Инвойс #98 от 20.11.2026 (C AND H CHINA LIMITED → PQ18 Limited): 6 road service lines (Debit Notes 1264–1269), платёж частичный — 350 000,00 CNY (полная сумма инвойса в документе). Rubles на VDX 4 496 463,54 ₽ — в поле sent_rubles_vdx.",
+    "notes": "📄 07.12.2026 (📨 Молодежь · t15796 · 350 000 CNY Фрилайнс; PAYMENT ORDER Invoice_98.docx) — PAYMENT ORDER от 07/12/26: 350 000,00 CNY, 100% afterpayment; beneficiary C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; назначение «Payment under Invoice #98 dated 20/11/2026». Инвойс #98 от 20.11.2026 (C AND H CHINA LIMITED → PQ18 Limited): 6 road service lines (Debit Notes 1264–1269), платёж частичный — 350 000,00 CNY (полная сумма инвойса в документе). Rubles на VDX 4 496 463,54 ₽ — в поле sent_rubles_vdx. | 🏦 07.12.2026 (📨 Молодежь · t15796 · файл «4.496.463,54.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5520 от 04.12.2026, проведено 04.12.2026: АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274 в АО ЮНИКРЕДИТ БАНК, БИК 044525545) → VDX SERVICES - FZCO (ИНН 9909710068, ПАО «БАНК ПСБ» Ярославль, счёт 40807810000000015414) — 4 496 463,54 ₽; {VO21200} «(ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract ADL-230223-FLC от 23.02.2023 for forwarding services». Сумма = sent_rubles_vdx строки; 4 496 463,54 / 350 000 = 12,8470. ⚠️ Назначение ПП называет ALKID KIMYA, а инвойс/платёжка — C AND H CHINA (invoice #98) — расхождение, уточнить у Scream.",
     "calc": null,
     "sumSource": {
       "source": "scream",
