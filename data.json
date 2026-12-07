@@ -5513,5 +5513,27 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 139,
+    "date": "2026-12-04",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ФИНИНВЕСТ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "3235273.75",
+    "statementRef": "Почта Банк, предварительная выписка 04.12–07.12.2026, ПП №117",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Почта Банк, предварительная выписка 04.12–07.12.2026, ПП №117",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000677"
   }
 ]
