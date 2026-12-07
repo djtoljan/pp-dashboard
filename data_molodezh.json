@@ -5536,7 +5536,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "💳 04.12.2026 (📨 Молодежь · t15739 · 39 685,00 USD Вилог, файл «PO_39685_USD_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_1.docx») — PO (платёжные реквизиты): 39 685,00 USD; получатель SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK); Standard Chartered Bank (Hong Kong) Ltd (32/F, 4-4A Des Voeux Road Central, HK), SWIFT SCBLHKHH, счёт 47413626978. Клиент Вилог; компания-плательщик и инвойс ещё не названы — 🔴. | 📄 04.12.2026 (📨 Молодежь · t15739 · 39 685,00 USD Вилог, файл «39685_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_1.pdf») — инвойс CL20261130001 от 30.11.2026 (SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI, RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK) → Buyer PQ18 Limited: 1) HPE 146Gb 15K SAS 2.5 HDD 1 × 35 = 35; 2) DELL 1U Sliding Rail Kit 4 × 95 = 380; 3) Cisco Catalyst 9500 C9500-48Y4C-A 4 × 9 800 = 39 200; 4) Cisco 650W power supply C9K-PWR-650WAC-R/2 4 × 17,5 = 70; итого USD 39 685,00. Банк Standard Chartered Bank (Hong Kong) Ltd, SWIFT SCBLHKHH, счёт 47413626978. Сумма совпадает со строкой 137; компания PQ18 по инвойсу предварительно.",
+    "notes": "💳 04.12.2026 (📨 Молодежь · t15739 · 39 685,00 USD Вилог, файл «PO_39685_USD_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_1.docx») — PO (платёжные реквизиты): 39 685,00 USD; получатель SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK); Standard Chartered Bank (Hong Kong) Ltd (32/F, 4-4A Des Voeux Road Central, HK), SWIFT SCBLHKHH, счёт 47413626978. Клиент Вилог; компания-плательщик и инвойс ещё не названы — 🔴. | 📄 04.12.2026 (📨 Молодежь · t15739 · 39 685,00 USD Вилог, файл «39685_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_1.pdf») — инвойс CL20261130001 от 30.11.2026 (SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI, RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK) → Buyer PQ18 Limited: 1) HPE 146Gb 15K SAS 2.5 HDD 1 × 35 = 35; 2) DELL 1U Sliding Rail Kit 4 × 95 = 380; 3) Cisco Catalyst 9500 C9500-48Y4C-A 4 × 9 800 = 39 200; 4) Cisco 650W power supply C9K-PWR-650WAC-R/2 4 × 17,5 = 70; итого USD 39 685,00. Банк Standard Chartered Bank (Hong Kong) Ltd, SWIFT SCBLHKHH, счёт 47413626978. Сумма совпадает со строкой 137; компания PQ18 по инвойсу предварительно. | 📄 07.12.2026 (📨 ПП компании Q8/Z-source, файл «39685.00.pdf») — BONBILL LIMITED Payment Certificate: Transaction ID O2129823052895223808630, 2026-12-07 14:19:20; Payer PQ18 Limited → Payee SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI, счёт 47413626978, STANDARD CHARTERED BANK (HONG KONG) LIMITED; 39 685,00 USD; invoice CL20261130001 DD 30.11.2026 «For El And Tech Goods». Это исполнение заявки — строка 🟢 (Тип 7 BONBILL).",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -5708,7 +5708,7 @@
     "sum": 3370,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Вилог",
     "costFormula": "3 370,00 + 0,3% + 30 = 3 410,11 USDT",
     "extra": null,
