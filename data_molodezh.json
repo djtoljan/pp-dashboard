@@ -5683,10 +5683,10 @@
   {
     "row": 142,
     "date": "2026-12-04",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 350000,
+    "currency": "CNY",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": null,
     "extra": null,
@@ -5697,10 +5697,24 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 07.12.2026 (📨 Молодежь · t15796 · 350 000 CNY Фрилайнс; PAYMENT ORDER Invoice_98.docx) — PAYMENT ORDER от 07/12/26: 350 000,00 CNY, 100% afterpayment; beneficiary C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; назначение «Payment under Invoice #98 dated 20/11/2026». Инвойс #98 от 20.11.2026 (C AND H CHINA LIMITED → PQ18 Limited): 6 road service lines (Debit Notes 1264–1269), платёж частичный — 350 000,00 CNY (полная сумма инвойса в документе). Rubles на VDX 4 496 463,54 ₽ — в поле sent_rubles_vdx.",
     "calc": null,
-    "sumSource": null,
-    "rowId": "mol-000399"
+    "sumSource": {
+      "source": "scream",
+      "ref": "telegram t15796 07.12.2026 «350 000 CNY Фрилайнс»",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000399",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": null,
+      "file": "Consol invoice.#98 HK.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 143,
