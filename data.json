@@ -5618,8 +5618,8 @@
     "date": "2026-12-07",
     "sum": 1320,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "ООО «ВТС»",
     "costFormula": null,
     "extra": "заявка 79288; инвойс услуг №79288 от 07.12.2026; поручение/инвойс поставщика ожидается",
@@ -5630,7 +5630,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 07.12.2026 (📨 ВТС · t9174 · 1 320,00 EUR / заявка 79288; файл «инвойс услуги Би трейд 79288.pdf») — ИНВОЙС услуг ООО «БиТрейд Кей Джи» №79288 от 07.12.2026 (договор 27062025TК/1, покупатель ООО «ВТС»): вознаграждение агента 19,80 EUR по курсу 90,2736 = 1 787,42 ₽; вознаграждение агента 100,00 USD по курсу 83,3500 = 8 335,00 ₽; вознаграждение агента итого 10 122,42 ₽. Поручение/инвойс поставщика по заявке 79288 ожидается. | 📄 07.12.2026 (📨 ВТС · t9174 · 1 320,00 EUR / заявка 79288; файл «Поручение 79288.pdf») — ПОРУЧЕНИЕ №79288 от 07.12.2026 (Transfer request, приложение №2 к договору 27062025TК/1): ООО «ВТС» → ОсОО «БиТрейд Кей Джи»; 1 320,00 EUR по инвойсу 2026-SP-105 от 24.11.2026; получатель MCE ALTERNATİF ENERJİ A.Ş. (Ankara, Türkiye), банк Kuveyt Türk Katılım Bankası A.Ş., SWIFT KTEFTRISXXX; назначение «PAYMENT BY PROFORMA INVOICE 2026-SP-105 DATE 24.11.2026»; курс 90,2736; сумма к перечислению в рублях — 119 161,15 ₽ (справочно); комиссия агента 1,5%; срок 5-10 банковских дней. Компания-плательщик не названа — строка 🔴, ждём оплату/компанию.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -5639,6 +5639,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "main-000686"
+    "rowId": "main-000686",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Proforma Invoice 2026-SP-105 от 24.11.2026; file=PQ18 - Limited - 26-SP-105 - PI (1) (1).pdf; date=2026-11-24; payerName=MCE ALTERNATIF ENERJI AS; buyer=PQ18 LIMITED",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
