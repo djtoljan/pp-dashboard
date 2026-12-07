@@ -5817,5 +5817,33 @@
     "rowId": "mol-000406",
     "pp_on_exchanger": "3",
     "directToExchanger": true
+  },
+  {
+    "row": 146,
+    "date": "2026-12-07",
+    "sum": 12561,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "telegram t15860 07.12.2026 «12 561 USD Welog»",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000407"
   }
 ]
