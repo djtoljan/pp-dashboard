@@ -5590,5 +5590,27 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 140,
+    "date": "2026-12-07",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Спринт Импорт (Платежи по паспортам)",
+    "costFormula": null,
+    "extra": "керамогранит, заявка 116; доки вход 07.12.26 (O:\\\\_обмен\\\\СВЕРКИ\\\\СВЕРКИ ОКСАНЫ\\\\ВЭД\\\\БлэкШарк\\\\СПРИНТ ИМПОРТ\\\\07.12.26)",
+    "rubles_received": "750285",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000685"
   }
 ]
