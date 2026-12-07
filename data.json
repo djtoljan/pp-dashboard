@@ -2906,7 +2906,7 @@
     "sum": 15000,
     "currency": "EUR",
     "company": null,
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "ИП Мазуренко",
     "costFormula": "(15 000,00 × 1,0025 + 80) × 1,09929 = 16 618,47",
     "extra": null,
