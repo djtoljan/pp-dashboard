@@ -5633,10 +5633,10 @@
     "date": "2026-12-04",
     "sum": 11460,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Смарт Агент (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "11 460,00 + 0,3% + 30 = 11 524,38 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5645,7 +5645,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №326 от 04.12.2026 (961 819,46 ₽ — номер из документа ПП) | 📄 04.12.2026 (📨 Молодежь · t15793 · 11 460 USD Смарт Агент, файл «162735.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №326 от 04.12.2026, электронно, проведено 04.12.2026 (АО ЮНИКРЕДИТ БАНК Г МОСКВА, БИК 044525545): ООО «Смарт-Агент» (ИНН 5074093111, КПП 507401001, счёт 40702810320010015552) → VDXSERVICES-FZCO (ИНН 9909710068, КПП 772887001, счёт 40807810000000015414, ПАО «Банк ПСБ» Г Ярославль, БИК 044525555), 961 819,46 ₽, {VO11100} для перечисления (SHANGHAI SEAROC INTERNATIONAL TRADING CO.,LTD.) за товар, по contract 2122026 от 02.12.26, по PROF. INV. № JXZ20261117 от 17.11.2026, по аг.дог. №09-02-5/26 от 09.02.26, без НДС. Тело платежа; сделка 11 460,00 USD по сообщению оператора (t15793); заявка/ордер ещё не приходили. ⚠️ заявки нет — 🔵 отправка на VDX без заявки. | 📄 07.12.2026 (📨 Молодежь · t15793 · 11 460 USD Смарт Агент, файл «Платежное поручение 162735.docx») — PAYMENT ORDER №162735: 11 460,00 USD; beneficiary SHANGHAI SEAROC INTERNATIONAL TRADING CO., LTD (NO. 2116, First Building, No. 555, Huiyu Road, Jiading District, Shanghai, China), счёт 51200012600036632, FUBON BANK (CHINA) CO., LTD SHANGHAI CHANGNING SUB-BRANCH, SWIFT FSBCCNSHXXX; назначение «PAYMENT BY PROFORMA INVOICE NO. JXZ20261117 DD 17.11.2026 FOR DOORS». Совпадает с ПП на VDX №326 (11 460 USD, SHANGHAI SEAROC, JXZ20261117) — это тот же платёж, строка без изменений, 🔴 (компания-плательщик не названа).",
+    "notes": "ПП на VDX №326 от 04.12.2026 (961 819,46 ₽ — номер из документа ПП) | 📄 04.12.2026 (📨 Молодежь · t15793 · 11 460 USD Смарт Агент, файл «162735.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №326 от 04.12.2026, электронно, проведено 04.12.2026 (АО ЮНИКРЕДИТ БАНК Г МОСКВА, БИК 044525545): ООО «Смарт-Агент» (ИНН 5074093111, КПП 507401001, счёт 40702810320010015552) → VDXSERVICES-FZCO (ИНН 9909710068, КПП 772887001, счёт 40807810000000015414, ПАО «Банк ПСБ» Г Ярославль, БИК 044525555), 961 819,46 ₽, {VO11100} для перечисления (SHANGHAI SEAROC INTERNATIONAL TRADING CO.,LTD.) за товар, по contract 2122026 от 02.12.26, по PROF. INV. № JXZ20261117 от 17.11.2026, по аг.дог. №09-02-5/26 от 09.02.26, без НДС. Тело платежа; сделка 11 460,00 USD по сообщению оператора (t15793); заявка/ордер ещё не приходили. ⚠️ заявки нет — 🔵 отправка на VDX без заявки. | 📄 07.12.2026 (📨 Молодежь · t15793 · 11 460 USD Смарт Агент, файл «Платежное поручение 162735.docx») — PAYMENT ORDER №162735: 11 460,00 USD; beneficiary SHANGHAI SEAROC INTERNATIONAL TRADING CO., LTD (NO. 2116, First Building, No. 555, Huiyu Road, Jiading District, Shanghai, China), счёт 51200012600036632, FUBON BANK (CHINA) CO., LTD SHANGHAI CHANGNING SUB-BRANCH, SWIFT FSBCCNSHXXX; назначение «PAYMENT BY PROFORMA INVOICE NO. JXZ20261117 DD 17.11.2026 FOR DOORS». Совпадает с ПП на VDX №326 (11 460 USD, SHANGHAI SEAROC, JXZ20261117) — это тот же платёж, строка без изменений, 🔴 (компания-плательщик не названа). | 📄 07.12.2026 (📨 Молодежь · t15793 · 11 460 USD Смарт Агент, файл «Invoice--20261117_n1.pdf») — PROFORMA INVOICE №JXZ20261117 от 17.11.2026: продавец SHANGHAI SEAROC INTERNATIONAL TRADING CO., LTD (No.2116, First Building, No. 555, Huiyu Road, Jiading District, Shanghai, China) → покупатель PQ18 LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); 1 set SJ4000B automatic 4-wing revolving door (crystal design, laminated glass 8+0.76+8, height 2450mm, diameter 3200mm, 304 stainless steel, with glass/floor mat/wooden packing); Total USD 11 460,00; FOB Shanghai, T/T 100% in advance; банк Fubon Bank (China) Co., Ltd Shanghai Changning Sub-Branch, счёт 51200012600036632, SWIFT FSBCCNSHXXX. Компания PQ18 — из инвойса; строка ⬜.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -5655,7 +5655,15 @@
       "messageId": null
     },
     "rowId": "mol-000397",
-    "pp_on_exchanger": "326"
+    "pp_on_exchanger": "326",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": null,
+      "file": "Invoice--20261117_n1.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 141,
