@@ -5518,7 +5518,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 06.12.2026 (📨 Заявки Z-Source): PROFORMA INVOICE UA Packaging PI №EU920-0001-9406 dd 01.12.2026 (PO EU920-26022026) — 10 000 флаконов PL058-PE3264-50, итого 8 000,00 USD; beneficiary UA Packaging (Hong Kong) Co., Ltd, Nanyang Commercial Bank Ltd., SWIFT NYCBHKHH, счёт 04347692074385; payment order dd 03.12.2026 подтверждает реквизиты. Клиент не указан — строка в Main до уточнения.",
+    "notes": "📄 06.12.2026 (📨 Заявки Z-Source): PROFORMA INVOICE UA Packaging PI №EU920-0001-9406 dd 01.12.2026 (PO EU920-26022026) — 10 000 флаконов PL058-PE3264-50, итого 8 000,00 USD; beneficiary UA Packaging (Hong Kong) Co., Ltd, Nanyang Commercial Bank Ltd., SWIFT NYCBHKHH, счёт 04347692074385; payment order dd 03.12.2026 подтверждает реквизиты. Клиент не указан — строка в Main до уточнения. | 📄 07.12.2026 (📨 ПП компании Q8/Z-source, файл «8000.00.pdf») — BONBILL LIMITED Payment Certificate: Transaction ID O2129809883367866368490, 2026-12-07 13:27; Payer Z SOURCE LIMITED → Payee UA Packaging (Hong Kong) Co Ltd, счёт 04347692074385, NANYANG COMMERCIAL BANK LTD; 8 000,00 USD, invoice EU92000019406 dd 01.12.2026 «For Cosmetics Bottles». Это исполнение заявки — строка 🟢 (Тип 7 BONBILL). Номер инвойса в квитанции записан без дефисов (EU92000019406) — тот же PI №EU920-0001-9406.",
     "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
