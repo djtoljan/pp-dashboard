@@ -1595,7 +1595,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 07.12.2026 (📨 Цветы): INVOICE AL-20261207-01 от 07.12.2026 — ALIANZA LOGISTIKA TDGE S.A. (Quito / Ecuador) air logistics services; PAYER Q8 GROUP LIMITED (80242882). Получатель LOGIZTIK-GROUP ECUADOR S.A.; BANCO DE LA PRODUCCION S.A. PRODUBANCO; a/c 02005144694; SWIFT PRODECEQ. Приложен ордер-поручение DOCX на ту же сумму — реквизиты совпадают.",
     "calc": null,
     "sumSource": {
       "source": "order",
