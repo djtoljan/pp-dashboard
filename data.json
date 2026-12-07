@@ -5599,7 +5599,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 07.12.2026 (📨 Платежные Поручения, файл «10660_EUR_84543.pdf») — Transaction Status: Transaction Id 202611301741592282, создан 30 Nov 2026 17:41:08 (GMT+7), Instruction Mode Immediate. Source of fund 1750004746219 EUR TOMO TRADING GROUP → Visa Concord CY LTD, счёт LT133250021706930562, Литва, REVOLT BANK UAB (BIC REVOLT21XXX); Amount EUR 10 660,00, Total Debit больше на банковские комиссии (Cable/Correspondent/Provision). Purpose «2012-Impor barang», Remarks «INV invoice 617 dd 26.11.2026». Статус PendingApproval = INITIATED — платёж не исполнен, строка 🟡. Клиент не назван — строка в Main до уточнения.",
     "calc": null,
     "sumSource": {
       "source": "pp",
