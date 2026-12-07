@@ -5794,8 +5794,8 @@
     "date": "2026-12-04",
     "sum": 28340,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "ООО Гела",
     "costFormula": null,
     "extra": null,
@@ -5817,7 +5817,15 @@
     },
     "rowId": "mol-000406",
     "pp_on_exchanger": "3",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Draft Invoice I-30-11-2026 от 30.11.2026; file=Invoice Zweigart Karkom драфт.pdf; date=2026-11-30; payerName=KARKOM DIJITAL TICARET ANONIM SIRKETI; buyer=PQ18 LIMITED",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 146,
