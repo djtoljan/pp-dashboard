@@ -5779,5 +5779,33 @@
       "messageId": null
     },
     "rowId": "mol-000405"
+  },
+  {
+    "row": 145,
+    "date": "2026-12-04",
+    "sum": 28340,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ООО Гела",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "telegram t15851 07.12.2026 «28 340 EUR ООО Гела»",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000406"
   }
 ]
