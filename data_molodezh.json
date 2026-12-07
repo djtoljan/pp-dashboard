@@ -5976,7 +5976,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 07.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит; файл «INVOICE_from_PT JARI JARI GROUP.xlsx») — INVOICE от PT JARI JARI GROUP (ScanStation, номер в файле не указан), позиции (справочно): SSM100 ScanStation Modular (SSM) Base — $52 301,66; SSM102 доп. 35mm гейт — $21 890,00; SSM108 доп. 16/S16mm гейт — $21 890,00; SS126 Optical Sound/KeyKode Reader — $11 366,00; LG112 RAID-6 16TB (6×4TB) — $2 556,00; LG124 10Gb NIC — $866,00; итог инвойса $110 869,66 (расхождение с суммой сделки 109 555,00 USD на $1 314,66 — для оператора). | 📄 07.12.2026 (📨 Молодежь · t15913; файл «UAI banks.pdf», «Вот реквизиты») — BANK ACCOUNT DETAILS: United Assets Investments SPC (P.O. Box 111, PC 101, Muscat, Oman; CR 1660862), Sohar International Bank SAOG, SWIFT BSHROMRUXXX; USD счёт 043020111866, IBAN OM15 0300 0000 4302 0111 866; назначение — со ссылкой на инвойс/контракт. Транзит через UAI (Oman). Компания/заявка пока не названы — 🔴, ждём заявку.",
     "calc": null,
     "sumSource": {
       "source": "scream",
