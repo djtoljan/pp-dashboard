@@ -5618,5 +5618,41 @@
     },
     "companyProvisional": false,
     "companyVerified": true
+  },
+  {
+    "row": 141,
+    "date": "2026-12-07",
+    "sum": 10100,
+    "currency": "EUR",
+    "company": "De Construct",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Payment from De Construct msg 68808 / PROFORMA 1041 dd 24.11.26",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000684",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "Payment from De Construct msg 68808 PROFORMA 1041 dd 24.11.26",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
