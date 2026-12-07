@@ -73,5 +73,27 @@
     },
     "companyProvisional": false,
     "companyVerified": true
+  },
+  {
+    "row": 3,
+    "date": "2026-12-07",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ООО ОРТО ДЕЯ (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "1129944.27",
+    "statementRef": "Выписка АО АКИБ ПОЧТОБАНК, счёт 40807810100157518600, 07.12.2026, Кт ПП №22 от ООО «ОРТО ДЕЯ» (ИНН 9722046360)",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Выписка АО АКИБ ПОЧТОБАНК, счёт 40807810100157518600, 07.12.2026, Кт ПП №22 от ООО «ОРТО ДЕЯ» (ИНН 9722046360)",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "d78-000084"
   }
 ]
