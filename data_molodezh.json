@@ -5855,5 +5855,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 147,
+    "date": "2026-12-07",
+    "sum": 25824,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE CL20261126002 от 26.11.2026",
+      "file": "25824_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_1.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000408",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": null,
+      "file": "25824_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_1.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]

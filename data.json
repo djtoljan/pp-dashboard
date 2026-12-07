@@ -5626,7 +5626,7 @@
     "currency": "EUR",
     "company": "De Construct",
     "color": "FFFFFFFF",
-    "clientName": null,
+    "clientName": "Спринт Импорт (Платежи по паспортам)",
     "costFormula": null,
     "extra": null,
     "rubles_received": null,
@@ -5636,7 +5636,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 07.12.2026 (📨 Ордера и Расчеты · msg 68808 · Payment from De Construct❗️; файл «INV 10 100,00 EUR.pdf») — ордер на платёж: company De Construct; beneficiary ERS LOGISTIK OOD (Kazbek n. 51 – Etaj 1a, 10618 Sofia, Bulgaria), банк Bulgarian American Credit Bank, SWIFT BGUSBGSF, счёт BG65BGUS91601412608400; payment details «PROFORMA 1041 dd 24.11.26»; Amount 10 100,00 EUR; OUR. Вложенный PROFORMA 1041 dd 24.11.2026 (ERS LOGISTIK OOD, VAT BG206887027): плитка BEIGE/WHITE/GREY Lux 60x120 (90,720 м² каждая) + OTHER COSTS, HS 69072100, итого 10 100,00 EUR — сумма ордера равна инвойсу (полная оплата). Клиент по группе «Ордера и Расчеты» не назван; VDX как клиент запрещён (обменник) — строка без клиента, до уточнения.",
+    "notes": "📄 07.12.2026 (📨 Ордера и Расчеты · msg 68808 · Payment from De Construct❗️; файл «INV 10 100,00 EUR.pdf») — ордер на платёж: company De Construct; beneficiary ERS LOGISTIK OOD (Kazbek n. 51 – Etaj 1a, 10618 Sofia, Bulgaria), банк Bulgarian American Credit Bank, SWIFT BGUSBGSF, счёт BG65BGUS91601412608400; payment details «PROFORMA 1041 dd 24.11.26»; Amount 10 100,00 EUR; OUR. Вложенный PROFORMA 1041 dd 24.11.2026 (ERS LOGISTIK OOD, VAT BG206887027): плитка BEIGE/WHITE/GREY Lux 60x120 (90,720 м² каждая) + OTHER COSTS, HS 69072100, итого 10 100,00 EUR — сумма ордера равна инвойсу (полная оплата). Клиент по группе «Ордера и Расчеты» не назван; VDX как клиент запрещён (обменник) — строка без клиента, до уточнения. | ✏️ 07.12.2026 (Scream msg 68815): клиент по 10 100 EUR — Спринт Импорт (Платежи по паспортам).",
     "calc": null,
     "sumSource": {
       "source": "order",
