@@ -4397,6 +4397,43 @@
   },
   {
     "row": 108,
+    "date": "2026-11-30",
+    "sum": 10660,
+    "currency": "EUR",
+    "company": "TOMO",
+    "color": "FFFFFF00",
+    "clientName": null,
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "📄 07.12.2026 (📨 Платежные Поручения, файл «10660_EUR_84543.pdf») — Transaction Status: Transaction Id 202611301741592282, создан 30 Nov 2026 17:41:08 (GMT+7), Instruction Mode Immediate. Source of fund 1750004746219 EUR TOMO TRADING GROUP → Visa Concord CY LTD, счёт LT133250021706930562, Литва, REVOLT BANK UAB (BIC REVOLT21XXX); Amount EUR 10 660,00, Total Debit больше на банковские комиссии (Cable/Correspondent/Provision). Purpose «2012-Impor barang», Remarks «INV invoice 617 dd 26.11.2026». Статус PendingApproval = INITIATED — платёж не исполнен, строка 🟡. Клиент не назван — строка в Main до уточнения.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "Transaction Status 202611301741592282",
+      "file": "10660_EUR_84543.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000680",
+    "companySource": {
+      "source": "foreign_pp",
+      "file": "10660_EUR_84543.pdf",
+      "txid": null,
+      "ref": null,
+      "date": null
+    },
+    "companyProvisional": false,
+    "companyVerified": true
+  },
+  {
+    "row": 109,
     "date": "2026-12-01",
     "sum": 1750,
     "currency": "USD",
@@ -4437,7 +4474,7 @@
     }
   },
   {
-    "row": 109,
+    "row": 110,
     "date": "2026-12-01",
     "sum": 19041.22,
     "currency": "EUR",
@@ -4479,7 +4516,7 @@
     }
   },
   {
-    "row": 110,
+    "row": 111,
     "date": "2026-12-01",
     "sum": 6186.8,
     "currency": "EUR",
@@ -4516,7 +4553,7 @@
     "companyVerified": false
   },
   {
-    "row": 111,
+    "row": 112,
     "date": "2026-12-01",
     "sum": 16273.5,
     "currency": "USD",
@@ -4557,7 +4594,7 @@
     }
   },
   {
-    "row": 112,
+    "row": 113,
     "date": "2026-12-01",
     "sum": 31500,
     "currency": "USD",
@@ -4593,7 +4630,7 @@
     "companyVerified": false
   },
   {
-    "row": 113,
+    "row": 114,
     "date": "2026-12-01",
     "sum": 143055.16,
     "currency": "EUR",
@@ -4639,7 +4676,7 @@
     }
   },
   {
-    "row": 114,
+    "row": 115,
     "date": "2026-12-01",
     "sum": null,
     "currency": null,
@@ -4662,7 +4699,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 115,
+    "row": 116,
     "date": "2026-12-02",
     "sum": null,
     "currency": null,
@@ -4684,7 +4721,7 @@
     "rowId": "main-000650"
   },
   {
-    "row": 116,
+    "row": 117,
     "date": "2026-12-02",
     "sum": 24000,
     "currency": "USD",
@@ -4720,7 +4757,7 @@
     "companyVerified": false
   },
   {
-    "row": 117,
+    "row": 118,
     "date": "2026-12-02",
     "sum": 25228.02,
     "currency": "EUR",
@@ -4775,7 +4812,7 @@
     }
   },
   {
-    "row": 118,
+    "row": 119,
     "date": "2026-12-02",
     "sum": 25346,
     "currency": "USD",
@@ -4816,7 +4853,7 @@
     }
   },
   {
-    "row": 119,
+    "row": 120,
     "date": "2026-12-02",
     "sum": 52855.9,
     "currency": "EUR",
@@ -4862,7 +4899,7 @@
     }
   },
   {
-    "row": 120,
+    "row": 121,
     "date": "2026-12-02",
     "sum": 10000,
     "currency": "EUR",
@@ -4908,7 +4945,7 @@
     }
   },
   {
-    "row": 121,
+    "row": 122,
     "date": "2026-12-02",
     "sum": 33511.8,
     "currency": "EUR",
@@ -4954,7 +4991,7 @@
     }
   },
   {
-    "row": 122,
+    "row": 123,
     "date": "2026-12-02",
     "sum": 48639.03,
     "currency": "USD",
@@ -5001,7 +5038,7 @@
     }
   },
   {
-    "row": 123,
+    "row": 124,
     "date": "2026-12-02",
     "sum": 20586.09,
     "currency": "EUR",
@@ -5047,7 +5084,7 @@
     }
   },
   {
-    "row": 124,
+    "row": 125,
     "date": "2026-12-03",
     "sum": 16743541.6,
     "currency": "RUB",
@@ -5076,7 +5113,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 125,
+    "row": 126,
     "date": "2026-12-03",
     "sum": null,
     "currency": null,
@@ -5109,7 +5146,7 @@
     }
   },
   {
-    "row": 126,
+    "row": 127,
     "date": "2026-12-03",
     "sum": 29371.5,
     "currency": "USD",
@@ -5150,7 +5187,7 @@
     }
   },
   {
-    "row": 127,
+    "row": 128,
     "date": "2026-12-03",
     "sum": 19760,
     "currency": "USD",
@@ -5192,7 +5229,7 @@
     "companyProvisional": false
   },
   {
-    "row": 128,
+    "row": 129,
     "date": "2026-12-03",
     "sum": 32000,
     "currency": "USD",
@@ -5233,7 +5270,7 @@
     }
   },
   {
-    "row": 129,
+    "row": 130,
     "date": "2026-12-03",
     "sum": 4590,
     "currency": "EUR",
@@ -5282,7 +5319,7 @@
     ]
   },
   {
-    "row": 130,
+    "row": 131,
     "date": "2026-12-04",
     "sum": 111132,
     "currency": "EUR",
@@ -5318,7 +5355,7 @@
     "companyVerified": false
   },
   {
-    "row": 131,
+    "row": 132,
     "date": "2026-12-04",
     "sum": null,
     "currency": null,
@@ -5340,7 +5377,7 @@
     "rowId": "main-000666"
   },
   {
-    "row": 132,
+    "row": 133,
     "date": "2026-12-04",
     "sum": 63897,
     "currency": "USD",
@@ -5376,7 +5413,7 @@
     "companyVerified": false
   },
   {
-    "row": 133,
+    "row": 134,
     "date": "2026-12-04",
     "sum": 72000,
     "currency": "USD",
@@ -5412,7 +5449,7 @@
     "companyVerified": false
   },
   {
-    "row": 134,
+    "row": 135,
     "date": "2026-12-04",
     "sum": null,
     "currency": null,
@@ -5439,7 +5476,7 @@
     }
   },
   {
-    "row": 135,
+    "row": 136,
     "date": "2026-12-04",
     "sum": null,
     "currency": null,
@@ -5466,7 +5503,7 @@
     }
   },
   {
-    "row": 136,
+    "row": 137,
     "date": "2026-12-04",
     "sum": null,
     "currency": null,
@@ -5489,7 +5526,7 @@
     "pp_on_exchanger": "249"
   },
   {
-    "row": 137,
+    "row": 138,
     "date": "2026-12-04",
     "sum": null,
     "currency": null,
@@ -5509,42 +5546,6 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000677"
-  },
-  {
-    "row": 138,
-    "date": "2026-12-06",
-    "sum": 8000,
-    "currency": "USD",
-    "company": "Z SOURCE",
-    "color": "FF92D050",
-    "clientName": null,
-    "costFormula": "8 000,00 + 0,3% + 30 = 8 054,00",
-    "extra": "📄 06.12.2026 (📨 Заявки Z-Source, файл «100% payment PI for EU920-0001-9406 updated.pdf») — PROFORMA INVOICE PI №EU920-0001-9406 от 01.12.2026 (PO №EU920-26022026): поставщик UA Packaging (Hong Kong) Co., Ltd (11/F Cheung Hing Industrial Building, 12-P Smithfield Road, Kennedy Town, Hong Kong); покупатель Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); товар: флакон PL058-PE3264-50 (колпачок PP, редуктор PE, флакон PE soft touch), 10 000 шт × 0,80 = 8 000,00 USD, 100% предоплата, FCA Jiangmen; банк Nanyang Commercial Bank Ltd. (86 Belcher's Street, Kennedy Town Branch, Hong Kong), SWIFT NYCBHKHH, счёт 04347692074385. Клиент в документе не указан — строка в Main до уточнения. Расчёт Z SOURCE: 8 000,00 + 0,3% + 30 = 8 054,00 USDT.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 06.12.2026 (📨 Заявки Z-Source): PROFORMA INVOICE UA Packaging PI №EU920-0001-9406 dd 01.12.2026 (PO EU920-26022026) — 10 000 флаконов PL058-PE3264-50, итого 8 000,00 USD; beneficiary UA Packaging (Hong Kong) Co., Ltd, Nanyang Commercial Bank Ltd., SWIFT NYCBHKHH, счёт 04347692074385; payment order dd 03.12.2026 подтверждает реквизиты. Клиент не указан — строка в Main до уточнения. | 📄 07.12.2026 (📨 ПП компании Q8/Z-source, файл «8000.00.pdf») — BONBILL LIMITED Payment Certificate: Transaction ID O2129809883367866368490, 2026-12-07 13:27; Payer Z SOURCE LIMITED → Payee UA Packaging (Hong Kong) Co Ltd, счёт 04347692074385, NANYANG COMMERCIAL BANK LTD; 8 000,00 USD, invoice EU92000019406 dd 01.12.2026 «For Cosmetics Bottles». Это исполнение заявки — строка 🟢 (Тип 7 BONBILL). Номер инвойса в квитанции записан без дефисов (EU92000019406) — тот же PI №EU920-0001-9406.",
-    "calc": "ТЕЗ",
-    "sumSource": {
-      "source": "invoice",
-      "ref": "EU920-0001-9406",
-      "file": "100% payment PI for EU920-0001-9406 updated.pdf",
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000675",
-    "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "EU920-0001-9406",
-      "file": "100% payment PI for EU920-0001-9406 updated.pdf"
-    },
-    "companyProvisional": true,
-    "companyVerified": false
   },
   {
     "row": 139,
@@ -5584,43 +5585,6 @@
   },
   {
     "row": 140,
-    "date": "2026-11-30",
-    "sum": 10660,
-    "currency": "EUR",
-    "company": "TOMO",
-    "color": "FFFFFF00",
-    "clientName": null,
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 07.12.2026 (📨 Платежные Поручения, файл «10660_EUR_84543.pdf») — Transaction Status: Transaction Id 202611301741592282, создан 30 Nov 2026 17:41:08 (GMT+7), Instruction Mode Immediate. Source of fund 1750004746219 EUR TOMO TRADING GROUP → Visa Concord CY LTD, счёт LT133250021706930562, Литва, REVOLT BANK UAB (BIC REVOLT21XXX); Amount EUR 10 660,00, Total Debit больше на банковские комиссии (Cable/Correspondent/Provision). Purpose «2012-Impor barang», Remarks «INV invoice 617 dd 26.11.2026». Статус PendingApproval = INITIATED — платёж не исполнен, строка 🟡. Клиент не назван — строка в Main до уточнения.",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "Transaction Status 202611301741592282",
-      "file": "10660_EUR_84543.pdf",
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000680",
-    "companySource": {
-      "source": "foreign_pp",
-      "file": "10660_EUR_84543.pdf",
-      "txid": null,
-      "ref": null,
-      "date": null
-    },
-    "companyProvisional": false,
-    "companyVerified": true
-  },
-  {
-    "row": 141,
     "date": "2026-12-07",
     "sum": 10100,
     "currency": "EUR",
