@@ -5342,8 +5342,8 @@
     "date": "2026-12-03",
     "sum": 355536.4,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "HILLFORD - FZCO",
+    "color": "FFFFFFFF",
     "clientName": "ИП Зольников (Молодёжь)",
     "costFormula": null,
     "extra": null,
@@ -5364,7 +5364,15 @@
       "messageId": null
     },
     "rowId": "mol-000388",
-    "pp_on_exchanger": "86"
+    "pp_on_exchanger": "86",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER б/н от 07.12.2026, payer HILLFORD - FZCO (msg 68675)",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 133,
