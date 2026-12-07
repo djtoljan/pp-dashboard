@@ -1577,5 +1577,41 @@
         "rowId": "flw-000239"
       }
     ]
+  },
+  {
+    "row": 42,
+    "date": "2026-12-07",
+    "sum": 44947.12,
+    "currency": "USD",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
+    "clientName": "ALIANZA LOGISTICS (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "ALIANZA 44 947,12.docx",
+      "file": "ALIANZA_Q8_44947_12_USD_07-12-2026.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000241",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "AL-20261207-01",
+      "file": "ALIANZA_Q8_44947_12_USD_07-12-2026.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
