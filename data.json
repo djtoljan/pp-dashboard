@@ -5581,5 +5581,42 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 140,
+    "date": "2026-11-30",
+    "sum": 10660,
+    "currency": "EUR",
+    "company": "TOMO",
+    "color": "FFFFFF00",
+    "clientName": null,
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "Transaction Status 202611301741592282",
+      "file": "10660_EUR_84543.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000680",
+    "companySource": {
+      "source": "foreign_pp",
+      "file": "10660_EUR_84543.pdf",
+      "txid": null,
+      "ref": null,
+      "date": null
+    },
+    "companyProvisional": false,
+    "companyVerified": true
   }
 ]
