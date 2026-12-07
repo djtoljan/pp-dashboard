@@ -2866,7 +2866,7 @@
     "sum": 11000,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Дре Русланд",
     "costFormula": "(11 000,00 × 1,0025 + 80,00) × 1,09719 = 12 187",
     "extra": null,

@@ -1018,7 +1018,7 @@
     "vdx_rate": null,
     "received_usdt": 88163.87,
     "sent_usdt": 87835.53,
-    "notes": " | ATB, кросс-курс XE 1,09929 (19.11.2026) — перенос расчёта при переносе строки  | 🧮 2026-11-20 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. |  | 📄 21.11.2026: ПП Commerzbank (подвешенное, «Ihre Überweisung wird ausgeführt») — ATB Service GmbH → A-BLOEMEN EN PLANTEN EXPORT B.V., NL16 INGB 0009 3461 67 (ING, INGBNL2AXXX), 79 623,00 EUR, Verwendungszweck «INVOICE dd 19-11-2026», Referenznummer CCB.324.UE.POS00171714, Ausführungsdatum 20.11.2026; файл media/abl-33335.pdf (sha1 2cd2cd66…); ⬜→🟡, жду EXECUTED",
+    "notes": " | ATB, кросс-курс XE 1,09929 (19.11.2026) — перенос расчёта при переносе строки  | 🧮 2026-11-20 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. |  | 📄 21.11.2026: ПП Commerzbank (подвешенное, «Ihre Überweisung wird ausgeführt») — ATB Service GmbH → A-BLOEMEN EN PLANTEN EXPORT B.V., NL16 INGB 0009 3461 67 (ING, INGBNL2AXXX), 79 623,00 EUR, Verwendungszweck «INVOICE dd 19-11-2026», Referenznummer CCB.324.UE.POS00171714, Ausführungsdatum 20.11.2026; файл media/abl-33335.pdf (sha1 2cd2cd66…); ⬜→🟡, жду EXECUTED | 🏦 07.12.2026 (📨 Платежные Поручения, файл «Umsatzdetails ATB Service GmbH (14).pdf») — UMSATZDETAILS COMMERZBANK: IBAN DE43 1004 0000 0453 3493 00 (PremiumGeschäftskonto Plus, BIC COBADEFFXXX), контохабер ATB Service GmbH; Buchungstag/Wertstellung 23.11.2026, Überweisung → A-BLOEMEN EN PLANTEN EXPORT BV (INGBNL2A, NL16 INGB 0009 3461 67), сумма −79 623,00 EUR, назначение «INVOICE dd 19-11-2026», Ref CCB.584.UE.POS34053865. Исполнено (buchungstag) → строка 🟡→🟢.",
     "calc": null,
     "sumSource": {
       "source": "order",
