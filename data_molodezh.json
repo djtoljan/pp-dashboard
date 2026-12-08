@@ -1488,5 +1488,33 @@
       "messageId": null
     },
     "rowId": "mol-000419"
+  },
+  {
+    "row": 43,
+    "date": "2026-12-08",
+    "sum": 2100,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Фри Лайнс Компани (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП 162978 от 08.12.2026 (PI-20261207-CY80426D)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000420"
   }
 ]
