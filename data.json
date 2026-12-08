@@ -5437,5 +5437,33 @@
     "companyProvisional": true,
     "companyVerified": false,
     "pp_on_exchanger": "250"
+  },
+  {
+    "row": 134,
+    "date": "2026-12-08",
+    "sum": 78732.02,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ООО «Альфатехформ»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №2 от 08.12.2026, контракт ATF2026-0902 от 02.09.2026, 78 732,02 EUR",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000689"
   }
 ]
