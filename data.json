@@ -5455,7 +5455,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 08.12.2026 (📨 Альфатехформ, файл «Поручение №2.docx») — ПОРУЧЕНИЕ №2 от 08.12.2026 (Приложение №2 к Агентскому договору № ATF_BLSH_01 от 04.09.2026, Transfer request): принципал ООО «АЛЬФАТЕХФОРМ» → агент ООО «Блэкшарк Трейд» (Кыргызстан); платёж в иностранной валюте по контракту № ATF2026-0902 от 02.09.2026. Сумма 78 732,02 EUR. Получатель (нерезидент) ATLAS INDUSTRIAL GROUP LTD (Piccadilly Business Centre, Unit C Aldow Enterprise Park, Blackett Street, Manchester, M12 6AE, United Kingdom); IBAN MT23CFTE28004000000000005734091, BANK EKTICO (OpenPayd Financial Services Malta Limited), BIC CFTEMTM1; назначение «Contract № ATF2026-0902 dated September 02, 2026». Комиссия агента 0,2%, срок 2-3 банковских дня. Компания-плательщик не названа — строка 🔴; курс/рубли не указаны.",
     "calc": null,
     "sumSource": {
       "source": "order",
