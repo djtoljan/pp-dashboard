@@ -1547,10 +1547,10 @@
     "date": "2026-12-07",
     "sum": 44947.12,
     "currency": "USD",
-    "company": "Q8 Group Limited",
-    "color": "FFFFFFFF",
+    "company": "Z SOURCE",
+    "color": "FF92D050",
     "clientName": "ALIANZA LOGISTICS (Цветы)",
-    "costFormula": null,
+    "costFormula": "44947.12 × 1.003 + 30 = 45111.96",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -1558,8 +1558,8 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 07.12.2026 (📨 Цветы): INVOICE AL-20261207-01 от 07.12.2026 — ALIANZA LOGISTIKA TDGE S.A. (Quito / Ecuador) air logistics services; PAYER Q8 GROUP LIMITED (80242882). Получатель LOGIZTIK-GROUP ECUADOR S.A.; BANCO DE LA PRODUCCION S.A. PRODUBANCO; a/c 02005144694; SWIFT PRODECEQ. Приложен ордер-поручение DOCX на ту же сумму — реквизиты совпадают.",
+    "sent_usdt": 45111.96,
+    "notes": "📄 07.12.2026 (📨 Цветы): INVOICE AL-20261207-01 от 07.12.2026 — ALIANZA LOGISTIKA TDGE S.A. (Quito / Ecuador) air logistics services; PAYER Q8 GROUP LIMITED (80242882). Получатель LOGIZTIK-GROUP ECUADOR S.A.; BANCO DE LA PRODUCCION S.A. PRODUBANCO; a/c 02005144694; SWIFT PRODECEQ. Приложен ордер-поручение DOCX на ту же сумму — реквизиты совпадают. |  | ✅ 08.12.2026 (📨 ПП компании Q8/Z-source, файл «44947.12.pdf») — BONBILL LIMITED Payment Certificate: Transaction ID O2130228619308564480840, Payment Time 2026-12-08 17:10:55, Payer Z SOURCE LIMITED → Payee LOGIZTIK-GROUP ECUADOR S.A. (BANCO DE LA PRODUCCION S.A. PRODUBANCO, счёт 02005144694), USD 44 947,12, Remarks «Invoice AL2026120701 DD 07.12.2026 For Air Logistics Services». Исполнение подтверждено — Z SOURCE: costFormula 44 947,12 × 1,003 + 30 = 45 111,96 USDT, строка 🟢.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -1570,12 +1570,13 @@
     },
     "rowId": "flw-000241",
     "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "AL-20261207-01",
-      "file": "ALIANZA_Q8_44947_12_USD_07-12-2026.pdf"
+      "source": "foreign_pp",
+      "file": null,
+      "txid": "O2130228619308564480840",
+      "ref": "c50cf5f3ef2e1cc8e139b378748dae6ecbeef7bce78727edfec17269873a4777",
+      "date": null
     },
-    "companyProvisional": true,
-    "companyVerified": false
+    "companyProvisional": false,
+    "companyVerified": true
   }
 ]
