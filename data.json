@@ -5446,7 +5446,19 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "pp_on_exchanger": "87"
+    "pp_on_exchanger": "87",
+    "payment_facts": [
+      {
+        "entryId": "OUT_11084.64_07.12.2026_1796640718396",
+        "ref": "3a3f3fc014b5b76e2144492f693d546ecff572e830739224b28d867dcfa01377",
+        "txid": "3a3f3fc014b5b76e2144492f693d546ecff572e830739224b28d867dcfa01377",
+        "bobrAlertId": null,
+        "date": "07.12.2026",
+        "direction": "OUT",
+        "amount": 11084.64,
+        "rowId": "main-000684"
+      }
+    ]
   },
   {
     "row": 135,
