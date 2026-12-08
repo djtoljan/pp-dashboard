@@ -5277,7 +5277,7 @@
     "date": "2026-12-07",
     "sum": 71212,
     "currency": "USD",
-    "company": null,
+    "company": "PT GLOBAL CREATION NUSANTARA",
     "color": "FFFF0000",
     "clientName": "Имэксипрофи",
     "costFormula": null,
@@ -5303,7 +5303,15 @@
     "vdxRateSource": {
       "kind": "scream-file",
       "ref": "almeno-08.12 — копия.xlsx"
-    }
+    },
+    "companySource": {
+      "source": "invoice",
+      "date": "09-11-2026",
+      "ref": "CXA20261109-CN",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 131,
@@ -5427,10 +5435,10 @@
     "date": "2026-12-03",
     "sum": 8000,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FF92D050",
     "clientName": "Бьюти Брендз",
-    "costFormula": null,
+    "costFormula": "8000.00 × 1.003 + 30 = 8054.00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5438,7 +5446,7 @@
     "exchange_to": "VDX",
     "vdx_rate": "83.275 / 83.275",
     "received_usdt": "7626.5 / 343.19",
-    "sent_usdt": null,
+    "sent_usdt": 8054,
     "notes": "ПП на VDX №01 от 03.12.2026 (664 340,00 ₽ — номер из документа ПП) |  | 📄 03.12.2026 (📨 Молодежь · t15635 · 8 000 USD Бьюти Брендз, файл «payment_order_160_03.12.2026.pdf») — ПП № 160 от 03.12.2026, проведено 03.12.2026: ООО «БЬЮТИ БРЕНДЗ» (ИНН 7728194795, КПП 772801001, счёт 40702810400000218187 в АО «РАЙФФАЙЗЕНБАНК», БИК 044525700, к/с 30101810200000000700) → ВИДИИКС СЕРВИСЕЗ - ФЗКО (ИНН 9909710068, КПП 772887001, счёт 40807810000000015414 в ПАО «БАНК ПСБ» г. Ярославль, БИК 044525555, к/с 30101810400000000555) — 29 895,30 ₽, {VO21100} «Для зачисления по контракту 111 от 21.07.2026, оплата по Поручению № 5 от 03.12.2026, вознаграждение», в т.ч. НДС 22% — 5 390,96; УПНО 10445257000000000312202600075986. Это агентское вознаграждение по Поручению №5 (заявка 8 000 USD), оплачено клиентом напрямую на VDX — в rubles_received не ставится. Сумма строки 8 000 USD — из заголовка Scream (t15635); сам инвойс/поручение по товару пока не приходил. |  | 🧾 03.12.2026 (📨 Молодежь · t15635, файл «payment_order_162_03.12.2026.pdf») — ПП № 162 от 03.12.2026, проведено: ООО «БЬЮТИ БРЕНДЗ» (счёт 40702810400000218187 в АО «РАЙФФАЙЗЕНБАНК», БИК 044525700) → ВИДИИКС СЕРВИСЕЗ - ФЗКО (ПСБ, БИК 044525555, счёт 40807810000000015414) — 664 340,00 ₽, {VO11100} «beneficiary UA Packaging (Hong Kong) Co Ltd, For enrollment INVOICE NEU920-0001-9406 of 01.12.2026, оплата по Поручению № 5 от 03.12.2026 по аг. дог. № 111 от 21.07.2026», без НДС; УПНО 10445257000000000312202600096507. 664 340 / 8 000 = 83,0425 — курс сходится. sent_rubles_vdx = 664 340,00 (товар) / 29 895,30 (вознаграждение, ПП №160), exchange_to = VDX. Клиент платил обменнику напрямую. |  | 📄 03.12.2026 (📨 Молодежь · t15635, файл «Поручение №5 UA Packaging correct.pdf») — ПОРУЧЕНИЕ № 5 от 03.12.2026 (Приложение №1 к Агентскому договору № 111 от 21.07.2026): принципал ООО «Бьюти Брендз» → агент FZCO «VDX SERVICES». Платёж 8 000,00 USD по инвойсу EU920-0001-9406 от 01.12.2026 (в ПП №162 № инвойса напечатан как NEU920-0001-9406 — расхождение в одной букве); получатель UA Packaging (Hong Kong) Co Ltd, 11/F Cheung Hing Industrial Building, 12-P Smithfield Road, Kennedy Town, Hong Kong; Nanyang Commercial Bank Ltd, счёт 04347692074385, SWIFT NYCBHKHH; назначение «PROFORMA INVOICE EU920-0001-9406 dd 2026/12/1». Курс 83,0425 → 664 340,00 RUB (совпадает с ПП №162), комиссия агента 29 895,30 RUB (ПП №160), срок 2–3 банковских дня. Сумма строки и rubles-плечо сходятся с поручением. |  | 📄 01.12.2026 (📨 Молодежь · t15635, файл «100% payment PI for EU920-0001-9406 updated.pdf») — PROFORMA INVOICE № EU920-0001-9406 от 01.12.2026 (PO NO. EU920-26022026, issued by Gary): CUSTOMER Z SOURCE LIMITED (RM 509, 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL) — SUPPLIER UA Packaging (Hong Kong) Co., Ltd (11/F Cheung Hing Industrial Building, 12-P Smithfield Road, Kennedy Town, HK). Позиция PL058-PE3264-50 (over cap PP, reducer PE, bottle PE soft touch): 10 000 шт × 0,80 USD FCA Jiangmen = 8 000,00 USD; Full Payment 8 000,00 USD (100% T/T prior to production); производство 45 дней ±1 неделя. Банк: Nanyang Commercial Bank Ltd, счёт 04347692074385, SWIFT NYCBHKHH. Совпадает со строкой 134 (8 000,00 USD) и ПП №162 (664 340,00 ₽ при курсе 83,0425). Замечание: в PI покупатель — Z SOURCE LIMITED, в поручении №5 принципал — ООО «Бьюти Брендз». |  | 📄 03.12.2026 (📨 Молодежь · t15635, файл «payment order UA Packaging.docx») — PAYMENT ORDER от 03/12/2026: сумма 8 000,00 USD, валюта USD, способ SWIFT; бенефициар UA Packaging (Hong Kong) Co Ltd (11/F Cheung Hing Industrial Building, 12-P Smithfield Road, Kennedy Town, Hong Kong); банк Nanyang Commercial Bank Ltd (86 Belcher’s Street, Kennedy Town Branch), счёт 04347692074385, SWIFT NYCBHKHH; назначение «PROFORMA INVOICE EU920-0001-9406 dd 2026/12/1». Совпадает со строкой 134 (8 000,00 USD) и ПП №162 (664 340,00 ₽ при 83,0425).",
     "calc": null,
     "sumSource": {
@@ -5449,7 +5457,16 @@
       "messageId": null
     },
     "rowId": "mol-000390",
-    "pp_on_exchanger": "01"
+    "pp_on_exchanger": "01",
+    "companySource": {
+      "source": "foreign_pp",
+      "file": null,
+      "txid": "O2129809883367866368490",
+      "ref": "62087cc6c920508814bb5f0d81c99b1e56ba7eee0ce3f693ab72958f676d6d78",
+      "date": null
+    },
+    "companyVerified": true,
+    "companyProvisional": false
   },
   {
     "row": 135,
