@@ -5163,7 +5163,7 @@
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 121724.81,
     "sent_usdt": null,
     "notes": null,
     "calc": null,
@@ -5182,7 +5182,19 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "payment_facts": [
+      {
+        "entryId": "IN_121724.81_08.12.2026_1796740809508",
+        "ref": "7d60c5a5f5500758e1692f962fb98447825490449767a1aae46e7d18a5134f4e",
+        "txid": "7d60c5a5f5500758e1692f962fb98447825490449767a1aae46e7d18a5134f4e",
+        "bobrAlertId": null,
+        "date": "08.12.2026",
+        "direction": "IN",
+        "amount": 121724.81,
+        "rowId": "main-000665"
+      }
+    ]
   },
   {
     "row": 127,
