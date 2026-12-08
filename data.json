@@ -4859,7 +4859,7 @@
     "sum": 48639.03,
     "currency": "USD",
     "company": "TOMO",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "ВТС",
     "costFormula": "(48 639,03 + 100) × 1,005 = 48 983,00",
     "extra": null,
@@ -5437,33 +5437,5 @@
     "companyProvisional": true,
     "companyVerified": false,
     "pp_on_exchanger": "250"
-  },
-  {
-    "row": 134,
-    "date": "2026-12-08",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "ООО «ВТС»",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": "129283.57",
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "scream",
-      "ref": "Отправки рублей ПП. 08.12.2026: БиТрейд ВТБ→Альмено 129 283,57 ₽, заявка 86",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000688"
   }
 ]
