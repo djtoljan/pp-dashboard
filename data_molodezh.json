@@ -6055,5 +6055,33 @@
     "rowId": "mol-000414",
     "directToExchanger": true,
     "pp_on_exchanger": "582 / 583"
+  },
+  {
+    "row": 153,
+    "date": "2026-12-08",
+    "sum": 38169.94,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Смарт Агент (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "proforma BB2625 от 30.11.2026 (сумма из сообщения t16001)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000415"
   }
 ]
