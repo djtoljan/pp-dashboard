@@ -1462,7 +1462,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 Invoice DG-2026/11/12 (FULL KIT LIMITED).pdf от 12.11.2026: CONGTANG SECRETARY LIMITED (Гонконг) → TO: FULL KIT LIMITED; позиции IRIDA STAR LIMITED TAX 2022-23 (26 262 + 2 626 HKD), TOTAL HKD 28 888 / USD 3 685, Payment Term C.O.D.; бенефициар The Bank of East Asia Limited, счёт 01525668030265, SWIFT BEASHKHH. Сумма сделки 3 685 USD — из сообщения оператора (t16020). Компания-плательщик не подтверждена (FULL KIT LIMITED нет в справочнике) — строка 🔴 | 📄 08.12.2026 payment order 3685.docx: 3 685,00 USD → CONGTANG SECRETARY LIMITED (The Bank of East Asia Limited, счёт 01525668030265, SWIFT BEASHKHH), назначение «Invoice NO.: DG-2026/11/12» — платёжное поручение к инвойсу DG-2026/11/12 этой же строки",
     "calc": null,
     "sumSource": {
       "source": "invoice",
