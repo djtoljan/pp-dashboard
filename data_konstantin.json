@@ -1059,7 +1059,7 @@
     "sum": 60000,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Константин (Просто группа)",
     "costFormula": "60000.00 × 1.003 + 30 = 60210.00",
     "extra": null,
@@ -1861,42 +1861,6 @@
   {
     "row": 47,
     "date": "2026-12-01",
-    "sum": 7431.54,
-    "currency": "EUR",
-    "company": "ATB",
-    "color": "FFFFFFFF",
-    "clientName": "Константин (Просто группа)",
-    "costFormula": null,
-    "extra": "INVOICE N 225011869 от 19.03.2026 (NEBBIA, s.r.o. → ATB Service GmbH): training shorts/sweatpants HERO 295/296, 16 позиций; итог 7 431,54 EUR; IBAN SK60 1111 0000 0015 7670 6000, SWIFT UNCRSKBX; платит ATB.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "225011869",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "kon-000150",
-    "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "Invoice 225011869 от 19.03.2026",
-      "file": null
-    },
-    "companyProvisional": true,
-    "companyVerified": false
-  },
-  {
-    "row": 48,
-    "date": "2026-12-01",
     "sum": 30000,
     "currency": "EUR",
     "company": "ATB",
@@ -1954,7 +1918,7 @@
     "costSource": "payout"
   },
   {
-    "row": 49,
+    "row": 48,
     "date": "2026-12-01",
     "sum": 35550,
     "currency": "EUR",
@@ -2013,7 +1977,7 @@
     "costSource": "payout"
   },
   {
-    "row": 50,
+    "row": 49,
     "date": "2026-12-03",
     "sum": 90710.96,
     "currency": "EUR",
@@ -2071,7 +2035,7 @@
     ]
   },
   {
-    "row": 51,
+    "row": 50,
     "date": "2026-12-03",
     "sum": 50000,
     "currency": "USD",
@@ -2119,7 +2083,7 @@
     ]
   },
   {
-    "row": 52,
+    "row": 51,
     "date": "2026-12-03",
     "sum": 100000,
     "currency": "USD",
