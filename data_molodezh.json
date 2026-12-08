@@ -1494,10 +1494,10 @@
     "date": "2026-12-08",
     "sum": 2100,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "2 100,00 USD + 0,3% + 30 = 2 136,30",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -1506,7 +1506,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 Платежное поручение 162978.docx от 08.12.2026: AMOUNT 2 100,00 USD → PT JAVA GUNS TERPADU (Jl. Bantargebang Barat, Bekasi, Jawa Barat 17151, Indonesia), BANK NEGARA INDONESIA (BNI), счёт 2118090668, SWIFT BNINIDJAXXX; PAYMENT DETAILS «PAYMENT BY PROFORMA INVOICE NO. PI-20261207-CY80426D DD 07.12.2026 PAYMENT FOR GOODS ROTATING CYLINDER». Сумма сделки 2 100,00 USD — из поручения; компания-плательщик не названа — строка 🔴. | расчёт PQ18/XFee от суммы 2 100,00 USD  | 🧮 2026-12-08 (Scream, чистка расчёта): убрано из колонки себестоимости — (PQ18/XFee); валюта: USDT.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -1515,6 +1515,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000420"
+    "rowId": "mol-000420",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PI-20261207-CY80426D",
+      "file": "2 - PI PI-20261207-CY80426D of 07.12.2026 (PQ18 Limited).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
