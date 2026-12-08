@@ -1444,5 +1444,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 42,
+    "date": "2026-12-08",
+    "sum": 3685,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Мосты",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "DG-2026/11/12",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000419"
   }
 ]
