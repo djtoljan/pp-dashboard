@@ -1864,7 +1864,7 @@
     "sum": 30000,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Константин (Просто группа)",
     "costFormula": "(30 000,00 × 1,0025 + 80) × 1,08907 = 32 840,91",
     "extra": "Заявка на платёж 30 000,00 EUR: бенефициар Nebbia, s.r.o. (Dlhá 74/85, 01009 Žilina, Slovakia), UniCredit Bank (Slovakia), IBAN SK6011110000001576706000, SWIFT UNCRSKBX; назначение «Одежда для фитнеса»; платит ATB.",
