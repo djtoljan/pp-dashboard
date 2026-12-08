@@ -1407,42 +1407,6 @@
   },
   {
     "row": 38,
-    "date": "2026-12-01",
-    "sum": 29698.39,
-    "currency": "USD",
-    "company": "Z SOURCE",
-    "color": "FFFFFF00",
-    "clientName": "ModestoGroup (Цветы)",
-    "costFormula": "29 698,39 ÷ 0,9965 + 50,00 ÷ 0,9965 = 29 852,88",
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "🧾 01.12.2026 (📨 Цветы, файл «ModestoGroup_Q8_FL02_011226_29698_39_USD.pdf») — INVOICE № FL02/011226 от 01.12.2026: seller ModestoGroup OU (Reg. code 16203107, info@m-flowers.com, IBAN GB32TCCL04143483461312, BIC TCCLGB3L, THE CURRENCY CLOUD LIMITED, 1 Sheldon Square, London W2 6TT, UK); Bill to Q8 Group Limited (Company Number 80242882, Room A22, 10/F, No. 52, Hung To Road, Kwun Tong, Hong Kong); Flower products (Box AA, 1) — 29 698,39 USD; Total USD 29 698,39. Компания Q8 Group Limited (по инвойсу); Q8-расчёт 29 698,39 + 0,3% + 30 = 29 817,49 USDT. | ✏️ 01.12.2026 (📨 Заявки/расчеты JP Morgan, файл «Invoice FL02-011226 ModestoGroup 29698.39 USD Z SOURCE.pdf») — инвойс FL02/011226 от 01.12.2026 в версии для **Z SOURCE LIMITED** (Bill to: Z SOURCE LIMITED, 18/F, The Center, 99 Queen's Road Central, Central, Hong Kong); суммы и позиции те же — Flower products 29 698,39 USD. Компания строки заменена Q8 Group Limited → Z SOURCE по этой версии инвойса (источник — инвойс). Расчёт Q8/Z SOURCE 29 698,39 + 0,3% + 30 = 29 817,49 USDT. | 📄 01.12.2026 (📨 Заявки/расчеты JP Morgan: ORDER) — ORDER на оплату: Beneficiary ModestoGroup OU (K. Kärberi tn 18-2, Lasnamäe linnaosa, 13919 Tallinn, Estonia); Bank THE CURRENCY CLOUD LIMITED (1 Sheldon Square, London, W2 6TT, United Kingdom); SWIFT TCCLGB3L; счёт GB32TCCL04143483461312; Remarks PAYMENT FOR INVOICE FL02/011226; Currency USD; Amount 29 698,39; Payer Z SOURCE LIMITED; Invoice date 01.12.2026. Компания Z SOURCE подтверждена ордером (companySource order, выше инвойса). | 📄 01.12.2026 (📨 Заявки/расчеты JP Morgan: ORDER No 122) — тот же ордер по ModestoGroup OU на 29 698,39 USD (Payer Z SOURCE LIMITED, Remarks PAYMENT FOR INVOICE FL02/011226) теперь с номером **ORDER No 122**; реквизиты и сумма без изменений. | 🧮 01.12.2026 (📨 Заявки/расчеты JP Morgan: «Q8 - 122», Payer Z SOURCE LIMITED) — РАСЧЁТ ОПЕРАТОРА: 29 698,39 ÷ 0,9965 = 29 802,70; 50,00 ÷ 0,9965 = 50,18; Total = 29 852,88 USDT. costFormula обновлён на 29 852,88 (прежний авто-расчёт Q8/Z SOURCE 29 817,49 снят); sent_usdt — по факту выплаты. |  | 📄 03.12.2026 (📨 ПП банка JP Morgan, файл «USD 29698.39.PDF») — TRANSACTION RECEIPT (JP Morgan): sender Q8 GROUP LIMITED (RM A22, 10/F, No. 52, Hung To Road, Kwun Tong, HK) → beneficiary MODESTOGROUP OU (K. Karberi tn 18-2, Lasnamae linnaosa, 13919 Tallinn, Estonia), банк THE CURRENCY CLOUD LIMITED (1 Sheldon Square, London W2 6TT, UK), IBAN GB32TCCL04143483461312, SWIFT TCCLGB3LXXX; TRANSACTION AMOUNT USD 29 698,39; STATUS PROCESSING; дата 03 DEC 2026; remarks «PAYMENT FOR INVOICE FL02/011226». Статус PROCESSING — платёж запущен, но НЕ исполнен → ⬜→🟡 (документ иностранного банка, subtype=INITIATED).",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "INVOICE FL02/011226, Total USD 29 698,39",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "flw-000236",
-    "companySource": {
-      "source": "order",
-      "date": null,
-      "ref": "ORDER (JP Morgan) 29 698,39 USD ModestoGroup OU, Remarks PAYMENT FOR INVOICE FL02/011226, Payer Z SOURCE LIMITED",
-      "messageId": null
-    },
-    "companyProvisional": false,
-    "companyVerified": false
-  },
-  {
-    "row": 39,
     "date": "2026-12-02",
     "sum": 184817.6,
     "currency": "USD",
@@ -1478,7 +1442,7 @@
     "companyVerified": false
   },
   {
-    "row": 40,
+    "row": 39,
     "date": "2026-12-02",
     "sum": 19700,
     "currency": "USD",
@@ -1531,7 +1495,7 @@
     }
   },
   {
-    "row": 41,
+    "row": 40,
     "date": "2026-12-03",
     "sum": 77892,
     "currency": "EUR",
@@ -1579,7 +1543,7 @@
     ]
   },
   {
-    "row": 42,
+    "row": 41,
     "date": "2026-12-07",
     "sum": 44947.12,
     "currency": "USD",
