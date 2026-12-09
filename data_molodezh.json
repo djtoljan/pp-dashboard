@@ -1613,8 +1613,8 @@
     "date": "2026-12-09",
     "sum": 5717.4,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
     "costFormula": null,
     "extra": "PAYMENT ORDER на 5 717,40 USD: beneficiary HESION (HK) GLOBALLOGISTICS LIMITED (Room 1, 4/F, Block 2 Golden Dragon Industrial Centre, 162-170 Tai Lin Pai Road, Kwai Chung, N.T., Hong Kong); банк CHINA CITIC BANK INTERNATIONAL LIMITED (61-65 Des Voeux Road, Central, Hong Kong), SWIFT KWHKHKHH, счёт 746207349801. Клиент Вилог (подпись Welog); компания-плательщик в документе не названа — 🔴.",
@@ -1634,6 +1634,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000425"
+    "rowId": "mol-000425",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-09-28",
+      "ref": "SZHSE26090753A",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
