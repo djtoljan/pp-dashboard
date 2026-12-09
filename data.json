@@ -5789,7 +5789,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 09.12.2026 (📨 ВТС · t9338 · 19 412,00 USD / заявка 79496) — ① ИНВОЙС BIRZMAN CORP. (No.260 Songhuai Rd, Dacun, Changhua 515008, Taiwan) № BM261120RU от 20.11.2026 на PQ18 LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK); Customer # VELOMIR, Consignee BVL-Vostok; товар BICYCLE TOOLS (S/C NO. B2620901, Customer P/O No. 26-1): Pin Wrench BM15-BBFW-K 20 PCS и др.; Terms FOB TAIWAN; отгрузка ~30.11.2026 Taiwan → Busan, Korea; итого 19 412,00 USD. Заявка 79496. ② ИНВОЙС услуг ООО «БиТрейд Кей Джи» №79496 от 09.12.2026 (договор 27062025TК/1 от 24.06.2025), покупатель ООО «ВТС» (ИНН 7735171132): посреднические услуги по проведению расчётов с иностранным поставщиком, курс USD 83,3000 — 391,18 USD = 32 585,29 ₽. Компания PQ18 — из инвойса (buyer); строка ⬜, жду оплату. |  | 📄 09.12.2026 (📨 ВТС · t9338 · 19 412,00 USD / заявка 79496, файл «Поручение 79496.pdf») — ПОРУЧЕНИЕ №79496 от 09.12.2026 (Приложение №2 к договору на оказание посреднических услуг № 27062025TК/1 от 24.06.2025): принципал ООО «ВТС» → агент ОсОО «БиТрейд Кей Джи»; платёж 19 412,00 USD по инвойсу BM261120 от 20/11/2026 «For sportgoods»; получатель BIRZMAN CORP (TAIWAN, 515008 CHANGHUA, DACUN, NO.260 SONGHUAI RD), FIRST COMMERCIAL BANK YUANLIN BRANCH, SWIFT FCBKTWTPXXX, счёт 46140003059; курс 83,3000; сумма к перечислению 1 617 019,60 ₽; срок 5-10 банковских дней. Сумма/цвет строки не меняются.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
