@@ -1602,7 +1602,7 @@
     "sumSource": null,
     "rowId": "flw-000242",
     "vdx_request": "757",
-    "pp_on_exchanger": "757 / 756",
+    "pp_on_exchanger": "756",
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 msg 69692 @ 2026-12-09T16:55:04"
@@ -1614,7 +1614,7 @@
     "sum": null,
     "currency": null,
     "company": null,
-    "color": "FFFF0000",
+    "color": "FF4FC3F7",
     "clientName": "Приоритет Маркет (Цветы)",
     "costFormula": null,
     "extra": null,
@@ -1634,7 +1634,8 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "flw-000253"
+    "rowId": "flw-000253",
+    "pp_on_exchanger": "757"
   },
   {
     "row": 44,
