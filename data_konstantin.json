@@ -2143,12 +2143,12 @@
   {
     "row": 52,
     "date": "2026-12-09",
-    "sum": 78438.13,
+    "sum": 78438.17,
     "currency": "USD",
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Константин (Просто группа)",
-    "costFormula": "78 438,13 + 0,3% + 30 = 78 703,44",
+    "costFormula": null,
     "extra": "PROFORMA INVOICE № AIM-17488 от 23.11.2026 (UPDATED CUSTOMER, KYRGYZSTAN): продавец AIM INDUSTRIES LTD (RM 221, 2nd Floor Hankow Centre, 5-15 Hankow Road, T.S.T., Kowloon, Hong Kong; sales@aimind.hk); Shipping terms EXW-HK; Payment terms 20% deposit, balance before shipment; CUSTOMER OSOO BB GROUP ALTYN (Obskaya Street, House 35, Bishkek, Kyrgyzstan, company code 1659873); PAYER PQ18 Limited (DBS Bank (Hong Kong), счёт 79807119597, SWIFT DHBKHKHH); товар WATCHES (CASIO, 60+ позиций), TOTAL QUANTITY 18 875 pcs; TOTAL BALANCE DUE USD 392 190,67. Оплата продавцу: AIM INDUSTRIES LTD, INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ASIA) LIMITED, счёт 864-530-02933-1, SWIFT UBHKHKHH, все банковские расходы на отправителе. Ордер/поручение ожидается; при 20% депозите сумма платежа может быть частичной.",
     "rubles_received": null,
     "statementRef": null,
@@ -2160,8 +2160,8 @@
     "notes": "🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.  | 🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💳 09.12.2026 (📨 Константин Просто Группа, файл «78 438,13 USD (09.12.2026).xlsx») — ОРДЕР: «20% deposit payment for watches according to invoice No AIM-17488 dated 23.11.2026»; Amount 78 438,13 USD; бенефициар AIM INDUSTRIES LTD (RM 221, 2nd Floor Hankow Centre, 5-15 Hankow Road, T.S.T., Kowloon, HK); INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ASIA) LIMITED (33/F, ICBC Tower, 3 Garden Road, Central, HK), SWIFT UBHKHKHH, счёт 864-530-02933-1; HS Code 9102110000, 9102120000, 9102190000; все банковские расходы на отправителе. Сумма строки приведена к сумме ордера 78 438,13 USD (20% от 392 190,67); расчёт PQ18: 78 438,13 + 0,3% + 30 = 78 703,44 USDT. |  | 💰 09.12.2026 (Scream, реплай на Bobr 69553): приход 33 718 USDT на Рабочий 6 — частичный платёж под заявку 78 438,17, остаток дошлёт. Привязано к строке: received_usdt = 33 718 (леджер IN_33718_09.12.2026, bobr 69553). В строке сумма 78 438,13 по ордеру; у Scream в сообщении 78 438,17 — расхождение 0,04 уточняется. |  | 💰 09.12.2026 (Bobr 69557, второй платёж 45 114,33 USDT от TU3bX… на Рабочий 6) — остаток по заявке Константина: всего 33 718,00 + 45 114,33 = 78 832,33 USDT = 78 438,17 / 0,995 (клиент заложил 0,5%); received_usdt записан двумя частями. Q9 и леджер — есть.",
     "calc": null,
     "sumSource": {
-      "source": "order",
-      "ref": "ORDER 78 438,13 USD (09.12.2026)",
+      "source": "scream",
+      "ref": "Scream msg 69555: под заявку 78 438,17",
       "file": null,
       "date": null,
       "messageId": null
