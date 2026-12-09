@@ -5871,7 +5871,7 @@
   {
     "row": 145,
     "date": "2026-12-09",
-    "sum": 150000,
+    "sum": 112200,
     "currency": "USD",
     "company": null,
     "color": "FFFF0000",
@@ -5885,11 +5885,11 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "💳 09.12.2026 (📨 Tez IZ, файл «vtop 112200 индо.doc») — SWIFT-заявка на платёж: Amount USD 112 200,00; Beneficiary VTOP GROUP LIMITED (RM18, 27/F, Ho King Comm Ctr, 2-16 Fayuen St, Mong Kok, Hong Kong; registration 76584115-000-05-24-A); Beneficiary's bank The Bank of East Asia Limited (10 Des Voeux Road, Central, Hong Kong), SWIFT BEASHKHH, счёт 015-256-68-13214-7; Details: Date 24.11.2026, PO# EL-000432, Invoice# R26112401; Charges OUR. ⚠️ Сумма ордера 112 200,00 USD ≠ инвойс 150 000,00 USD — частичная оплата; sum строки приведён к сумме ордера (112 200), инвойс справочно. Плательщик в заявке не назван — строка 🔴.",
     "calc": null,
     "sumSource": {
-      "source": "invoice",
-      "ref": "INVOICE R26112401 от 24.11.2026 (VTOP GROUP LTD)",
+      "source": "order",
+      "ref": "ORDER vtop 112200 индо.doc (112 200,00 USD) от 09.12.2026",
       "file": null,
       "date": null,
       "messageId": null
