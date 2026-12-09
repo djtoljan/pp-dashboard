@@ -5716,7 +5716,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": null,
-    "costFormula": null,
+    "costFormula": "2 682,00 + 0,3% + 30 = 2 720,05",
     "extra": "PROFORMA INVOICE № 26112026ELEC от 26.11.2026: Foshan Yanmei Intelligent Electronic Products company (No.11 Xihua Road, Longjiang Town, Shunde District, Foshan City) → Account Name PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK); позиции: 005053153 EMC 1.2TB 10K 2.5 HDD 10 × 75 = 750; P9M82A (868230-001, HP MSA 2040 3.5 LFF SAS 12G 10TB) 4 × 325 = 1 300; 881457-B21 2.4TB 10K SAS 1 × 372 = 372; 872481-B21 1.8TB 10K SAS 1 × 95 = 95; P18432-B21 480GB SATA SSD 1 × 165 = 165; Total Amount USD 2 682. TT: Foshan Yanmei Intelligent Electronic Products company, счёт 200000001039320. Клиент не назван — Main.",
     "rubles_received": null,
     "statementRef": null,
@@ -5725,7 +5725,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💳 09.12.2026 (📨 Заявки PQ18) — ORDER (номер не указан): бенефициар Foshan Yanmei Intelligent Electronic Products company (No.11 Xihua Road, Longjiang Town, Shunde District, Foshan City, China); JPMorgan Chase Bank N.A., Hong Kong Branch (16/F Tower 2, The Quayside, 77 Hoi Bun Road, Kwun Tong, Hong Kong), SWIFT CHASHKHH, счёт 200000001039320, bank code 007, branch 863; Remarks «PAYMENT FOR INVOICE 26112026ELEC»; USD 2 682,00; Payer PQ18 LIMITED. Сумма и реквизиты совпадают со строкой; компания PQ18 подтверждена ордером.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -5740,6 +5740,42 @@
       "date": null,
       "ref": "26112026ELEC от 26.11.2026",
       "file": "Invoice 26112026ELEC Foshan Yanmei 2682 USD PQ18.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
+  },
+  {
+    "row": 142,
+    "date": "2026-12-09",
+    "sum": 30160,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "PROFORMA INVOICE № GN261128 от 28.11.2026: Novel Optoelectronic Technology Co., Limited (Youth Entrepreneurship Building, Baisha Road, Shahe Town, Changping District, Beijing) → PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK); Term FOB Beijing; позиции Cisco: C9120AXI-E 2 × 400 = 800; AIR-AP1542I-R-K9 2 × 550 = 1 100; AIR-AP1542D-R-K9 12 × 675 = 8 100; C9115AXI-R 21 × 390 = 8 190; C9115AXE-R 10 × 500 = 5 000; C9105AXW-R 10 × 390 = 3 900; AIR-AP1562D-R-K9 5 × 614 = 3 070; TOTAL USD 30 160,00. Реквизиты оплаты в инвойсе не указаны — ждём ордер. Клиент не назван — Main.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "GN261128 от 28.11.2026",
+      "file": "Invoice GN261128 Novel Optoelectronic 30160 USD PQ18.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000702",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "GN261128 от 28.11.2026",
+      "file": "Invoice GN261128 Novel Optoelectronic 30160 USD PQ18.pdf"
     },
     "companyProvisional": true,
     "companyVerified": false
