@@ -5836,5 +5836,33 @@
       "messageId": null
     },
     "rowId": "main-000710"
+  },
+  {
+    "row": 145,
+    "date": "2026-12-09",
+    "sum": 73847.34,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ООО ЕТЕ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №37 от 09.12.2026 (ООО ЕТЕ → БиТрейд, 73 847,34 USD, инвойс 75546)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000711"
   }
 ]
