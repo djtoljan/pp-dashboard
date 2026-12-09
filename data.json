@@ -5913,7 +5913,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 09.12.2026 (📨 Fininvest — ИП Осипенко, файл «Proforma Invoice 0002404401.pdf») — PROFORMA INVOICE 2404401 от 23.11.2026 продавца Emsland-Stärke GmbH (Emslandstrasse 58, 49824 Emlichheim, Germany; VAT DE 117039665) на LLC «Guel» (83/48 Zhumabek str, 720011 Bishkek): Emjel EP 300, 21 000,00 KG × 1 700,00 EUR = 35 700,00 EUR; 840 мешков по 25 кг, 21 паллета; BTN 35051050; Delivery Date 09.12.2026; FCA, payment in advance, zero-rated export. Банк поставщика: EUR — Nord-LB Hannover, IBAN DE22 2505 0000 0101 0573 05, SWIFT NOLADE2H; USD — IBAN DE89 2505 0000 1800 3581 65, SWIFT NOLADE2H. Сумма 35 700,00 EUR совпадает со строкой; реквизиты — по ордеру (в инвойсе реквизитов оплаты нет).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
