@@ -2139,5 +2139,41 @@
         "rowId": "kon-000160"
       }
     ]
+  },
+  {
+    "row": 52,
+    "date": "2026-12-09",
+    "sum": 392190.67,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": "PROFORMA INVOICE № AIM-17488 от 23.11.2026 (UPDATED CUSTOMER, KYRGYZSTAN): продавец AIM INDUSTRIES LTD (RM 221, 2nd Floor Hankow Centre, 5-15 Hankow Road, T.S.T., Kowloon, Hong Kong; sales@aimind.hk); Shipping terms EXW-HK; Payment terms 20% deposit, balance before shipment; CUSTOMER OSOO BB GROUP ALTYN (Obskaya Street, House 35, Bishkek, Kyrgyzstan, company code 1659873); PAYER PQ18 Limited (DBS Bank (Hong Kong), счёт 79807119597, SWIFT DHBKHKHH); товар WATCHES (CASIO, 60+ позиций), TOTAL QUANTITY 18 875 pcs; TOTAL BALANCE DUE USD 392 190,67. Оплата продавцу: AIM INDUSTRIES LTD, INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ASIA) LIMITED, счёт 864-530-02933-1, SWIFT UBHKHKHH, все банковские расходы на отправителе. Ордер/поручение ожидается; при 20% депозите сумма платежа может быть частичной.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "AIM-17488 от 23.11.2026: TOTAL BALANCE DUE USD 392 190,67",
+      "file": "AIM-17488_UPDATED_CUSTOMER_KYRGYZSTAN.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "kon-000161",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "AIM-17488 от 23.11.2026",
+      "file": "AIM-17488_UPDATED_CUSTOMER_KYRGYZSTAN.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
