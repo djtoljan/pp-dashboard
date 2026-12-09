@@ -1603,5 +1603,27 @@
     "rowId": "flw-000242",
     "vdx_request": "757",
     "pp_on_exchanger": "757"
+  },
+  {
+    "row": 43,
+    "date": "2026-12-09",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Приоритет Маркет (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": "Почтобанк, выписка 09.12.2026, №592/593; заявка 124",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Почтобанк, выписка 09.12.2026, №592/593; заявка 124",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "flw-000243"
   }
 ]
