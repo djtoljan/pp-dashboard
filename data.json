@@ -5771,5 +5771,41 @@
       "messageId": null
     },
     "rowId": "main-000708"
+  },
+  {
+    "row": 143,
+    "date": "2026-12-09",
+    "sum": 19412,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "ООО «ВТС»",
+    "costFormula": null,
+    "extra": "INVOICE № BM261120RU от 20.11.2026: BIRZMAN CORP. (No.260 Songhuai Rd, Dacun, Changhua 515008, Taiwan) → PQ18 LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); Customer # VELOMIR; Consignee BVL-Vostok; товар BICYCLE TOOLS (S/C NO. B2620901, P/O 26-1); Terms FOB TAIWAN; отгрузка ~30.11.2026 Taiwan → Busan, Korea; итого 19 412,00 USD (заявка 79496). Инвойс услуг БиТрейд №79496 от 09.12.2026 — посреднические услуги 391,18 USD = 32 585,29 ₽ (курс 83,3000).",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "BIRZMAN BM261120RU от 20.11.2026 (заявка 79496)",
+      "file": "BM261120RU INVOICE (1).pdf",
+      "date": "2026-11-20",
+      "messageId": null
+    },
+    "rowId": "main-000709",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-11-20",
+      "ref": "BM261120RU",
+      "file": "BM261120RU INVOICE (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
