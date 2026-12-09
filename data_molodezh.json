@@ -1469,7 +1469,7 @@
     "company": "FULL KIT LIMITED",
     "color": "FFFFFFFF",
     "clientName": "Мосты",
-    "costFormula": "3 685,00 + 50,00 = 3 735,00 50,00 ÷ 0,9955 = 50,23 + 3 785,23",
+    "costFormula": "3 685,00 + 50,00 + 50,00 ÷ 0,9955 = 3 785,23",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
