@@ -5840,7 +5840,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": null,
-    "costFormula": null,
+    "costFormula": "63 188,00 + 0,3% + 30 = 63 407,56",
     "extra": "PROFORMA INVOICE № Setion-36 от 12.11.2026: HK Fanbo Trade Limited (Room B278, 2nd Floor, Self-compiled No.8, Huangcun Road, Tianhe District, Guangzhou, Guangdong, CN) → Account Name PQ18 Limited; Payment terms Prepay; позиции: 023351UFE OceanStor 14TB 1 × 600 = 600; 00AR144 IBM 4TB 2 × 120 = 240; ST6000NM0095 6TB 10 × 180 = 1 800; ST1800MM0129 1.8TB 42 × 115 = 4 830; P203077-001 1.8TB 2 × 115 = 230; P503312-B21 64GB DDR5 8 × 2 736 = 21 888; P503230-B21 3.2TB NVMe 12 × 2 800 = 33 600; Total USD 63 188,00. Оплата: HK Fanbo Trade Limited, счёт 63300438143721, JPMorgan Chase Bank N.A. Hong Kong Branch, SWIFT CHASHKHH (CHASHKHHXXX), sort code 007, branch 863, Chater House, 8 Connaught Road Central, HK. Клиент не назван — Main.",
     "rubles_received": null,
     "statementRef": null,
@@ -5849,7 +5849,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💳 09.12.2026 (📨 Заявки PQ18) — ORDER (номер не указан): бенефициар HK Fanbo Trade Limited (Room B278, 2nd Floor, Self-compiled No.8, Huangcun Road, Tianhe District, Guangzhou, Guangdong, CN); JPMorgan Chase Bank N.A., Hong Kong Branch (18/F, 20/F, 22-29/F, Chater House, 8 Connaught Road Central, HK), SWIFT CHASHKHH, счёт 63004814721, bank code 007, branch 863; Remarks «PAYMENT FOR INVOICE Setion-36»; USD 63 188,00; Payer PQ18 LIMITED. ⚠️ РАСХОЖДЕНИЕ по счёту получателя: в инвойсе Setion-36 указан 63300438143721, в ордере — 63004814721. Сумма совпадает; счёт требует подтверждения владельцем. Компания PQ18 подтверждена ордером.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
