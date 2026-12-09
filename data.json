@@ -5743,5 +5743,33 @@
       "messageId": null
     },
     "rowId": "main-000707"
+  },
+  {
+    "row": 142,
+    "date": "2026-12-09",
+    "sum": 28350,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ИП Осипенко",
+    "costFormula": null,
+    "extra": "INVOICE № 2404405 от 16.09.2026 к Контракту № GUEL-23/07 от 23.07.2026: продавец «GUEL» LLC (83/48 Zhumabek str, 720011 Bishkek, Kyrgyzstan) → покупатель ИП Осипенко В.П. (ИНН 391800053601, Глазунова 11-34, Калининград); товар — картофельный крахмал Emox C70S, HS 3505105000, 21 т × 132 799,095 ₽ = 2 788 781,00 ₽ (эквивалент 28 350,00 EUR); условия поставки FCA Pruszcz Gdański, Польша; страна происхождения Германия; Total for advance payment — 2 788 781,00 ₽. Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE № 2404405 от 16.09.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000708"
   }
 ]
