@@ -1571,5 +1571,41 @@
       "messageId": null
     },
     "rowId": "mol-000422"
+  },
+  {
+    "row": 45,
+    "date": "2026-12-09",
+    "sum": 6250,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": "INVOICE No 20261372 от 15.11.2026: GLOBAL UZLOG LOJISTIK TICARET LIMITED SIRKETI (Osmaniye Mah Şirin Sk. Atilla İş Merkezi No:34/3 Bakırköy, İstanbul, Türkiye) → PAYER Z SOURCE LIMITED (RM 509, 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); услуга SEAFREIGHT, USD 6 250,00; банк GARANTI BANKASI YEŞİLKÖY, IBAN TR91 0006 2000 3280 0009 0712 11, SWIFT TGBATRISXXX. Компания Z SOURCE — из инвойса (PAYER), клиент Вилог (подпись Welog).",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE 20261372 от 15.11.2026",
+      "file": "6250_USD_INVOICE_GLOBAL_UZLOG_LOJISTIK_TICARET_LIMITED_SIRKETI_1.pdf",
+      "date": "2026-11-15",
+      "messageId": null
+    },
+    "rowId": "mol-000424",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-11-15",
+      "ref": "INVOICE 20261372 от 15.11.2026",
+      "file": "6250_USD_INVOICE_GLOBAL_UZLOG_LOJISTIK_TICARET_LIMITED_SIRKETI_1.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
