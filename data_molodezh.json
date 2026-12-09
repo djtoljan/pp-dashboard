@@ -1362,8 +1362,8 @@
     "date": "2026-12-08",
     "sum": 38168.94,
     "currency": "USD",
-    "company": "Q8",
-    "color": "FFFFFFFF",
+    "company": "PQ18",
+    "color": "FF92D050",
     "clientName": "Смарт Агент (Молодёжь)",
     "costFormula": "38 168,94 USD + 0,3% + 30 = 38 313,45",
     "extra": null,
@@ -1388,13 +1388,15 @@
     "vdx_request": "5",
     "pp_on_exchanger": "329 / 330",
     "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "BB2625",
-      "file": "LipOil_CI_SmartAgent_fin4.pdf"
+      "source": "foreign_pp",
+      "file": "38168.94.pdf",
+      "txid": "O213055750354357452854",
+      "ref": null,
+      "date": "2026-12-09"
     },
-    "companyProvisional": true,
-    "companyVerified": false
+    "companyProvisional": false,
+    "companyVerified": true,
+    "calcStale": true
   },
   {
     "row": 40,
@@ -1402,7 +1404,7 @@
     "sum": 243190,
     "currency": "CNY",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": "243 190,00 / 6,6646 + 0,3% + 30 = 36 629,28",
     "extra": null,
@@ -1412,8 +1414,8 @@
     "exchange_to": "VDX",
     "vdx_rate": 83.65,
     "received_usdt": 37785.23,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №5576 от 08.12.2026 (3 163 898,17 ₽ — номер из документа ПП) | 📄 08.12.2026 (📨 Молодежь · t16005 · 243 190,00 CNY Фри Лайнс, файл «3.163.898,17.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №5576 от 08.12.2026 (проведено 08.12.2026): АО «ФРИ ЛАЙНС КОМПАНИ» (ИНН 9727130961, КПП 770801001, АО «ЮниКредит Банк», счёт 40702810720010003274) → VDX SERVICES - FZCO (ИНН 9909710068, ПАО «Банк ПСБ», счёт 40807810000000015414): 3 163 898,17 ₽, назначение «{VO21200} (ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services, НДС не облагается». Клиент оплатил VDX напрямую (directToExchanger); сумма сделки 243 190,00 CNY — из сообщения; «Отправили» = 3 163 898,17 ₽ (≈ 13,014 ₽/CNY). Компания-плательщик не названа — 🔴. | 📄 Consol invoice #98 HK.pdf: Invoice No. #98 от 20.11.2026 — SELLER C AND H CHINA LIMITED (Hong Kong), BUYER PQ18 Limited; 6 debit notes Road Service China (#1264–#1269): 5 × 105 456,00 + 65 910,00 = 593 190,00 CNY (Amount to pay in CNY 593 190,00); банк Nanyang Commercial Bank Ltd, счёт CNY 043494600006426, SWIFT NYCBHKHHXXX. Оплата по t16005 = 243 190,00 CNY — ЧАСТИЧНАЯ (остаток 350 000,00 CNY), расхождение с итогом инвойса вынесено владельцу. Компания PQ18 (BUYER инвойса). Расчёт PQ18/XFee ждёт курс FX CNY→USD. | 📄 PAYMENT_ORDER_Invoice_98 — 2.docx от 08.12.2026: AMOUNT 243 190,00 CNY, PAYMENT METHOD 100% afterpayment; BENEFICIARY C AND H CHINA LIMITED, NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; PAYMENT PURPOSE «Payment under Invoice #98 dated 20/11/2026». Сумма поручения = сумме строки 243 190,00 CNY; по инвойсу #98 итог 593 190,00 CNY — расхождение 350 000,00 CNY вынесено владельцу.  | 🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — (FX Q8 09.12.2026: 1 USD = 6,6646 CNH); валюта: USDT.",
+    "sent_usdt": 36629.28,
+    "notes": "ПП на VDX №5576 от 08.12.2026 (3 163 898,17 ₽ — номер из документа ПП) | 📄 08.12.2026 (📨 Молодежь · t16005 · 243 190,00 CNY Фри Лайнс, файл «3.163.898,17.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №5576 от 08.12.2026 (проведено 08.12.2026): АО «ФРИ ЛАЙНС КОМПАНИ» (ИНН 9727130961, КПП 770801001, АО «ЮниКредит Банк», счёт 40702810720010003274) → VDX SERVICES - FZCO (ИНН 9909710068, ПАО «Банк ПСБ», счёт 40807810000000015414): 3 163 898,17 ₽, назначение «{VO21200} (ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services, НДС не облагается». Клиент оплатил VDX напрямую (directToExchanger); сумма сделки 243 190,00 CNY — из сообщения; «Отправили» = 3 163 898,17 ₽ (≈ 13,014 ₽/CNY). Компания-плательщик не названа — 🔴. | 📄 Consol invoice #98 HK.pdf: Invoice No. #98 от 20.11.2026 — SELLER C AND H CHINA LIMITED (Hong Kong), BUYER PQ18 Limited; 6 debit notes Road Service China (#1264–#1269): 5 × 105 456,00 + 65 910,00 = 593 190,00 CNY (Amount to pay in CNY 593 190,00); банк Nanyang Commercial Bank Ltd, счёт CNY 043494600006426, SWIFT NYCBHKHHXXX. Оплата по t16005 = 243 190,00 CNY — ЧАСТИЧНАЯ (остаток 350 000,00 CNY), расхождение с итогом инвойса вынесено владельцу. Компания PQ18 (BUYER инвойса). Расчёт PQ18/XFee ждёт курс FX CNY→USD. | 📄 PAYMENT_ORDER_Invoice_98 — 2.docx от 08.12.2026: AMOUNT 243 190,00 CNY, PAYMENT METHOD 100% afterpayment; BENEFICIARY C AND H CHINA LIMITED, NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; PAYMENT PURPOSE «Payment under Invoice #98 dated 20/11/2026». Сумма поручения = сумме строки 243 190,00 CNY; по инвойсу #98 итог 593 190,00 CNY — расхождение 350 000,00 CNY вынесено владельцу.  | 🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — (FX Q8 09.12.2026: 1 USD = 6,6646 CNH); валюта: USDT. | 💳 09.12.2026 (📨 ПП компании Q8/Z-source, файл «243190.00.pdf») — BONBILL Payment Certificate, Transaction ID O2130559491668836352991, Payment Time 2026-12-09 15:05:41: Payer PQ18 Limited → Payee C AND H CHINA LIMITED (NANYANG COMMERCIAL BANK LTD, счёт 043494600006426), CNH 243 190,00; Remarks «Invoice 98dd 20 11 2026 For Road Services China». Исполнено — 🟢; себестоимость PQ18/XFee: 243 190,00 ÷ 6,6646 (FX Q8 09.12.2026) + 0,3% + 30 = 36 629,28 USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -1512,7 +1514,7 @@
     "sum": 2100,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": "2 100,00 USD + 0,3% + 30 = 2 136,30",
     "extra": null,
@@ -1522,8 +1524,8 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 Платежное поручение 162978.docx от 08.12.2026: AMOUNT 2 100,00 USD → PT JAVA GUNS TERPADU (Jl. Bantargebang Barat, Bekasi, Jawa Barat 17151, Indonesia), BANK NEGARA INDONESIA (BNI), счёт 2118090668, SWIFT BNINIDJAXXX; PAYMENT DETAILS «PAYMENT BY PROFORMA INVOICE NO. PI-20261207-CY80426D DD 07.12.2026 PAYMENT FOR GOODS ROTATING CYLINDER». Сумма сделки 2 100,00 USD — из поручения; компания-плательщик не названа — строка 🔴. | расчёт PQ18/XFee от суммы 2 100,00 USD  | 🧮 2026-12-08 (Scream, чистка расчёта): убрано из колонки себестоимости — (PQ18/XFee); валюта: USDT. | 📄 PROFORMA INVOICE PI-20261207-CY80426D от 07.12.2026 (файл «2 - PI PI-20261207-CY80426D of 07.12.2026 (PQ18 Limited).pdf»): Seller PT JAVA GUNS TERPADU (Bekasi, Jawa Barat, Indonesia); Buyer PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong; contact Aleksandr Gergel). Товар: Open center rotating hydraulic cylinder VNK T2 102-46-PXP/LPS of SMW AUTOBLOK brand — 1 PCS × 2 100,00 = 2 100,00 USD (Tax & Freight Included); EXW; Payment Term 100% T/T in advance; delivery 6-8 days; банк BANK NEGARA INDONESIA (BNI), счёт 2118090668, SWIFT BNINIDJAXXX. Компания PQ18 подтверждена, расчёт PQ18/XFee: 2 100,00 × 1,003 + 30 = 2 136,30 USDT; строка ⬜.",
+    "sent_usdt": 2136.3,
+    "notes": "📄 Платежное поручение 162978.docx от 08.12.2026: AMOUNT 2 100,00 USD → PT JAVA GUNS TERPADU (Jl. Bantargebang Barat, Bekasi, Jawa Barat 17151, Indonesia), BANK NEGARA INDONESIA (BNI), счёт 2118090668, SWIFT BNINIDJAXXX; PAYMENT DETAILS «PAYMENT BY PROFORMA INVOICE NO. PI-20261207-CY80426D DD 07.12.2026 PAYMENT FOR GOODS ROTATING CYLINDER». Сумма сделки 2 100,00 USD — из поручения; компания-плательщик не названа — строка 🔴. | расчёт PQ18/XFee от суммы 2 100,00 USD  | 🧮 2026-12-08 (Scream, чистка расчёта): убрано из колонки себестоимости — (PQ18/XFee); валюта: USDT. | 📄 PROFORMA INVOICE PI-20261207-CY80426D от 07.12.2026 (файл «2 - PI PI-20261207-CY80426D of 07.12.2026 (PQ18 Limited).pdf»): Seller PT JAVA GUNS TERPADU (Bekasi, Jawa Barat, Indonesia); Buyer PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong; contact Aleksandr Gergel). Товар: Open center rotating hydraulic cylinder VNK T2 102-46-PXP/LPS of SMW AUTOBLOK brand — 1 PCS × 2 100,00 = 2 100,00 USD (Tax & Freight Included); EXW; Payment Term 100% T/T in advance; delivery 6-8 days; банк BANK NEGARA INDONESIA (BNI), счёт 2118090668, SWIFT BNINIDJAXXX. Компания PQ18 подтверждена, расчёт PQ18/XFee: 2 100,00 × 1,003 + 30 = 2 136,30 USDT; строка ⬜. | 💳 09.12.2026 (📨 ПП компании Q8/Z-source, файл «2100.00.pdf») — BONBILL Payment Certificate, Transaction ID O2130562251701223424146, Payment Time 2026-12-09 15:16:39: Payer PQ18 Limited → Payee PT JAVA GUNS TERPADU (BANK NEGARA INDONESIA (BNI), счёт 2118090668), USD 2 100,00; Remarks «INVOICE PI20261207CY80426 DDD 07122026 FOR ROTATING CYLINDER». Исполнено — 🟢; себестоимость PQ18/XFee: 2 100,00 + 0,3% + 30 = 2 136,30 USDT.",
     "calc": null,
     "sumSource": {
       "source": "pp",
