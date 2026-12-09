@@ -1578,7 +1578,8 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "758"
   },
   {
     "row": 45,
@@ -1686,6 +1687,7 @@
       "file": "Inv27112618-RULMEF.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "934 / 935"
   }
 ]
