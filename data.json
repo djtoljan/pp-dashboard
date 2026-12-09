@@ -5752,7 +5752,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": null,
-    "costFormula": null,
+    "costFormula": "30 160,00 + 0,3% + 30 = 30 280,48",
     "extra": "PROFORMA INVOICE № GN261128 от 28.11.2026: Novel Optoelectronic Technology Co., Limited (Youth Entrepreneurship Building, Baisha Road, Shahe Town, Changping District, Beijing) → PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK); Term FOB Beijing; позиции Cisco: C9120AXI-E 2 × 400 = 800; AIR-AP1542I-R-K9 2 × 550 = 1 100; AIR-AP1542D-R-K9 12 × 675 = 8 100; C9115AXI-R 21 × 390 = 8 190; C9115AXE-R 10 × 500 = 5 000; C9105AXW-R 10 × 390 = 3 900; AIR-AP1562D-R-K9 5 × 614 = 3 070; TOTAL USD 30 160,00. Реквизиты оплаты в инвойсе не указаны — ждём ордер. Клиент не назван — Main.",
     "rubles_received": null,
     "statementRef": null,
@@ -5761,7 +5761,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💳 09.12.2026 (📨 Заявки PQ18) — ORDER (номер не указан): бенефициар Novel Optoelectronic Technology Co., Limited (Youth Entrepreneurship Building, Baisha Road, Shahe Town, Changping District, Beijing, China); OCBC Wing Hang Bank Limited (161 Queen's Road Central, Central, Hong Kong), SWIFT WIHBHKHH, счёт 802-717890-831, bank code 035; Remarks «PAYMENT FOR INVOICE GN261128»; USD 30 160,00; Payer PQ18 LIMITED. Сумма и реквизиты совпадают со строкой; компания PQ18 подтверждена ордером.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
