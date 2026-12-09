@@ -1667,10 +1667,10 @@
     "date": "2026-12-09",
     "sum": 19950,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "UNIFLOR (Цветы)",
-    "costFormula": null,
+    "costFormula": "19 950,00 USD × 1,003 + 30 = 20 039,85",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -1679,7 +1679,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 09.12.2026 (📨 Цветы, файл «prof inv 027-2-2026 Usd PQ18.pdf») — PROFORMA INVOICE No. 27-2/2026 от 09.12.2026: Seller UNIFLOR L.L.C. - FZ (License no. 2538917.01, Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, UAE, TRN 105336460800001) → Buyer PQ18 LIMITED (RM 1710, 17/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, HONG KONG): Supply of fresh-cut flowers — 19 950,00 USD (AED 73 216,50 по курсу 3,67); VAT не применяется, оплата в течение 7 календарных дней; банк Emirates Islamic (EI SHK ZAYED RD AL WASL TOWER), SWIFT MEBLAEADXXX, IBAN AE530340003708515772902, счёт 3708515772902. Компания PQ18 из инвойса; расчёт PQ18/XFee: 19 950,00 × 1,003 + 30 = 20 039,85 USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -1688,6 +1688,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "flw-000245"
+    "rowId": "flw-000245",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "27-2/2026",
+      "file": "prof inv 027-2-2026 Usd PQ18.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
