@@ -1610,6 +1610,34 @@
   },
   {
     "row": 43,
+    "date": "2026-12-08",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Приоритет Маркет (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "2063144.75 / 51578.62",
+    "statementRef": null,
+    "sent_rubles_vdx": 2114723.37,
+    "exchange_to": "Almeno",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Почтобанк 08.12.2026 19:56 — Кт ПП №590 2 063 144,75 ₽ {VO11200} тело (поручение 57); Кт ПП №591 51 578,62 ₽ {VO21100} агентское; плательщик ООО «ПРИОРИТЕТ МАРКЕТ» (ИНН 6000004341). Итого 2 114 723,37 ₽ | 💸 отправка на Альмено: ПП №757 от 08.12.2026 (исполнено 09.12.2026), 2 114 723,37 ₽, заявка 122, за цветы | 🔧 09.12.2026 (распоряжение Scream): заявка №122 вынесена из flw-000242 отдельной строкой 08.12; остаток по строке 0,00 ₽.",
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "telegram:7206154434#25233",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000253"
+  },
+  {
+    "row": 44,
     "date": "2026-12-09",
     "sum": null,
     "currency": null,
@@ -1632,7 +1660,7 @@
     "pp_on_exchanger": "760"
   },
   {
-    "row": 44,
+    "row": 45,
     "date": "2026-12-09",
     "sum": 19850,
     "currency": "USD",
@@ -1668,7 +1696,7 @@
     "companyVerified": false
   },
   {
-    "row": 45,
+    "row": 46,
     "date": "2026-12-09",
     "sum": 19950,
     "currency": "USD",
@@ -1704,43 +1732,15 @@
     "companyVerified": false
   },
   {
-    "row": 46,
-    "date": "2026-12-09",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FFFF0000",
-    "clientName": "Приоритет Маркет (Цветы)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": 5002456.66,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "scream",
-      "ref": "telegram:7206154434#25222",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "flw-000249"
-  },
-  {
     "row": 47,
-    "date": "2026-12-08",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FFFF0000",
-    "clientName": "Приоритет Маркет (Цветы)",
+    "date": "2026-12-09",
+    "sum": 107505.29,
+    "currency": "EUR",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
+    "clientName": "Atlantic Avrora (Цветы)",
     "costFormula": null,
-    "extra": null,
+    "extra": "📄 09.12.2026 (📨 Цветы, файл «Invoice_Atlantic_Avrora_Q8_107505_29_EUR_09-Dec-2026.pdf») — COMMERCIAL INVOICE № AA-Q8-2026-1209-01 dd 09.12.2026: продавец ATLANTIC AVRORA EOOD (Reg. Nr. 208330386, VAT BG208330386, EORI BGC208330386ZZZZ1, Ul. Odrin 15, et. 9, ofis 908, Burgas, Bulgaria, директор Aleksandrs Rakovskis), счёт выставлен на Q8 Group Limited (Company No. 80242882, Room A22, 10/F, No. 52 Hung To Road, Kwun Tong, Hong Kong): Fresh cut flowers, assorted, 1 lot → EUR 107 505,29. Реквизиты: Atlantic Avrora EOOD, Stanhope Financial UAB, SWIFT USTILT2VXXX, IBAN LT323981120000005326. Q8, EUR — расчёт ждёт курс.",
     "rubles_received": null,
     "statementRef": null,
     "sent_rubles_vdx": null,
@@ -1751,12 +1751,20 @@
     "notes": null,
     "calc": null,
     "sumSource": {
-      "source": "scream",
-      "ref": "telegram:7206154434#25233",
+      "source": "invoice",
+      "ref": "AA-Q8-2026-1209-01",
       "file": null,
       "date": null,
       "messageId": null
     },
-    "rowId": "flw-000253"
+    "rowId": "flw-000255",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "AA-Q8-2026-1209-01",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
