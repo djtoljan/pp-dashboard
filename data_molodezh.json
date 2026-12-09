@@ -1625,7 +1625,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": " | 📄 09.12.2026 (📨 Молодежь · t16097 · 5 717,4 USD Welog, файл «5717,40_USD_INVOICE_HESION_HK_GLOBALLOGISTICS_CO_,_LTD_1_1.pdf») — INVOICE № SZHSE26090753A от 28.09.2026: HESION (HK) GLOBALLOGISTICS LIMITED (Room 1, 4/F, Block 2 Golden Dragon Industrial Centre, 162-170 Tai Lin Pai Road, Kwai Chung, N.T., Hong Kong) → PAYER Z SOURCE LIMITED (RM 509, 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); услуга AIR FREIGHT, USD 5 717,40; банк CHINA CITIC BANK INTERNATIONAL LIMITED (61-65 Des Voeux Road, Central, Hong Kong), SWIFT KWHKHKHH, счёт 746207349801. Компания Z SOURCE — из инвойса (PAYER); строка ⬜.",
     "calc": null,
     "sumSource": {
       "source": "order",
