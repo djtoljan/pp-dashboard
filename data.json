@@ -5608,7 +5608,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": null,
-    "costFormula": null,
+    "costFormula": "18 300,00 + 0,3% + 30 = 18 384,90",
     "extra": "PROFORMA INVOICE PI/Q10/2026112705 от 27.11.2026: Shenzhen Pilot Tech Dev Ltd (Huangjunshan No.111, Bantian, Longgang District, Shenzhen) → PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); позиции: Cisco CP-7841-K9 4 × 100,00 = 400,00; HGST HUSMR3232ASS204 (ref) 2 × 700,00 = 1 400,00; Cisco CP-7821-K9 150 × 110,00 = 16 500,00; Sub Total payable USD 18 300,00. Счёт покупателя PQ18 Limited 79807119597, DBS Bank (Hong Kong), SWIFT DHBKHKHH. Клиент не назван — Main.",
     "rubles_received": null,
     "statementRef": null,
@@ -5617,7 +5617,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💳 09.12.2026 (📨 Заявки PQ18) — ORDER (номер не указан): бенефициар Shenzhen Pilot Tech Dev Ltd (Units 1260, 12/F, Emperor Group Centre, 288 Hennessy Road, Wan Chai, Hong Kong); JPMorgan Chase Bank N.A., Hong Kong Branch (Charter House, 8 Connaught Road, Central, Hong Kong), SWIFT CHASHKHHXXX, счёт 63001215662, bank code 007, branch 863; Remarks «PAYMENT FOR INVOICE PI/Q10/2026112705»; USD 18 300,00; Payer PQ18 LIMITED. Сумма и реквизиты совпадают со строкой; компания PQ18 подтверждена ордером.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -5632,6 +5632,42 @@
       "date": null,
       "ref": "PI/Q10/2026112705 от 27.11.2026",
       "file": "Invoice PI-Q10-2026112705 Shenzhen Pilot Tech 18300 USD PQ18.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
+  },
+  {
+    "row": 139,
+    "date": "2026-12-09",
+    "sum": 8070,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "COMMERCIAL INVOICE № PITA-41-112526 от 25.11.2026: TOPSTAR TECH LIMITED (Flat C, 4/F, Civic Commercial Building, 165-167 Woosung Street, Yau Ma Tei, Hong Kong) → Bill To PQ18 Limited; FOB, terms ALIPAY, shipment SF; позиции HDD/SSD/RAM: P49034-B21 7×945=6 615; 601778-002 1×115=115; ST4000NM0025 1×125=125; P06187-001 1×120=120; MTA36ASF8G72PZ-3G2E1 1×610=610; 842783-003 1×480=480; SF Shipping 5; Total USD 8 070,00. Бенефициар TOPSTAR TECH LIMITED, OCBC Bank (HK) Limited, счёт 888000163075720, BANKCODE 035, BRANCHCODE 888, SWIFT WIHBHKHHXXX. Клиент не назван — Main.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PITA-41-112526 от 25.11.2026",
+      "file": "Invoice PITA-41-112526 TOPSTAR 8070 USD PQ18.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000699",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PITA-41-112526 от 25.11.2026",
+      "file": "Invoice PITA-41-112526 TOPSTAR 8070 USD PQ18.pdf"
     },
     "companyProvisional": true,
     "companyVerified": false
