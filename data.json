@@ -5579,10 +5579,10 @@
     "date": "2026-12-08",
     "sum": 23118.99,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "ООО «ВТС»",
-    "costFormula": null,
+    "costFormula": "23 118,99 + 0,3% + 30 = 23 218,35 USDT",
     "extra": null,
     "rubles_received": "1939683.26 / 37485.25",
     "statementRef": null,
@@ -5606,7 +5606,15 @@
     "vdxRateSource": {
       "kind": "scream-file",
       "ref": "almeno-08.12 — копия.xlsx"
-    }
+    },
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-09",
+      "ref": "ORDER (Заявки PQ18) 09.12.2026: PAYMENT FOR INVOICE 79822; Payer PQ18 LIMITED",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 138,
