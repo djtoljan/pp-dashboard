@@ -5644,7 +5644,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": null,
-    "costFormula": null,
+    "costFormula": "8 070,00 + 0,3% + 30 = 8 124,21",
     "extra": "COMMERCIAL INVOICE № PITA-41-112526 от 25.11.2026: TOPSTAR TECH LIMITED (Flat C, 4/F, Civic Commercial Building, 165-167 Woosung Street, Yau Ma Tei, Hong Kong) → Bill To PQ18 Limited; FOB, terms ALIPAY, shipment SF; позиции HDD/SSD/RAM: P49034-B21 7×945=6 615; 601778-002 1×115=115; ST4000NM0025 1×125=125; P06187-001 1×120=120; MTA36ASF8G72PZ-3G2E1 1×610=610; 842783-003 1×480=480; SF Shipping 5; Total USD 8 070,00. Бенефициар TOPSTAR TECH LIMITED, OCBC Bank (HK) Limited, счёт 888000163075720, BANKCODE 035, BRANCHCODE 888, SWIFT WIHBHKHHXXX. Клиент не назван — Main.",
     "rubles_received": null,
     "statementRef": null,
@@ -5653,7 +5653,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💳 09.12.2026 (📨 Заявки PQ18) — ORDER (номер не указан): бенефициар TOPSTAR TECH LIMITED (Flat C, 4/F, Civic Commercial Building, 165-167 Woosung Street, Yau Ma Tei, Hong Kong); OCBC Bank (HK) Limited (161 Queen's Road Central, Central, Hong Kong), SWIFT WIHBHKHHXXX, счёт 888000163075720, bank code 035, branch 888; Remarks «PAYMENT FOR INVOICE PITA-41-112526»; USD 8 070,00; Payer PQ18 LIMITED. Сумма и реквизиты совпадают со строкой; компания PQ18 подтверждена ордером.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
