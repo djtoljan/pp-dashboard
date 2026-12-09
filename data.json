@@ -5671,5 +5671,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 140,
+    "date": "2026-12-09",
+    "sum": 4682,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "PROFORMA INVOICE № PI-XMY-SET261126-01 от 26.11.2026: Beijing Xinmingyuan Technology CO.,LTD (Unit C, 9/F, Winning House, 72-76 Win Lok Street, Sheung Wan, Hong Kong) → Consignee PQ18 Limited; Payment Term TT; позиции: C1300-8FP-2G 2 × 675 = 1 350; C9200-NM-4X= 3 × 600 = 1 800; CP-8845-K9 4 × 220 = 880; C9300-NM-8X 1 × 652 = 652; Total EXW Beijing USD 4 682,00. Оплата: Beijing Xinmingyuan Technology Co.,Ltd, счёт 79807122214, DBS Bank (Hong Kong), SWIFT DHBKHKHH, bank code 016, branch 478. Клиент не назван — Main.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PI-XMY-SET261126-01 от 26.11.2026",
+      "file": "Invoice PI-XMY-SET261126-01 Beijing Xinmingyuan 4682 USD PQ18.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000700",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PI-XMY-SET261126-01 от 26.11.2026",
+      "file": "Invoice PI-XMY-SET261126-01 Beijing Xinmingyuan 4682 USD PQ18.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
