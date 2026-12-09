@@ -1702,5 +1702,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 46,
+    "date": "2026-12-09",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Приоритет Маркет (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "telegram:7206154434#25222",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000249"
   }
 ]
