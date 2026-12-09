@@ -5680,7 +5680,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": null,
-    "costFormula": null,
+    "costFormula": "4 682,00 + 0,3% + 30 = 4 726,05",
     "extra": "PROFORMA INVOICE № PI-XMY-SET261126-01 от 26.11.2026: Beijing Xinmingyuan Technology CO.,LTD (Unit C, 9/F, Winning House, 72-76 Win Lok Street, Sheung Wan, Hong Kong) → Consignee PQ18 Limited; Payment Term TT; позиции: C1300-8FP-2G 2 × 675 = 1 350; C9200-NM-4X= 3 × 600 = 1 800; CP-8845-K9 4 × 220 = 880; C9300-NM-8X 1 × 652 = 652; Total EXW Beijing USD 4 682,00. Оплата: Beijing Xinmingyuan Technology Co.,Ltd, счёт 79807122214, DBS Bank (Hong Kong), SWIFT DHBKHKHH, bank code 016, branch 478. Клиент не назван — Main.",
     "rubles_received": null,
     "statementRef": null,
@@ -5689,7 +5689,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "🧮 2026-12-09 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -5704,6 +5704,42 @@
       "date": null,
       "ref": "PI-XMY-SET261126-01 от 26.11.2026",
       "file": "Invoice PI-XMY-SET261126-01 Beijing Xinmingyuan 4682 USD PQ18.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
+  },
+  {
+    "row": 141,
+    "date": "2026-12-09",
+    "sum": 2682,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "PROFORMA INVOICE № 26112026ELEC от 26.11.2026: Foshan Yanmei Intelligent Electronic Products company (No.11 Xihua Road, Longjiang Town, Shunde District, Foshan City) → Account Name PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK); позиции: 005053153 EMC 1.2TB 10K 2.5 HDD 10 × 75 = 750; P9M82A (868230-001, HP MSA 2040 3.5 LFF SAS 12G 10TB) 4 × 325 = 1 300; 881457-B21 2.4TB 10K SAS 1 × 372 = 372; 872481-B21 1.8TB 10K SAS 1 × 95 = 95; P18432-B21 480GB SATA SSD 1 × 165 = 165; Total Amount USD 2 682. TT: Foshan Yanmei Intelligent Electronic Products company, счёт 200000001039320. Клиент не назван — Main.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "26112026ELEC от 26.11.2026",
+      "file": "Invoice 26112026ELEC Foshan Yanmei 2682 USD PQ18.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000701",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "26112026ELEC от 26.11.2026",
+      "file": "Invoice 26112026ELEC Foshan Yanmei 2682 USD PQ18.pdf"
     },
     "companyProvisional": true,
     "companyVerified": false
