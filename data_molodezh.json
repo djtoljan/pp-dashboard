@@ -1549,10 +1549,10 @@
     "date": "2026-12-09",
     "sum": 6120.06,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Бестакватикс (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "6 120,06 USD × 1,003 + 30 = 6 168,42",
     "extra": null,
     "rubles_received": "512857.97 / 14534.25",
     "statementRef": null,
@@ -1561,7 +1561,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 09.12.2026 (📨 Молодежь · t16071 · 6 120,06 USD Best Aqua; файлы «Поручение 20.pdf», «Invoices for payment (29 Nov 2026)»): ПОРУЧЕНИЕ №20 от 09.12.2026 (Приложение №1 к агентскому договору № 201025/1 от 20.10.2025): принципал ООО «Бестакватикс» → агент ОсОО «Блэкшарк Трейд»; платёж 6 120,06 USD по инвойсам № 12/11/2026 от 29.11.2026 (товар, 727,10 USD) и № S12/11/2026 от 05.12.2026 (услуги, 5 392,96 USD); получатель AQUA BIOTECH INNOVATIONS CO., LTD. (98/81 Moo 5, Soi 2/7 Mooban Laddarom Pinklao, Kanchanapisek Road, Bangkuvieng, Bangkruay, Nonthaburi 11130, Thailand), KASIKORNBANK (Kasikorn Bank Plc, Surawong branch 054), счёт 054-1-10300-7, SWIFT KASITHBK; курс 83,7995; сумма к перечислению 512 857,97 ₽; комиссия агента 14 534,25 ₽; назначение «Payment for goods and services provided». Сумма инвойсов 727,10 + 5 392,96 = 6 120,06 USD совпадает с поручением. Компания-плательщик не названа — строка 🔴, ждём ордер/компанию.",
+    "notes": "📄 09.12.2026 (📨 Молодежь · t16071 · 6 120,06 USD Best Aqua; файлы «Поручение 20.pdf», «Invoices for payment (29 Nov 2026)»): ПОРУЧЕНИЕ №20 от 09.12.2026 (Приложение №1 к агентскому договору № 201025/1 от 20.10.2025): принципал ООО «Бестакватикс» → агент ОсОО «Блэкшарк Трейд»; платёж 6 120,06 USD по инвойсам № 12/11/2026 от 29.11.2026 (товар, 727,10 USD) и № S12/11/2026 от 05.12.2026 (услуги, 5 392,96 USD); получатель AQUA BIOTECH INNOVATIONS CO., LTD. (98/81 Moo 5, Soi 2/7 Mooban Laddarom Pinklao, Kanchanapisek Road, Bangkuvieng, Bangkruay, Nonthaburi 11130, Thailand), KASIKORNBANK (Kasikorn Bank Plc, Surawong branch 054), счёт 054-1-10300-7, SWIFT KASITHBK; курс 83,7995; сумма к перечислению 512 857,97 ₽; комиссия агента 14 534,25 ₽; назначение «Payment for goods and services provided». Сумма инвойсов 727,10 + 5 392,96 = 6 120,06 USD совпадает с поручением. Компания-плательщик не названа — строка 🔴, ждём ордер/компанию. | 📄 09.12.2026 (📨 Молодежь · t16071 · 6 120,06 USD Best Aqua, файл «Invoice 6 120.06 USD.pdf») — INVOICE FOR SERVICES № S12/11/2026 от 05.12.2026: AQUA BIOTECH INNOVATIONS CO., LTD. (98/81 Moo 5, Nonthaburi 11130, Thailand; KASIKORNBANK, счёт 054-1-10300-7, SWIFT KASITHBK) → Customer PQ18 LTD; услуги: 00-30 surcharges 3 300,00 + 00-20 quarantine 2 820,06 = GRAND TOTAL 6 120,06 USD. Подтверждает компанию PQ18; сумма строки 6 120,06 USD не меняется. Расчёт PQ18/XFee: 6 120,06 × 1,003 + 30 = 6 168,42 USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -1570,7 +1570,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000422"
+    "rowId": "mol-000422",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "S12/11/2026",
+      "file": "Invoice 6 120.06 USD.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 45,
@@ -1652,7 +1660,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "ИП Фомичев (Молодёжь)",
-    "costFormula": "11 216,00 + 0,3% + 30 = 11 279,65 USDT",
+    "costFormula": "11 216,00 USD × 1,003 + 30 = 11 279,65",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
