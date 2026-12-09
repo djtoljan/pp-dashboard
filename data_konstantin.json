@@ -2193,7 +2193,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 09.12.2026 (📨 Константин Просто Группа, файл «LGTES202600071 SALES INVOICE - (1).pdf») — SALES INVOICE FULL KIT LIMITED (Office No. 2, 18/F, Wealth Commercial Centre, 48 Kwong Wa Street, Yau Ma Tei, Kowloon, Hong Kong): INVOICE NO LGTE/INV/2026/00027, REF NO LGTE/S/2026/00071, DATE 26/11/2026. DOVE SOAP WHITE 48X135G, Indonesia, 3 680 cases × 31,50 = 115 920,00 USD; FREIGHT CHARGES 1 969,00 USD; TOTAL USD 117 889,00; контейнер TLLU4230522/40FCL, ETD 24/11/2026, ETA 30/11/2026. Банковские реквизиты: LACOT GENERAL TRADING LLC, EMIRATES ISLAMIC BANK (Dubai Healthcare City, Building #16, Dubai, UAE), IBAN AE260340003708244887502, SWIFT MEBLAEAD, USD-счёт 3708244887502. Сумма 117 889,00 USD совпадает со строкой; компания-плательщик не названа — строка 🔴. | 📄 09.12.2026 (📨 Константин Просто Группа, файл «117 889 USD (09.12.2026).xlsx») — ЗАЯВКА на платёж (Application details): сумма платежа 350 325,00 USD, валюта USD; бенефициар LACOT GENERAL TRADING LLC (UNITED ARAB EMIRATES, The Plaza, P.O.Box 24350, Dubai), банк EMIRATES ISLAMIC BANK (Dubai Healthcare City, Building #16, Executive Building, DUBAI, UAE), IBAN AE260340003708244887502, SWIFT MEBLAEAD; назначение «Оплата за мыло / payment for soap». ⚠️ Сумма заявки 350 325,00 USD расходится с инвойсом LGTE/INV/2026/00027 на 117 889,00 USD и с именем файла «117 889 USD» — сумму строки не меняю, жду уточнения Scream.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
