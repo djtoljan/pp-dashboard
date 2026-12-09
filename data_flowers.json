@@ -1625,5 +1625,33 @@
     "calc": null,
     "sumSource": null,
     "rowId": "flw-000243"
+  },
+  {
+    "row": 44,
+    "date": "2026-12-09",
+    "sum": 19850,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "UNIFLOR (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "prof inv 028-2026 Usd PQ18.pdf (Proforma Invoice 28/2026 от 10.12.2026, UNIFLOR → PQ18 LIMITED, 19 850,00 USD)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000244"
   }
 ]
