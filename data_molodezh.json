@@ -1442,7 +1442,7 @@
     "sum": 15577,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Мосты",
     "costFormula": "15 577,00 USD × 1,003 + 30 = 15 653,73",
     "extra": null,
