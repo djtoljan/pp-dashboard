@@ -1826,5 +1826,41 @@
       "messageId": null
     },
     "rowId": "mol-000433"
+  },
+  {
+    "row": 53,
+    "date": "2026-12-10",
+    "sum": 1830000,
+    "currency": "JPY",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Евразия Логистика",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "📨 Молодежь · t16264 · 1 830 000 JPY Евразия",
+      "file": "1012-1 144.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000434",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Invoice 10/2026 от 16.11.2026",
+      "file": "1012-1 144.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
