@@ -1715,10 +1715,10 @@
   {
     "row": 49,
     "date": "2026-12-10",
-    "sum": null,
-    "currency": null,
+    "sum": 3500000,
+    "currency": "USD",
     "company": null,
-    "color": "FF4FC3F7",
+    "color": "FFFF0000",
     "clientName": "СКВЭР ТЭХ ЛИМИТЕД",
     "costFormula": null,
     "extra": "📨 Молодежь · t16182 · 3 500 000,00 USDT. Два ПП ВТБ от 10.12.2026: №77 — 291 840 850,00 ₽ тело (Transfer of funds by Invoice No. 7 dd 10.12.2026 within Agency Agreement No. 1 dd 13.11.2026); №78 — 1 459 204,25 ₽ агентское вознаграждение (0,5% от тела). Курс тела 83,3831 ₽/USDT; сумма сделки 3 500 000 USDT; отправка USDT — по факту (txid/Bobr).",
@@ -1729,9 +1729,15 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 10.12.2026 (📨 Молодежь · t16182 · «3 500 000,00 USDT», файлы «ST-ZQCHAIN_101226_1.pdf» + «ST-ZQCHAIN_101226_2.pdf») — два ПП ВТБ (ПАО) от 10.12.2026: плательщик Сквэр Тех Лимитед (ИНН 9909665270, счёт 40807810616800000135, БИК 044525187) → получатель Blackshark Trade LLC (ИНН 9909705614, счёт 40807810825640000009, филиал «Центральный» ВТБ, БИК 044525411). ПП №77 — тело, {VO99090} Transfer of funds by Invoice No. 7 dd 10.12.2026 within Agency Agreement No. 1 dd 13.11.2026. ПП №78 — {VO99090} Agent's commission for transfer by Invoice No. 7 (0,5% от тела). rubles_received = 291840850.00 / 1459204.25, оба ПП исполнены 10.12.2026. Сумма сделки, курс и USDT — в extra; отправка USDT записывается по факту (txid/Bobr), sent_usdt пока пуст.",
+    "notes": "📄 10.12.2026 (📨 Молодежь · t16182 · «3 500 000,00 USDT», файлы «ST-ZQCHAIN_101226_1.pdf» + «ST-ZQCHAIN_101226_2.pdf») — два ПП ВТБ (ПАО) от 10.12.2026: плательщик Сквэр Тех Лимитед (ИНН 9909665270, счёт 40807810616800000135, БИК 044525187) → получатель Blackshark Trade LLC (ИНН 9909705614, счёт 40807810825640000009, филиал «Центральный» ВТБ, БИК 044525411). ПП №77 — тело, {VO99090} Transfer of funds by Invoice No. 7 dd 10.12.2026 within Agency Agreement No. 1 dd 13.11.2026. ПП №78 — {VO99090} Agent's commission for transfer by Invoice No. 7 (0,5% от тела). rubles_received = 291840850.00 / 1459204.25, оба ПП исполнены 10.12.2026. Сумма сделки, курс и USDT — в extra; отправка USDT записывается по факту (txid/Bobr), sent_usdt пока пуст. |  | 📄 10.12.2026 (📨 Молодежь · t16182 · файл «2_5247243652413043686 signed.pdf») — ПОРУЧЕНИЕ №7 от 10.12.2026 (Transfer request No.7, Приложение №1 к Агентскому договору №1 от 13.11.2026): принципал СКВЭР ТЭХ ЛИМИТЕД → агент ООО «Блэкшарк Трейд»; платёж 3 500 000,00 USD по инвойсу SQT-ZQC20261027-100-3 от 10.12.2026 (контракт SQT-ZQC20261027-100 dd 27.10.2027); получатель ZQCHAIN PTE. LTD. (7500A Beach Road #04-307, The Plaza, Singapore 199591), STANDARD CHARTERED BANK (HONG KONG) LIMITED, счёт 47410614138, SWIFT SCBLHKHHXXX. Сумма к перечислению 291 840 850 ₽, комиссия агента 0,5%, срок 2–3 банковских дня. sum=3 500 000,00 USD по поручению (sumSource=pp), rubles_received = тело + агентское. Курс — в extra; отправка получателю фиксируется по факту (SWIFT/Bobr).",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "Поручение №7 от 10.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
     "rowId": "mol-000429"
   }
 ]
