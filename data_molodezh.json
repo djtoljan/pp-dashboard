@@ -1740,5 +1740,33 @@
       "messageId": null
     },
     "rowId": "mol-000429"
+  },
+  {
+    "row": 50,
+    "date": "2026-12-10",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Кристалл Джет",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "1241304.00 / 1163431.21",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "ПП №733 и №734 от 10.12.2026 (ООО Кристалл Джет → Р3 Лимитед), 28 600,85 USD по курсу ~84,079",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000430"
   }
 ]
