@@ -5903,5 +5903,33 @@
       "messageId": null
     },
     "rowId": "main-000712"
+  },
+  {
+    "row": 147,
+    "date": "2026-12-10",
+    "sum": 15500,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ООО «ВТС»",
+    "costFormula": null,
+    "extra": "📨 ВТС · t9412 · 15 500,00 USD / заявка 80220 (курс 83,35). Инвойс услуг ООО «БиТрейд Кей Джи» №80220 от 10.12.2026 (договор 27062025TК/1 от 24.06.2025), покупатель ООО «ВТС» (ИНН 7735171132/772601001): посреднические услуги по проведению расчётов с иностранным поставщиком, курс USD 83,3500 — 332,50 USD = 27 713,88 ₽. Сумма сделки 15 500,00 USD — из сообщения оператора t9412; поручение и инвойс поставщика ожидаются. Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "📨 ВТС · t9412 · 15 500,00 USD / заявка 80220 (курс 83,35)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000713"
   }
 ]
