@@ -6010,10 +6010,10 @@
     "date": "2026-12-10",
     "sum": 305800,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Q8",
+    "color": "FFFFFFFF",
     "clientName": "PT GLOBAL CREATION NUSANTARA",
-    "costFormula": null,
+    "costFormula": "305 800,00 ÷ 0,9955 + 50,00 ÷ 0,9955 = 307 232,55",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -6022,15 +6022,23 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 10.12.2026 (📨 Заявки/расчеты JP Morgan, файл «Invoice 01122026-040209 Phuripas 305,800 USD.pdf») — инвойс PHURIPAS CO., LTD (Tax ID 0105567152638, Бангкок) №01122026-040209 от 01.12.2026 на PT GLOBAL CREATION NUSANTARA: оплата по Reservation No. 01122026-040209, Unit No. 040209, Canvas Cherngtalay; сумма 10 190 000 THB = 305 800,00 USD (курс 33,87); получатель KASIKORNBANK PUBLIC COMPANY LIMITED, SWIFT KASITHBK, счёт 197-1-98566-2 (Saving), срок оплаты 15.12.2026; назначение «To purchase a condominium Canvas Cherngtalay 040209 for PT GLOBAL CREATION»; перевод только в иностранной валюте, не в THB, комиссии за счёт отправителя. Сумма строки 305 800,00 USD. Маршрут JP Morgan — себестоимость считает оператор (правило: JP Morgan — только оператор). Цвет 🔴 — ждём расчёт/заявку. |  | 📄 10.12.2026 (📨 Заявки/расчеты JP Morgan — ORDER, 10.12.2026) — заявка на платёж: Beneficiary PHURIPAS CO., LTD, адрес 59 Soi Rim Khlong Phra Khanong, Phra Khanong Nuea, Vadhana, Bangkok 10110, Thailand; Bank KASIKORNBANK PUBLIC COMPANY LIMITED, 4/14 Rangnam Road, Thanon Phayathai, Ratchathewi, Bangkok 10400, Thailand; SWIFT KASITHBK; счёт 197-1-98566-2; Currency USD; Amount 305 800,00; Payer PT GLOBAL CREATION; Remarks «Canvas Cherngtalay 040209 for MV invoice 01122026-040209». Сумма и валюта совпали с инвойсом — источник суммы переведён на ордер (заявка). |  | 📄 10.12.2026 (📨 Заявки/расчеты JP Morgan) — заявка с номером: ORDER No 134 (те же реквизиты: PHURIPAS CO., LTD, KASIKORNBANK, SWIFT KASITHBK, счёт 197-1-98566-2, USD 305 800,00, Payer PT GLOBAL CREATION, Canvas Cherngtalay 040209 for MV invoice 01122026-040209). Номер ордера зафиксирован, суммы не меняются. | Расчёт оператора JP Morgan, ORDER No 134 (Q8): 305 800,00 ÷ 0,9955 = 307 182,32; 50,00 ÷ 0,9955 = 50,23; итого 307 232,55 USDT. Выплаты пока нет — sent_usdt не пишется (факт выплаты = леджер)",
     "calc": null,
     "sumSource": {
-      "source": "invoice",
-      "ref": "Invoice 01122026-040209 (PHURIPAS CO., LTD): 305 800 USD = 10 190 000 THB, курс 33,87",
+      "source": "order",
+      "ref": "Заявка/расчёт JP Morgan: PHURIPAS CO., LTD, 305 800,00 USD, payer PT GLOBAL CREATION, Canvas Cherngtalay 040209 for MV invoice 01122026-040209",
       "file": null,
       "date": null,
       "messageId": null
     },
-    "rowId": "main-000717"
+    "rowId": "main-000717",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER 134 от 10.12.2026",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
