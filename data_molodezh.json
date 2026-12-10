@@ -1769,5 +1769,33 @@
     },
     "rowId": "mol-000430",
     "directToExchanger": true
+  },
+  {
+    "row": 51,
+    "date": "2026-12-10",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "386078.40",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PO 4500 USD BEIYI INFORMATION CO., LIMITED + invoice PRM-082-20261201 (частичная оплата), курс 85,7952",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000431"
   }
 ]
