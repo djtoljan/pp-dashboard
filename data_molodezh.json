@@ -1868,10 +1868,10 @@
     "date": "2026-12-10",
     "sum": 50636,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Евразия Логистика",
-    "costFormula": null,
+    "costFormula": "50 636,00 + 0,3% + 30 = 50 817,91 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -1880,7 +1880,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 10.12.2026 (📨 Молодежь · t16271 · 50 636 USD Евразия Логистика, файл «PINV_261210_PQ18PRE_PURCHASE_INVOICE.pdf») — PRE-PURCHASE INVOICE PINV-261210-PQ18 от 10th DEC 2026: продавец SJ GLOBAL TRADE CO., LTD. (RM 1017, 212, Gonghangdae-ro, Gangseo-gu, Seoul, Korea), MESSRS PQ18 LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong; BR No. 81383443); L/PORT JAPAN, D/PORT BUSAN; USED CAR 3: TOYOTA HARRIER MXUA85-0017823 $25 032,00 + MAZDA CX-5 KFEP-551889 $14 840,00 + TOYOTA YARIS CROSS MXPJ15-3036889 $10 564,00 + Transaction Commission $200,00 = $50 636,00. Банк: INDUSTRIAL BANK OF KOREA, USD A/C 988-032939-56-00015, SWIFT IBKOKRSEXXX. Сумма совпадает с payment order и строкой; компания PQ18 (покупатель). Расчёт PQ18: 50 636,00 × 1,003 + 30 = 50 817,91 USDT.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -1889,6 +1889,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000435"
+    "rowId": "mol-000435",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PINV-261210-PQ18",
+      "file": "PINV_261210_PQ18PRE_PURCHASE_INVOICE.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
