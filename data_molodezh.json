@@ -1442,7 +1442,7 @@
     "sum": 15577,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Мосты",
     "costFormula": "15 577,00 USD × 1,003 + 30 = 15 653,73",
     "extra": null,
@@ -1453,7 +1453,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 PI-HZC20260814 ABC BANK.xls: ZIBO HONGZHENG CLOCK CO.,LTD → PQ18 Limited, PI № HZC20260814 от 14.08.2026, 166 pcs MECHANICAL CLOCK, TOTAL 23 576,95 USD (FOB Qingdao). Остаток после аванса 8 000,00 USD (BONBILL 26.08.2026, архив Молодёжь row 40) = 15 576,95 USD → оплата 15 577,00 USD | 📄 08.12.2026 payment order_15577USD.docx: 15 577,00 USD → ZIBO HONGZHENG CLOCK CO.,LTD (Bank of China Zibo Branch, счёт 223414037251, SWIFT BKCHCNBJ500), назначение «Inv. HZC20260814 dd 14.08.26 for MECHANICAL CLOCK»; компания PQ18, расчёт PQ18/XFee 15 577,00 × 1,003 + 30 = 15 653,73 USDT | расчёт PQ18/XFee от 15 577,00 USD  | 🧮 2026-12-08 (Scream, чистка расчёта): убрано из колонки себестоимости — (PQ18/XFee); валюта: USDT. | 📄 09.12.2026 (BONBILL Payment Certificate, файл «Processing 15577 USD.pdf») — Transaction ID O2130565086073454592775, Payment Time 09.12.2026 15:27:55, Payer PQ18 Limited, статус Processing, получатель ZIBO HONGZHENG CLOCK CO.,LTD (Bank of China, SWIFT BKCHCNBJ500, счёт 2234****251), USD 15 577,00, комиссия 30 USD, назначение «Invoice HZC20260814 dd 14.08.26 for MECHANICAL CLOCK». Строка ⬜→🟡 по этому документу; расчёт PQ18 15 653,73 USDT не меняю.",
+    "notes": "📄 PI-HZC20260814 ABC BANK.xls: ZIBO HONGZHENG CLOCK CO.,LTD → PQ18 Limited, PI № HZC20260814 от 14.08.2026, 166 pcs MECHANICAL CLOCK, TOTAL 23 576,95 USD (FOB Qingdao). Остаток после аванса 8 000,00 USD (BONBILL 26.08.2026, архив Молодёжь row 40) = 15 576,95 USD → оплата 15 577,00 USD | 📄 08.12.2026 payment order_15577USD.docx: 15 577,00 USD → ZIBO HONGZHENG CLOCK CO.,LTD (Bank of China Zibo Branch, счёт 223414037251, SWIFT BKCHCNBJ500), назначение «Inv. HZC20260814 dd 14.08.26 for MECHANICAL CLOCK»; компания PQ18, расчёт PQ18/XFee 15 577,00 × 1,003 + 30 = 15 653,73 USDT | расчёт PQ18/XFee от 15 577,00 USD  | 🧮 2026-12-08 (Scream, чистка расчёта): убрано из колонки себестоимости — (PQ18/XFee); валюта: USDT. | 📄 09.12.2026 (BONBILL Payment Certificate, файл «Processing 15577 USD.pdf») — Transaction ID O2130565086073454592775, Payment Time 09.12.2026 15:27:55, Payer PQ18 Limited, статус Processing, получатель ZIBO HONGZHENG CLOCK CO.,LTD (Bank of China, SWIFT BKCHCNBJ500, счёт 2234****251), USD 15 577,00, комиссия 30 USD, назначение «Invoice HZC20260814 dd 14.08.26 for MECHANICAL CLOCK». Строка ⬜→🟡 по этому документу; расчёт PQ18 15 653,73 USDT не меняю. |  | 💳 10.12.2026 (📨 ПП компании Q8/Z-source, файл «15577.00.pdf») — BONBILL Payment Certificate, Transaction ID O2130565086073454592775, Payment Time 2026-12-09 15:27:55: Payer PQ18 Limited → Payee ZIBO HONGZHENG CLOCK CO.,LTD (BANK OF CHINA, счёт 223414037251), USD 15 577,00; Remarks «Invoice HZC20260814 dd 14.08.2026 For MECHANICAL CLOCK». Исполнено — 🟢; себестоимость PQ18/XFee: 15 577,00 + 0,3% + 30 = 15 653,73 USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
