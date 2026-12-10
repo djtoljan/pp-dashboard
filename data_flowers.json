@@ -1676,7 +1676,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 19989.96,
     "notes": "📄 09.12.2026 (📨 Цветы, файл «prof inv 028-2026 Usd PQ18.pdf») — PROFORMA INVOICE No. 28/2026 от 10.12.2026: Seller UNIFLOR L.L.C. - FZ (License no. 2538917.01, Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, UAE, TRN 105336460800001) → Buyer PQ18 LIMITED (RM 1710, 17/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, HONG KONG): Supply of fresh-cut flowers — 19 850,00 USD (AED 72 849,50 по курсу 3,67); VAT не применяется, оплата в течение 7 календарных дней; банк Emirates Islamic (EI SHK ZAYED RD AL WASL TOWER), SWIFT MEBLAEADXXX, IBAN AE530340003708515772902, счёт 3708515772902. Компания PQ18 из инвойса; расчёт PQ18/XFee: 19 850,00 × 1,003 + 30 = 19 939,55 USDT. | 📄 09.12.2026 (📨 Цветы, файл «UNIFLOR L.L.C-FZ 19850.doc» — legacy .doc, читал через textutil) — ЗАЯВЛЕНИЕ НА ПЛАТЁЖ (SWIFT-форма): валюта и сумма USD 19 850,00; банк бенефициара EMIRATES ISLAMIC, SWIFT MEBLAEADXXX, адрес 3107 - EI SHK ZAYED RD AL WASL TOWER, DUBAI, UAE; бенефициар UNIFLOR L.L.C-FZ, IBAN 3708515772902 / AE530340003708515772902, адрес Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, UAE. Поле назначения платежа (70) в документе не заполнено. Соответствует строке 44 (19 850,00 USD, проформа 28/2026); сумма и цвет не меняются. | 📄 10.12.2026 (📨 Заявки/расчеты JP Morgan, ORDER No 133) — PAYMENT ORDER No 133: beneficiary UNIFLOR L.L.C-FZ (Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, UAE), bank Emirates Islamic (3107 - EI SHK ZAYED RD AL WASL TOWER, Dubai, UAE), SWIFT MEBLAEADXXX, IBAN AE530340003708515772902 / счёт 3708515772902; payer PQ18 LIMITED; 19 850,00 USD; remarks «PAYMENT FOR INVOICE 28/2026». Совпадает с проформой 28/2026 и строкой — сумма, реквизиты и цвет не меняются. | 📄 10.12.2026 (📨 Заявки/расчеты JP Morgan, Q8-133) — расчёт оператора: Payer PQ18 LIMITED, 19 850,00 USD → 19 850,00 ÷ 0,9955 = 19 939,73 + 50,00 ÷ 0,9955 = 50,23, Total 19 989,96 USDT (проформа 28/2026, строка r45).",
     "calc": null,
     "sumSource": {
@@ -1694,7 +1694,20 @@
       "file": "prof inv 028-2026 Usd PQ18.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "payout",
+    "payment_facts": [
+      {
+        "entryId": "OUT_40080.37_10.12.2026_1796879528693",
+        "ref": "440d55000dcab271eb74e12d1425badd60c624ce93a22f81080cf5d9366ef344",
+        "txid": "440d55000dcab271eb74e12d1425badd60c624ce93a22f81080cf5d9366ef344",
+        "bobrAlertId": null,
+        "date": "10.12.2026",
+        "direction": "OUT",
+        "amount": 19989.96,
+        "rowId": "flw-000244"
+      }
+    ]
   },
   {
     "row": 46,
@@ -1712,7 +1725,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 20090.41,
     "notes": "📄 09.12.2026 (📨 Цветы, файл «prof inv 027-2-2026 Usd PQ18.pdf») — PROFORMA INVOICE No. 27-2/2026 от 09.12.2026: Seller UNIFLOR L.L.C. - FZ (License no. 2538917.01, Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, UAE, TRN 105336460800001) → Buyer PQ18 LIMITED (RM 1710, 17/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, HONG KONG): Supply of fresh-cut flowers — 19 950,00 USD (AED 73 216,50 по курсу 3,67); VAT не применяется, оплата в течение 7 календарных дней; банк Emirates Islamic (EI SHK ZAYED RD AL WASL TOWER), SWIFT MEBLAEADXXX, IBAN AE530340003708515772902, счёт 3708515772902. Компания PQ18 из инвойса; расчёт PQ18/XFee: 19 950,00 × 1,003 + 30 = 20 039,85 USDT. | 📄 09.12.2026 (📨 Цветы, файл «UNIFLOR L.L.C-FZ 19950.doc» — legacy .doc, читал через textutil) — ЗАЯВЛЕНИЕ НА ПЛАТЁЖ (SWIFT-форма): валюта и сумма USD 19 950,00; банк бенефициара EMIRATES ISLAMIC, SWIFT MEBLAEADXXX, адрес 3107 - EI SHK ZAYED RD AL WASL TOWER, DUBAI, UAE; бенефициар UNIFLOR L.L.C-FZ, IBAN 3708515772902 / AE530340003708515772902, адрес Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, UAE. Поле назначения платежа (70) в документе не заполнено. Соответствует строке 45 (19 950,00 USD, проформа 27-2/2026); сумма и цвет не меняются. | 📄 10.12.2026 (📨 Заявки/расчеты JP Morgan, ORDER No 132) — PAYMENT ORDER No 132: beneficiary UNIFLOR L.L.C-FZ (Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, UAE), bank Emirates Islamic (3107 - EI SHK ZAYED RD AL WASL TOWER, Dubai, UAE), SWIFT MEBLAEADXXX, IBAN AE530340003708515772902 / счёт 3708515772902; payer PQ18 LIMITED; 19 950,00 USD; remarks «PAYMENT FOR INVOICE 27-2/2026». Совпадает с проформой 27-2/2026 и строкой — сумма, реквизиты и цвет не меняются. | 📄 10.12.2026 (📨 Заявки/расчеты JP Morgan, Q8-132) — расчёт оператора: Payer PQ18 LIMITED, 19 950,00 USD → 19 950,00 ÷ 0,9955 = 20 040,18 + 50,00 ÷ 0,9955 = 50,23, Total 20 090,41 USDT (проформа 27-2/2026, строка r46).",
     "calc": null,
     "sumSource": {
@@ -1730,7 +1743,20 @@
       "file": "prof inv 027-2-2026 Usd PQ18.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "payout",
+    "payment_facts": [
+      {
+        "entryId": "OUT_40080.37_10.12.2026_1796879528693",
+        "ref": "440d55000dcab271eb74e12d1425badd60c624ce93a22f81080cf5d9366ef344",
+        "txid": "440d55000dcab271eb74e12d1425badd60c624ce93a22f81080cf5d9366ef344",
+        "bobrAlertId": null,
+        "date": "10.12.2026",
+        "direction": "OUT",
+        "amount": 20090.41,
+        "rowId": "flw-000245"
+      }
+    ]
   },
   {
     "row": 47,
