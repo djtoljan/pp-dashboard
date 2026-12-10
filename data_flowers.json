@@ -1763,7 +1763,7 @@
     "date": "2026-12-09",
     "sum": 107505.29,
     "currency": "EUR",
-    "company": "Q8 Group Limited",
+    "company": "De Construct",
     "color": "FFFFFFFF",
     "clientName": "Atlantic Avrora (Цветы)",
     "costFormula": null,
@@ -1775,7 +1775,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 10.12.2026 (📨 Ордера и Расчеты · msg 69767 · Payment from DE CONSTR❗️, файлы «INV 107 505,29 EUR.pdf» + ордер) — ОРДЕР на платёж: company De Construct; бенефициар Atlantic Avrora EOOD (Ul. Odrin No15, Et. 9, ofis 908, Burgas, Bulgaria, PK8000), банк Bank Stanhope Financial UAB (Konstitucijos pr. 7, Vilnius LT), SWIFT USTILT2VXXX, счёт LT323981120000005326; payment details «inv AA-Q8-2026-1209-01 dd 9.12.26»; сумма ордера 107 505,29 EUR; OUR. Вложенный COMMERCIAL INVOICE № AA-Q8-2026-1209-01 от 09.12.2026 (Atlantic Avrora EOOD → Q8 Group Limited): Fresh cut flowers, assorted, 1 lot, EUR 107 505,29 — сумма ордера = итогу инвойса. Компания-плательщик по ордеру — De Construct (заменила Q8 Group Limited из инвойса). Расчёт для De Construct — только от оператора (формула неизвестна), costFormula пуст.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -1786,12 +1786,12 @@
     },
     "rowId": "flw-000255",
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": "AA-Q8-2026-1209-01",
-      "file": null
+      "ref": "Payment from DE CONSTR",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false
   }
 ]
