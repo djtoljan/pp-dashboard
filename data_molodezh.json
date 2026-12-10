@@ -1589,7 +1589,7 @@
     "company": "Z SOURCE",
     "color": "FF92D050",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "6 250,00 + 0,3% + 30 = 6 298,75",
     "extra": "INVOICE No 20261372 от 15.11.2026: GLOBAL UZLOG LOJISTIK TICARET LIMITED SIRKETI (Osmaniye Mah Şirin Sk. Atilla İş Merkezi No:34/3 Bakırköy, İstanbul, Türkiye) → PAYER Z SOURCE LIMITED (RM 509, 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); услуга SEAFREIGHT, USD 6 250,00; банк GARANTI BANKASI YEŞİLKÖY, IBAN TR91 0006 2000 3280 0009 0712 11, SWIFT TGBATRISXXX. Компания Z SOURCE — из инвойса (PAYER), клиент Вилог (подпись Welog).",
     "rubles_received": null,
     "statementRef": null,
@@ -1598,7 +1598,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": " | 📄 09.12.2026 (📨 Молодежь · t16092 · 6 250 USD Welog, файл «PO 6250 USD GLOBAL UZLOG LOJISTIK TICARET LIMITED SIRKETI.docx») — PAYMENT ORDER на 6 250,00 USD: beneficiary GLOBAL UZLOG LOJISTIK TICARET LIMITED SIRKETI (Osmaniye Mah Şirin Sk. Atilla İş Merkezi No:34/3 Bakırköy, İstanbul, Türkiye), GARANTİ BANKASI YEŞİLKÖY, IBAN TR91 0006 2000 3280 0009 0712 11, SWIFT TGBATRISXXX; сумма/реквизиты совпадают с инвойсом 20261372. Строка ⬜ (Z SOURCE), расчёт Z SOURCE = 6 250,00 + 0,3% + 30 = 6 298,75 USDT ожидает записи. |  | 💳 10.12.2026 (📨 ПП компании Q8/Z-source, файл «6250.00.pdf») — BONBILL Payment Certificate, Transaction ID O213092880646943539251, Payment Time 2026-12-10 15:33:12: Payer Z SOURCE LIMITED → Payee GLOBAL UZLOG LOJISTIK TICARET LIMITED SIRKETI (TÜRKİYE GARANTI BANKASI A.S., счёт TR910006200032800009071211), USD 6 250,00; Remarks «Invou…ices». Исполнено — 🟢; себестоимость Z SOURCE: 6 250,00 + 0,3% + 30 = 6 298,75 USDT.",
+    "notes": " | 📄 09.12.2026 (📨 Молодежь · t16092 · 6 250 USD Welog, файл «PO 6250 USD GLOBAL UZLOG LOJISTIK TICARET LIMITED SIRKETI.docx») — PAYMENT ORDER на 6 250,00 USD: beneficiary GLOBAL UZLOG LOJISTIK TICARET LIMITED SIRKETI (Osmaniye Mah Şirin Sk. Atilla İş Merkezi No:34/3 Bakırköy, İstanbul, Türkiye), GARANTİ BANKASI YEŞİLKÖY, IBAN TR91 0006 2000 3280 0009 0712 11, SWIFT TGBATRISXXX; сумма/реквизиты совпадают с инвойсом 20261372. Строка ⬜ (Z SOURCE), расчёт Z SOURCE = 6 250,00 + 0,3% + 30 = 6 298,75 USDT ожидает записи. |  | 💳 10.12.2026 (📨 ПП компании Q8/Z-source, файл «6250.00.pdf») — BONBILL Payment Certificate, Transaction ID O213092880646943539251, Payment Time 2026-12-10 15:33:12: Payer Z SOURCE LIMITED → Payee GLOBAL UZLOG LOJISTIK TICARET LIMITED SIRKETI (TÜRKİYE GARANTI BANKASI A.S., счёт TR910006200032800009071211), USD 6 250,00; Remarks «Invou…ices». Исполнено — 🟢; себестоимость Z SOURCE: 6 250,00 + 0,3% + 30 = 6 298,75 USDT.  | 🧮 2026-12-10 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
