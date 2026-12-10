@@ -1773,8 +1773,8 @@
   {
     "row": 51,
     "date": "2026-12-10",
-    "sum": null,
-    "currency": null,
+    "sum": 4500,
+    "currency": "USD",
     "company": null,
     "color": "FF4FC3F7",
     "clientName": "Вилог",
@@ -1787,11 +1787,11 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog; файлы «rpp_720.pdf» и «PO 4500 USD BEIYI INFORMATION CO.,LIMITED.docx») — PAYMENT ORDER на 4 500,00 USD: бенефициар BEIYI INFORMATION CO., LIMITED (RM1002, 10/F, Easey Comm Bldg, 259-161 Hennessy Rd, Wanchai, HK), банк OCBC Wing Hang in Hong Kong, SWIFT WIHBHKHH, счёт 883674831. Оплата по инвойсу PRM-082-20261201 от 01.12.2026 (частичная), договор №NZDLWL120525-A-USD от 12.05.25, HS code 8206000000. Платёж прошёл от ООО «ВИЛОГ» (ИНН 7842215200, ВТБ) напрямую на Р3 Лимитед (ПСБ, счёт 40807810500000015710): ПП №720 от 10.12.2026, 386 078,40 ₽ по курсу 85,7952, исполнено 15:14:13. |  | 🧾 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog, файл «4500 USD INVOICE BEIYI INFORMATION CO.,LIMITED (1).pdf») — PROFORMA INVOICE № RCF261207-PM от 07.12.2026: Buyer PQ18 Limited, продавец BEIYI INFORMATION CO., LIMITED (OCBC Wing Hang HK, SWIFT WIHBHKHH, счёт 883674831). Позиции: HPE MSA 2050 SAN Dual Controller (used) 2 шт × 680,00 = 1 360,00 USD; HPE MSA 2050 SFF Disk Enclosure 1 шт = 2 180,00 USD; HPE LTO-5 Ultrium 3TB RW Data Cartridge 40 шт × 24,00 = 960,00 USD. Итого 4 500,00 USD. Расхождение: в назначении ПП №720 указан инвойс PRM-082-20261201, а инвойс BEIYI — RCF261207-PM; уточнить у клиента, какой номер верный (для банка).",
     "calc": null,
     "sumSource": {
       "source": "order",
-      "ref": "PO 4500 USD BEIYI INFORMATION CO., LIMITED + invoice PRM-082-20261201 (частичная оплата), курс 85,7952",
+      "ref": "PO 4500 USD BEIYI INFORMATION CO., LIMITED + invoice PRM-082-20261201",
       "file": null,
       "date": null,
       "messageId": null
