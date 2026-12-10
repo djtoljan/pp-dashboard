@@ -1898,5 +1898,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 55,
+    "date": "2026-12-10",
+    "sum": 3000,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Евразия Логистика",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "TINV-261210-PQ18",
+      "file": "TINV_261210.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000436",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "TINV-261210-PQ18",
+      "file": "TINV_261210.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
