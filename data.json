@@ -6004,5 +6004,33 @@
     "sumSource": null,
     "rowId": "main-000716",
     "sendKind": "internal_transfer"
+  },
+  {
+    "row": 151,
+    "date": "2026-12-10",
+    "sum": 305800,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "PT GLOBAL CREATION NUSANTARA",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Invoice 01122026-040209 (PHURIPAS CO., LTD): 305 800 USD = 10 190 000 THB, курс 33,87",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000717"
   }
 ]
