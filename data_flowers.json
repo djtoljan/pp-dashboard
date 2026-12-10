@@ -1873,5 +1873,33 @@
         "rowId": "flw-000257"
       }
     ]
+  },
+  {
+    "row": 50,
+    "date": "2026-12-10",
+    "sum": 161921.34,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Gulf Flowers FZCO (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Заявка 161 921.34.docx",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000258"
   }
 ]
