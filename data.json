@@ -5971,7 +5971,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 10.12.2026 (📨 Tez IZ · файл «Заявка Канада.docx») — ЗАЯВКА на платёж: 183 542,00 долларов США; получатель DEART MANAGEMENT INC. (150 King Street West, Office 347, Toronto, Ontario, M5H1J9, Canada; Ontario Corporation Number 1000542252), банк TD Canada (Toronto Dominion Tower, 55 King Street West and Bay Street, Toronto, Canada), SWIFT TDOMCATTTOR, счёт 00307 7304266; назначение «Payment against contract, Invoice: 2026-117 Date: November 2 2026». Сумма строки = заявке; компания-плательщик не названа — 🔴. Вопрос клиента: если принесёт наличные доллары — какая наценка сверху за оплату в Канаду (ответ — за владельцем).",
     "calc": null,
     "sumSource": {
       "source": "order",
