@@ -1689,5 +1689,27 @@
     "companyProvisional": true,
     "companyVerified": false,
     "pp_on_exchanger": "934 / 935"
+  },
+  {
+    "row": 48,
+    "date": "2026-12-08",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Симтек Групп",
+    "costFormula": null,
+    "extra": "📨 Молодежь · t16179 · 5 434,63 (USD по подписи) Симтек Групп. ПП №23 от 08.12.2026: ООО «СИМТЕК ГРУПП» (ИНН 7713799759, АО «ОТП Банк») → ВиДиИкс Сервисез - ФЗКО (ПАО «Банк ПСБ», счёт 40807810000000015414), 538 848,96 ₽. Назначение: {VO11100} предоплата по проформе-инвойсу АА-127-155666 от 28.07.26 по договору ATL-455-EURO от 21.04.2026, CN-код 7312109809. Заявки/инвойса поставщика нет — 🔵 отправка на VDX без заявки; валюта и сумма сделки (в подписи USD, договор EURO) требуют подтверждения.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": null,
+    "rowId": "mol-000428"
   }
 ]
