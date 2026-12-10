@@ -224,5 +224,33 @@
     "calc": null,
     "sumSource": null,
     "rowId": "d78-000088"
+  },
+  {
+    "row": 8,
+    "date": "2026-12-10",
+    "sum": 35625,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Application for transfer 35 625,00 USD — SHENZHEN TARRIVE INTERNATIONAL LOGISTICS LIMITED, invoice TAL2611064A от 30.11.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "d78-000089"
   }
 ]
