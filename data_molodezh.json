@@ -1862,5 +1862,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 54,
+    "date": "2026-12-10",
+    "sum": 50636,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Евразия Логистика",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "payment order_50 636 USD.docx",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000435"
   }
 ]
