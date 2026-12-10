@@ -1711,5 +1711,27 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000428"
+  },
+  {
+    "row": 49,
+    "date": "2026-12-10",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "СКВЭР ТЭХ ЛИМИТЕД",
+    "costFormula": null,
+    "extra": "📨 Молодежь · t16182 · 3 500 000,00 USDT. Два ПП ВТБ от 10.12.2026: №77 — 291 840 850,00 ₽ тело (Transfer of funds by Invoice No. 7 dd 10.12.2026 within Agency Agreement No. 1 dd 13.11.2026); №78 — 1 459 204,25 ₽ агентское вознаграждение (0,5% от тела). Курс тела 83,3831 ₽/USDT; сумма сделки 3 500 000 USDT; отправка USDT — по факту (txid/Bobr).",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": null,
+    "rowId": "mol-000429"
   }
 ]
