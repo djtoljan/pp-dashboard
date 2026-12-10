@@ -1766,7 +1766,7 @@
     "company": "De Construct",
     "color": "FFFFFFFF",
     "clientName": "Atlantic Avrora (Цветы)",
-    "costFormula": null,
+    "costFormula": "(107 505,29 × 1,0025 + 80) × 1,08535 = 117 059,40",
     "extra": "📄 09.12.2026 (📨 Цветы, файл «Invoice_Atlantic_Avrora_Q8_107505_29_EUR_09-Dec-2026.pdf») — COMMERCIAL INVOICE № AA-Q8-2026-1209-01 dd 09.12.2026: продавец ATLANTIC AVRORA EOOD (Reg. Nr. 208330386, VAT BG208330386, EORI BGC208330386ZZZZ1, Ul. Odrin 15, et. 9, ofis 908, Burgas, Bulgaria, директор Aleksandrs Rakovskis), счёт выставлен на Q8 Group Limited (Company No. 80242882, Room A22, 10/F, No. 52 Hung To Road, Kwun Tong, Hong Kong): Fresh cut flowers, assorted, 1 lot → EUR 107 505,29. Реквизиты: Atlantic Avrora EOOD, Stanhope Financial UAB, SWIFT USTILT2VXXX, IBAN LT323981120000005326. Q8, EUR — расчёт ждёт курс.",
     "rubles_received": null,
     "statementRef": null,
@@ -1775,7 +1775,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 10.12.2026 (📨 Ордера и Расчеты · msg 69767 · Payment from DE CONSTR❗️, файлы «INV 107 505,29 EUR.pdf» + ордер) — ОРДЕР на платёж: company De Construct; бенефициар Atlantic Avrora EOOD (Ul. Odrin No15, Et. 9, ofis 908, Burgas, Bulgaria, PK8000), банк Bank Stanhope Financial UAB (Konstitucijos pr. 7, Vilnius LT), SWIFT USTILT2VXXX, счёт LT323981120000005326; payment details «inv AA-Q8-2026-1209-01 dd 9.12.26»; сумма ордера 107 505,29 EUR; OUR. Вложенный COMMERCIAL INVOICE № AA-Q8-2026-1209-01 от 09.12.2026 (Atlantic Avrora EOOD → Q8 Group Limited): Fresh cut flowers, assorted, 1 lot, EUR 107 505,29 — сумма ордера = итогу инвойса. Компания-плательщик по ордеру — De Construct (заменила Q8 Group Limited из инвойса). Расчёт для De Construct — только от оператора (формула неизвестна), costFormula пуст.",
+    "notes": "📄 10.12.2026 (📨 Ордера и Расчеты · msg 69767 · Payment from DE CONSTR❗️, файлы «INV 107 505,29 EUR.pdf» + ордер) — ОРДЕР на платёж: company De Construct; бенефициар Atlantic Avrora EOOD (Ul. Odrin No15, Et. 9, ofis 908, Burgas, Bulgaria, PK8000), банк Bank Stanhope Financial UAB (Konstitucijos pr. 7, Vilnius LT), SWIFT USTILT2VXXX, счёт LT323981120000005326; payment details «inv AA-Q8-2026-1209-01 dd 9.12.26»; сумма ордера 107 505,29 EUR; OUR. Вложенный COMMERCIAL INVOICE № AA-Q8-2026-1209-01 от 09.12.2026 (Atlantic Avrora EOOD → Q8 Group Limited): Fresh cut flowers, assorted, 1 lot, EUR 107 505,29 — сумма ордера = итогу инвойса. Компания-плательщик по ордеру — De Construct (заменила Q8 Group Limited из инвойса). Расчёт для De Construct — только от оператора (формула неизвестна), costFormula пуст. | Расчёт оператора 10.12.2026 11:29: XE EUR/USD 1,08535; кошелёк TC46PMX8VKYkLCyXav7cscGjKNTrtBtvHH  | 🧮 2026-12-10 (Scream, чистка расчёта): убрано из колонки себестоимости — (107 505,29 EUR × 1,0025 + 80); валюта: USDT. | Расчёт оператора 10.12.2026 11:29: XE EUR/USD 1,08535; кошелёк TC46PMX8VKYkLCyXav7cscGjKNTrtBtvHH  | 🧮 2026-12-10 (Scream, чистка расчёта): убрано из колонки себестоимости — (107 505,29 EUR × 1,0025 + 80); валюта: USDT. | Расчёт оператора 10.12.2026 11:29: XE EUR/USD 1,08535; 107 505,29 EUR → 117 059,40 USDT; кошелёк TC46PMX8VKYkLCyXav7cscGjKNTrtBtvHH |  | 🧮 10.12.2026 11:29 (📨 Ордера и Расчеты, msg 69773) — расчёт оператора для ордера De Construct: XE.com EUR/USD 1 EUR = 1,08535 USD; (107 505,29 × 1,0025 + 80) × 1,08535 = 117 059,40 USDT; кошелёк для выплаты TC46PMX8VKYkLCyXav7cscGjKNTrtBtvHH. costFormula записан (costSource=operator), sent_usdt пуст — фактическая отправка USDT фиксируется по движению (txid/Bobr).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -1792,6 +1792,11 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Ордера и Расчеты, msg 69773, 10.12.2026 (XE EUR/USD 1,08535)",
+      "date": "2026-12-10"
+    }
   }
 ]
