@@ -202,5 +202,27 @@
       "claim": "1093"
     },
     "rowId": "d78-000087"
+  },
+  {
+    "row": 7,
+    "date": "2026-12-10",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "3256500.00 / 83500.00",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": null,
+    "rowId": "d78-000088"
   }
 ]
