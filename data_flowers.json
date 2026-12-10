@@ -1879,10 +1879,10 @@
     "date": "2026-12-10",
     "sum": 161921.34,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
     "clientName": "Gulf Flowers FZCO (Цветы)",
-    "costFormula": null,
+    "costFormula": "161 921,34 + 0,3% + 30 = 162 437,10 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -1891,7 +1891,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 10.12.2026 (📨 Цветы, файл «Заявка 161921.34.docx») — ЗАЯВКА на оплату 161 921,34 USD: получатель Gulf Flowers FZCO (Unit 4WB 336, Building 4WB (West Side), Dubai Airport Free Zone, Dubai, UAE; registration 1713, VAT 1000472048600003, директор Tsepov Alexander), счёт AE200340003528243426702, банк EMIRATES ISLAMIC BANK (AL YOUSUF TOWER, 6564, DUBAI, UAE), SWIFT MEBLAEAD; банк-корреспондент The Bank of New York Mellon, SWIFT IRVTUS3NXXX, счёт 8901515981; назначение «Payment for cut flowers under contract GF-EXG/2025/10/20 dd 20.10.2025». Компания-плательщик не названа — 🔴.",
+    "notes": "📄 10.12.2026 (📨 Цветы, файл «Заявка 161921.34.docx») — ЗАЯВКА на оплату 161 921,34 USD: получатель Gulf Flowers FZCO (Unit 4WB 336, Building 4WB (West Side), Dubai Airport Free Zone, Dubai, UAE; registration 1713, VAT 1000472048600003, директор Tsepov Alexander), счёт AE200340003528243426702, банк EMIRATES ISLAMIC BANK (AL YOUSUF TOWER, 6564, DUBAI, UAE), SWIFT MEBLAEAD; банк-корреспондент The Bank of New York Mellon, SWIFT IRVTUS3NXXX, счёт 8901515981; назначение «Payment for cut flowers under contract GF-EXG/2025/10/20 dd 20.10.2025». Компания-плательщик не названа — 🔴. | 📄 10.12.2026 (📨 Цветы, файл «INVOICE 161 921.34 $ to Islamic (1).pdf») — INVOICE №1511-Q8G от 15.11.2026 (Gulf Flowers FZCO, Dubai Airport Free Zone; registration 1713, лицензия 3471, VAT 1000472048600003, директор Tsepov Alexander) покупателю Q8 GROUP LIMITED (RM A22, 10/F, No. 52, Hung To Road, Kwun Tong, Hong Kong; registration 80242882); контракт GF-Q86/2026/05/21 dd 21/05/2026, FCA Amsterdam/Aalsmeer, INCOFERMS 2010, OPEN ACCOUNT; 299 259 стеблей cut flowers and greens; TOTAL 161 921,34 USD — сумма совпадает с заявкой строки. Компания = Q8 Group Limited (покупатель).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -1900,6 +1900,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "flw-000258"
+    "rowId": "flw-000258",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "1511-Q8G",
+      "file": "INVOICE 161 921.34 $ to Islamic (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
