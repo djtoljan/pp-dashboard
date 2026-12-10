@@ -79,8 +79,8 @@
     "date": "2026-12-07",
     "sum": 12430.63,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "ООО ОРТО ДЕЯ (Движение 78)",
     "costFormula": null,
     "extra": null,
@@ -106,7 +106,16 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 msg 69692 @ 2026-12-09T16:55:04"
-    }
+    },
+    "companySource": {
+      "source": "foreign_pp",
+      "file": "12430.63.pdf",
+      "txid": "O2130913695881101312330",
+      "ref": null,
+      "date": null
+    },
+    "companyProvisional": false,
+    "companyVerified": true
   },
   {
     "row": 4,
