@@ -1834,7 +1834,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog; файлы «rpp_720.pdf» и «PO 4500 USD BEIYI INFORMATION CO.,LIMITED.docx») — PAYMENT ORDER на 4 500,00 USD: бенефициар BEIYI INFORMATION CO., LIMITED (RM1002, 10/F, Easey Comm Bldg, 259-161 Hennessy Rd, Wanchai, HK), банк OCBC Wing Hang in Hong Kong, SWIFT WIHBHKHH, счёт 883674831. Оплата по инвойсу PRM-082-20261201 от 01.12.2026 (частичная), договор №NZDLWL120525-A-USD от 12.05.25, HS code 8206000000. Платёж прошёл от ООО «ВИЛОГ» (ИНН 7842215200, ВТБ) напрямую на Р3 Лимитед (ПСБ, счёт 40807810500000015710): ПП №720 от 10.12.2026, 386 078,40 ₽ по курсу 85,7952, исполнено 15:14:13. |  | 🧾 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog, файл «4500 USD INVOICE BEIYI INFORMATION CO.,LIMITED (1).pdf») — PROFORMA INVOICE № RCF261207-PM от 07.12.2026: Buyer PQ18 Limited, продавец BEIYI INFORMATION CO., LIMITED (OCBC Wing Hang HK, SWIFT WIHBHKHH, счёт 883674831). Позиции: HPE MSA 2050 SAN Dual Controller (used) 2 шт × 680,00 = 1 360,00 USD; HPE MSA 2050 SFF Disk Enclosure 1 шт = 2 180,00 USD; HPE LTO-5 Ultrium 3TB RW Data Cartridge 40 шт × 24,00 = 960,00 USD. Итого 4 500,00 USD. Расхождение: в назначении ПП №720 указан инвойс PRM-082-20261201, а инвойс BEIYI — RCF261207-PM; уточнить у клиента, какой номер верный (для банка).",
+    "notes": "ПП на VDX №720 от 10.12.2026 (386 078,40 ₽ — номер из документа ПП) | 📄 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog; файлы «rpp_720.pdf» и «PO 4500 USD BEIYI INFORMATION CO.,LIMITED.docx») — PAYMENT ORDER на 4 500,00 USD: бенефициар BEIYI INFORMATION CO., LIMITED (RM1002, 10/F, Easey Comm Bldg, 259-161 Hennessy Rd, Wanchai, HK), банк OCBC Wing Hang in Hong Kong, SWIFT WIHBHKHH, счёт 883674831. Оплата по инвойсу PRM-082-20261201 от 01.12.2026 (частичная), договор №NZDLWL120525-A-USD от 12.05.25, HS code 8206000000. Платёж прошёл от ООО «ВИЛОГ» (ИНН 7842215200, ВТБ) напрямую на Р3 Лимитед (ПСБ, счёт 40807810500000015710): ПП №720 от 10.12.2026, 386 078,40 ₽ по курсу 85,7952, исполнено 15:14:13. |  | 🧾 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog, файл «4500 USD INVOICE BEIYI INFORMATION CO.,LIMITED (1).pdf») — PROFORMA INVOICE № RCF261207-PM от 07.12.2026: Buyer PQ18 Limited, продавец BEIYI INFORMATION CO., LIMITED (OCBC Wing Hang HK, SWIFT WIHBHKHH, счёт 883674831). Позиции: HPE MSA 2050 SAN Dual Controller (used) 2 шт × 680,00 = 1 360,00 USD; HPE MSA 2050 SFF Disk Enclosure 1 шт = 2 180,00 USD; HPE LTO-5 Ultrium 3TB RW Data Cartridge 40 шт × 24,00 = 960,00 USD. Итого 4 500,00 USD. Расхождение: в назначении ПП №720 указан инвойс PRM-082-20261201, а инвойс BEIYI — RCF261207-PM; уточнить у клиента, какой номер верный (для банка).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -1843,7 +1843,8 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000431"
+    "rowId": "mol-000431",
+    "pp_on_exchanger": "720"
   },
   {
     "row": 52,
@@ -2194,7 +2195,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №156 от 11.12.2026 (26 630,46 ₽ — номер из документа ПП) | 📄 11.12.2026 (📨 Молодежь · t16358 · 14 569,90 USD Муфта Про, файлы «9909710068_11.12.2026_155.PDF», «9909710068_11.12.2026_156.PDF») — ПП №155 от 11.12.2026 (Сбербанк, «ПОЛУЧЕНО»): ООО «МУФТА ПРО» (ИНН 7718977902, счёт 40702810038000155160) → VDX SERVICES - FZCO (ИНН 9909710068, ПАО «Банк ПСБ», счёт 40807810000000015414), 1 218 034,90 ₽, {VO11100} для оплаты в адрес Dual Group Service System Inc. за товар по COMMERCIAL INVOICE 206.1 от 12.09.2026, аг.дог. №454-EX26062026 от 26.06.2026, пор. №2 от 11.12.2026 (тело). ПП №156 от 11.12.2026 («ИСПОЛНЕН») — 26 630,46 ₽, {VO21100} вознаграждение агента по тому же поручению (1,5% + 100 USD от 14 569,90). Клиент платил обменнику напрямую: sent_rubles_vdx = 1 218 034,90 / 26 630,46, exchange_to = VDX, rubles_received не заполняется. Сумма сделки 14 569,90 USD — из сопроводительного сообщения группы; инвойс 206.1 справочно.",
+    "notes": "ПП на VDX №155 от 11.12.2026 (1 218 034,90 ₽ — номер из документа ПП) | ПП на VDX №156 от 11.12.2026 (26 630,46 ₽ — номер из документа ПП) | 📄 11.12.2026 (📨 Молодежь · t16358 · 14 569,90 USD Муфта Про, файлы «9909710068_11.12.2026_155.PDF», «9909710068_11.12.2026_156.PDF») — ПП №155 от 11.12.2026 (Сбербанк, «ПОЛУЧЕНО»): ООО «МУФТА ПРО» (ИНН 7718977902, счёт 40702810038000155160) → VDX SERVICES - FZCO (ИНН 9909710068, ПАО «Банк ПСБ», счёт 40807810000000015414), 1 218 034,90 ₽, {VO11100} для оплаты в адрес Dual Group Service System Inc. за товар по COMMERCIAL INVOICE 206.1 от 12.09.2026, аг.дог. №454-EX26062026 от 26.06.2026, пор. №2 от 11.12.2026 (тело). ПП №156 от 11.12.2026 («ИСПОЛНЕН») — 26 630,46 ₽, {VO21100} вознаграждение агента по тому же поручению (1,5% + 100 USD от 14 569,90). Клиент платил обменнику напрямую: sent_rubles_vdx = 1 218 034,90 / 26 630,46, exchange_to = VDX, rubles_received не заполняется. Сумма сделки 14 569,90 USD — из сопроводительного сообщения группы; инвойс 206.1 справочно.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -2203,6 +2204,7 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000448"
+    "rowId": "mol-000448",
+    "pp_on_exchanger": "155 / 156"
   }
 ]
