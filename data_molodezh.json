@@ -2104,7 +2104,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 11.12.2026 (📨 Молодежь · t16324, файл «Поручение 8 от 11.12.2026.pdf») — ПОРУЧЕНИЕ №8 от 11.12.2026 (Transfer request No.8), Приложение №1 к Агентскому договору № 260424-003 от 24.04.2026: принципал ООО «АРХИМЕД ИНЖИНИРИНГ» → агент ООО «VDX SERVICES - FZCO»; платёж 25 000,00 USD по инвойсу № 00019 от 11.12.2026; получатель TEHGAZ URUNLERI NAKLIYAT IC DIS TICARET VE SANAYI LIMITED SIRKETI (Cumhuriyet blv Bati A - B Blok No 77 /A /95, Izmit/Kocaeli/TURKEY), Garanti Bankasi, SWIFT TGBATRISXXX, IBAN TR41 0006 2001 1480 0009 0812 03; курс 82,7717 = 2 069 292,50 ₽; комиссия агента 1,6% = 33 108,68 ₽ (сходится с телом 2 069 292,50). ⚠️ В документе в строке 8 напечатано 2 069 929,50 ₽ — не сходится с курсом 82,7717 и комиссией; принято расчётное тело 2 069 292,50 ₽. Компания-плательщик не названа — строка 🔴, ждём заявку/компанию.",
     "calc": null,
     "sumSource": {
       "source": "order",
