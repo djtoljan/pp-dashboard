@@ -298,5 +298,27 @@
     "calc": null,
     "sumSource": null,
     "rowId": "d78-000090"
+  },
+  {
+    "row": 10,
+    "date": "2026-12-11",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "764940.00",
+    "statementRef": "Почтобанк, выписка 11.12.2026, ПП №3374 (пор. 113)",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Почтобанк, выписка 11.12.2026, ПП №3374 (пор. 113)",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "d78-000091"
   }
 ]
