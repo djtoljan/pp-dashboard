@@ -420,7 +420,7 @@
     "company": "FULL KIT LIMITED",
     "color": "FFFFFFFF",
     "clientName": "Константин (Просто группа)",
-    "costFormula": null,
+    "costFormula": "117 889,00 ÷ 0,9955 + 50,00 ÷ 0,9955 = 118 472,13",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -429,7 +429,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 11.12.2026 (📨 Константин Просто Группа, файл «LGTES202600070 SALES INVOICE -.pdf») — SALES INVOICE FULL KIT LIMITED (Office No. 2, 18/F, Wealth Commercial Centre, 48 Kwong Wa Street, Yau Ma Tei, Kowloon, HK): INVOICE NO LGTE/INV/2026/00026, REF NO LGTE/S/2026/00070, DATE 26/11/2026; DOVE SOAP WHITE 48X135G, Indonesia, 3 680 cases × 31,50 = 115 920,00 USD + FREIGHT CHARGES 1 969,00 USD = USD 117 889,00; контейнер TIIU7043626/40FCL, ETD 24/11/2026, ETA 30/11/2026. Банк: LACOT GENERAL TRADING LLC, EMIRATES ISLAMIC BANK, IBAN AE260340003708244887502, SWIFT MEBLAEAD, USD-счёт 3708244887502. Отдельная сделка от строки 8 (там 00027/00071, TLLU4230522).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -447,5 +447,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 10,
+    "date": "2026-12-11",
+    "sum": 350325,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "117 889 USD (10.12.2026).xlsx — заявка, сумма 350 325,00 USD",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "kon-000164"
   }
 ]
