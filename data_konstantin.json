@@ -493,7 +493,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 11.12.2026 (📨 Константин Просто Группа, файл «Babyliss_161_805_35_EUR_9502695020.xlsx») — заявка на платёж: сумма 161 805,35 EUR; бенефициар BABYLISS SARL (18-20 quai du Point du Jour, 92100 Boulogne-Billancourt, France); банк J.P. Morgan SE — Amsterdam Branch (WTC Tower B, Strawinskylaan 1135, 1077 XX Amsterdam), SWIFT CHASNL2X, счёт NL77CHAS0626002453; назначение «Payment for invoice 9502695020 dd 22.10.2026, payer N 235723»; HS 8516320000, 8516310000, 8510200000, 8510100000. Валюта EUR. Компания-плательщик не названа (payer N 235723) — строка 🔴.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
