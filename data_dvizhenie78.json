@@ -236,8 +236,8 @@
     "date": "2026-12-10",
     "sum": 35625,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": null,
     "extra": null,
@@ -257,6 +257,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "d78-000089"
+    "rowId": "d78-000089",
+    "companySource": {
+      "source": "foreign_pp",
+      "file": "35625.00.pdf",
+      "txid": null,
+      "ref": "O2131305444491264000270",
+      "date": null
+    },
+    "companyProvisional": false,
+    "companyVerified": true
   }
 ]
