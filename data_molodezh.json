@@ -1994,5 +1994,33 @@
         "rowId": "mol-000436"
       }
     ]
+  },
+  {
+    "row": 56,
+    "date": "2026-12-11",
+    "sum": 2751000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "СКВЭР ТЭХ ЛИМИТЕД",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "SQT-ZQC20261115-60-4 от 10.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000443"
   }
 ]
