@@ -1945,5 +1945,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 52,
+    "date": "2026-12-11",
+    "sum": 20135,
+    "currency": "USD",
+    "company": "Q8",
+    "color": "FFFFFFFF",
+    "clientName": "Condor Andino (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE 352 от 11.12.2026 (CONDOR ANDINO SAS → Q8 Group Limited)",
+      "file": "INVOICE 352 Q8 GROUP LIMITED.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000261",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "352",
+      "file": "INVOICE 352 Q8 GROUP LIMITED.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
