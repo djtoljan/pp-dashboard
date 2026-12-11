@@ -6092,5 +6092,33 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 152,
+    "date": "2026-12-11",
+    "sum": 7591.2,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Профессионал",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №13 от 11.12.2026",
+      "file": "Поручение_13.doc",
+      "date": "2026-12-11",
+      "messageId": null
+    },
+    "rowId": "main-000718"
   }
 ]

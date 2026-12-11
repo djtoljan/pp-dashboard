@@ -429,7 +429,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 11.12.2026 (📨 Константин Просто Группа, файл «LGTES202600070 SALES INVOICE -.pdf») — SALES INVOICE FULL KIT LIMITED (Office No. 2, 18/F, Wealth Commercial Centre, 48 Kwong Wa Street, Yau Ma Tei, Kowloon, HK): INVOICE NO LGTE/INV/2026/00026, REF NO LGTE/S/2026/00070, DATE 26/11/2026; DOVE SOAP WHITE 48X135G, Indonesia, 3 680 cases × 31,50 = 115 920,00 USD + FREIGHT CHARGES 1 969,00 USD = USD 117 889,00; контейнер TIIU7043626/40FCL, ETD 24/11/2026, ETA 30/11/2026. Банк: LACOT GENERAL TRADING LLC, EMIRATES ISLAMIC BANK, IBAN AE260340003708244887502, SWIFT MEBLAEAD, USD-счёт 3708244887502. Отдельная сделка от строки 8 (там 00027/00071, TLLU4230522).",
+    "notes": "📄 11.12.2026 (📨 Константин Просто Группа, файл «LGTES202600070 SALES INVOICE -.pdf») — SALES INVOICE FULL KIT LIMITED (Office No. 2, 18/F, Wealth Commercial Centre, 48 Kwong Wa Street, Yau Ma Tei, Kowloon, HK): INVOICE NO LGTE/INV/2026/00026, REF NO LGTE/S/2026/00070, DATE 26/11/2026; DOVE SOAP WHITE 48X135G, Indonesia, 3 680 cases × 31,50 = 115 920,00 USD + FREIGHT CHARGES 1 969,00 USD = USD 117 889,00; контейнер TIIU7043626/40FCL, ETD 24/11/2026, ETA 30/11/2026. Банк: LACOT GENERAL TRADING LLC, EMIRATES ISLAMIC BANK, IBAN AE260340003708244887502, SWIFT MEBLAEAD, USD-счёт 3708244887502. Отдельная сделка от строки 8 (там 00027/00071, TLLU4230522). | 💳 11.12.2026 (📨 Заявки/расчёты JP Morgan, ORDER No) — бенефициар LACOT GENERAL TRADING LLC (The Plaza, P.O. Box 24350, Dubai, UAE); EMIRATES ISLAMIC BANK (Dubai Healthcare City, Building #16, Dubai), SWIFT MEBLAEAD, IBAN AE260340003708244887502; Remarks «PAYMENT FOR SOAP, INVOICE LGTE/INV/2026/00026»; USD 117 889,00; Payer FULL KIT LIMITED. Сумма и реквизиты совпадают со строкой. | 💳 11.12.2026 (📨 Заявки/расчёты JP Morgan) — ORDER No 135: LACOT GENERAL TRADING LLC (The Plaza, P.O. Box 24350, Dubai), EMIRATES ISLAMIC BANK (Dubai Healthcare City, Building #16), SWIFT MEBLAEAD, IBAN AE260340003708244887502; Remarks «PAYMENT FOR SOAP, INVOICE LGTE/INV/2026/00026»; USD 117 889,00; Payer FULL KIT LIMITED. Сумма совпадает со строкой.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -465,7 +465,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 11.12.2026 (📨 Константин Просто Группа, файл «117 889 USD (10.12.2026).xlsx») — заявка на платёж: сумма платежа 350 325,00 USD, валюта USD; бенефициар LACOT GENERAL TRADING LLC (UAE), EMIRATES ISLAMIC BANK, IBAN AE260340003708244887502, SWIFT MEBLAEAD, адрес банка Dubai Healthcare City, Building #16, Dubai; назначение «Оплата за мыло / payment for soap». Компания-плательщик не названа — строка 🔴. Внимание: имя файла 117 889 USD, в заявке сумма 350 325,00 USD — расхождение.",
     "calc": null,
     "sumSource": {
       "source": "order",
