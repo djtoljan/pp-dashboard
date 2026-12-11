@@ -5830,7 +5830,7 @@
     "sum": 18250,
     "currency": "USD",
     "company": null,
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "ВТС",
     "costFormula": "18 379,00 USDT — БАКС, quote 11,12.2026",
     "extra": null,
