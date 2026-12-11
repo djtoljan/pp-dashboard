@@ -475,5 +475,33 @@
       "messageId": null
     },
     "rowId": "kon-000164"
+  },
+  {
+    "row": 11,
+    "date": "2026-12-11",
+    "sum": 161805.35,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Babyliss фактура 9502695020 от 22.10.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "kon-000165"
   }
 ]
