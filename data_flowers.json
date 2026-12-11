@@ -1954,7 +1954,7 @@
     "company": "Q8",
     "color": "FFFFFFFF",
     "clientName": "Condor Andino (Цветы)",
-    "costFormula": null,
+    "costFormula": "20 135,00 + 0,3% + 30 = 20 225,41",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -1963,7 +1963,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 11.12.2026 (📨 Заявки Цветы, файл «INVOICE 352 Q8 GROUP LIMITED.pdf») — INVOICE № 352 от 11.12.2026: продавец CONDOR ANDINO SAS (NIT 901.271.131-7, Cra 9 N° 11-48, La Unión-Antioquia, Colombia), покупатель Q8 Group Limited (TIN 80242882, Room A22, 10/F, No. 52, Hung To Road, Kwun Tong, Hong Kong); позиция «Collection of account receivable from fresh cut flowers sale»; итого 20 135,00 USD; банк BANCOLOMBIA (CLL 10 # 8-48 La Unión Ant., Col), счёт 55700015652, SWIFT COLOCOBM; подписала Elizabeth Tabares. | Q8-расчёт по INVOICE 352 (20 135,00 USD): сумма + 0,3% + 30",
     "calc": null,
     "sumSource": {
       "source": "invoice",
