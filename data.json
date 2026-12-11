@@ -6417,5 +6417,33 @@
       "messageId": null
     },
     "rowId": "main-000727"
+  },
+  {
+    "row": 162,
+    "date": "2026-12-11",
+    "sum": 12534.69,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ВТС",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "заявка 80282, 12 534,69 USD (инвойс услуги Би трейд 80282)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000728"
   }
 ]
