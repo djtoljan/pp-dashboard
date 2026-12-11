@@ -1853,7 +1853,7 @@
     "company": "TOMO",
     "color": "FFFFFFFF",
     "clientName": "Профилаб Тест",
-    "costFormula": null,
+    "costFormula": "(2 138,60 + 100) × 1,005 = 2 250,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -1862,7 +1862,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №5624 от 10.12.2026 (199 999,59 ₽ — номер и сумма из документа ПП) | 🏦 10.12.2026 (📨 Молодежь · t16140 · 2 138,6 USD Профилаб Тест, файл «199.999,59.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5624 от 10.12.2026: АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274, АО ЮНИКРЕДИТ БАНК, БИК 044525545) → VDX SERVICES - FZCO (ИНН 9909710068, ПАО «БАНК ПСБ» Ярославль, счёт 40807810000000015414) — 199 999,59 ₽; {VO21200} (ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services, НДС не облагается. Сумма сделки 2 138,6 USD — из сообщения (≈ 93,5191 ₽/USD). Компания не названа — 🔵, заявки нет. ⚠️ Назначение ПП повторяет шаблон ALKID (как r27/r40) — уточнить компанию/клиента у Scream. | 📄 PI26081 draft (30.11.2026): Bio Research for Medical Diagnostics (Jordan) → PT TOMO TRADING GROUP, 2 138,6 USD, EX WORK, файл «PI26081 draft.xlsx» — проформа к этой же сделке. | 📄 ПП 162902: BIO RESEARCH FOR MEDICAL DIAGNOSTICS (Bank Al Etihad, JO14UBSI1270000390217770615101, SWIFT UBSIJOAX) — 2 138,60 USD, назначение «PAYMENT BY PROFORMA INVOICE NO. PI26081 DD 30.11.2026 FOR REAGENT», файл «Платежное поручение 162902.docx». | 📄 11.12.2026 (📨 Ордера и Расчёты, «Payment from TOMO❗️», файл «INV 2 138,60 USD.pdf») — заказ на платёж 2 138,60 USD: бенефициар BIO RESEARCH FOR MEDICAL DIAGNOSTICS (Amman – North Marka, Muslim Al Attar St. 6, 1st floor, Jordan), BANK AL ETIHAD, SWIFT UBSIJOAX, счёт JO14UBSI1270000390217770615101; назначение «PROFORMA INVOICE NO. PI26081 DD 30.11.2026». Проформа PI26081 от 30.11.2026: Bio Research for Medical Diagnostics → PT TOMO TRADING GROUP (Jalan Batu Bidak No.88B, Kerobokan Kaja, Kuta Utara, Badung, Bali 80361); CRP LATEX REAGENT, CRP (+) CONTROL, MIXING STICK и др.; EXW by air, 2-4 недели после оплаты, FCL. Компания TOMO — из заказа.",
+    "notes": "ПП на VDX №5624 от 10.12.2026 (199 999,59 ₽ — номер и сумма из документа ПП) | 🏦 10.12.2026 (📨 Молодежь · t16140 · 2 138,6 USD Профилаб Тест, файл «199.999,59.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5624 от 10.12.2026: АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274, АО ЮНИКРЕДИТ БАНК, БИК 044525545) → VDX SERVICES - FZCO (ИНН 9909710068, ПАО «БАНК ПСБ» Ярославль, счёт 40807810000000015414) — 199 999,59 ₽; {VO21200} (ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services, НДС не облагается. Сумма сделки 2 138,6 USD — из сообщения (≈ 93,5191 ₽/USD). Компания не названа — 🔵, заявки нет. ⚠️ Назначение ПП повторяет шаблон ALKID (как r27/r40) — уточнить компанию/клиента у Scream. | 📄 PI26081 draft (30.11.2026): Bio Research for Medical Diagnostics (Jordan) → PT TOMO TRADING GROUP, 2 138,6 USD, EX WORK, файл «PI26081 draft.xlsx» — проформа к этой же сделке. | 📄 ПП 162902: BIO RESEARCH FOR MEDICAL DIAGNOSTICS (Bank Al Etihad, JO14UBSI1270000390217770615101, SWIFT UBSIJOAX) — 2 138,60 USD, назначение «PAYMENT BY PROFORMA INVOICE NO. PI26081 DD 30.11.2026 FOR REAGENT», файл «Платежное поручение 162902.docx». | 📄 11.12.2026 (📨 Ордера и Расчёты, «Payment from TOMO❗️», файл «INV 2 138,60 USD.pdf») — заказ на платёж 2 138,60 USD: бенефициар BIO RESEARCH FOR MEDICAL DIAGNOSTICS (Amman – North Marka, Muslim Al Attar St. 6, 1st floor, Jordan), BANK AL ETIHAD, SWIFT UBSIJOAX, счёт JO14UBSI1270000390217770615101; назначение «PROFORMA INVOICE NO. PI26081 DD 30.11.2026». Проформа PI26081 от 30.11.2026: Bio Research for Medical Diagnostics → PT TOMO TRADING GROUP (Jalan Batu Bidak No.88B, Kerobokan Kaja, Kuta Utara, Badung, Bali 80361); CRP LATEX REAGENT, CRP (+) CONTROL, MIXING STICK и др.; EXW by air, 2-4 недели после оплаты, FCL. Компания TOMO — из заказа. | 📨 Ордера и Расчеты 11.12.2026: (2 138,60 USD + 100) × 1,005 = 2 250 USDT; кошелёк TEL5eHS7jgu1fouy8txZvTNF4fSssUDZxZ (выплата)",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -2175,5 +2175,33 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 61,
+    "date": "2026-12-11",
+    "sum": 14569.9,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Муфта Про (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "COMMERCIAL INVOICE 206.1 от 12.09.2026 / Поручение №2 от 11.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000448"
   }
 ]
