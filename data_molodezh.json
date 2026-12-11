@@ -2120,8 +2120,8 @@
     "date": "2026-12-11",
     "sum": 16048,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "HILLFORD - FZCO",
+    "color": "FFFFFFFF",
     "clientName": "Евразия Логистика",
     "costFormula": null,
     "extra": null,
@@ -2141,6 +2141,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000447"
+    "rowId": "mol-000447",
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-11",
+      "ref": "ORDER No 136",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
