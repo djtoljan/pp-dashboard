@@ -2058,5 +2058,33 @@
       "messageId": null
     },
     "rowId": "mol-000444"
+  },
+  {
+    "row": 58,
+    "date": "2026-12-11",
+    "sum": 68500,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Архимед (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "6182416.92",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №7 от 11.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000445"
   }
 ]
