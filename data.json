@@ -6204,5 +6204,33 @@
       "messageId": null
     },
     "rowId": "main-000721"
+  },
+  {
+    "row": 156,
+    "date": "2026-12-11",
+    "sum": 69478.3,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ООО «ЕТЕ»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП №5504 от 11.12.2026 (пор.38, инвойс 78710; 6 256 909,99 ₽ / 90,0556 = 69 478,30 EUR)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000722"
   }
 ]
