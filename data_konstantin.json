@@ -411,5 +411,41 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 9,
+    "date": "2026-12-11",
+    "sum": 117889,
+    "currency": "USD",
+    "company": "FULL KIT LIMITED",
+    "color": "FFFFFFFF",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "LGTE/INV/2026/00026",
+      "file": "LGTES202600070_SALES_INVOICE.pdf",
+      "date": "2026-11-26",
+      "messageId": null
+    },
+    "rowId": "kon-000163",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-11-26",
+      "ref": "LGTE/INV/2026/00026",
+      "file": "LGTES202600070_SALES_INVOICE.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
