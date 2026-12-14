@@ -2580,6 +2580,7 @@
       "messageId": null
     },
     "rowId": "mol-000457",
-    "pp_on_exchanger": "5643"
+    "pp_on_exchanger": "5643",
+    "directToExchanger": true
   }
 ]
