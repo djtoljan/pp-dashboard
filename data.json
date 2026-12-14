@@ -2179,5 +2179,33 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 59,
+    "date": "2026-12-14",
+    "sum": 112868.35,
+    "currency": "CNY",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "FININVEST",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Заявление на валютный перевод CNY 112 868,35 (файл CNY 112 868,35 ОМИА.docx)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000734"
   }
 ]
