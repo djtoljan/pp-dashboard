@@ -2082,5 +2082,33 @@
       "messageId": null
     },
     "rowId": "main-000730"
+  },
+  {
+    "row": 57,
+    "date": "2026-12-14",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ООО «ВТС»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-d9faae6a-5e8a-4659-a477-4559791592ec/input-3---bf212a7f-2492-43fa-912b-a973bc511ffa.pdf (счёт № 14122026/1 от 14.12.2026, доплата по поручению 78556)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000732"
   }
 ]
