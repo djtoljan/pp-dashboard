@@ -2222,5 +2222,33 @@
     },
     "rowId": "mol-000448",
     "pp_on_exchanger": "155 / 156"
+  },
+  {
+    "row": 62,
+    "date": "2026-12-14",
+    "sum": 5434.63,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Симтек Групп",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-ea0945a2-da94-434b-82e5-7977d00795c9/input-Платежное_поручение_162895---a9992f2f-8882-43be-a01f-594de4514627.docx (ПП 162895; proforma INV-20261204-175 dd 04.12.2026)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000449"
   }
 ]
