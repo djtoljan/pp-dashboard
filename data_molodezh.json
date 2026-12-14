@@ -2228,8 +2228,8 @@
     "date": "2026-12-14",
     "sum": 5434.63,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Симтек Групп",
     "costFormula": null,
     "extra": null,
@@ -2240,7 +2240,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 14.12.2026 (📨 Молодежь · t16179 · 5 434,63 EUR Симтек Групп, файлы «Платежное поручение 162895.docx» + «VELOMOTO-INV.pdf») — ПП №162895: 5 434,63 EUR, получатель VELOMOTO ITH.IHR.NAK.SAN.TIC.LTD.STI (2586/2 SK.NO:7/A K:5, Sultangazi 34270 Istanbul), IBAN TR980001200988200058000127, TÜRKIYE HALK BANKASI A.Ş., SWIFT TRHBTR2A, назначение «PAYMENT BY PROFORMA INVOICE NO. INV-20261204-175 DD 04.12.2026 FOR MOTORCYCLE PARTS». INVOICE INV-20261204-175 от 04.12.2026: продавец VELOMOTO, invoice to PQ18 Limited; motorcycle brake pads, TOTAL (EUR) 5 434,63; условия Before Shipment, EXWORKS. Клиент — Симтек Групп, компания PQ18 (из инвойса) → ⬜. Отдельная сделка от строки 44 (там проформа AA-127-155666).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -2249,6 +2249,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000449"
+    "rowId": "mol-000449",
+    "companySource": {
+      "source": "invoice",
+      "date": "04.12.2026",
+      "ref": "INV-20261204-175",
+      "file": "VELOMOTO-INV.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
