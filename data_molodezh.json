@@ -39,6 +39,10 @@
     "costSourceRef": {
       "ref": "CSAI IASC, FINIVEST AI, msg 68379 04.12.2026 — Q8-127, USDT rate 0,5%",
       "date": "2026-12-04"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r1 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -186,7 +190,11 @@
       "messageId": null
     },
     "rowId": "mol-000375",
-    "pp_on_exchanger": "5467"
+    "pp_on_exchanger": "5467",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r5 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 6,
@@ -223,7 +231,11 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "pp_on_exchanger": "5466"
+    "pp_on_exchanger": "5466",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r6 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 7,
@@ -246,7 +258,11 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000377",
-    "pp_on_exchanger": "5465"
+    "pp_on_exchanger": "5465",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r7 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 8,
@@ -284,7 +300,11 @@
     },
     "companyVerified": true,
     "companyProvisional": false,
-    "pp_on_exchanger": "5464"
+    "pp_on_exchanger": "5464",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r8 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 9,
@@ -307,7 +327,11 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000379",
-    "pp_on_exchanger": "712"
+    "pp_on_exchanger": "712",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r9 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 10,
@@ -345,7 +369,11 @@
       "date": null
     },
     "companyProvisional": false,
-    "companyVerified": true
+    "companyVerified": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r10 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 11,
@@ -383,7 +411,11 @@
       "date": null
     },
     "companyVerified": true,
-    "companyProvisional": false
+    "companyProvisional": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r11 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 12,
@@ -420,7 +452,11 @@
       "file": "9776 USD INVOICE Beijing Sihuaer Technology Co., Ltd (1).pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r12 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 13,
@@ -493,7 +529,11 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "708"
+    "pp_on_exchanger": "708",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r14 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 15,
@@ -602,7 +642,11 @@
       "file": "42000_USD_INVOICE_Beijing_Mingzheng_Yuanshun_Technology_Co_,_Ltd.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r17 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 18,
@@ -644,6 +688,10 @@
     "costSourceRef": {
       "ref": "JP Morgan, Заявки/расчеты, msg 68824 07.12.2026",
       "date": "2026-12-07"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r18 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -682,7 +730,11 @@
     "companyProvisional": true,
     "companyVerified": false,
     "directToExchanger": true,
-    "pp_on_exchanger": "30 / 29 / 31"
+    "pp_on_exchanger": "30 / 29 / 31",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r19 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 20,
@@ -720,7 +772,11 @@
       "date": null
     },
     "companyVerified": true,
-    "companyProvisional": false
+    "companyProvisional": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r20 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 21,
@@ -757,7 +813,11 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "711"
+    "pp_on_exchanger": "711",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r21 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 22,
@@ -866,7 +926,11 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "714"
+    "pp_on_exchanger": "714",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r24 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 25,
@@ -903,7 +967,11 @@
       "file": "Invoice--20261117_n1.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r25 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 26,
@@ -926,7 +994,11 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000398",
-    "pp_on_exchanger": "327"
+    "pp_on_exchanger": "327",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r26 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 27,
@@ -963,7 +1035,11 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "5520"
+    "pp_on_exchanger": "5520",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r27 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 28,
@@ -1037,7 +1113,11 @@
       "file": null
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r29 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 30,
@@ -1074,7 +1154,11 @@
       "file": "Invoice 67750.xlsx"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r30 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 31,
@@ -1194,7 +1278,11 @@
       "file": "12561_USD_INVOICE_Beijing_Mingzheng_Yuanshun_Technology_Co_L.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r33 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 34,
@@ -1268,7 +1356,11 @@
     },
     "companyVerified": true,
     "companyProvisional": false,
-    "pp_on_exchanger": "332"
+    "pp_on_exchanger": "332",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r35 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 36,
@@ -1291,7 +1383,11 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000410",
-    "pp_on_exchanger": "716"
+    "pp_on_exchanger": "716",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r36 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 37,
@@ -1357,7 +1453,11 @@
       "file": "37436 inv.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r38 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 39,
@@ -1398,7 +1498,11 @@
     },
     "companyProvisional": false,
     "companyVerified": true,
-    "calcStale": true
+    "calcStale": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r39 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 40,
@@ -1436,7 +1540,11 @@
       "file": "Consol invoice.#98 HK.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r40 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 41,
@@ -1567,7 +1675,11 @@
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000428",
-    "pp_on_exchanger": "23"
+    "pp_on_exchanger": "23",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r44 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 45,
@@ -1617,7 +1729,11 @@
         "amount": 6207,
         "rowId": "mol-000422"
       }
-    ]
+    ],
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r45 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 46,
@@ -1726,7 +1842,11 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "934 / 935"
+    "pp_on_exchanger": "934 / 935",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r48 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 49,
@@ -1788,7 +1908,11 @@
         "date": "11.12.2026"
       }
     ],
-    "pp_on_exchanger": "89"
+    "pp_on_exchanger": "89",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r49 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 50,
@@ -1818,7 +1942,11 @@
     },
     "rowId": "mol-000430",
     "directToExchanger": true,
-    "pp_on_exchanger": "733 / 734"
+    "pp_on_exchanger": "733 / 734",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r50 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 51,
@@ -1856,7 +1984,11 @@
       "date": null
     },
     "companyVerified": true,
-    "companyProvisional": false
+    "companyProvisional": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r51 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 52,
@@ -2055,7 +2187,11 @@
         "rowId": "mol-000443"
       }
     ],
-    "pp_on_exchanger": "79"
+    "pp_on_exchanger": "79",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r56 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 57,
@@ -2097,7 +2233,11 @@
         "rowId": "mol-000444"
       }
     ],
-    "pp_on_exchanger": "81"
+    "pp_on_exchanger": "81",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r57 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 58,
@@ -2240,6 +2380,36 @@
   },
   {
     "row": 62,
+    "date": "2026-12-11",
+    "sum": 34866.31,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Кристалл Джет",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": "1489890.60 / 1446144.93",
+    "exchange_to": "РЗ Лимитед",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "📄 14.12.2026 (📨 Молодежь · t16394 · 34 866,31 USD Кристалл, файлы «PAYMENT_ORDER 14122026.docx», «Р3 Лимитед_261211_165614.pdf», «Р3 Лимитед_261211_165633.pdf») — PAYMENT ORDER от 14/12/2026: AMOUNT 34 866,31 USD → FUJIA AUTOMAT LIMITED (305-7, Laford Centre, 838 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, HK), Citibank N.A. Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central), счёт 390205798, SWIFT CITIHKHXXXX, bank code 006, branch 391; PAYMENT PURPOSE invoice No ST261214-01. Клиент — Кристалл Джет; два ПП клиента на Р3 Лимитед (договор 210933/КД) по 11.12.2026 — прямые платежи обменнику, суммы в чате; для sent_rubles_vdx нужен directToExchanger (распоряжение владельца). | 📄 14.12.2026 (📨 Молодежь · t16394 · 34 866,31 USD Кристалл, файл «invoice ST261214-01.pdf») — PROFORMA INVOICE ST261214-01 от 14/12/2026, issued to PT GLOBAL CREATION NUSANTARA (Jalan Udayana No.164, Bali, Indonesia): «Airport services and refueling 14.12.2026», 1 × 34 866,31 USD = 34 866,31 USD. Совпадает с PAYMENT ORDER 14122026 (FUJIA AUTOMAT LIMITED, invoice ST261214-01). | ПП на VDX №853431 от 11.12.2026 (1 489 890,60 ₽ — номер из документа ПП) | ПП на VDX №853432 от 11.12.2026 (1 446 144,93 ₽ — номер из документа ПП)",
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-2b6ef341-e303-4fc5-9e7a-c1eafb7cff4e/input-Р3_Лимитед_261211_165614---1306b6b0-b58a-4ad4-8b0c-598abe662564.pdf; /Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-63966902-9709-4950-a073-8b0cf64210d1/input-Р3_Лимитед_261211_165633---5e146c28-db0c-4b4a-85d7-19c505c84ad9.pdf (ПП №853431 1 489 890,60 ₽ + №853432 1 446 144,93 ₽ на Р3 Лимитед, курс 84,21, подпись оператора «34 866,31 USD Кристалл»)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000450",
+    "directToExchanger": true,
+    "pp_on_exchanger": "853431 / 853432"
+  },
+  {
+    "row": 63,
     "date": "2026-12-14",
     "sum": 5434.63,
     "currency": "EUR",
@@ -2273,36 +2443,6 @@
     },
     "companyProvisional": true,
     "companyVerified": false
-  },
-  {
-    "row": 63,
-    "date": "2026-12-11",
-    "sum": 34866.31,
-    "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
-    "clientName": "Кристалл Джет",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": "1489890.60 / 1446144.93",
-    "exchange_to": "РЗ Лимитед",
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 14.12.2026 (📨 Молодежь · t16394 · 34 866,31 USD Кристалл, файлы «PAYMENT_ORDER 14122026.docx», «Р3 Лимитед_261211_165614.pdf», «Р3 Лимитед_261211_165633.pdf») — PAYMENT ORDER от 14/12/2026: AMOUNT 34 866,31 USD → FUJIA AUTOMAT LIMITED (305-7, Laford Centre, 838 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, HK), Citibank N.A. Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central), счёт 390205798, SWIFT CITIHKHXXXX, bank code 006, branch 391; PAYMENT PURPOSE invoice No ST261214-01. Клиент — Кристалл Джет; два ПП клиента на Р3 Лимитед (договор 210933/КД) по 11.12.2026 — прямые платежи обменнику, суммы в чате; для sent_rubles_vdx нужен directToExchanger (распоряжение владельца). | 📄 14.12.2026 (📨 Молодежь · t16394 · 34 866,31 USD Кристалл, файл «invoice ST261214-01.pdf») — PROFORMA INVOICE ST261214-01 от 14/12/2026, issued to PT GLOBAL CREATION NUSANTARA (Jalan Udayana No.164, Bali, Indonesia): «Airport services and refueling 14.12.2026», 1 × 34 866,31 USD = 34 866,31 USD. Совпадает с PAYMENT ORDER 14122026 (FUJIA AUTOMAT LIMITED, invoice ST261214-01). | ПП на VDX №853431 от 11.12.2026 (1 489 890,60 ₽ — номер из документа ПП) | ПП на VDX №853432 от 11.12.2026 (1 446 144,93 ₽ — номер из документа ПП)",
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-2b6ef341-e303-4fc5-9e7a-c1eafb7cff4e/input-Р3_Лимитед_261211_165614---1306b6b0-b58a-4ad4-8b0c-598abe662564.pdf; /Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-63966902-9709-4950-a073-8b0cf64210d1/input-Р3_Лимитед_261211_165633---5e146c28-db0c-4b4a-85d7-19c505c84ad9.pdf (ПП №853431 1 489 890,60 ₽ + №853432 1 446 144,93 ₽ на Р3 Лимитед, курс 84,21, подпись оператора «34 866,31 USD Кристалл»)",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000450",
-    "directToExchanger": true,
-    "pp_on_exchanger": "853431 / 853432"
   },
   {
     "row": 64,
@@ -2379,8 +2519,8 @@
   {
     "row": 66,
     "date": "2026-12-14",
-    "sum": null,
-    "currency": null,
+    "sum": 21339,
+    "currency": "EUR",
     "company": null,
     "color": "FF4FC3F7",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
@@ -2388,38 +2528,21 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": "1943918.88",
+    "sent_rubles_vdx": "1943918.88 / 38268.48",
     "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №5661 от 14.12.2026 (1 943 918,88 ₽ — номер из документа ПП) | 📄 14.12.2026 (📨 Молодежь · t16458 · 21 339 EUR Фрилайнс, файл «UAB GEVARA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5661 от 14.12.2026 (проведено 14.12.2026): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, АО ЮНИКРЕДИТ БАНК, сч. 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО БАНК ПСБ Ярославль, сч. 40807810500000015710) = VDX; 1 943 918,88 ₽, {VO21100} для перечисления (UAB GEVARA) Payment under invoice № G26115124 от 30/11/2026, контракт № G26070612 от 08.07.2026, по аген. дог. № R3-93156 от 08.12.2026. Тело сделки (21 339 EUR Фрилайнс, курс ≈ 91,097 ₽/EUR); агентское вознаграждение — отдельная строка. Заявки нет — 🔵.",
+    "notes": "ПП на VDX №5661 от 14.12.2026 (1 943 918,88 ₽ — номер из документа ПП) | 📄 14.12.2026 (📨 Молодежь · t16458 · 21 339 EUR Фрилайнс, файл «UAB GEVARA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5661 от 14.12.2026 (проведено 14.12.2026): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, АО ЮНИКРЕДИТ БАНК, сч. 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО БАНК ПСБ Ярославль, сч. 40807810500000015710) = VDX; 1 943 918,88 ₽, {VO21100} для перечисления (UAB GEVARA) Payment under invoice № G26115124 от 30/11/2026, контракт № G26070612 от 08.07.2026, по аген. дог. № R3-93156 от 08.12.2026. Тело сделки (21 339 EUR Фрилайнс, курс ≈ 91,097 ₽/EUR); агентское вознаграждение — отдельная строка. Заявки нет — 🔵. | r67: ПП на VDX №5662 от 14.12.2026 (38 268,48 ₽ — номер из документа ПП) | 📄 14.12.2026 (📨 Молодежь · t16458 · 21 339 EUR Фрилайнс, файл «R3 Limited.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5662 от 14.12.2026 (проведено 14.12.2026): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, АО ЮНИКРЕДИТ БАНК, сч. 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО БАНК ПСБ Ярославль, сч. 40807810500000015710) = VDX; 38 268,48 ₽, {VO21100} оплата вознаграждения согласно поручению № 1 от 14.12.2026 на основании агентского договора № R3-93156 от 08.12.2026. Агентское вознаграждение; тело сделки (21 339 EUR Фрилайнс) — отдельная строка 66. Заявки нет — 🔵. | 🔗 2026-12-14 (Scream: «Тирион 14.12.2026: две строки одной сделки UAB GEVARA / G26115124 (t16458)») — строки 67 объединены с этой: sum = null null; rubles_received = null; sent_rubles_vdx = 1943918.88 / 38268.48; цвет = 🔵 (row 66 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000454-mol-000455_2026-12-14.json.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Saskaita_G26115124.pdf",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
     "rowId": "mol-000454",
-    "pp_on_exchanger": "5661"
-  },
-  {
-    "row": 67,
-    "date": "2026-12-14",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": "38268.48",
-    "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №5662 от 14.12.2026 (38 268,48 ₽ — номер из документа ПП) | 📄 14.12.2026 (📨 Молодежь · t16458 · 21 339 EUR Фрилайнс, файл «R3 Limited.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5662 от 14.12.2026 (проведено 14.12.2026): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, АО ЮНИКРЕДИТ БАНК, сч. 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО БАНК ПСБ Ярославль, сч. 40807810500000015710) = VDX; 38 268,48 ₽, {VO21100} оплата вознаграждения согласно поручению № 1 от 14.12.2026 на основании агентского договора № R3-93156 от 08.12.2026. Агентское вознаграждение; тело сделки (21 339 EUR Фрилайнс) — отдельная строка 66. Заявки нет — 🔵.",
-    "calc": null,
-    "sumSource": null,
-    "rowId": "mol-000455",
-    "pp_on_exchanger": "5662"
+    "pp_on_exchanger": "5661 / 5662"
   }
 ]
