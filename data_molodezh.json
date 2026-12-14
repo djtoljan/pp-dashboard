@@ -2280,8 +2280,8 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": "1489890.60 / 1446144.93",
+    "exchange_to": "РЗ Лимитед",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
@@ -2294,7 +2294,9 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000450"
+    "rowId": "mol-000450",
+    "directToExchanger": true,
+    "pp_on_exchanger": "853431 / 853432"
   },
   {
     "row": 64,
