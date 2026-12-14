@@ -1822,10 +1822,10 @@
     "date": "2026-12-10",
     "sum": 4500,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FF92D050",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "4500.00 × 1.003 + 30 = 4543.50",
     "extra": null,
     "rubles_received": "386078.40",
     "statementRef": "ПП №720 от 10.12.2026 ООО ВИЛОГ (ИНН 7842215200 ВТБ) → Р3 Лимитед счёт 40807810500000015710; частичная оплата инвойса PRM-082-20261201 курс 85.7952",
@@ -1833,8 +1833,8 @@
     "exchange_to": "VDX",
     "vdx_rate": 83.4,
     "received_usdt": 4624.61,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №720 от 10.12.2026 (386 078,40 ₽ — номер из документа ПП) | 📄 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog; файлы «rpp_720.pdf» и «PO 4500 USD BEIYI INFORMATION CO.,LIMITED.docx») — PAYMENT ORDER на 4 500,00 USD: бенефициар BEIYI INFORMATION CO., LIMITED (RM1002, 10/F, Easey Comm Bldg, 259-161 Hennessy Rd, Wanchai, HK), банк OCBC Wing Hang in Hong Kong, SWIFT WIHBHKHH, счёт 883674831. Оплата по инвойсу PRM-082-20261201 от 01.12.2026 (частичная), договор №NZDLWL120525-A-USD от 12.05.25, HS code 8206000000. Платёж прошёл от ООО «ВИЛОГ» (ИНН 7842215200, ВТБ) напрямую на Р3 Лимитед (ПСБ, счёт 40807810500000015710): ПП №720 от 10.12.2026, 386 078,40 ₽ по курсу 85,7952, исполнено 15:14:13. |  | 🧾 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog, файл «4500 USD INVOICE BEIYI INFORMATION CO.,LIMITED (1).pdf») — PROFORMA INVOICE № RCF261207-PM от 07.12.2026: Buyer PQ18 Limited, продавец BEIYI INFORMATION CO., LIMITED (OCBC Wing Hang HK, SWIFT WIHBHKHH, счёт 883674831). Позиции: HPE MSA 2050 SAN Dual Controller (used) 2 шт × 680,00 = 1 360,00 USD; HPE MSA 2050 SFF Disk Enclosure 1 шт = 2 180,00 USD; HPE LTO-5 Ultrium 3TB RW Data Cartridge 40 шт × 24,00 = 960,00 USD. Итого 4 500,00 USD. Расхождение: в назначении ПП №720 указан инвойс PRM-082-20261201, а инвойс BEIYI — RCF261207-PM; уточнить у клиента, какой номер верный (для банка). | 📄 14.12.2026 (📨 FINIVEST AI · t70577, файл «PO 4500 USD BEIYI INFORMATION CO.,LIMITED.docx») — повторно получены реквизиты BEIYI INFORMATION CO., LIMITED (RM1002, 10/F, Easey Comm Bldg, 253-161 Hennessy Rd, Wanchai, HK; OCBC Wing Hang in Hong Kong, SWIFT WIHBHKHH, 1/F, 161 Queen's Road Central, HK; счёт 883674831), USD 4 500,00 — те же реквизиты, что уже в строке (ПП на VDX №720 от 10.12.2026). Новая строка не создана (дубль). | 📄 14.12.2026 (📨 FINIVEST AI · t70579, файл «4500 USD INVOICE BEIYI INFORMATION CO.,LIMITED (1).pdf») — повторно получена та же PROFORMA INVOICE RCF261207-PM от 07.12.2026: BEIYI INFORMATION CO., LIMITED → PQ18 Limited, HPE MSA 2050 SAN Dual Controller (used) 2 × 680,00 = 1 360,00 + MSA 2050 SFF Disk Enclosure 1 × 2 180,00 + HPE LTO-5 Ultrium 3TB RW 40 × 24,00 = 960,00, итого 4 500,00 USD; OCBC Wing Hang HK, SWIFT WIHBHKHH, счёт 883674831. Сумма и реквизиты совпадают со строкой — дубль, новой строки нет. Расхождение номера инвойса в ПП №720 (PRM-082-20261201) остаётся к уточнению у клиента.",
+    "sent_usdt": 4543.5,
+    "notes": "ПП на VDX №720 от 10.12.2026 (386 078,40 ₽ — номер из документа ПП) | 📄 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog; файлы «rpp_720.pdf» и «PO 4500 USD BEIYI INFORMATION CO.,LIMITED.docx») — PAYMENT ORDER на 4 500,00 USD: бенефициар BEIYI INFORMATION CO., LIMITED (RM1002, 10/F, Easey Comm Bldg, 259-161 Hennessy Rd, Wanchai, HK), банк OCBC Wing Hang in Hong Kong, SWIFT WIHBHKHH, счёт 883674831. Оплата по инвойсу PRM-082-20261201 от 01.12.2026 (частичная), договор №NZDLWL120525-A-USD от 12.05.25, HS code 8206000000. Платёж прошёл от ООО «ВИЛОГ» (ИНН 7842215200, ВТБ) напрямую на Р3 Лимитед (ПСБ, счёт 40807810500000015710): ПП №720 от 10.12.2026, 386 078,40 ₽ по курсу 85,7952, исполнено 15:14:13. |  | 🧾 10.12.2026 (📨 Молодежь · t16222 · 4500 USD Welog, файл «4500 USD INVOICE BEIYI INFORMATION CO.,LIMITED (1).pdf») — PROFORMA INVOICE № RCF261207-PM от 07.12.2026: Buyer PQ18 Limited, продавец BEIYI INFORMATION CO., LIMITED (OCBC Wing Hang HK, SWIFT WIHBHKHH, счёт 883674831). Позиции: HPE MSA 2050 SAN Dual Controller (used) 2 шт × 680,00 = 1 360,00 USD; HPE MSA 2050 SFF Disk Enclosure 1 шт = 2 180,00 USD; HPE LTO-5 Ultrium 3TB RW Data Cartridge 40 шт × 24,00 = 960,00 USD. Итого 4 500,00 USD. Расхождение: в назначении ПП №720 указан инвойс PRM-082-20261201, а инвойс BEIYI — RCF261207-PM; уточнить у клиента, какой номер верный (для банка). | 📄 14.12.2026 (📨 FINIVEST AI · t70577, файл «PO 4500 USD BEIYI INFORMATION CO.,LIMITED.docx») — повторно получены реквизиты BEIYI INFORMATION CO., LIMITED (RM1002, 10/F, Easey Comm Bldg, 253-161 Hennessy Rd, Wanchai, HK; OCBC Wing Hang in Hong Kong, SWIFT WIHBHKHH, 1/F, 161 Queen's Road Central, HK; счёт 883674831), USD 4 500,00 — те же реквизиты, что уже в строке (ПП на VDX №720 от 10.12.2026). Новая строка не создана (дубль). | 📄 14.12.2026 (📨 FINIVEST AI · t70579, файл «4500 USD INVOICE BEIYI INFORMATION CO.,LIMITED (1).pdf») — повторно получена та же PROFORMA INVOICE RCF261207-PM от 07.12.2026: BEIYI INFORMATION CO., LIMITED → PQ18 Limited, HPE MSA 2050 SAN Dual Controller (used) 2 × 680,00 = 1 360,00 + MSA 2050 SFF Disk Enclosure 1 × 2 180,00 + HPE LTO-5 Ultrium 3TB RW 40 × 24,00 = 960,00, итого 4 500,00 USD; OCBC Wing Hang HK, SWIFT WIHBHKHH, счёт 883674831. Сумма и реквизиты совпадают со строкой — дубль, новой строки нет. Расхождение номера инвойса в ПП №720 (PRM-082-20261201) остаётся к уточнению у клиента. |  | 📄 14.12.2026 (📨 FINIVEST AI · msg 70723, файл «4500.00 (2).pdf») — BONBILL Payment Certificate: Transaction ID O2132394201588039680811, Payment Time 2026-12-14 16:36:10; Payer PQ18 Limited → BEIYI INFORMATION CO., LIMITED (OCBC BANK (HONG KONG), счёт 883674831); USD 4 500,00, Invoice RCF261207-PM DD 07.12.2026, For El Parts. Исполнено (Success) → 🟢.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -1844,7 +1844,16 @@
       "messageId": null
     },
     "rowId": "mol-000431",
-    "pp_on_exchanger": "720"
+    "pp_on_exchanger": "720",
+    "companySource": {
+      "source": "foreign_pp",
+      "file": null,
+      "txid": "O2132394201588039680811",
+      "ref": "003b72c08ba99383b6d361df38f3d343cdb2c4f01aafedc71cf7c2b8a18cae7c",
+      "date": null
+    },
+    "companyVerified": true,
+    "companyProvisional": false
   },
   {
     "row": 52,
