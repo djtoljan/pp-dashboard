@@ -1744,7 +1744,7 @@
     "sum": 16701.24,
     "currency": "EUR",
     "company": null,
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Неско (ЭТБ)",
     "costFormula": "(16 701,24 × 1,0025 + 80) × 1,07815 = 18 138",
     "extra": null,
@@ -1755,7 +1755,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": 18138,
-    "notes": " | 🧮 14.12.2026 (Scream, «по 16 701,24 EUR - это НЕСКО из main»; settlement M.N. 96 529): вторая часть — 16 701,24 EUR → (16 701,24 × 1,0025 + 80) × 1,07815 = 18 138,00 USDT. Выплата: Bobr OUT 96 529,00 USDT, Рабочий 6 → TDG11t9oYxcPa6yuAQDan3tzzVa7uQ3tYU, txid 6fcdba6a…9e14, 07:06:18 UTC. sent_usdt = 18 138,00 (факт).",
+    "notes": "| 🧮 14.12.2026 (Scream, «по 16 701,24 EUR - это НЕСКО из main»; settlement M.N. 96 529): вторая часть — 16 701,24 EUR → (16 701,24 × 1,0025 + 80) × 1,07815 = 18 138,00 USDT. Выплата: Bobr OUT 96 529,00 USDT, Рабочий 6 → TDG11t9oYxcPa6yuAQDan3tzzVa7uQ3tYU, txid 6fcdba6a…9e14, 07:06:18 UTC. sent_usdt = 18 138,00 (факт). | 📄 14.12.2026 (📨 Платежные Поручения, файл «file (2).pdf») — ПОДВЕШЕННАЯ ПП Commerzbank «Überweisung»: ATB Service GmbH (DE43 1004 0000 0453 3493 00, EUR, PremiumGeschäftskonto Plus) → Global Marine Supply OU (IBAN PL71 1020 4900 0000 8902 3584 2116, PKO BANK POLSKI S.A., BPKOPLPWXXX), 16 701,24 EUR; Verwendungszweck «Invoice GLO-260874 dd 07.09.26»; Referenznummer CCB.348.UE.POS00215560; Ausführungsdatum 14.12.2026; «Ihre Überweisung wird ausgeführt» — проводки по счёту нет → INITIATED (⬜ → 🟡).",
     "calc": null,
     "sumSource": {
       "source": "scream",
