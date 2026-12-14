@@ -2354,10 +2354,10 @@
     "date": "2026-12-11",
     "sum": 14569.9,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Муфта Про (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "14 569,90 + 0,3% + 30 = 14 643,61 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2376,7 +2376,15 @@
       "messageId": null
     },
     "rowId": "mol-000448",
-    "pp_on_exchanger": "155 / 156"
+    "pp_on_exchanger": "155 / 156",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-14",
+      "ref": "#206-1",
+      "file": "\"INVOICE 12_10_2026_10_27_50.pdf\""
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 62,
