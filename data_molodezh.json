@@ -2258,5 +2258,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 63,
+    "date": "2026-12-11",
+    "sum": 34866.31,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Кристалл Джет",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-2b6ef341-e303-4fc5-9e7a-c1eafb7cff4e/input-Р3_Лимитед_261211_165614---1306b6b0-b58a-4ad4-8b0c-598abe662564.pdf; /Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-63966902-9709-4950-a073-8b0cf64210d1/input-Р3_Лимитед_261211_165633---5e146c28-db0c-4b4a-85d7-19c505c84ad9.pdf (ПП №853431 1 489 890,60 ₽ + №853432 1 446 144,93 ₽ на Р3 Лимитед, курс 84,21, подпись оператора «34 866,31 USD Кристалл»)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000450"
   }
 ]
