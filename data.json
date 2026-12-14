@@ -2197,7 +2197,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 14.12.2026 (📨 НБС- Fininvest · t725, файл «CNY 112 868,35 ОМИА.docx») — Заявление на валютный перевод: 112 868,35 CNY, получатель HENAN MINMETALS EAST INDUSTRIAL CO., LTD (NO 1159, RENMIN ROAD, JIAOZUO CITY, HENAN, CHINA), VTB BANK(PJSC) SHANGHAI BRANCH, SWIFT VTBRCNSH, счёт 40807156900610012048; назначение «Payment under contract 28072022 dt 28.07.2022 for goods»; HS 2811220000; prepayment; OUR. | 📄 14.12.2026 (файл «CNY 112 868,35 inv.pdf») — COMMERCIAL INVOICE PI HJ2609159010 от 15.09.2026: HENAN MINMETALS EAST INDUSTRIAL CO., LTD, Purchase Order AP30-002221, Contract 28072022, FOB Qingdao, оплата 30 дней после BL; товар FUMED SILICA, итого по инвойсу 204 520,00 CNY; заявление — частичная оплата 112 868,35 CNY. Клиент — FININVEST (по группе НБС-Fininvest t725); компания-плательщик не названа — строка 🔴.",
     "calc": null,
     "sumSource": {
       "source": "order",
