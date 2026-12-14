@@ -2339,8 +2339,8 @@
     "date": "2026-12-14",
     "sum": 250000,
     "currency": "CNY",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": null,
     "extra": null,
@@ -2351,7 +2351,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": " | 📄 14.12.2026 (📨 Молодежь · t16452 · 250 000 CNY Фрилайнс; PAYMENT ORDER Invoice_99.docx) — PAYMENT ORDER от 11/12/26: 250 000,00 CNY, 100% afterpayment; beneficiary C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; назначение «Payment under Invoice #99 dated 27/11/2026». Компания-плательщик не названа — 🔴.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -2360,6 +2360,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000453"
+    "rowId": "mol-000453",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-14",
+      "ref": "#99",
+      "file": "\"Consol invoice.#99.pdf\""
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
