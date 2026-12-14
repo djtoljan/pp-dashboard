@@ -2119,5 +2119,41 @@
       "messageId": null
     },
     "rowId": "main-000732"
+  },
+  {
+    "row": 58,
+    "date": "2026-12-14",
+    "sum": 2148,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-3ba010f1-6584-4b5f-aab9-92a0782c18b7/input-PI_2026092101A_Plastiform_2148_USD---6cd32c33-04ec-4806-8bff-23f44ed67bbf.pdf (PI 2026092101A, 2 148,00 USD)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000733",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER JP Morgan (Q80131?)",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
