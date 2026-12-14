@@ -2304,7 +2304,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 14.12.2026 (📨 Молодежь · t16392 · 49 763,85 USD Фри Лайнс; файлы «Invoice_INV202610001_completed.pdf» и «PAYMENT_ORDER_INV202610001.docx») — INVOICE INV202610001 от 30.11.2026: продавец Gobest Supply Chain Management Limited (DD 124, Lot 2721C, Tan Kwai Tsuen Road, Hung Shui Kiu, Yuen Long, New Territories, HK) → покупатель PQ18 Limited (18/F, The Center, 99 Queen's Road, Central, HK), Road Service, Total (USD) 49 763,85, Amount to pay in USD 49 763,85. PAYMENT ORDER от 11/12/26: 49 763,85 USD, 100% afterpayment, получатель GOBEST SUPPLY CHAIN MANAGEMENT LIMITED, OCBC BANK (HONG KONG) LIMITED (161 Queen's Road Central), счёт 035-802-216684-831, SWIFT WIHBHKHH, назначение «Payment under Invoice INV202610001 dated 30/11/2026». Рублёвый платёж клиента — ПП №5643 от 11.12.2026 на VDX (ALKID KIMYA, forwarding services); его сумма по курсу больше этой сделки — нужна разбивка или второй инвойс.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
