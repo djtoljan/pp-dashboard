@@ -2382,6 +2382,28 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
+    "sent_rubles_vdx": "1943918.88",
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №5661 от 14.12.2026 (1 943 918,88 ₽ — номер из документа ПП) | 📄 14.12.2026 (📨 Молодежь · t16458 · 21 339 EUR Фрилайнс, файл «UAB GEVARA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5661 от 14.12.2026 (проведено 14.12.2026): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, АО ЮНИКРЕДИТ БАНК, сч. 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО БАНК ПСБ Ярославль, сч. 40807810500000015710) = VDX; 1 943 918,88 ₽, {VO21100} для перечисления (UAB GEVARA) Payment under invoice № G26115124 от 30/11/2026, контракт № G26070612 от 08.07.2026, по аген. дог. № R3-93156 от 08.12.2026. Тело сделки (21 339 EUR Фрилайнс, курс ≈ 91,097 ₽/EUR); агентское вознаграждение — отдельная строка. Заявки нет — 🔵.",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "mol-000454"
+  },
+  {
+    "row": 67,
+    "date": "2026-12-14",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Фри Лайнс Компани (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
@@ -2390,6 +2412,6 @@
     "notes": null,
     "calc": null,
     "sumSource": null,
-    "rowId": "mol-000454"
+    "rowId": "mol-000455"
   }
 ]
