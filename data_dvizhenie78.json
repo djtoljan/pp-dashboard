@@ -126,8 +126,7 @@
     "companyVerified": true,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "FX Q8 скрин 09.12.2026 11:44:00 (1 USD = 0.917102543722 EUR), Scream 14.12.2026",
-      "date": "2026-12-14"
+      "ref": "FX Q8 09.12.2026 11:44:00 (скрин Scream 14.12.2026): 1 USD = 0.917102543722 EUR"
     }
   },
   {
