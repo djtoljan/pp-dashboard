@@ -289,10 +289,10 @@
     "date": "2026-12-11",
     "sum": 48050,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": null,
+    "costFormula": "48 050,00 + 0,3% + 30 = 48 224,15 USDT",
     "extra": null,
     "rubles_received": "4106432.00 / 105293.36",
     "statementRef": "Почтобанк, выписка 11.12.2026, ПП №3372/№3373 (пор. 112)",
@@ -318,7 +318,15 @@
       "doc": "Application for transfer 48 050_00.docx",
       "date": "2026-12-13"
     },
-    "pp_on_exchanger": "773"
+    "pp_on_exchanger": "773",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER msg 70859 / PAYMENT FOR FREIGHT INVOICE WS2611000912",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 9,
