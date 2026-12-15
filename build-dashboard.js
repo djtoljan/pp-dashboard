@@ -63,13 +63,32 @@ function fmtDate(d) {
   return m ? `${m[3]}.${m[2]}.${m[1]}` : d;
 }
 
+function alsafiTransfersByRow() {
+  const { load, key } = require('./alsafi-transfers');
+  const transfersByRow = new Map();
+  const counted = new Set();
+  for (const transfer of load().transfers) {
+    const links = Array.isArray(transfer?.rowIds) ? transfer.rowIds : [];
+    const rowIds = [...new Set([transfer?.rowId, ...links].filter(Boolean))];
+    const cents = Math.round(Number(transfer?.amount) * 100);
+    if (rowIds.length !== 1 || !Number.isSafeInteger(cents) || cents <= 0) continue;
+    const transferKey = key(transfer);
+    if (counted.has(transferKey)) continue;
+    counted.add(transferKey);
+    const [rowId] = rowIds;
+    transfersByRow.set(rowId, (transfersByRow.get(rowId) || 0) + cents);
+  }
+  return transfersByRow;
+}
+
 function build() {
   const td = today();
   const todayRows = [];
   const waitGreen = []; // 🟡 ждёт зелёнку
   const waitPP = []; // 🔴 ждёт ПП (есть компания+расчёт)
   const waitApp = []; // ⚪ без заявки/компании
-  const { closureOf } = require('./closure');
+  const { closureOf, money } = require('./closure');
+  const alsafiByRow = alsafiTransfersByRow();
   const waitVdx = []; // 🔵 рубли пришли, закрытия нет (см. closure.js — не только «нет отправки»)
   const needsAttention = []; // ⚠️ 🔴/⬜ без компании или без расчёта
 
@@ -162,12 +181,15 @@ function build() {
       const closure = closureOf(r);
       const closedByKindOrLine = closure.code === 'SEND_KIND' || closure.code === 'LINE_A';
       const curYM = td.slice(0, 7);
-      const rubMoney = String(r.rubles_received == null ? '' : r.rubles_received)
-        .split('/').reduce((a, p) => a + (parseFloat(String(p).replace(/\s/g, '').replace(',', '.')) || 0), 0);
+      const receivedCents = Math.round(money(r.rubles_received) * 100);
+      const alsafiCents = alsafiByRow.get(r.rowId);
+      // Для старых строк назначение уже сделанной отправки может быть только в rub_sent_to.
+      const sentToAlsafi = /^(?:al[\s-]*safi|аль[\s-]*сафи)$/i.test(String(r.rub_sent_to || '').trim());
+      const remainingCents = receivedCents - (alsafiCents ?? (sentToAlsafi ? receivedCents : 0));
       const inCurrentMonth = !!dt && dt.slice(0, 7) === curYM;
       if (!closure.closed && !closedByKindOrLine && !vtbRoute && !oltreRoute
-          && f.label !== 'Константин' && rubMoney > 0 && inCurrentMonth) {
-        waitVdx.push(entry);
+          && f.label !== 'Константин' && remainingCents > 0 && inCurrentMonth) {
+        waitVdx.push({ ...entry, rublesRemaining: remainingCents / 100 });
       }
 
       // Пропускаем обработку прошлых дней для сегодняшних и бездатных строк
@@ -286,15 +308,14 @@ th { background: #1e2138; text-align: left; padding: 9px 14px; font-size: 11px; 
   // ===== 🔵 RUBLES — NOT SENT TO VDX =====
   if (waitVdx.length > 0) {
     h += `<h2><span class="section-label">🔵</span> Рубли не отправлены на обмен <span>${waitVdx.length}</span></h2>`;
-    h += `<table><thead><tr><th></th><th>Дата</th><th>Клиент</th><th>Группа</th><th>Пришло ₽</th></tr></thead><tbody>`;
+    h += `<table><thead><tr><th></th><th>Дата</th><th>Клиент</th><th>Группа</th><th>Осталось ₽</th></tr></thead><tbody>`;
     for (const r of waitVdx) {
-      const rubTotal = r.rubles ? String(r.rubles).split('/').reduce((a,p) => a + (parseFloat(p)||0), 0) : 0;
       h += `<tr>
         <td class="ta"><div class="emoji-lg">🔵</div></td>
         <td>${fmtDate(esc(r.date))}</td>
         <td>${esc(r.client||'-')}</td>
         <td class="sm">${r.group}</td>
-        <td class="n">${rubTotal > 0 ? N(Math.round(rubTotal)) : '-'}</td>
+        <td class="n">${r.rublesRemaining.toLocaleString('ru-RU', { maximumFractionDigits: 2 })}</td>
       </tr>`;
     }
     h += `</tbody></table>`;

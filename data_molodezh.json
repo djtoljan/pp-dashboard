@@ -2394,7 +2394,7 @@
     "company": "PT GLOBAL CREATION NUSANTARA",
     "color": "FFFFFFFF",
     "clientName": "Кристалл Джет",
-    "costFormula": null,
+    "costFormula": "34 866,31 ÷ 0,9955 + 50,00 ÷ 0,9955 = 35 074,15",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2403,7 +2403,7 @@
     "vdx_rate": "83.4 / 83.4",
     "received_usdt": "17846.53 / 17322.53",
     "sent_usdt": null,
-    "notes": "📄 14.12.2026 (📨 Молодежь · t16394 · 34 866,31 USD Кристалл, файлы «PAYMENT_ORDER 14122026.docx», «Р3 Лимитед_261211_165614.pdf», «Р3 Лимитед_261211_165633.pdf») — PAYMENT ORDER от 14/12/2026: AMOUNT 34 866,31 USD → FUJIA AUTOMAT LIMITED (305-7, Laford Centre, 838 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, HK), Citibank N.A. Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central), счёт 390205798, SWIFT CITIHKHXXXX, bank code 006, branch 391; PAYMENT PURPOSE invoice No ST261214-01. Клиент — Кристалл Джет; два ПП клиента на Р3 Лимитед (договор 210933/КД) по 11.12.2026 — прямые платежи обменнику, суммы в чате; для sent_rubles_vdx нужен directToExchanger (распоряжение владельца). | 📄 14.12.2026 (📨 Молодежь · t16394 · 34 866,31 USD Кристалл, файл «invoice ST261214-01.pdf») — PROFORMA INVOICE ST261214-01 от 14/12/2026, issued to PT GLOBAL CREATION NUSANTARA (Jalan Udayana No.164, Bali, Indonesia): «Airport services and refueling 14.12.2026», 1 × 34 866,31 USD = 34 866,31 USD. Совпадает с PAYMENT ORDER 14122026 (FUJIA AUTOMAT LIMITED, invoice ST261214-01). | ПП на VDX №853431 от 11.12.2026 (1 489 890,60 ₽ — номер из документа ПП) | ПП на VDX №853432 от 11.12.2026 (1 446 144,93 ₽ — номер из документа ПП)",
+    "notes": "📄 14.12.2026 (📨 Молодежь · t16394 · 34 866,31 USD Кристалл, файлы «PAYMENT_ORDER 14122026.docx», «Р3 Лимитед_261211_165614.pdf», «Р3 Лимитед_261211_165633.pdf») — PAYMENT ORDER от 14/12/2026: AMOUNT 34 866,31 USD → FUJIA AUTOMAT LIMITED (305-7, Laford Centre, 838 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, HK), Citibank N.A. Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central), счёт 390205798, SWIFT CITIHKHXXXX, bank code 006, branch 391; PAYMENT PURPOSE invoice No ST261214-01. Клиент — Кристалл Джет; два ПП клиента на Р3 Лимитед (договор 210933/КД) по 11.12.2026 — прямые платежи обменнику, суммы в чате; для sent_rubles_vdx нужен directToExchanger (распоряжение владельца). | 📄 14.12.2026 (📨 Молодежь · t16394 · 34 866,31 USD Кристалл, файл «invoice ST261214-01.pdf») — PROFORMA INVOICE ST261214-01 от 14/12/2026, issued to PT GLOBAL CREATION NUSANTARA (Jalan Udayana No.164, Bali, Indonesia): «Airport services and refueling 14.12.2026», 1 × 34 866,31 USD = 34 866,31 USD. Совпадает с PAYMENT ORDER 14122026 (FUJIA AUTOMAT LIMITED, invoice ST261214-01). | ПП на VDX №853431 от 11.12.2026 (1 489 890,60 ₽ — номер из документа ПП) | ПП на VDX №853432 от 11.12.2026 (1 446 144,93 ₽ — номер из документа ПП) | 🧮 15.12.2026 (📨 Заявки/расчеты JP Morgan, Q8 - 139): расчёт оператора — 34 866,31 ÷ 0,9955 = 35 023,92; 50,00 ÷ 0,9955 = 50,23; итого 35 074,15 USDT. Выплаты пока нет — sent_usdt не пишется (факт выплаты = леджер).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -2422,7 +2422,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "📨 Заявки/расчеты JP Morgan Q8-139, msg 70868, 15.12.2026",
+      "date": "2026-12-15"
+    }
   },
   {
     "row": 63,
