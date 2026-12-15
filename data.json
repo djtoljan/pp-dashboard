@@ -2275,7 +2275,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 15.12.2026 (📨 Логис/Fininvest, msg 70892, файл «Поручение 13 Логис.pdf») — ПОРУЧЕНИЕ № 13 от 15.12.2026 (Transfer request No. 13) от ООО «ЛОГИС» в адрес ОсОО «Блэкшарк Трейд» (Кыргызская Республика) на платёж в иностранной валюте по инвойсу 001-LOG-1: 24 040 EUR; получатель ATLAS INDUSTRIAL GROUP LTD (Piccadilly Business Centre, Unit C, Aldow Enterprise Park, Blackett Street, Manchester, M12 6AE, United Kingdom; company number 16952574); банк EKTICO (OpenPayd Financial Services Malta Limited), IBAN MT23CFTE28004000000000005734091, BIC CFTEMTM1; назначение «Оплата по инвойсу № 001-LOG-1, КОНТРАКТ №: 001-LIS от 14.12.2026»; курс 90,3273; сумма в рублях 2 171 468,29 ₽; комиссия агента 1,5% + 100 USD = 32 572,02 + 8 360 = 40 932,02 ₽. Подписи принципала (Геворкян А.А.) и агента (Курьянов Т.А.) на месте. Компания не названа — 🔴.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -2285,5 +2285,33 @@
       "messageId": null
     },
     "rowId": "main-000738"
+  },
+  {
+    "row": 63,
+    "date": "2026-12-15",
+    "sum": 5600,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ЛОГИС",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №14 от 15.12.2026, инвойс 001-LOG-1, ATLAS INDUSTRIAL GROUP LTD (msg 70893)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000739"
   }
 ]
