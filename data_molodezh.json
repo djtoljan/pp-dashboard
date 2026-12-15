@@ -2292,7 +2292,7 @@
     "exchange_to": "VDX",
     "vdx_rate": 83.4,
     "received_usdt": 24794.48,
-    "sent_usdt": null,
+    "sent_usdt": 25153,
     "notes": "📄 11.12.2026 (📨 Молодежь · t16324, файл «Поручение 8 от 11.12.2026.pdf») — ПОРУЧЕНИЕ №8 от 11.12.2026 (Transfer request No.8), Приложение №1 к Агентскому договору № 260424-003 от 24.04.2026: принципал ООО «АРХИМЕД ИНЖИНИРИНГ» → агент ООО «VDX SERVICES - FZCO»; платёж 25 000,00 USD по инвойсу № 00019 от 11.12.2026; получатель TEHGAZ URUNLERI NAKLIYAT IC DIS TICARET VE SANAYI LIMITED SIRKETI (Cumhuriyet blv Bati A - B Blok No 77 /A /95, Izmit/Kocaeli/TURKEY), Garanti Bankasi, SWIFT TGBATRISXXX, IBAN TR41 0006 2001 1480 0009 0812 03; курс 82,7717 = 2 069 292,50 ₽; комиссия агента 1,6% = 33 108,68 ₽ (сходится с телом 2 069 292,50). ⚠️ В документе в строке 8 напечатано 2 069 929,50 ₽ — не сходится с курсом 82,7717 и комиссией; принято расчётное тело 2 069 292,50 ₽. Компания-плательщик не названа — строка 🔴, ждём заявку/компанию. |  | 💰 11.12.2026 (📨 Молодежь · t16324, файл «9909710068_11.12.2026_103.PDF») — ПП №103 от 11.12.2026 ИСПОЛНЕН 11.12.2026 (ПАО Сбербанк, Оренбургское отделение №8623): ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840, счёт 40702810246000015069) → ООО «VDX SERVICES - FZCO» (ИНН 9909710068, счёт 40807810000000015414, ПАО «Банк ПСБ», БИК 044525555), 33 108,68 ₽. {VO21100} Оплата по агентскому договору № 260424-003 от 24.04.2026 для исполнения Поручения № 8 от 11.12.2026 (вознаграждение агента). НДС не облагается. ПП на VDX №103 от 11.12.2026 — комиссия агента 1,6% по Поручению №8; тело 2 069 292,50 ₽ ожидается отдельным ПП. |  | 💰 11.12.2026 (📨 Молодежь · t16324, файл «9909710068_11.12.2026_102.PDF») — ПП №102 от 11.12.2026 ИСПОЛНЕН 11.12.2026 (ПАО Сбербанк, Оренбургское отделение №8623): ООО «АРХИМЕД ИНЖИНИРИНГ» (ИНН 5610247840, счёт 40702810246000015069) → ООО «VDX SERVICES - FZCO» (ИНН 9909710068, счёт 40807810000000015414, ПАО «Банк ПСБ», БИК 044525555), 2 069 929,50 ₽. {VO11100} Оплата по агентскому договору № 260424-003 от 24.04.2026 для исполнения Поручения № 8 от 11.12.2026 (тело платежа по инвойсу № 00019 от 11.12.2026 за оборудование). ПП на VDX №102 от 11.12.2026; sent_rubles_vdx = 2 069 929,50, exchange_to = VDX. ⚠️ Сумма ПП 2 069 929,50 ₽ vs расчёт 25 000 × 82,7717 = 2 069 292,50 ₽ — расхождение 637,00 ₽; в учёт взята фактическая сумма ПП. | 📄 11.12.2026 (📨 Молодежь · t16324 · 25 000,00 USD Архимед, файл «payment order 25000 USD.docx») — PAYMENT ORDER на 25 000,00 USD: бенефициар TEHGAZ URUNLERİ NAKLİYAT İÇ VE DIŞ TİCARET VE SANAYİ LİMİTED (Cumhuriyet blv Bati A - B Blok No 77/A/95, Izmit/Kocaeli/TURKEY, TAX 8330986750); банк Garanti Bankasi (AYTAR CAD NO.2, LEVENT NISPETIYE MAH, BESIKTAS), счёт TR41 0006 2001 1480 0009 0812 03, SWIFT TGBATRISXXX; назначение «Payment for invoice № 19 from 11.12.2026». | 📄 11.12.2026 (📨 Молодежь · t16324 · 25 000,00 USD Архимед, файл «Inv 25 000 USD.pdf», скан) — PROFORMA INVOICE № 00019 от 11.12.2026: продавец TEHGAZ URUNLERI NAKLIYAT IC DIS TICARET VE SANAYI LIMITED SIRKETI (Cumhuriyet blv Bati A - B Blok No 77/A/95, Izmit/Kocaeli/TURKEY, TAX 8330986750); покупатель PQ18 LTD; товар Cold head SHI 412C3, 1 шт; итого 25 000,00 USD; банк Garanti Bankasi, IBAN No. (USD) TR41 0006 2001 1480 0009 0812 03, SWIFT TGBATRISXXX. Покупатель PQ18 — компания-плательщик. | PQ18: расчёт по инвойсу 00019 (25 000,00 USD) — сумма + 0,3% + 30 | ПП на VDX №103 от 11.12.2026 (33 108,68 ₽ — номер из документа ПП)",
     "calc": null,
     "sumSource": {
@@ -2311,7 +2311,20 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "102 / 103"
+    "pp_on_exchanger": "102 / 103",
+    "costSource": "payout",
+    "payment_facts": [
+      {
+        "entryId": "OUT_361886_15.12.2026_1797325741057",
+        "ref": "e609ed29a7cf4b5f43479c9f81dc43e5141cd0a50791e01d9cdb7514cabc8da3",
+        "txid": "e609ed29a7cf4b5f43479c9f81dc43e5141cd0a50791e01d9cdb7514cabc8da3",
+        "bobrAlertId": null,
+        "date": "15.12.2026",
+        "direction": "OUT",
+        "amount": 25153,
+        "rowId": "mol-000446"
+      }
+    ]
   },
   {
     "row": 60,
@@ -2365,7 +2378,7 @@
     "exchange_to": "VDX",
     "vdx_rate": "83.4 / 83.4",
     "received_usdt": "14590.13 / 318.99",
-    "sent_usdt": null,
+    "sent_usdt": 14686,
     "notes": "ПП на VDX №155 от 11.12.2026 (1 218 034,90 ₽ — номер из документа ПП) | ПП на VDX №156 от 11.12.2026 (26 630,46 ₽ — номер из документа ПП) | 📄 11.12.2026 (📨 Молодежь · t16358 · 14 569,90 USD Муфта Про, файлы «9909710068_11.12.2026_155.PDF», «9909710068_11.12.2026_156.PDF») — ПП №155 от 11.12.2026 (Сбербанк, «ПОЛУЧЕНО»): ООО «МУФТА ПРО» (ИНН 7718977902, счёт 40702810038000155160) → VDX SERVICES - FZCO (ИНН 9909710068, ПАО «Банк ПСБ», счёт 40807810000000015414), 1 218 034,90 ₽, {VO11100} для оплаты в адрес Dual Group Service System Inc. за товар по COMMERCIAL INVOICE 206.1 от 12.09.2026, аг.дог. №454-EX26062026 от 26.06.2026, пор. №2 от 11.12.2026 (тело). ПП №156 от 11.12.2026 («ИСПОЛНЕН») — 26 630,46 ₽, {VO21100} вознаграждение агента по тому же поручению (1,5% + 100 USD от 14 569,90). Клиент платил обменнику напрямую: sent_rubles_vdx = 1 218 034,90 / 26 630,46, exchange_to = VDX, rubles_received не заполняется. Сумма сделки 14 569,90 USD — из сопроводительного сообщения группы; инвойс 206.1 справочно.",
     "calc": null,
     "sumSource": {
@@ -2384,7 +2397,20 @@
       "file": "\"INVOICE 12_10_2026_10_27_50.pdf\""
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "payout",
+    "payment_facts": [
+      {
+        "entryId": "OUT_361886_15.12.2026_1797325741057",
+        "ref": "e609ed29a7cf4b5f43479c9f81dc43e5141cd0a50791e01d9cdb7514cabc8da3",
+        "txid": "e609ed29a7cf4b5f43479c9f81dc43e5141cd0a50791e01d9cdb7514cabc8da3",
+        "bobrAlertId": null,
+        "date": "15.12.2026",
+        "direction": "OUT",
+        "amount": 14686,
+        "rowId": "mol-000448"
+      }
+    ]
   },
   {
     "row": 62,
@@ -2445,7 +2471,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 5990,
     "notes": "📄 14.12.2026 (📨 Молодежь · t16179 · 5 434,63 EUR Симтек Групп, файлы «Платежное поручение 162895.docx» + «VELOMOTO-INV.pdf») — ПП №162895: 5 434,63 EUR, получатель VELOMOTO ITH.IHR.NAK.SAN.TIC.LTD.STI (2586/2 SK.NO:7/A K:5, Sultangazi 34270 Istanbul), IBAN TR980001200988200058000127, TÜRKIYE HALK BANKASI A.Ş., SWIFT TRHBTR2A, назначение «PAYMENT BY PROFORMA INVOICE NO. INV-20261204-175 DD 04.12.2026 FOR MOTORCYCLE PARTS». INVOICE INV-20261204-175 от 04.12.2026: продавец VELOMOTO, invoice to PQ18 Limited; motorcycle brake pads, TOTAL (EUR) 5 434,63; условия Before Shipment, EXWORKS. Клиент — Симтек Групп, компания PQ18 (из инвойса) → ⬜. Отдельная сделка от строки 44 (там проформа AA-127-155666). | 📄 15.12.2026 (📨 Молодежь · t16179 · 5 434,63 EUR Симтек Групп, файл «1VELOMOTO-INV.pdf») — повторно получена PROFORMA INVOICE VELOMOTO ITH.IHR.NAK.SAN.TIC.LTD.STI № INV-20261204-175 от 04.12.2026: Buyer PQ18 Limited, motorcycle brake pads, итого 5 434,63 EUR; совпадает со строкой 63 — дубль, новая строка не создаётся.",
     "calc": null,
     "sumSource": {
@@ -2463,7 +2489,20 @@
       "file": "VELOMOTO-INV.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "payout",
+    "payment_facts": [
+      {
+        "entryId": "OUT_361886_15.12.2026_1797325741057",
+        "ref": "e609ed29a7cf4b5f43479c9f81dc43e5141cd0a50791e01d9cdb7514cabc8da3",
+        "txid": "e609ed29a7cf4b5f43479c9f81dc43e5141cd0a50791e01d9cdb7514cabc8da3",
+        "bobrAlertId": null,
+        "date": "15.12.2026",
+        "direction": "OUT",
+        "amount": 5990,
+        "rowId": "mol-000449"
+      }
+    ]
   },
   {
     "row": 64,
@@ -2481,7 +2520,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 50004,
     "notes": "📄 14.12.2026 (📨 Молодежь · t16392 · 49 763,85 USD Фри Лайнс; файлы «Invoice_INV202610001_completed.pdf» и «PAYMENT_ORDER_INV202610001.docx») — INVOICE INV202610001 от 30.11.2026: продавец Gobest Supply Chain Management Limited (DD 124, Lot 2721C, Tan Kwai Tsuen Road, Hung Shui Kiu, Yuen Long, New Territories, HK) → покупатель PQ18 Limited (18/F, The Center, 99 Queen's Road, Central, HK), Road Service, Total (USD) 49 763,85, Amount to pay in USD 49 763,85. PAYMENT ORDER от 11/12/26: 49 763,85 USD, 100% afterpayment, получатель GOBEST SUPPLY CHAIN MANAGEMENT LIMITED, OCBC BANK (HONG KONG) LIMITED (161 Queen's Road Central), счёт 035-802-216684-831, SWIFT WIHBHKHH, назначение «Payment under Invoice INV202610001 dated 30/11/2026». Рублёвый платёж клиента — ПП №5643 от 11.12.2026 на VDX (ALKID KIMYA, forwarding services); его сумма по курсу больше этой сделки — нужна разбивка или второй инвойс.",
     "calc": null,
     "sumSource": {
@@ -2499,7 +2538,20 @@
       "file": "Invoice_INV202610001_completed.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "payout",
+    "payment_facts": [
+      {
+        "entryId": "OUT_361886_15.12.2026_1797325741057",
+        "ref": "e609ed29a7cf4b5f43479c9f81dc43e5141cd0a50791e01d9cdb7514cabc8da3",
+        "txid": "e609ed29a7cf4b5f43479c9f81dc43e5141cd0a50791e01d9cdb7514cabc8da3",
+        "bobrAlertId": null,
+        "date": "15.12.2026",
+        "direction": "OUT",
+        "amount": 50004,
+        "rowId": "mol-000451"
+      }
+    ]
   },
   {
     "row": 65,
