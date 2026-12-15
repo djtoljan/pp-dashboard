@@ -2391,8 +2391,8 @@
     "date": "2026-12-11",
     "sum": 34866.31,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PT GLOBAL CREATION NUSANTARA",
+    "color": "FFFFFFFF",
     "clientName": "Кристалл Джет",
     "costFormula": null,
     "extra": null,
@@ -2414,7 +2414,15 @@
     },
     "rowId": "mol-000450",
     "directToExchanger": true,
-    "pp_on_exchanger": "853431 / 853432"
+    "pp_on_exchanger": "853431 / 853432",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER msg 70863 / invoice ST261214-01",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 63,
