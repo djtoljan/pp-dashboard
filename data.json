@@ -2530,7 +2530,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 15.12.2026 (📨 Неско- Fininvest/ЭТБ, файл «Poruchenie_29__Global от 15.12.2026.docx») — ПОРУЧЕНИЕ № 29 от 15.12.2026 от АО «НЕСКО САНКТ-ПЕТЕРБУРГ» в адрес ОсОО «Блэкшарк Трейд» на платёж в иностранной валюте: 50 243,96 EUR; получатель GLOBAL MARINE SUPPLY OU (Spinati tee 16, Maardu 74117, Harjumaa, Estonia); банк PKO BANK POLSKI S.A. (UL. PULAWSKA 15, POB 639, 02-515 WARSZAWA), SWIFT BPKOPLPWXXX, IBAN PL71102049000000890235842116; назначение «Payment to contract 14/2022 dd 01.09.2023 invoice GLO-261148 от 30.10.2026 the amount 50 243-96 eur for alcoholic product»; срок 2–3 банковских дня. В шапке поручения указан старый инвойс GLO-260874 от 07.09.2026 на 16 701,24 EUR (см. строку 45) — сумма и назначение относятся к GLO-261148. | 📄 15.12.2026 (📨 Неско- Fininvest/ЭТБ, файл «Global_invoice_GLO_261148_к_оплате_сумма_50_243_96_евро_DKS_22_код.pdf», скан — читал вижном) — INVOICE Nr GLO-261148 от 30.10.2026: GLOBAL MARINE SUPPLY OÜ (Spinati 16, Maardu 74117, Harjumaa, Estonia; VAT EE101001432) → Joint-Stock Company NESCO SAINT-PETERSBURG, according contract Nr.14/2022 01.09.2023 ORDER NR DKS-22; алкогольная продукция (9 позиций), Total amount 57 141,72 EUR; банк PKO Bank Polski SA, IBAN PL71102049000000890235842116, SWIFT BPKOPLPW. Расхождение: инвойс 57 141,72 EUR, поручение/к оплате 50 243,96 EUR — оплата частичная; сумма строки = сумма поручения 50 243,96 EUR.",
     "calc": null,
     "sumSource": {
       "source": "order",
