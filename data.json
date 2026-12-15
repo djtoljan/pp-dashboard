@@ -1990,7 +1990,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "ВТС",
-    "costFormula": "200 000,00 + 0,3% + 30 = 200 630,00 USDT",
+    "costFormula": "200 768,00",
     "extra": null,
     "rubles_received": "16650000 / 216450",
     "statementRef": null,
@@ -2018,7 +2018,7 @@
     "companyProvisional": true,
     "companyVerified": false,
     "pp_on_exchanger": "261",
-    "costSource": "payout",
+    "costSource": "operator",
     "payment_facts": [
       {
         "entryId": "OUT_361886_15.12.2026_1797325741057",
@@ -2030,7 +2030,11 @@
         "amount": 200767,
         "rowId": "main-000726"
       }
-    ]
+    ],
+    "costSourceRef": {
+      "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
+      "date": "2026-12-15"
+    }
   },
   {
     "row": 54,
@@ -2373,7 +2377,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "КГ бр (Аренда)",
-    "costFormula": null,
+    "costFormula": "22 800,00 + 0,3% + 30 = 22 898,40",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2382,8 +2386,8 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
-    "calc": null,
+    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «1 inv Prodema Z Source DBS 10-11-26 2600124.pdf», скан — читал вижном) — INVOICE № 2600124 от 10.11.2026: PRODEMA LIMITED (Unit 1411, 14/F, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): консалтинговые услуги 28.10–04.11.2026, 19 часов × 200 = US$ 22 800,00; Payment as per Agreement 19-10-2026; банк DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 22 800,00 + 0,3% + 30 = 22 898,40. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам).",
+    "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
       "ref": "PRODEMA INVOICE 2600124 rev 10.11.2026",
@@ -2409,7 +2413,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "КГ бр (Аренда)",
-    "costFormula": null,
+    "costFormula": "28 200,00 + 0,3% + 30 = 28 314,60",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2418,8 +2422,8 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
-    "calc": null,
+    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «2 inv Prodema Z Source SCB 24-11-26 2600125.pdf», скан — читал вижном) — INVOICE № 2600125 от 24.11.2026: PRODEMA LIMITED → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): консалтинговые услуги 09–18.11.2026, 23,5 часа × 200 = US$ 28 200,00; Payment as per Agreement 19-10-2026; банк Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 28 200,00 + 0,3% + 30 = 28 314,60. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам).",
+    "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
       "ref": "PRODEMA INVOICE 2600125 rev 24.11.2026",
@@ -2445,7 +2449,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "КГ бр (Аренда)",
-    "costFormula": null,
+    "costFormula": "33 600,00 + 0,3% + 30 = 33 730,80",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2454,8 +2458,8 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
-    "calc": null,
+    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «3 inv Prodema Z Source SCB 30-11-26 2600126.pdf», скан — читал вижном) — INVOICE № 2600126 от 30.11.2026: PRODEMA LIMITED → Z SOURCE LIMITED: консалтинговые услуги 23–27.11.2026, 28 часов × 200 = US$ 33 600,00; Payment as per Agreement 19-10-2026; банк Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 33 600,00 + 0,3% + 30 = 33 730,80. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам).",
+    "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
       "ref": "PRODEMA INVOICE 2600126 rev 30.11.2026",
@@ -2481,7 +2485,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "КГ бр (Аренда)",
-    "costFormula": null,
+    "costFormula": "22 500,00 + 0,3% + 30 = 22 597,50",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2490,8 +2494,8 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
-    "calc": null,
+    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «3 inv Prodema PQ18 DBS 26-11-26 2600123.pdf», скан — читал вижном) — INVOICE № 2600123 от 26.11.2026: PRODEMA LIMITED → PQ18 LIMITED (Rm 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong): консалтинговые услуги 17–20.11.2026, 18,75 часа × 200 = US$ 22 500,00; Payment as per Agreement 1-11-2026; банк DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Клиент КГ бр (Аренда), компания PQ18. Формула: 22 500,00 + 0,3% + 30 = 22 597,50. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам).",
+    "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
       "ref": "PRODEMA INVOICE 2600123 rev 26.11.2026",

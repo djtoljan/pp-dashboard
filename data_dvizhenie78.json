@@ -292,7 +292,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": "48 050,00 + 0,3% + 30 = 48 224,15 USDT",
+    "costFormula": "48 284,00",
     "extra": null,
     "rubles_received": "4106432.00 / 105293.36",
     "statementRef": "Почтобанк, выписка 11.12.2026, ПП №3372/№3373 (пор. 112)",
@@ -327,7 +327,7 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "costSource": "payout",
+    "costSource": "operator",
     "payment_facts": [
       {
         "entryId": "OUT_361886_15.12.2026_1797325741057",
@@ -339,7 +339,11 @@
         "amount": 48284,
         "rowId": "d78-000090"
       }
-    ]
+    ],
+    "costSourceRef": {
+      "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
+      "date": "2026-12-15"
+    }
   },
   {
     "row": 9,
@@ -349,7 +353,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": "16 877,16 + 0,3% + 30 = 16 957,79 USDT",
+    "costFormula": "17 002,00",
     "extra": null,
     "rubles_received": "764940.00 / 19614.23 / 913748.00 / 23429.74",
     "statementRef": "Почтобанк, выписка 11.12.2026, ПП №3374 (пор. 113)",
@@ -376,7 +380,7 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "costSource": "payout",
+    "costSource": "operator",
     "payment_facts": [
       {
         "entryId": "OUT_361886_15.12.2026_1797325741057",
@@ -388,6 +392,10 @@
         "amount": 17002,
         "rowId": "d78-000095"
       }
-    ]
+    ],
+    "costSourceRef": {
+      "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
+      "date": "2026-12-15"
+    }
   }
 ]

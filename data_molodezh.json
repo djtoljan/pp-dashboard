@@ -2284,7 +2284,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Архимед (Молодёжь)",
-    "costFormula": "25 000,00 + 0,3% + 30 = 25 105,00",
+    "costFormula": "25 153,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2312,7 +2312,7 @@
     "companyProvisional": true,
     "companyVerified": false,
     "pp_on_exchanger": "102 / 103",
-    "costSource": "payout",
+    "costSource": "operator",
     "payment_facts": [
       {
         "entryId": "OUT_361886_15.12.2026_1797325741057",
@@ -2324,7 +2324,11 @@
         "amount": 25153,
         "rowId": "mol-000446"
       }
-    ]
+    ],
+    "costSourceRef": {
+      "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
+      "date": "2026-12-15"
+    }
   },
   {
     "row": 60,
@@ -2370,7 +2374,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Муфта Про (Молодёжь)",
-    "costFormula": "14 569,90 + 0,3% + 30 = 14 643,61 USDT",
+    "costFormula": "14 686,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2398,7 +2402,7 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "costSource": "payout",
+    "costSource": "operator",
     "payment_facts": [
       {
         "entryId": "OUT_361886_15.12.2026_1797325741057",
@@ -2410,7 +2414,11 @@
         "amount": 14686,
         "rowId": "mol-000448"
       }
-    ]
+    ],
+    "costSourceRef": {
+      "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
+      "date": "2026-12-15"
+    }
   },
   {
     "row": 62,
@@ -2463,7 +2471,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Симтек Групп",
-    "costFormula": null,
+    "costFormula": "5 990,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2490,7 +2498,7 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "costSource": "payout",
+    "costSource": "operator",
     "payment_facts": [
       {
         "entryId": "OUT_361886_15.12.2026_1797325741057",
@@ -2502,7 +2510,11 @@
         "amount": 5990,
         "rowId": "mol-000449"
       }
-    ]
+    ],
+    "costSourceRef": {
+      "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
+      "date": "2026-12-15"
+    }
   },
   {
     "row": 64,
@@ -2512,7 +2524,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "50 004,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2539,7 +2551,7 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "costSource": "payout",
+    "costSource": "operator",
     "payment_facts": [
       {
         "entryId": "OUT_361886_15.12.2026_1797325741057",
@@ -2551,7 +2563,11 @@
         "amount": 50004,
         "rowId": "mol-000451"
       }
-    ]
+    ],
+    "costSourceRef": {
+      "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
+      "date": "2026-12-15"
+    }
   },
   {
     "row": 65,
