@@ -468,5 +468,41 @@
       "messageId": null
     },
     "rowId": "flw-000264"
+  },
+  {
+    "row": 14,
+    "date": "2026-12-15",
+    "sum": 108135.76,
+    "currency": "EUR",
+    "company": "Q8",
+    "color": "FFFFFFFF",
+    "clientName": "Atlantic Avrora (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "AA-Q8-2026-1215-01",
+      "file": "Invoice_Atlantic_Avrora_Q8_108135_76_EUR_15-Dec-2026.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000265",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "AA-Q8-2026-1215-01",
+      "file": "Invoice_Atlantic_Avrora_Q8_108135_76_EUR_15-Dec-2026.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
