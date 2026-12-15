@@ -2247,7 +2247,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 15.12.2026 (📨 Tez IZ, msg 70886, файл «Поручение № 3 по Инвойс3.pdf», «Подпишите плиз») — ПОРУЧЕНИЕ № 3 от 15.12.2026 (Transfer request No. 3) от АО «Донау Лаб. Москва» (Donau Lab Moscow JSC) в адрес ООО «Блэкшарк Трейд» на платёж в иностранной валюте по инвойсу 3 от 06.12.2026: 43 391,08 USD; получатель PT PYGMY TARSIER TECH (JL setra led, Banjar Pande, Tulikup Gianyar, Bali); BANK RAKYAT INDONESIA (BRI), Jl. Pudak No.19A, Gianyar, Bali 80511, счёт 0248-01-009951-56-3, SWIFT BRINIDJA; назначение «Предоплата за товар CONTRACT PT-20260618/US от 18.06.26, INVOICE № 3 от 06.12.26 (PREPAYMENT FOR THE GOODS TO THE INVOICE 3 from 16.12.2026 // CONTRACT N PT-20260618/US from 18.06.2026 // HS code 702000)»; курс 83,4818; сумма в рублях 3 622 365,46 ₽; комиссия агента 1,5% — 650,87 USD / 54 335,80 ₽. Подпись принципала есть (Тотомир К.А.), подпись агента пустая (Курьянов Т.) — требует подписания. Компания не названа — 🔴. | ✍️ 15.12.2026 (📨 Tez IZ, msg 70888, файл «Поручение 3 по Инвойс3_signed.pdf») — получено подписанное Поручение № 3: подпись агента ОсОО «Блэкшарк Трейд» (Курьянов Т.) появилась; реквизиты и сумма без изменений (43 391,08 USD, инвойс 3 от 06.12.2026).",
     "calc": null,
     "sumSource": {
       "source": "order",
