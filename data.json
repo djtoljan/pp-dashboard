@@ -2400,5 +2400,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 66,
+    "date": "2026-12-15",
+    "sum": 28200,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "КГ бр (Аренда)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PRODEMA INVOICE 2600125 rev 24.11.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000742",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PRODEMA INVOICE 2600125 rev 24.11.2026; file=2 inv Prodema Z Source SCB 24-11-26 2600125.pdf",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
