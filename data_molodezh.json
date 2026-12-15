@@ -2692,5 +2692,41 @@
     },
     "rowId": "mol-000458",
     "pp_on_exchanger": "734"
+  },
+  {
+    "row": 69,
+    "date": "2026-12-15",
+    "sum": 275786,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Евразия Логистика",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "payment order_275 786 USD.docx (AMOUNT 275 786,00 USD; payment inv. 02-12 dd 14/12/2026)",
+      "file": "1412-1 160.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000461",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Invoice 02-12",
+      "file": "1412-1 160.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
