@@ -397,5 +397,27 @@
       "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
       "date": "2026-12-15"
     }
+  },
+  {
+    "row": 10,
+    "date": "2026-12-15",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Оникс (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "825734.00 / 21173.17",
+    "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 15.12.2026, счёт 40807810100157518600, Кт ПП №304/№305 от ООО «ОНИКС»",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: АО АКИБ «ПОЧТОБАНК» выписка 15.12.2026, счёт 40807810100157518600, Кт ПП №304/№305 от ООО «ОНИКС»",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "d78-000096"
   }
 ]
