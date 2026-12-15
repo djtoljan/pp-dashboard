@@ -2667,8 +2667,8 @@
   {
     "row": 68,
     "date": "2026-12-15",
-    "sum": null,
-    "currency": null,
+    "sum": 48825.73,
+    "currency": "USD",
     "company": null,
     "color": "FF4FC3F7",
     "clientName": "Вилог",
@@ -2681,9 +2681,15 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 15.12.2026 (📨 Молодежь · t16498 · 48 825,73 USD Вилог, файл «пп r3 15.12.26.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №734 от 15.12.2026 ИСПОЛНЕН 12:48:09 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411): ООО «АВЛОГ» (ИНН 7805808900, КПП 780501001, счёт 40702810326710001396) → R3 Limited / ООО «РЗ Лимитед» (ИНН 9909762500, КПП 772887001, счёт 40807810500000015710, ПАО «Банк ПСБ» Ярославль, БИК 044525555) — 4 176 118,40 ₽, {VO11100} «Предоплата по контракту №AL26-001 от 29.09.2026 за профиль алюминиевый», НДС не облагается. Эквивалент 48 825,73 USD по курсу 85.5311 ₽/USD. ⚠️ заявки нет — 🔵 отправка на VDX (РЗ Лимитед) без заявки.",
+    "notes": "📄 15.12.2026 (📨 Молодежь · t16498 · 48 825,73 USD Вилог, файл «пп r3 15.12.26.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №734 от 15.12.2026 ИСПОЛНЕН 12:48:09 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411): ООО «АВЛОГ» (ИНН 7805808900, КПП 780501001, счёт 40702810326710001396) → R3 Limited / ООО «РЗ Лимитед» (ИНН 9909762500, КПП 772887001, счёт 40807810500000015710, ПАО «Банк ПСБ» Ярославль, БИК 044525555) — 4 176 118,40 ₽, {VO11100} «Предоплата по контракту №AL26-001 от 29.09.2026 за профиль алюминиевый», НДС не облагается. Эквивалент 48 825,73 USD по курсу 85.5311 ₽/USD. ⚠️ заявки нет — 🔵 отправка на VDX (РЗ Лимитед) без заявки. | 📄 15.12.2026 (📨 Молодежь · t16498 · 48 825,73 USD Вилог, файл «PO_48825,73_USD_Foshan_Xubao_Import_And_Export_CO_,LTD_1.docx») — PAYMENT ORDER на 48 825,73 USD: Beneficiary Foshan Xubao Import And Export CO., LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA); AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH (NO.3-4 BLDG NO.2 TONGXING ROAD CHANCHENG FOSHAN CITY, GUANGDONG PROVINCE, CHINA), SWIFT ABOCCNBJ190, счёт 44423301040014020. Сумма 48 825,73 USD совпадает с эквивалентом отправки 4 176 118,40 ₽ (ПП №734 → РЗ Лимитед/VDX, курс 85,5311). Сумма строки = 48 825,73 USD. | 📄 15.12.2026 (📨 Молодежь · t16498 · 48 825,73 USD Вилог, файл «48825,73_USD_INVOICE_Foshan_Xubao_Import_And_Export_CO_,LTD_1_1.pdf») — PROFORMA INVOICE Foshan Xubao Import And Export CO., LTD № EXP M10-2026-024/2 от 29.10.2026, Buyer PQ18 Limited (RM 1710, 17/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI HONG KONG): 1) Asymmetrical handle H / XBE-466 P, L 5,40, BLACK 9005FT — 1100 шт × 5,000 = 5 500,00 USD; 2) Handle Q / XBX-980, 5,4 — 1100 × 5,000 = 5 500,00 USD; 3) Handle C Prem light / XGX-1933, 5,4 — 5930 × 4,861 = 28 825,73 USD; 4) Upper horizon / LXD-2955, 4,8 — 240 × 5,000 = 1 200,00 USD; 5) Lower horizon / LXD-2954, 5,4 — 1560 × 5,000 = 7 800,00 USD; TOTAL 9930 шт — 48 825,73 USD. Бенефициар Foshan Xubao Import And Export CO., LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA); Agricultural Bank of China Foshan Huada Sub Branch, счёт 44423301040014020, SWIFT ABOCCNBJ190, CNAPS 103588042208. Сумма совпадает со строкой 48 825,73 USD.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PO Foshan Xubao Import And Export CO., LTD 48 825,73 USD",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
     "rowId": "mol-000458"
   }
 ]
