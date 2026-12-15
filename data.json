@@ -2512,5 +2512,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 69,
+    "date": "2026-12-15",
+    "sum": 50243.96,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Неско (ЭТБ)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №29 от 15.12.2026, инвойс GLO-261148 от 30.10.2026, GLOBAL MARINE SUPPLY OU, 50 243,96 EUR",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000745"
   }
 ]
