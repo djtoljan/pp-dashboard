@@ -486,7 +486,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 15.12.2026 (📨 Цветы, файл «Invoice_Atlantic_Avrora_Q8_108135_76_EUR_15-Dec-2026.pdf») — COMMERCIAL INVOICE № AA-Q8-2026-1215-01 от 15.12.2026: продавец Atlantic Avrora EOOD (Ul. Odrin No15, Et. 9, ofis 908, Burgas, Bulgaria, PK8000; Reg. Nr. 208330386, VAT BG208330386, EORI BGC208330386ZZZZ1; директор Aleksandrs Rakovskis); покупатель Q8 Group Limited (Company No. 80242882, Room A22, 10/F, No. 52 Hung To Road, Kwun Tong, Hong Kong); Currency EUR; Terms: As per agreement; Fresh cut flowers, assorted — 1 lot — EUR 108 135,76; банк Bank Stanhope Financial UAB (Konstitucijos pr. 7, 09308, Vilnius LT), IBAN LT323981120000005326, SWIFT USTILT2VXXX. Отдельная сделка от строки 6 (там AA-Q8-2026-1209-01, 107 505,29 EUR). Q8-расчёт по EUR — только оператор (нужен кросс-курс). Строка ⬜.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
