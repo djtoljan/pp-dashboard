@@ -412,5 +412,33 @@
         "rowId": "flw-000261"
       }
     ]
+  },
+  {
+    "row": 12,
+    "date": "2026-12-15",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Приоритет Маркет (Цветы)",
+    "costFormula": null,
+    "extra": "📨 Выписка Почтабанк 15.12.2026: Кт ПП №612 10 009 507,89 ₽ {VO11200} тело + Кт ПП №613 250 237,70 ₽ {VO21100} агентское (поручение, контракт WD-30, 25/06-2026)",
+    "rubles_received": "10009507.89 / 250237.70",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП №612 15.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000263"
   }
 ]
