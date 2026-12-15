@@ -537,5 +537,27 @@
       "doc": "input-Application_for_transfer_3_845.00---3632623c-c0d0-439b-951b-2eed612c796c.docx",
       "date": "2026-12-15"
     }
+  },
+  {
+    "row": 15,
+    "date": "2026-12-15",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Оникс (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": "ПП №307 от 15.12.2026, ООО «ОНИКС» (ИНН 7839125772) → ОсОО «Блэкшарк Трейд», Почтабанк, счёт 40807810100157518600",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: ПП №307 от 15.12.2026, ООО «ОНИКС» (ИНН 7839125772) → ОсОО «Блэкшарк Трейд», Почтабанк, счёт 40807810100157518600",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "d78-000103"
   }
 ]
