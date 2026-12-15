@@ -464,7 +464,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 10725,
     "notes": "📄 14.12.2026 (📨 Константин Просто Группа, файл «Asia_SD_9881_EUR.xls») — ИНВОЙС IK «R.C.T.S.» / RCTS (Ķengaraga 9-116, Rīga, Latvija; VAT LV40002094405; AS SEB banka, IBAN LV05UNLA0050002557002, SWIFT UNLALV2X) → Asia SD Service LLC (104 Bokonbayeva str., Bishkek, Kyrgyz Republic; INN 00411201510231, OKPO 29283958): Invoice KRG-1002 от 20.11.2026 (Order NR.1002), спортинвентарь (ракетки squash, мячи, аксессуары), Subtotal / Total amount to pay 9 881,00 EUR. Компания-плательщик не названа → 🔴 Step 0. | 📄 14.12.2026 (📨 Константин Просто Группа, файл «RCTS_9_881_00_EUR_KRG-1002.xlsx») — платёжные реквизиты по тому же инвойсу: Beneficiary IK RCTS (Kengaraga 9-116, Riga, Latvia), счёт LV05UNLA0050002557002, банк AS SEB banka (Latvia), SWIFT UNLALV2X; Details «Payment for invoice No. KRG-1002 dated 20.11.2026, Order No. 1002»; Amount 9 881,00 EUR. Дубль того же инвойса, новая строка не создавалась. | 📄 15.12.2026 (📨 Ордера и Расчеты, msg 70917, файл «INV 9 881,00 EUR.pdf», Payment from DE CONSTR❗️) — ОРДЕР на платёж: company De Construct; beneficiary IK RCTS (Ķengaraga 9-116, Riga, Latvia), AS SEB banka (Valdemara iela 13, Riga, LV-1010, Latvia), SWIFT UNLALV2X, счёт LV05UNLA0050002557002; payment details «invoice No. KRG-1002 dated 20.11.2026, Order No. 1002»; Amount 9 881,00 EUR; OUR. Приложенный PDF — Invoice KRG-1002 от 20.11.2026 (IK «R.C.T.S.» → Asia SD Service LLC), спортинвентарь, итого 9 881,00 EUR. Компания-плательщик De Construct — ⬜.  | 🧮 2026-12-15 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
     "sumSource": {
@@ -483,10 +483,22 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "costSource": "operator",
+    "costSource": "payout",
     "costSourceRef": {
       "ref": "📨 Ордера и Расчеты !, msg 71023, 15.12.2026",
       "date": "2026-12-15"
-    }
+    },
+    "payment_facts": [
+      {
+        "entryId": "OUT_18985_15.12.2026_1797332046642",
+        "ref": "fd3e5e9348ed1eac906779fecd3ca668e8a8afc7e0f72fff5c65b32a523a8af7",
+        "txid": "fd3e5e9348ed1eac906779fecd3ca668e8a8afc7e0f72fff5c65b32a523a8af7",
+        "bobrAlertId": null,
+        "date": "15.12.2026",
+        "direction": "OUT",
+        "amount": 10725,
+        "rowId": "kon-000167"
+      }
+    ]
   }
 ]
