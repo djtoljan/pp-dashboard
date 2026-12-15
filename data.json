@@ -2229,5 +2229,33 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000735"
+  },
+  {
+    "row": 61,
+    "date": "2026-12-15",
+    "sum": 43391.08,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ДОНАУ ЛАБ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №3 от 15.12.2026, инвойс 3 от 06.12.2026, PT PYGMY TARSIER TECH (msg 70886)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000737"
   }
 ]
