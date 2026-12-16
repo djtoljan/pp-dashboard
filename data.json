@@ -2645,7 +2645,7 @@
     "sum": 1125,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "ООО «ВТС»",
     "costFormula": "1 194,00",
     "extra": "PROFORMA INVOICE Beijing Xinmingyuan Technology CO., LTD (Hong Kong) № PI-XMY-SET261111-04 от 11.11.2026: Shipper Beijing Xinmingyuan Technology CO., LTD (RM406A1, 4th Floor, Building 4, Yard 8, Fazhan Road, Changping District, Beijing, China) → Consignee PQ18 LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); C9300L-STACK-KIT 5 шт ×  = ,125.00 (Cisco New Original with Plastic Bag); оплата: Beijing Xinmingyuan Technology Co.,Ltd, DBS Bank (Hong Kong) Limited (18/F, The Center, 99 Queen's Road Central, Hong Kong), SWIFT DHBKHKHH, счёт 79807122214, bank code 016, branch 478. 7-й поставщик заявки 78556 (ВТС); оплата PQ18 BAXS Order PQ18-16122602. Компания PQ18 — из инвойса.",
@@ -2656,7 +2656,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": 1194,
-    "notes": " | 🧮 16.12.2026 (Scream, распределение BAXS settlement 54 180 USDT: 49 062 + 3 924 + 1 194) — себестоимость по заказу PQ18-16122602 Beijing Xinmingyuan 1 125,00 USD = 1 194,00 USDT.",
+    "notes": " | 🧮 16.12.2026 (Scream, распределение BAXS settlement 54 180 USDT: 49 062 + 3 924 + 1 194) — себестоимость по заказу PQ18-16122602 Beijing Xinmingyuan 1 125,00 USD = 1 194,00 USDT. |  | 📄 16.12.2026 (📨 Заявки и ПП PQ18 BAXS, Order No PQ18-16122602, файл «Beijing Xinmingyuan Technology CO., LTD-1125USD.pdf») — TRANSFER RECEIPT PQ18 BAXS: Payer PQ18 LIMITED → Beneficiary Beijing Xinmingyuan Technology CO., LTD (DBS Bank (Hong Kong) Limited, Hong Kong, счёт 79807122214, SWIFT DHBKHKHH); Transaction Amount 1 125,00 USD; Transaction Reference FO2612161006000001; Transaction Status Processing; Transaction Date 2026-12-16; Transaction Remarks PAYMENT FOR INVOICE PI-XMY-SET261111-04; UETR. Статус PROCESSING — ⬜→🟡, ждём EXECUTED.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
