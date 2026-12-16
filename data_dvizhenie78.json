@@ -595,7 +595,8 @@
         "amount": 3924,
         "rowId": "d78-000102"
       }
-    ]
+    ],
+    "pp_on_exchanger": "787"
   },
   {
     "row": 15,
@@ -630,7 +631,8 @@
       "ref": "INVOICEKX26773 dated 2026-12-10",
       "doc": "input-Application_for_transfer_51995.0---8649ed76-a7e3-486b-9bad-4f939dc8d820.docx",
       "date": "2026-12-15"
-    }
+    },
+    "pp_on_exchanger": "788"
   },
   {
     "row": 16,
@@ -665,7 +667,8 @@
       "ref": "prepayment container provision INVOICE 1106 Dt. 25.11.2026",
       "doc": "input-Application_for_transfer_24_700_00---4ab8f5c1-4889-475b-b964-2f048a03f769.docx",
       "date": "2026-12-16"
-    }
+    },
+    "pp_on_exchanger": "790"
   },
   {
     "row": 17,

@@ -2793,5 +2793,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 71,
+    "date": "2026-12-16",
+    "sum": 23052.07,
+    "currency": "USD",
+    "company": "PT GLOBAL CREATION NUSANTARA",
+    "color": "FFFFFFFF",
+    "clientName": "Кристалл Джет",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PAYMENT_ORDER 16122026 / invoice ST261216-01",
+      "file": "invoice ST261216-01.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000464",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "invoice ST261216-01",
+      "file": "invoice ST261216-01.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
