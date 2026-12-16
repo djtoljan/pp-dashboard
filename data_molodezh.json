@@ -2728,7 +2728,7 @@
     "sum": 275786,
     "currency": "USD",
     "company": "Z SOURCE",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Евразия Логистика",
     "costFormula": "(275 786,00 + 65) / 0,9965 = 276 819,87",
     "extra": null,
