@@ -603,5 +603,27 @@
       "ref": "📨 Ордера и Расчеты !, XE EUR/USD 16.12.2026 14:07, msg 71445",
       "date": "2026-12-16"
     }
+  },
+  {
+    "row": 17,
+    "date": "2026-12-16",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Приоритет Маркет (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "1553094.08 / 38827.35",
+    "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 16.12.2026, счёт 40807810100157518600, Кт ПП №618 и №619 от ООО «ПРИОРИТЕТ МАРКЕТ» (поручение 64)",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: АО АКИБ «ПОЧТОБАНК» выписка 16.12.2026, счёт 40807810100157518600, Кт ПП №618 и №619 от ООО «ПРИОРИТЕТ МАРКЕТ» (поручение 64)",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "flw-000268"
   }
 ]
