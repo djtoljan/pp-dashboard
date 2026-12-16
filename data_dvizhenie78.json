@@ -218,7 +218,7 @@
     "date": "2026-12-10",
     "sum": 38000,
     "currency": "USD",
-    "company": null,
+    "company": "PQ18",
     "color": "FF92D050",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": "38 199,00 USDT — PQ18-14122602, settlement 14,12.2026",
@@ -243,7 +243,16 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 склейка r6 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
+    },
+    "companySource": {
+      "source": "foreign_pp",
+      "file": "input-NEWCONT_LOGISTICS_LLC-38000USD---2402fc9e-cac8-4769-99fe-5e4292ea5c0d.pdf",
+      "txid": null,
+      "ref": "FO2612140924000002",
+      "date": null
+    },
+    "companyProvisional": false,
+    "companyVerified": true
   },
   {
     "row": 7,
