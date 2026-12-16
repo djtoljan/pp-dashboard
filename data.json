@@ -2687,5 +2687,27 @@
         "rowId": "main-000749"
       }
     ]
+  },
+  {
+    "row": 72,
+    "date": "2026-12-16",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ФИНИНВЕСТ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "3704672.70",
+    "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 16.12.2026 (сформировано 19:16), счёт 40807810100157518600, Кт ПП №130",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: АО АКИБ «ПОЧТОБАНК» выписка 16.12.2026 (сформировано 19:16), счёт 40807810100157518600, Кт ПП №130",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000750"
   }
 ]
