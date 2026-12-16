@@ -2610,8 +2610,8 @@
     "date": "2026-12-14",
     "sum": 21339,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "SAVANA",
+    "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": null,
     "extra": null,
@@ -2632,7 +2632,15 @@
       "messageId": null
     },
     "rowId": "mol-000454",
-    "pp_on_exchanger": "5661 / 5662"
+    "pp_on_exchanger": "5661 / 5662",
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-16",
+      "ref": "Payment from SAVANA msg 71301 / INV G26115124",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 67,

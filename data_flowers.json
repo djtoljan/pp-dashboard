@@ -474,7 +474,7 @@
     "date": "2026-12-15",
     "sum": 108135.76,
     "currency": "EUR",
-    "company": "Q8",
+    "company": "ATB",
     "color": "FFFFFFFF",
     "clientName": "Atlantic Avrora (Цветы)",
     "costFormula": null,
@@ -497,12 +497,12 @@
     },
     "rowId": "flw-000265",
     "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "AA-Q8-2026-1215-01",
-      "file": "Invoice_Atlantic_Avrora_Q8_108135_76_EUR_15-Dec-2026.pdf"
+      "source": "order",
+      "date": "2026-12-16",
+      "ref": "Payment from ATB msg 71302 / inv AA-Q8-2026-1215-01",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false
   },
   {
