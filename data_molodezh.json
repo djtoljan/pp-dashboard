@@ -3094,8 +3094,8 @@
     "date": "2026-12-16",
     "sum": 222862,
     "currency": "CNY",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": null,
     "extra": null,
@@ -3106,7 +3106,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №5691 от 16.12.2026 (2 865 837,95 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 2 865 837,95 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📄 16.12.2026 (📨 Молодежь · t16714 · 222 862 CNY Фрилайнс, файл «2.865.837,95.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №5691 от 16.12.2026 (проведено 16.12.2026, АО ЮНИКРЕДИТ БАНК): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274) → R3 Limited (ИНН 9909762500, ПАО «Банк ПСБ», счёт 40807810500000015710), 2 865 837,95 ₽ {VO21200} «(ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services», НДС не облагается. Сумма сделки 222 862,00 CNY — из темы t16714; «Отправили» = 2 865 837,95 ₽ (≈ 12,86 ₽/CNY). Клиент оплатил VDX напрямую (directToExchanger). Ждёт счёта/заявки — компания не названа.",
+    "notes": "ПП на VDX №5691 от 16.12.2026 (2 865 837,95 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 2 865 837,95 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📄 16.12.2026 (📨 Молодежь · t16714 · 222 862 CNY Фрилайнс, файл «2.865.837,95.pdf») — ПЛАТЁЖНОЕ ПОРУЧЕНИЕ №5691 от 16.12.2026 (проведено 16.12.2026, АО ЮНИКРЕДИТ БАНК): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274) → R3 Limited (ИНН 9909762500, ПАО «Банк ПСБ», счёт 40807810500000015710), 2 865 837,95 ₽ {VO21200} «(ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services», НДС не облагается. Сумма сделки 222 862,00 CNY — из темы t16714; «Отправили» = 2 865 837,95 ₽ (≈ 12,86 ₽/CNY). Клиент оплатил VDX напрямую (directToExchanger). Ждёт счёта/заявки — компания не названа. |  | 📄 17.12.2026 (📨 Молодежь · t16714 · 222 862 CNY Фрилайнс; PAYMENT_ORDER_Invoice_99-2.docx) — PAYMENT ORDER от 16/12/26: 222 862,00 CNY, 100% afterpayment; beneficiary C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; назначение «Payment under Invoice #99 dated 27/11/2026». Сумма совпадает со строкой. | 📄 17.12.2026 (📨 Молодежь · t16714; Consol invoice.#99.pdf) — Invoice No. #99 от 27.11.2026, SELLER C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), BUYER PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); 5 debit notes Road Service China #1270–#1274: 66 924 + 113 568 + 113 568 + 113 568 + 65 234 = 472 862,00 CNY; банк NANYANG COMMERCIAL BANK LTD, счёт CNY 043494600006426, SWIFT NYCBHKHHXXX. Оплата строки 222 862,00 CNY — вторая часть инвойса #99 (первая 250 000,00 CNY — строка 66). Компания PQ18 (BUYER инвойса).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3120,6 +3120,14 @@
     "directPpKey": "5691|2026-12-16|ао \"фри лайнс компани\"|40807810500000015710",
     "directPayer": "АО \"Фри Лайнс Компани\"",
     "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000472"
+    "rowId": "mol-000472",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Invoice #99 от 27.11.2026",
+      "file": "Consol invoice.#99.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
