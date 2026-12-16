@@ -2465,6 +2465,36 @@
   },
   {
     "row": 63,
+    "date": "2026-12-11",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Фри Лайнс Компани (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": 7435987.31,
+    "exchange_to": "VDX",
+    "vdx_rate": 83.4,
+    "received_usdt": 89071.36,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №5643 от 11.12.2026 (7 435 987,31 ₽ — номер из документа ПП) | АО «Фри Лайнс Компани» (ИНН 9727130961) → ООО «VDX SERVICES - FZCO» (ИНН 9909710068, ПАО Банк ПСБ Ярославль, счёт 40807810000000015414), 7 435 987,31 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "5643",
+      "file": null,
+      "date": "2026-12-11",
+      "messageId": null
+    },
+    "rowId": "mol-000457",
+    "pp_on_exchanger": "5643",
+    "directToExchanger": true
+  },
+  {
+    "row": 64,
     "date": "2026-12-14",
     "sum": 5434.63,
     "currency": "EUR",
@@ -2517,7 +2547,7 @@
     }
   },
   {
-    "row": 64,
+    "row": 65,
     "date": "2026-12-14",
     "sum": 49763.85,
     "currency": "USD",
@@ -2570,7 +2600,7 @@
     }
   },
   {
-    "row": 65,
+    "row": 66,
     "date": "2026-12-14",
     "sum": 250000,
     "currency": "CNY",
@@ -2606,14 +2636,14 @@
     "companyVerified": false
   },
   {
-    "row": 66,
+    "row": 67,
     "date": "2026-12-14",
     "sum": 21339,
     "currency": "EUR",
     "company": "SAVANA",
     "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "(21 339,00 + 100) × 1,0708 × 1,007 = 23 118",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2622,7 +2652,7 @@
     "vdx_rate": "83.6 / 83.6",
     "received_usdt": "23229.37 / 457.3",
     "sent_usdt": 23118,
-    "notes": "ПП на VDX №5661 от 14.12.2026 (1 943 918,88 ₽ — номер из документа ПП) | 📄 14.12.2026 (📨 Молодежь · t16458 · 21 339 EUR Фрилайнс, файл «UAB GEVARA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5661 от 14.12.2026 (проведено 14.12.2026): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, АО ЮНИКРЕДИТ БАНК, сч. 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО БАНК ПСБ Ярославль, сч. 40807810500000015710) = VDX; 1 943 918,88 ₽, {VO21100} для перечисления (UAB GEVARA) Payment under invoice № G26115124 от 30/11/2026, контракт № G26070612 от 08.07.2026, по аген. дог. № R3-93156 от 08.12.2026. Тело сделки (21 339 EUR Фрилайнс, курс ≈ 91,097 ₽/EUR); агентское вознаграждение — отдельная строка. Заявки нет — 🔵. | r67: ПП на VDX №5662 от 14.12.2026 (38 268,48 ₽ — номер из документа ПП) | 📄 14.12.2026 (📨 Молодежь · t16458 · 21 339 EUR Фрилайнс, файл «R3 Limited.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5662 от 14.12.2026 (проведено 14.12.2026): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, АО ЮНИКРЕДИТ БАНК, сч. 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО БАНК ПСБ Ярославль, сч. 40807810500000015710) = VDX; 38 268,48 ₽, {VO21100} оплата вознаграждения согласно поручению № 1 от 14.12.2026 на основании агентского договора № R3-93156 от 08.12.2026. Агентское вознаграждение; тело сделки (21 339 EUR Фрилайнс) — отдельная строка 66. Заявки нет — 🔵. | 🔗 2026-12-14 (Scream: «Тирион 14.12.2026: две строки одной сделки UAB GEVARA / G26115124 (t16458)») — строки 67 объединены с этой: sum = null null; rubles_received = null; sent_rubles_vdx = 1943918.88 / 38268.48; цвет = 🔵 (row 66 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000454-mol-000455_2026-12-14.json. | 📄 16.12.2026 (файл «PAYMENT_ORDER_G26115124.docx», 📨 Молодежь · t16458 · 21 339 EUR Фрилайнс) — PAYMENT ORDER от 16.12.2026: 21 339,00 EUR, payment method 100% afterpayment; бенефициар UAB GEVARA (Liepkalnio St. 172E, LT-02121 Vilnius, Lithuania), банк MBANK, IBAN PL81114011110000728058001002, SWIFT BREXPLPW; назначение: Payment for transport service under invoice G26115124 dated 30/11/2026. Реквизиты-приложение к сделке (тип 2, цвет не меняется). |  | 💸 16.12.2026 (📨 Ордера и Расчеты, Payment from SAVANA msg 71301, файл «INV 21 339,00 EUR.pdf») — Payment from SAVANA: Beneficiary UAB GEVARA (Liepkalnio St. 172E, LT-02121 Vilnius, Lithuania), MBANK, SWIFT BREXPLPW, счёт PL81114011110000728058001002; payment details INV. G26115124 dated 30/11/2026; 21 339,00 EUR; OUR. PVM SĄSKAITA FAKTŪRA NR G26115124 от 2026-11-30: UAB GEVARA / PT SAVANA RAYA PACIFIC, transportavimo paslauga 0% PVM, aut 538DPY/037YRM, 21 339,00 EUR. Компания SAVANA — из ордера. | 🛡️ 16.12.2026: движение OUT 23118 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row molodezh:66).",
+    "notes": "ПП на VDX №5661 от 14.12.2026 (1 943 918,88 ₽ — номер из документа ПП) | 📄 14.12.2026 (📨 Молодежь · t16458 · 21 339 EUR Фрилайнс, файл «UAB GEVARA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5661 от 14.12.2026 (проведено 14.12.2026): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, АО ЮНИКРЕДИТ БАНК, сч. 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО БАНК ПСБ Ярославль, сч. 40807810500000015710) = VDX; 1 943 918,88 ₽, {VO21100} для перечисления (UAB GEVARA) Payment under invoice № G26115124 от 30/11/2026, контракт № G26070612 от 08.07.2026, по аген. дог. № R3-93156 от 08.12.2026. Тело сделки (21 339 EUR Фрилайнс, курс ≈ 91,097 ₽/EUR); агентское вознаграждение — отдельная строка. Заявки нет — 🔵. | r67: ПП на VDX №5662 от 14.12.2026 (38 268,48 ₽ — номер из документа ПП) | 📄 14.12.2026 (📨 Молодежь · t16458 · 21 339 EUR Фрилайнс, файл «R3 Limited.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5662 от 14.12.2026 (проведено 14.12.2026): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, АО ЮНИКРЕДИТ БАНК, сч. 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО БАНК ПСБ Ярославль, сч. 40807810500000015710) = VDX; 38 268,48 ₽, {VO21100} оплата вознаграждения согласно поручению № 1 от 14.12.2026 на основании агентского договора № R3-93156 от 08.12.2026. Агентское вознаграждение; тело сделки (21 339 EUR Фрилайнс) — отдельная строка 66. Заявки нет — 🔵. | 🔗 2026-12-14 (Scream: «Тирион 14.12.2026: две строки одной сделки UAB GEVARA / G26115124 (t16458)») — строки 67 объединены с этой: sum = null null; rubles_received = null; sent_rubles_vdx = 1943918.88 / 38268.48; цвет = 🔵 (row 66 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000454-mol-000455_2026-12-14.json. | 📄 16.12.2026 (файл «PAYMENT_ORDER_G26115124.docx», 📨 Молодежь · t16458 · 21 339 EUR Фрилайнс) — PAYMENT ORDER от 16.12.2026: 21 339,00 EUR, payment method 100% afterpayment; бенефициар UAB GEVARA (Liepkalnio St. 172E, LT-02121 Vilnius, Lithuania), банк MBANK, IBAN PL81114011110000728058001002, SWIFT BREXPLPW; назначение: Payment for transport service under invoice G26115124 dated 30/11/2026. Реквизиты-приложение к сделке (тип 2, цвет не меняется). |  | 💸 16.12.2026 (📨 Ордера и Расчеты, Payment from SAVANA msg 71301, файл «INV 21 339,00 EUR.pdf») — Payment from SAVANA: Beneficiary UAB GEVARA (Liepkalnio St. 172E, LT-02121 Vilnius, Lithuania), MBANK, SWIFT BREXPLPW, счёт PL81114011110000728058001002; payment details INV. G26115124 dated 30/11/2026; 21 339,00 EUR; OUR. PVM SĄSKAITA FAKTŪRA NR G26115124 от 2026-11-30: UAB GEVARA / PT SAVANA RAYA PACIFIC, transportavimo paslauga 0% PVM, aut 538DPY/037YRM, 21 339,00 EUR. Компания SAVANA — из ордера. | 🛡️ 16.12.2026: движение OUT 23118 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row molodezh:66). | 🧮 16.12.2026 (📨 Ордера и Расчеты !, msg 71530): (21 339,00 EUR + 100) × 1,0708 × 1,007 = 23 118 USDT; Отсюда: TTvxQyycZcvLrsD1uRmKVkv8gLTJREmmby (Рабочий 7) → TS8m76tw3CB1txmKPKZLHQcbtRH7j2F5Za.  | 🧮 2026-12-16 (Scream, чистка расчёта): убрано из колонки себестоимости — (21 339,00 EUR + 100).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -2640,37 +2670,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
-  },
-  {
-    "row": 67,
-    "date": "2026-12-11",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 7435987.31,
-    "exchange_to": "VDX",
-    "vdx_rate": 83.4,
-    "received_usdt": 89071.36,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №5643 от 11.12.2026 (7 435 987,31 ₽ — номер из документа ПП) | АО «Фри Лайнс Компани» (ИНН 9727130961) → ООО «VDX SERVICES - FZCO» (ИНН 9909710068, ПАО Банк ПСБ Ярославль, счёт 40807810000000015414), 7 435 987,31 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "5643",
-      "file": null,
-      "date": "2026-12-11",
-      "messageId": null
-    },
-    "rowId": "mol-000457",
-    "pp_on_exchanger": "5643",
-    "directToExchanger": true
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "📨 Ордера и Расчеты ! msg 71530, 16.12.2026",
+      "date": "2026-12-16"
+    }
   },
   {
     "row": 68,
@@ -2761,6 +2766,88 @@
   {
     "row": 70,
     "date": "2026-12-16",
+    "sum": 6813,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Вилог",
+    "costFormula": "6 813,00 + 0,3% + 30 = 6 863,44",
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": 584100.29,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №722 от 16.12.2026 (584 100,29 ₽ — номер из документа ПП) | ООО \"ВИЛОГ\" Сч. N 40702810717350002199 → VDX, 584 100,29 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🔗 2026-12-16 (Scream: «клиент Вилог ведётся в Молодёжи; direct-create завёл строку в Main») — строка перенесена из таблицы Main (была row 73, rowId main-000752) в Molodezh (rowId mol-000470). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «rpp_722.pdf») — ПП №722 от 16.12.2026: ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 584 100,29 ₽ {VO11100} Частичная оплата за товар по инвойсу ENT-104-SHR-C2C20261215008M-1 от 16.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 85,7332). НДС не облагается. Прямой платёж Вилога на обменник. ⚠️ Ждёт распределения по заявке (тема 6 913 USD).",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП №722 от 16.12.2026 — 584100,29 / 85,7332 = 6813 USD; инвойс SHR-C2C20261215008M",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "directToExchanger": true,
+    "pp_on_exchanger": "722",
+    "directPpKey": "722|2026-12-16|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710",
+    "directPayer": "ООО \"ВИЛОГ\" Сч. N 40702810717350002199",
+    "directPayeeAccount": "40807810500000015710",
+    "rowId": "mol-000470",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "SHR-C2C20261215008M",
+      "file": "6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
+  },
+  {
+    "row": 71,
+    "date": "2026-12-16",
+    "sum": 100,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Вилог",
+    "costFormula": "100,00 + 0,3% + 30 = 130,30",
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": 8573.32,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №721 от 16.12.2026 (8 573,32 ₽ — номер из документа ПП) | ООО \"ВИЛОГ\" Сч. N 40702810717350002199 → VDX, 8 573,32 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🔗 2026-12-16 (Scream: «клиент Вилог ведётся в Молодёжи; direct-create ошибочно завёл строку в Main») — строка перенесена из таблицы Main (была row 73, rowId main-000751) в Molodezh (rowId mol-000469). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «rpp_721.pdf») — ПП №721 от 16.12.2026: ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 8 573,32 ₽ {VO21100} Оплата за лицензию по инвойсу ENT-104-SHR-C2C20261215008M-2 от 16.12.2026, по курсу 85,7332, договор NZDLWL120525-A-USD от 12.05.2025, НДС не облагается. Прямой платёж Вилога на обменник. ⚠️ Ждёт распределения по заявке (тема 6 913 USD).",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП №721 от 16.12.2026 — 8573,32 / 85,7332 = 100 USD; инвойс SHR-C2C20261215008M",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "directToExchanger": true,
+    "pp_on_exchanger": "721",
+    "directPpKey": "721|2026-12-16|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710",
+    "directPayer": "ООО \"ВИЛОГ\" Сч. N 40702810717350002199",
+    "directPayeeAccount": "40807810500000015710",
+    "rowId": "mol-000469",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "SHR-C2C20261215008M",
+      "file": "6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
+  },
+  {
+    "row": 72,
+    "date": "2026-12-16",
     "sum": 10452.56,
     "currency": "USD",
     "company": "Z SOURCE",
@@ -2795,7 +2882,7 @@
     "companyVerified": false
   },
   {
-    "row": 71,
+    "row": 73,
     "date": "2026-12-16",
     "sum": 23052.07,
     "currency": "USD",
@@ -2833,7 +2920,7 @@
     "directToExchanger": true
   },
   {
-    "row": 72,
+    "row": 74,
     "date": "2026-12-16",
     "sum": 95233.15,
     "currency": "USD",
@@ -2862,7 +2949,7 @@
     "pp_on_exchanger": "593 / 596"
   },
   {
-    "row": 73,
+    "row": 75,
     "date": "2026-12-16",
     "sum": 12000,
     "currency": "USD",
@@ -2889,5 +2976,71 @@
     },
     "rowId": "mol-000466",
     "pp_on_exchanger": "594 / 595"
+  },
+  {
+    "row": 76,
+    "date": "2026-12-16",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Смарт Агент (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": 266330.56,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №345 от 16.12.2026 (266 330,56 ₽ — номер из документа ПП) | ООО \"Смарт-Агент\" → VDX, 266 330,56 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "345",
+      "file": "input-YIWU_QULA_CRAFT_CO._LTD---90cb5798-dd91-4b04-8294-8095dce49e0d.pdf",
+      "date": "2026-12-16",
+      "messageId": null
+    },
+    "directToExchanger": true,
+    "pp_on_exchanger": "345",
+    "directPpKey": "345|2026-12-16|ооо \"смарт-агент\"|40807810500000015710",
+    "directPayer": "ООО \"Смарт-Агент\"",
+    "directPayeeAccount": "40807810500000015710",
+    "rowId": "mol-000467"
+  },
+  {
+    "row": 77,
+    "date": "2026-12-16",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Смарт Агент (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": 22165.39,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №347 от 16.12.2026 (22 165,39 ₽ — номер из документа ПП) | ООО \"Смарт-Агент\" → VDX, 22 165,39 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "347",
+      "file": "input-R3_Limited---9f983537-fa57-4fb5-ac8c-2abe30791833.pdf",
+      "date": "2026-12-16",
+      "messageId": null
+    },
+    "directToExchanger": true,
+    "pp_on_exchanger": "347",
+    "directPpKey": "347|2026-12-16|ооо \"смарт-агент\"|40807810500000015710",
+    "directPayer": "ООО \"Смарт-Агент\"",
+    "directPayeeAccount": "40807810500000015710",
+    "rowId": "mol-000468"
   }
 ]
