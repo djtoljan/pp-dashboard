@@ -509,7 +509,7 @@
     "company": "FULL KIT LIMITED",
     "color": "FFFFFFFF",
     "clientName": "Константин (Просто группа)",
-    "costFormula": null,
+    "costFormula": "117 385,00 ÷ 0,9955 + 50,00 ÷ 0,9955 = 117 965,85",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -517,8 +517,8 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": 118034.19,
-    "sent_usdt": null,
-    "notes": "📄 15.12.2026 (📨 Константин Просто Группа, «Следующий можно запускать», файл «LGTE202600068 SALES INVOICE -.pdf») — SALES INVOICE FULL KIT LIMITED (Office No. 2, 18/F, Wealth Commercial Centre, No. 48 Kwong Wa Street, Yau Ma Tei, Kowloon, Hong Kong): INVOICE NO LGTE/INV/2026/00025, REF NO LGTE/S/2026/00068, DATE 26/11/2026; DOVE SOAP FRESH TOUCH 48X135G, Indonesia, 800 × 31,50 = 25 200,00 USD; DOVE SOAP DRAGON FRUIT 48X135G, 1 024 × 31,50 = 32 256,00 USD; DOVE SOAP CHERRY & CHIA 48X135G, 1 280 × 31,50 = 40 320,00 USD; DOVE SOAP WHITE 48X135G, 560 × 31,50 = 17 640,00 USD; FREIGHT CHARGES 1 × 1 969,00 = 1 969,00 USD; TOTAL USD 117 385,00; контейнер TLLU4644749/40FCL, ETD 24/11/2026, ETA 30/11/2026. Банк: LACOT GENERAL TRADING LLC, EMIRATES ISLAMIC BANK, IBAN AE260340003708244887502, SWIFT MEBLAEAD, USD-счёт USD-3708244887502. Отдельная сделка от строк 8–9 (там 00027/00071 и 00026/00070). | 📄 15.12.2026 (📨 Константин Просто Группа, файл «117 385 USD (15.12.2026).xlsx») — ЗАЯВКА на платёж: сумма 117 385 USD; бенефициар LACOT GENERAL TRADING LLC (The Plaza, P.O. Box 24350, Dubai, UAE); EMIRATES ISLAMIC BANK (Dubai Healthcare City, Building #16, Executive Building, Dubai, UAE), IBAN AE260340003708244887502, SWIFT MEBLAEAD; назначение «Оплата за мыло / payment for soap». Сумма совпадает с инвойсом LGTE/INV/2026/00025. Строка ⬜ (company=FULL KIT LIMITED из инвойса).",
+    "sent_usdt": 117965.85,
+    "notes": "📄 15.12.2026 (📨 Константин Просто Группа, «Следующий можно запускать», файл «LGTE202600068 SALES INVOICE -.pdf») — SALES INVOICE FULL KIT LIMITED (Office No. 2, 18/F, Wealth Commercial Centre, No. 48 Kwong Wa Street, Yau Ma Tei, Kowloon, Hong Kong): INVOICE NO LGTE/INV/2026/00025, REF NO LGTE/S/2026/00068, DATE 26/11/2026; DOVE SOAP FRESH TOUCH 48X135G, Indonesia, 800 × 31,50 = 25 200,00 USD; DOVE SOAP DRAGON FRUIT 48X135G, 1 024 × 31,50 = 32 256,00 USD; DOVE SOAP CHERRY & CHIA 48X135G, 1 280 × 31,50 = 40 320,00 USD; DOVE SOAP WHITE 48X135G, 560 × 31,50 = 17 640,00 USD; FREIGHT CHARGES 1 × 1 969,00 = 1 969,00 USD; TOTAL USD 117 385,00; контейнер TLLU4644749/40FCL, ETD 24/11/2026, ETA 30/11/2026. Банк: LACOT GENERAL TRADING LLC, EMIRATES ISLAMIC BANK, IBAN AE260340003708244887502, SWIFT MEBLAEAD, USD-счёт USD-3708244887502. Отдельная сделка от строк 8–9 (там 00027/00071 и 00026/00070). | 📄 15.12.2026 (📨 Константин Просто Группа, файл «117 385 USD (15.12.2026).xlsx») — ЗАЯВКА на платёж: сумма 117 385 USD; бенефициар LACOT GENERAL TRADING LLC (The Plaza, P.O. Box 24350, Dubai, UAE); EMIRATES ISLAMIC BANK (Dubai Healthcare City, Building #16, Executive Building, Dubai, UAE), IBAN AE260340003708244887502, SWIFT MEBLAEAD; назначение «Оплата за мыло / payment for soap». Сумма совпадает с инвойсом LGTE/INV/2026/00025. Строка ⬜ (company=FULL KIT LIMITED из инвойса). |  | 📄 16.12.2026 (📨 Заявки/расчеты JP Morgan, msg 71432) — ORDER: Payer FULL KIT LIMITED → Beneficiary LACOT GENERAL TRADING LLC (The Plaza, P.O.Box 24350, Dubai, UAE); EMIRATES ISLAMIC BANK (Dubai Healthcare City, Building #16, Executive Building, Dubai, UAE), SWIFT MEBLAEAD, счёт AE260340003708244887502, USD Account Number 3708244887502; Remarks «PAYMENT FOR SOAP»; Amount 117 385,00 USD; Additional Invoice LGTE/INV/2026/00025 dd 26/11/2026. Совпадает со строкой 11 — повтор ордера, без изменений. | 🧮 16.12.2026 (📨 Заявки/расчеты JP Morgan, Q8-141, msg 71436) — согласованная заявка за 0,45%: 117 385,00 ÷ 0,9955 = 117 915,62; 50,00 ÷ 0,9955 = 50,23; Total 117 965,85 USDT. Payer FULL KIT LIMITED.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -547,6 +547,11 @@
         "amount": 118034.19,
         "rowId": "kon-000168"
       }
-    ]
+    ],
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "📨 Заявки/расчеты JP Morgan Q8-141, msg 71436, 16.12.2026",
+      "date": "2026-12-16"
+    }
   }
 ]
