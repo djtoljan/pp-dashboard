@@ -2669,10 +2669,10 @@
     "date": "2026-12-15",
     "sum": 48825.73,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "48 825,73 + 0,3% + 30 = 49 002,21 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2691,7 +2691,15 @@
       "messageId": null
     },
     "rowId": "mol-000458",
-    "pp_on_exchanger": "734"
+    "pp_on_exchanger": "734",
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-16",
+      "ref": "ORDER PQ18 BAXS msg 71287 / Invoice EXP M10-2026-024/2 Foshan Xubao 48 825",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 69,
