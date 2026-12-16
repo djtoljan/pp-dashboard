@@ -2806,12 +2806,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": "989046.24 / 973198.01",
+    "exchange_to": "РЗ Лимитед",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 16.12.2026 (📨 Молодежь · t16666 · 23 052,07 USD Кристалл, файлы «Р3 Лимитед 853435_261216_161328.pdf», «Р3 Лимитед 853436_261216_161346.pdf», «PAYMENT_ORDER 16122026.docx», «invoice ST261216-01.pdf») — PAYMENT ORDER от 16/12/2026: AMOUNT 23 052,07 USD → FUJIA AUTOMAT LIMITED (305-7, Laford Centre, 838 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, HK), Citibank N.A. Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central), счёт 390205798, SWIFT CITIHKHXXXX, bank code 006, branch 391; PAYMENT PURPOSE invoice No ST261216-01. Клиент — Кристалл Джет; два ПП клиента на Р3 Лимитед по 16.12.2026 — прямые платежи обменнику: ПП №853435 989 046,24 ₽ и ПП №853436 973 198,01 ₽ (всего 1 962 244,25 ₽; курс 85,12). | 📄 16.12.2026 (📨 Молодежь · t16666 · 23 052,07 USD Кристалл, файл «invoice ST261216-01.pdf») — PROFORMA INVOICE ST261216-01 от 16/12/2026, issued to PT GLOBAL CREATION NUSANTARA (Jalan Udayana No.164, Bali, Indonesia): «Airport services and refueling 16.12.2026», 1 × 23 052,07 USD = 23 052,07 USD. Совпадает с PAYMENT ORDER 16122026 (FUJIA AUTOMAT LIMITED, invoice ST261216-01). | ПП на VDX №853435 от 16.12.2026 (989 046,24 ₽ — номер из документа ПП) | ПП на VDX №853436 от 16.12.2026 (973 198,01 ₽ — номер из документа ПП) | 💰 ПП №853435 от 16.12.2026 ИСПОЛНЕН 16.12.2026 (БАНК ГПБ (АО) г. Москва): ООО «Кристалл Джет» (ИНН 7717665139, КПП 771401001, счёт 40702810900000021724) → Р3 Лимитед (ИНН 9909762500, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 989 046,24 ₽ {VO21200} Оплата за услуги по договору 210701/PJ от 01.07.2021. НДС не облагается. | 💰 ПП №853436 от 16.12.2026 ИСПОЛНЕН 16.12.2026 (БАНК ГПБ (АО) г. Москва): ООО «Кристалл Джет» (ИНН 7717665139, КПП 771401001, счёт 40702810900000021724) → Р3 Лимитед (ИНН 9909762500, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 973 198,01 ₽ {VO21200} Оплата за услуги по договору 210701/PJ от 01.07.2021. НДС не облагается.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -2828,6 +2828,36 @@
       "file": "invoice ST261216-01.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "853435 / 853436",
+    "directToExchanger": true
+  },
+  {
+    "row": 72,
+    "date": "2026-12-16",
+    "sum": 95233.15,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ТРЕЙДМАРКЕТ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "7938663.95 / 95263.97",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "Молодежь t16675 · 95 233,15 USD Трейдмаркет; ПП №593 и №596 от 16.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000465"
   }
 ]
