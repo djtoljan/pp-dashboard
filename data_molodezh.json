@@ -3062,8 +3062,8 @@
   {
     "row": 78,
     "date": "2026-12-16",
-    "sum": null,
-    "currency": null,
+    "sum": 26500,
+    "currency": "USD",
     "company": null,
     "color": "FF4FC3F7",
     "clientName": "Вилог",
@@ -3071,20 +3071,22 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": 2246836.95,
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №723 от 16.12.2026 (2 246 836,95 ₽ — номер из документа ПП) | 💰 ПП №723 от 16.12.2026 ИСПОЛНЕН 16.12.2026 16:59:32 (Филиал «Центральный» Банка ВТБ (ПАО), ДБО, Емельянов?): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПСБ Ярославль, счёт 40807810500000015710), 2 246 836,95 ₽ {VO11100} Частичная оплата за товар по инвойсу ENT-103-HW PI020 от 16.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000), по курсу 84,7863. НДС не облагается. Прямой платёж Вилога на обменник. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📄 16.12.2026 (📨 Молодёжь · t16707 · 26 500 USD Welog, файлы «26500 USD INVOICE Red Spider Network Limited (1).pdf» и «PO 26500 USD Red Spider Network Limited.docx») — PROFORMA INVOICE HW PI020 от 15.12.2026: Seller RED SPIDER NETWORK LIMITED (Unit 1402A, 14/F, The Belgian Bank Bldg, 721-725 Nathan Rd, Mongkok, HK; JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 63004816050), Buyer IMEXS INTERLOGISTICS LIMITED, 1× IBM TS4300 3U Tape Library (6741L1U) — 26 500,00 USD. PO 26500 USD: Beneficiary RED SPIDER NETWORK LIMITED, JPMorgan Chase Bank N.A. HK, счёт 63004816050, Amount 26 500 USD. Сумма = ПП №723 2 246 836,95 ₽ ÷ 84,7863 = 26 500,00 USD (совпадает).",
     "calc": null,
     "sumSource": {
       "source": "pp",
-      "ref": "ПП №723 от 16.12.2026 (2 246 836,95 ₽, ENT-103-HW PI020)",
+      "ref": "ПП №723 от 16.12.2026",
       "file": null,
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000471"
+    "rowId": "mol-000471",
+    "pp_on_exchanger": "723",
+    "directToExchanger": true
   }
 ]
