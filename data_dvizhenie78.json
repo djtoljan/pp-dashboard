@@ -508,10 +508,10 @@
     "date": "2026-12-15",
     "sum": 3845,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Оникс (Движение 78)",
-    "costFormula": null,
+    "costFormula": "3 845,00 + 0,3% + 30 = 3 886,53 USDT",
     "extra": null,
     "rubles_received": "322980.00 / 25200.00",
     "statementRef": "ПП №308 и ПП №309 от 15.12.2026, ООО «ОНИКС» (ИНН 7839125772) → ОсОО «Блэкшарк Трейд», Почтабанк, счёт 40807810100157518600",
@@ -536,7 +536,15 @@
       "ref": "INVOICEYGL607 dated Dec 10th,2026",
       "doc": "input-Application_for_transfer_3_845.00---3632623c-c0d0-439b-951b-2eed612c796c.docx",
       "date": "2026-12-15"
-    }
+    },
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-16",
+      "ref": "ORDER PQ18 BAXS msg 71288 / Invoice YGL607 ANJI CAZEN 3 845 USD",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 15,
