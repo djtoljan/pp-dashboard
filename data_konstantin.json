@@ -454,7 +454,7 @@
     "sum": 9881,
     "currency": "EUR",
     "company": "De Construct",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Константин (Просто группа)",
     "costFormula": "(9 881,00 × 1,0025 + 80) × 1,07408 = 10 725,00",
     "extra": null,
