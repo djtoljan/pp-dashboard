@@ -2872,9 +2872,9 @@
     "costFormula": null,
     "extra": null,
     "rubles_received": "1000323.60 / 20339.91",
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "statementRef": "ПП №594 от 16.12.2026 + ПП №595 от 16.12.2026 — плательщик ТРЕЙДМАРКЕТ (договор Р3-19/11/2026)",
+    "sent_rubles_vdx": "1000323.60 / 20339.91",
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
@@ -2887,6 +2887,7 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000466"
+    "rowId": "mol-000466",
+    "pp_on_exchanger": "594 / 595"
   }
 ]
