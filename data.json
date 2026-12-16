@@ -1789,7 +1789,7 @@
     "sum": 7591.2,
     "currency": "EUR",
     "company": "De Construct",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Профессионал",
     "costFormula": "(7 591,20 × 1,0025 + 80) × 1,07408 = 8 260,00",
     "extra": null,
