@@ -519,7 +519,7 @@
     "exchange_to": "Almeno",
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 3924,
     "notes": "🏦 приход по выписке: ПП №308 и ПП №309 от 15.12.2026, ООО «ОНИКС» (ИНН 7839125772) → ОсОО «Блэкшарк Трейд», Почтабанк, счёт 40807810100157518600 | 📄 15.12.2026 (📨 Движение 78 · t2438 · 3845 USD Оникс, msg 2439–2445) — КОНТРАКТ № ACHF1412 от 14.12.2026: продавец ANJI CAZEN HARDWARE FACTORY LIMITED (Youth Business Park, Anji Town, Huzhou City, Zhejiang Province, 313311, China; ген. директор Mr. Sun Lin), покупатель ООО «Оникс» (190020, Санкт-Петербург, ул. Лифляндская, д. 6, лит. М, пом. 28Н, офис 225; ИНН 7839125772, КПП 783901001; ген. директор Емельянов В.А.); сумма контракта 3 845,00 USD; пункт назначения Санкт-Петербург. | 📄 Спецификация № 1 от 14.12.2026 к контракту ACHF1412: GAS LIFT, D=200MM, CHROME, CHINESE CLASS 2 (арт. D-200 CLASS 2, CHROME), 2 000 шт × 1,9250 USD = 3 845,00 USD; EXW; 100% предоплата до отгрузки; отгрузка 60 дней после получения аванса; страна происхождения Китай. | 📄 От 10.12.2026 PROFORMA INVOICE YGL607 (TO: Yasno Group LLC): 2 000 шт × $1,90 = $3 800,00 + паллеты $45,00 = $3 845,00; 100% advance; бенефициар ANJI CAZEN HARDWARE FACTORY LIMITED, PING AN BANK CO., LTD OFFSHORE DEPT. SHENZHEN (SWIFT SZDBCNBS), счёт OSA15000106801319; packing list: 200 коробов / 3 паллеты, 2 160 кг нетто / 2 285 кг брутто. | 📄 ПОРУЧЕНИЕ № 41 от 15.12.2026 (Приложение к Агентскому договору № 020425-B от 02.04.2025): ООО «Оникс» → ОсОО «Блэкшарк Трейд»; всего 4 145,00 USD: перевод платежным агентом 3 845,00 USD = 322 980,00 ₽; агентское вознаграждение 300,00 USD = 25 200,00 ₽; курс 84,00 руб./USD; срок 3–5 банковских дней с момента зачисления рублёвого платежа. | 💰 ПП №308 от 15.12.2026 ИСПОЛНЕН 15.12.2026 17:17:46 (ВТБ, ДБО, Емельянов В.А.): ООО «ОНИКС» (ИНН 7839125772, счёт 40702810526620000300) → ОсОО «Блэкшарк Трейд» (ИНН 9909705614, счёт 40807810100157518600, Почтабанк), 322 980,00 ₽ {VO11100} «Оплата за товар по контракту ACHF1412 от 14.12.2026, перевод ДС ПА поруч. 41 от 15.12.2026, к аг. договору 020425-B от 02.04.2025» — тело. | 💰 ПП №309 от 15.12.2026 ИСПОЛНЕН 15.12.2026 17:10:45 (ВТБ, ДБО, Емельянов В.А.): ООО «ОНИКС» → ОсОО «Блэкшарк Трейд», 25 200,00 ₽ {VO21100} «Оплата за агентское вознаграждение по аг. договору 020425-B от 02.04.2025, поручение 41 от 15.12.2026» — агентское. rubles_received = 322 980,00 / 25 200,00. | 📄 15.12.2026 (📨 Движение 78 · t2438 · 3845 USD Оникс, msg 2445, файл «Application for transfer 3 845.00.docx») — APPLICATION FOR TRANSFER (Заявление о переводе): Currency USD; Amount (Sum) 3 845.00; Beneficiary ANJI CAZEN HARDWARE FACTORY LIMITED; Beneficiary Bank PING AN BANK CO., LTD OFFSHORE DEPT. SHENZHEN, CHINA; Beneficiary address YOUTH BUSINESS PARK, ANJI TOWN, HUZHOU CITY, ZHEJIANG PROVINCE 313311, CHINA; IBAN OSA15000106801319; SWIFT SZDBCNBS; Purpose of payment: INVOICEYGL607 dated Dec 10th,2026; Remark: ООО «Оникс». Сумма сделки 3 845,00 USD установлена из заявления (сумма и валюта — Application for transfer), appLink привязан. | 💸 16.12.2026 (📨 Отправки рублей ПП.) — с Блэкшарк (Почтабанк) на АЛЬМЕНО 348 180,00 ₽, комплектующие, заявка 143, ООО ОНИКС (вход 15.12.26_1). sent_rubles_vdx = 348 180,00 (тело 322 980,00 + агентское 25 200,00), exchange_to = Альмено. | 💸 16.12.2026 (📨 Заявки и ПП PQ18 BAXS, ORDER No; msg 71288) — Beneficiary: ANJI CAZEN HARDWARE FACTORY LIMITED (YOUTH BUSINESS PARK, ANJI TOWN, HUZHOU CITY, ZHEJIANG PROVINCE, 313311, CHINA; PING AN BANK CO., LTD OFFSHORE DEPT., SHENZHEN, CHINA, SWIFT SZDBCNBS, счёт OSA15000106801319); Remarks PAYMENT FOR INVOICE YGL607; USD 3 845,00; Payer PQ18 LIMITED. Компания PQ18 — из ордера. | 📄 16.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «Invoice YGL607 Anji Cazen 3845.00 USD.pdf») — PROFORMA INVOICE № YGL607 от 10.12.2026: продавец ANJI CAZEN HARDWARE FACTORY LIMITED, покупатель PQ18 LIMITED; D-200 CLASS 2 CHROME 2000 шт × USD 1.90 = USD 3 800,00 + паллета USD 45,00 = TOTAL USD 3 845,00; 100% advance; бенефициар ANJI CAZEN HARDWARE FACTORY LIMITED, PING AN BANK CO., LTD OFFSHORE DEPT., SHENZHEN, SWIFT SZDBCNBS, счёт OSA15000106801319. | 🧮 16.12.2026 (Scream, распределение BAXS settlement 54 180 USDT: 49 062 + 3 924 + 1 194) — себестоимость по заказу PQ18-16122602 ANJI CAZEN 3 845,00 USD = 3 924,00 USDT.",
     "calc": null,
     "sumSource": {
@@ -544,7 +544,20 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "payout",
+    "payment_facts": [
+      {
+        "entryId": "OUT_54180_16.12.2026_1797412450768",
+        "ref": "c43099bc6df9e9b17cb39ba254a3c9763564182dd3ca4cedddb827e0fa2a1143",
+        "txid": "c43099bc6df9e9b17cb39ba254a3c9763564182dd3ca4cedddb827e0fa2a1143",
+        "bobrAlertId": null,
+        "date": "16.12.2026",
+        "direction": "OUT",
+        "amount": 3924,
+        "rowId": "d78-000102"
+      }
+    ]
   },
   {
     "row": 15,
