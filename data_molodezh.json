@@ -2763,10 +2763,10 @@
     "date": "2026-12-16",
     "sum": 10452.56,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "10 452,56 + 0,3% + 30 = 10 513,92",
     "extra": "PO (платёжные реквизиты): 10 452,56 USD; получатель AMIGO AIR CARGO HONG KONG LIMITED (A1O.RM 1701-02 NEW TREND CTR 704 PRINCE EDWARD RD EAST SAN PO KONG HONG KONG); банк HSBC (1 Queen's Road Central, Hong Kong), SWIFT HSBCHKHHHKH, счёт 148099856838. Клиент Welog (Вилог); компания-плательщик не названа — 🔴.",
     "rubles_received": null,
     "statementRef": null,
@@ -2775,7 +2775,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": " | 💳 16.12.2026 (📨 Молодежь · t16617 · 10 452,56 USD Welog, файл «10452,56 USD INVOICE AMIGO AIR CARGO HONG KONG LIMITED (2).pdf») — INVOICE AMGAE26110002 от 07.11.2026: PAYER Z SOURCE LIMITED → AMIGO AIR CARGO HONG KONG LIMITED (A1O.RM 1701-02 NEW TREND CTR 704 PRINCE EDWARD RD EAST SAN PO KONG HONG KONG), HSBC (Bank Code 004, 1 Queen's Road Central, Hong Kong), SWIFT HSBCHKHHHKH, USD-счёт 148099856838; Air freight USD 5 521,60 + 4 930,96 = USD 10 452,56. Компания Z SOURCE — из инвойса (PAYER); клиент Вилог. Расчёт Z SOURCE: 10 452,56 + 0,3% + 30 = 10 513,92 USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -2784,6 +2784,14 @@
       "date": null,
       "messageId": "71364"
     },
-    "rowId": "mol-000462"
+    "rowId": "mol-000462",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-11-07",
+      "ref": "INVOICE AMGAE26110002 от 07.11.2026",
+      "file": "10452,56 USD INVOICE AMIGO AIR CARGO HONG KONG LIMITED (2).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
