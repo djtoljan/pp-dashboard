@@ -540,5 +540,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 16,
+    "date": "2026-12-16",
+    "sum": 71320.11,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FFFFFFFF",
+    "clientName": "A-BLOEMEN EN PLANTEN EXPORT B.V. (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "ATB A BLOEMEN 71'320,11.docx",
+      "file": "ATB A BLOEMEN 71'320",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000267",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ATB A BLOEMEN 71'320",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
