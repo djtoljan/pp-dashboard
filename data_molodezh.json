@@ -2757,5 +2757,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 70,
+    "date": "2026-12-16",
+    "sum": 10452.56,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": "PO (платёжные реквизиты): 10 452,56 USD; получатель AMIGO AIR CARGO HONG KONG LIMITED (A1O.RM 1701-02 NEW TREND CTR 704 PRINCE EDWARD RD EAST SAN PO KONG HONG KONG); банк HSBC (1 Queen's Road Central, Hong Kong), SWIFT HSBCHKHHHKH, счёт 148099856838. Клиент Welog (Вилог); компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PO 10452,56 USD AMIGO AIR CARGO HONG KONG LIMITED (msg 71364)",
+      "file": "PO 10452",
+      "date": null,
+      "messageId": "71364"
+    },
+    "rowId": "mol-000462"
   }
 ]
