@@ -477,7 +477,7 @@
     "company": "ATB",
     "color": "FFFFFFFF",
     "clientName": "Atlantic Avrora (Цветы)",
-    "costFormula": null,
+    "costFormula": "(108 135,76 × 1,0025 + 80) × 1,0708 = 116 166,92",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -486,7 +486,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 15.12.2026 (📨 Цветы, файл «Invoice_Atlantic_Avrora_Q8_108135_76_EUR_15-Dec-2026.pdf») — COMMERCIAL INVOICE № AA-Q8-2026-1215-01 от 15.12.2026: продавец Atlantic Avrora EOOD (Ul. Odrin No15, Et. 9, ofis 908, Burgas, Bulgaria, PK8000; Reg. Nr. 208330386, VAT BG208330386, EORI BGC208330386ZZZZ1; директор Aleksandrs Rakovskis); покупатель Q8 Group Limited (Company No. 80242882, Room A22, 10/F, No. 52 Hung To Road, Kwun Tong, Hong Kong); Currency EUR; Terms: As per agreement; Fresh cut flowers, assorted — 1 lot — EUR 108 135,76; банк Bank Stanhope Financial UAB (Konstitucijos pr. 7, 09308, Vilnius LT), IBAN LT323981120000005326, SWIFT USTILT2VXXX. Отдельная сделка от строки 6 (там AA-Q8-2026-1209-01, 107 505,29 EUR). Q8-расчёт по EUR — только оператор (нужен кросс-курс). Строка ⬜. |  | 💸 16.12.2026 (📨 Ордера и Расчеты, Payment from ATB msg 71302, файл «INV 108 135,76 EUR.pdf») — Payment from ATB: Beneficiary Atlantic Avrora EOOD (Ul. Odrin No15, Et. 9, ofis 908, Burgas, Bulgaria, PK8000), Bank Stanhope Financial UAB, SWIFT USTILT2VXXX, счёт LT323981120000005326; payment details inv AA-Q8-2026-1215-01 dd 15.12.26; 108 135,76 EUR; OUR. Компания ATB — из ордера.",
+    "notes": "📄 15.12.2026 (📨 Цветы, файл «Invoice_Atlantic_Avrora_Q8_108135_76_EUR_15-Dec-2026.pdf») — COMMERCIAL INVOICE № AA-Q8-2026-1215-01 от 15.12.2026: продавец Atlantic Avrora EOOD (Ul. Odrin No15, Et. 9, ofis 908, Burgas, Bulgaria, PK8000; Reg. Nr. 208330386, VAT BG208330386, EORI BGC208330386ZZZZ1; директор Aleksandrs Rakovskis); покупатель Q8 Group Limited (Company No. 80242882, Room A22, 10/F, No. 52 Hung To Road, Kwun Tong, Hong Kong); Currency EUR; Terms: As per agreement; Fresh cut flowers, assorted — 1 lot — EUR 108 135,76; банк Bank Stanhope Financial UAB (Konstitucijos pr. 7, 09308, Vilnius LT), IBAN LT323981120000005326, SWIFT USTILT2VXXX. Отдельная сделка от строки 6 (там AA-Q8-2026-1209-01, 107 505,29 EUR). Q8-расчёт по EUR — только оператор (нужен кросс-курс). Строка ⬜. |  | 💸 16.12.2026 (📨 Ордера и Расчеты, Payment from ATB msg 71302, файл «INV 108 135,76 EUR.pdf») — Payment from ATB: Beneficiary Atlantic Avrora EOOD (Ul. Odrin No15, Et. 9, ofis 908, Burgas, Bulgaria, PK8000), Bank Stanhope Financial UAB, SWIFT USTILT2VXXX, счёт LT323981120000005326; payment details inv AA-Q8-2026-1215-01 dd 15.12.26; 108 135,76 EUR; OUR. Компания ATB — из ордера. | 🧮 16.12.2026 (📨 Ордера и Расчеты !, XE.com EUR/USD 14:07: 1 EUR = 1,07080 USD) — (108 135,76 × 1,0025 + 80) × 1,0708 = 116 166,92 USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -503,7 +503,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "📨 Ордера и Расчеты !, XE EUR/USD 16.12.2026 14:07, msg 71445",
+      "date": "2026-12-16"
+    }
   },
   {
     "row": 15,
@@ -513,7 +518,7 @@
     "company": "ATB",
     "color": "FFFFFFFF",
     "clientName": "A-BLOEMEN EN PLANTEN EXPORT B.V. (Цветы)",
-    "costFormula": null,
+    "costFormula": "(22 311,07 × 1,0025 + 80) × 1,0708 = 24 036",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -522,7 +527,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 15.12.2026 (📨 Цветы, файл «15-12-26 09-37-07-PRO FORMA .pdf») — PRO FORMA / Invoice от 15-12-2026: продавец A-Bloemen en Planten Export B.V. (Middel Broekweg 31A, 2675 KC Honselersdijk, Nederland; ING BANK, IBAN NL16 INGB 0009 3461 67, SWIFT INGBNL2A, BTW NL860288808B01, KVK 75454025) → покупатель ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, Deutschland, DE463202384); OrdNr: P; «Prepayment For Cut Flowers», 1 × € 22 311,07 = € 22 311,07; Payment in advance, Export terms: Free Carrier, Honselersdijk, The Netherlands, ZERO RATED-EXPORT SUPPLY. Сумма совпадает с заявкой; компания = ATB (покупатель по проформе). | 📄 15.12.2026 (📨 Цветы, файл «ATB A BLOEMEN 22'311,07.docx») — ЗАЯВКА на платёж: сумма 22 311,07 EUR; получатель A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland), счёт NL16 INGB 0009 3461 67, банк ING (Amsterdam, Nederland), SWIFT INGBNL2A; регистрационный номер 75454025, VAT NL860288808B01; директор (подписант) Leanca Anatoli; номер контракта и назначение платежа в заявке не заполнены. Сумма строки = заявке. Компания установлена по проформе (ATB Service GmbH). |  | 💸 16.12.2026 (📨 Ордера и Расчеты, Payment from ATB msg 71304, файл «INV 22 311,07 EUR.pdf») — Payment from ATB: Beneficiary A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland); ING, SWIFT INGBNL2A, счёт NL16 INGB 0009 3461 67; payment details INVOICE dd 15/12/2026; 22 311,07 EUR; OUR. Invoice A-Bloemen от 15/12/2026: ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, DE463202384), Prepayment For Cut Flowers 22 311,07 EUR, ZERO RATED EXPORT SUPPLY.",
+    "notes": "📄 15.12.2026 (📨 Цветы, файл «15-12-26 09-37-07-PRO FORMA .pdf») — PRO FORMA / Invoice от 15-12-2026: продавец A-Bloemen en Planten Export B.V. (Middel Broekweg 31A, 2675 KC Honselersdijk, Nederland; ING BANK, IBAN NL16 INGB 0009 3461 67, SWIFT INGBNL2A, BTW NL860288808B01, KVK 75454025) → покупатель ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, Deutschland, DE463202384); OrdNr: P; «Prepayment For Cut Flowers», 1 × € 22 311,07 = € 22 311,07; Payment in advance, Export terms: Free Carrier, Honselersdijk, The Netherlands, ZERO RATED-EXPORT SUPPLY. Сумма совпадает с заявкой; компания = ATB (покупатель по проформе). | 📄 15.12.2026 (📨 Цветы, файл «ATB A BLOEMEN 22'311,07.docx») — ЗАЯВКА на платёж: сумма 22 311,07 EUR; получатель A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland), счёт NL16 INGB 0009 3461 67, банк ING (Amsterdam, Nederland), SWIFT INGBNL2A; регистрационный номер 75454025, VAT NL860288808B01; директор (подписант) Leanca Anatoli; номер контракта и назначение платежа в заявке не заполнены. Сумма строки = заявке. Компания установлена по проформе (ATB Service GmbH). |  | 💸 16.12.2026 (📨 Ордера и Расчеты, Payment from ATB msg 71304, файл «INV 22 311,07 EUR.pdf») — Payment from ATB: Beneficiary A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland); ING, SWIFT INGBNL2A, счёт NL16 INGB 0009 3461 67; payment details INVOICE dd 15/12/2026; 22 311,07 EUR; OUR. Invoice A-Bloemen от 15/12/2026: ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, DE463202384), Prepayment For Cut Flowers 22 311,07 EUR, ZERO RATED EXPORT SUPPLY. | 🧮 16.12.2026 (📨 Ордера и Расчеты !, XE.com EUR/USD 14:07: 1 EUR = 1,07080 USD) — (22 311,07 × 1,0025 + 80) × 1,0708 = 24 036,08 USDT. | 🧮 16.12.2026 (📨 Ордера и Расчеты !, msg 71447) — согласованный расчёт: (22 311,07 × 1,0025 + 80) × 1,0708 = 24 036 USDT; вместе с Main r69 (54 020 USDT) = 78 056 USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -539,7 +544,12 @@
       "file": "15-12-26 09-37-07-PRO FORMA .pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "📨 Ордера и Расчеты !, msg 71447, 16.12.2026",
+      "date": "2026-12-16"
+    }
   },
   {
     "row": 16,
@@ -549,7 +559,7 @@
     "company": "ATB",
     "color": "FFFFFFFF",
     "clientName": "A-BLOEMEN EN PLANTEN EXPORT B.V. (Цветы)",
-    "costFormula": null,
+    "costFormula": "(71 320,11 × 1,0025 + 80) × 1,0708 = 76 646,16",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -558,7 +568,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 16.12.2026 (📨 Заявки Цветы, файл «ATB A BLOEMEN 71'320,11.docx») — ЗАЯВКА на платёж: сумма 71 320,11 EUR; получатель A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland), счёт NL16 INGB 0009 3461 67, банк ING (Amsterdam, Nederland), SWIFT INGBNL2A; регистрационный номер 75454025, VAT NL860288808B01; директор (подписант) Leanca Anatoli; номер контракта и назначение платежа не заполнены. | 📄 16.12.2026 (📨 Заявки Цветы, файл «16-12-26 08-33-32-PRO FORMA.pdf») — Invoice A-Bloemen en Planten Export B.V. от 16-12-2026: ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, DE463202384); Prepayment For Cut Flowers — 71 320,11 EUR; Export terms Free Carrier Honselersdijk, ZERO RATED EXPORT SUPPLY. Совпадает с заявкой и суммой строки. |  | 💸 16.12.2026 (📨 Ордера и Расчеты, Payment from ATB msg 71305, файл «INV 71 320,11 EUR.pdf») — Payment from ATB: Beneficiary A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland); ING, SWIFT INGBNL2A, счёт NL16 INGB 0009 3461 67; payment details INVOICE dd 16-12-2026; 71 320,11 EUR; OUR. Invoice A-Bloemen от 16-12-2026 на 71 320,11 EUR (Prepayment For Cut Flowers).",
+    "notes": "📄 16.12.2026 (📨 Заявки Цветы, файл «ATB A BLOEMEN 71'320,11.docx») — ЗАЯВКА на платёж: сумма 71 320,11 EUR; получатель A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland), счёт NL16 INGB 0009 3461 67, банк ING (Amsterdam, Nederland), SWIFT INGBNL2A; регистрационный номер 75454025, VAT NL860288808B01; директор (подписант) Leanca Anatoli; номер контракта и назначение платежа не заполнены. | 📄 16.12.2026 (📨 Заявки Цветы, файл «16-12-26 08-33-32-PRO FORMA.pdf») — Invoice A-Bloemen en Planten Export B.V. от 16-12-2026: ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, DE463202384); Prepayment For Cut Flowers — 71 320,11 EUR; Export terms Free Carrier Honselersdijk, ZERO RATED EXPORT SUPPLY. Совпадает с заявкой и суммой строки. |  | 💸 16.12.2026 (📨 Ордера и Расчеты, Payment from ATB msg 71305, файл «INV 71 320,11 EUR.pdf») — Payment from ATB: Beneficiary A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland); ING, SWIFT INGBNL2A, счёт NL16 INGB 0009 3461 67; payment details INVOICE dd 16-12-2026; 71 320,11 EUR; OUR. Invoice A-Bloemen от 16-12-2026 на 71 320,11 EUR (Prepayment For Cut Flowers). | 🧮 16.12.2026 (📨 Ордера и Расчеты !, XE.com EUR/USD 14:07: 1 EUR = 1,07080 USD) — (71 320,11 × 1,0025 + 80) × 1,0708 = 76 646,16 USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -575,6 +585,11 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "📨 Ордера и Расчеты !, XE EUR/USD 16.12.2026 14:07, msg 71445",
+      "date": "2026-12-16"
+    }
   }
 ]
