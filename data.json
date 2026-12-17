@@ -2793,8 +2793,8 @@
     "date": "2026-12-17",
     "sum": 2900,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "De Construct",
+    "color": "FFFFFFFF",
     "clientName": "Евроимпорт Запад",
     "costFormula": null,
     "extra": "📄 17.12.2026 (📨 ООО Евроимпорт запад - Fininvest/ЭТБ, файл «Поручение_№5_подписано_на_двух_листах.pdf», «Прошу согласовать») — ПОРУЧЕНИЕ № 5 (Transfer request No. 1) EUROIMPORT ZAPAD LLC, приложение №5 к Агентскому договору №20-07/26 от 20.07.2026: принципал ООО «Евроимпорт Запад» → агент ОсОО «Блэкшарк Трейд»; 2 900,00 EUR по фактуре №30260003 от 17.11.2026. Получатель Mamut Logistics S.L. (Calle Maldonado 4 Bajo, Torrevieja, Alicante, Spain), Banco Santander, счёт ES65 0049 2995 5125 1418 2116, Company code B10746329, VAT ESB10746329. Назначение: предоплата за экспедирование грузов, маршрут Poland–Netherlands, INVOICE Proforma INV-001030 от 10.12.2026. Курс 89,86; к перечислению 260 594 ₽; комиссия агента 13 806,98 ₽; срок 2–3 банковских дня. Подписано Мальцев Е.О. / Курьянов Т.А.",
@@ -2805,7 +2805,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 17.12.2026 (📨 ООО Евроимпорт запад - Fininvest/ЭТБ, файл «INV-001030.pdf») — INVOICE INV-001030 от 2026-12-10: Seller Mamut Logistics S.L. (Calle Maldonado 4 Bajo Torrevieja Alicante, ES 03181, Company code B10746329, VAT ESB10746329, Banco Santander, счёт ES65 0049 2995 5125 1418 2116) → Buyer DE-CONSTRUCTING, S. R. O. (Farska 1342/50, 949 01 Nitra, SK, Company code 57 801 339, VAT SK2123190784); Route Poland–Netherlands; Payment term 2026-12-17; итого 2 900,00 EUR. Совпадает с Поручением №5 от 17.12.2026 (2 900 EUR, INV-001030).",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -2814,6 +2814,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "main-000755"
+    "rowId": "main-000755",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-10",
+      "ref": "INV-001030",
+      "file": "input-INV-001030---af8131de-9d2a-4201-9e25-06292942a4eb.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
