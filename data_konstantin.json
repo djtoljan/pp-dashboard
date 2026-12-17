@@ -553,5 +553,41 @@
       "ref": "📨 Заявки/расчеты JP Morgan Q8-141, msg 71436, 16.12.2026",
       "date": "2026-12-16"
     }
+  },
+  {
+    "row": 12,
+    "date": "2026-12-16",
+    "sum": 67152.81,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": null,
+    "extra": "📄 17.12.2026 (📨 Константин Просто Группа, файлы «Инв 50тыс. 形式发票.pdf», «67152,81 USD (16.12.2026).xlsx») — INVOICE № 1111 (Bill Number 1126): YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD → PQ18 LIMITED; cosmetic goods, China, 5, USD 67 152,81; бенефициар YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD, ZHEJIANG CHOUZHOU COMMERCIAL BANK CO., LTD, SWIFT CZCBCN2X, счёт 15702002010090013443. Компания PQ18 из инвойса; расчёт PQ18/XFee.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE 1111 / Bill Number 1126",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "kon-000170",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE № 1111; file=Инв 50тыс. 形式发票.pdf; date=2026-12-16; messageId=71628",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
