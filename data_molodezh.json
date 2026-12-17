@@ -2025,7 +2025,11 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r52 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 53,
@@ -2274,7 +2278,11 @@
       "file": "Inv 68 500 EUR.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r58 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 59,
@@ -2328,6 +2336,10 @@
     "costSourceRef": {
       "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
       "date": "2026-12-15"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r59 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -2418,6 +2430,10 @@
     "costSourceRef": {
       "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
       "date": "2026-12-15"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r61 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -2461,6 +2477,10 @@
     "costSourceRef": {
       "ref": "📨 Заявки/расчеты JP Morgan Q8-139, msg 70868, 15.12.2026",
       "date": "2026-12-15"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r62 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -2491,7 +2511,11 @@
     },
     "rowId": "mol-000457",
     "pp_on_exchanger": "5643",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r63 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 64,
@@ -2675,6 +2699,10 @@
     "costSourceRef": {
       "ref": "📨 Ордера и Расчеты ! msg 71530, 16.12.2026",
       "date": "2026-12-16"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r67 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -2725,7 +2753,11 @@
         "amount": 49062,
         "rowId": "mol-000458"
       }
-    ]
+    ],
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r68 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 69,
@@ -3441,71 +3473,46 @@
   {
     "row": 89,
     "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 25923.62,
+    "currency": "USD",
+    "company": "KIRANA GLOBAL HUB",
+    "color": "FFFF0000",
     "clientName": "Кристалл Джет (Молодёжь)",
     "costFormula": null,
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": 1114371.59,
+    "sent_rubles_vdx": "1114371.59 / 1094567.5",
     "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №853438 от 17.12.2026 (1 114 371,59 ₽ — номер из документа ПП) | ООО \"Кристалл Джет\" → VDX, 1 114 371,59 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📩 17.12.2026 (подпись группы: 📨 Молодежь · t16828 · 25 923,62 USD Кристалл) — сумма сделки 25 923,62 USD (из сообщения группы); заявки/инвойса пока нет — 🔵, ждём документ. ПП №853438 — 1 114 371,59 ₽ (часть).",
+    "notes": "ПП на VDX №853438 от 17.12.2026 (1 114 371,59 ₽ — номер из документа ПП) | ООО \"Кристалл Джет\" → VDX, 1 114 371,59 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📩 17.12.2026 (подпись группы: 📨 Молодежь · t16828 · 25 923,62 USD Кристалл) — сумма сделки 25 923,62 USD (из сообщения группы); заявки/инвойса пока нет — 🔵, ждём документ. ПП №853438 — 1 114 371,59 ₽ (часть). | 📄 17.12.2026 (📨 Молодежь · t16828 · 25 923,62 USD Кристалл, файл «PAYMENT_ORDER 17122026.docx») — PAYMENT ORDER от 17/12/2026: AMOUNT 25 923,62 USD, BENEFICIARY FUJIA AUTOMAT LIMITED (305-7, Laford Centre, 838 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, Hong Kong), Citibank, N.A., Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central, HKG), счёт 390205798, SWIFT CITIHKHXXXX, bank code 006, branch 391; PAYMENT PURPOSE invoice No ST261217-01. Сумма совпадает со сделкой 25 923,62 USD; ждём инвойс/заявку. | r90: ПП на VDX №853437 от 17.12.2026 (1 094 567,50 ₽ — номер из документа ПП) | ООО \"Кристалл Джет\" → VDX, 1 094 567,50 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📩 17.12.2026 (подпись группы: 📨 Молодежь · t16828 · 25 923,62 USD Кристалл) — сумма сделки 25 923,62 USD (из сообщения группы); заявки/инвойса пока нет — 🔵, ждём документ. ПП №853437 — 1 094 567,50 ₽. | 📄 17.12.2026 (📨 Молодежь · t16828 · 25 923,62 USD Кристалл, файл «PAYMENT_ORDER 17122026.docx») — PAYMENT ORDER от 17/12/2026: AMOUNT 25 923,62 USD, BENEFICIARY FUJIA AUTOMAT LIMITED (305-7, Laford Centre, 838 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, Hong Kong), Citibank, N.A., Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central, HKG), счёт 390205798, SWIFT CITIHKHXXXX, bank code 006, branch 391; PAYMENT PURPOSE invoice No ST261217-01. Сумма совпадает со сделкой 25 923,62 USD; ждём инвойс/заявку. | 🔗 2026-12-17 (Scream: «Сделка Кристалл Джет 25 923,62 USD: два ПП на Р3 Лимитед (853438 1 114 371,59 ₽ + 853437 1 094 567,50 ₽) — один инвойс ST261217-01 / PAYMENT_ORDER 17122026; слить в одну строку») — строки 90 объединены с этой: sum = null null; rubles_received = null; sent_rubles_vdx = 1114371.59 / 1094567.5; цвет = 🔵 (row 89 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000483-mol-000484_2026-12-17.json.",
     "calc": null,
     "sumSource": {
-      "source": "pp",
-      "ref": "853438",
-      "file": "input-Р3_Лимитед_853438_261217_170534---635c808a-2355-42f7-8da8-038e9de66709.pdf",
-      "date": "2026-12-17",
+      "source": "order",
+      "ref": "PAYMENT_ORDER 17122026 от 17.12.2026 — 25 923,62 USD / invoice ST261217-01",
+      "file": null,
+      "date": null,
       "messageId": null
     },
     "directToExchanger": true,
-    "pp_on_exchanger": "853438",
+    "pp_on_exchanger": "853438 / 853437",
     "directPpKey": "853438|2026-12-17|ооо \"кристалл джет\"|40807810500000015710",
     "directPayer": "ООО \"Кристалл Джет\"",
     "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000483"
+    "rowId": "mol-000483",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-17",
+      "ref": "ST261217-01",
+      "file": "invoice ST261217-01.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 90,
-    "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Кристалл Джет (Молодёжь)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 1094567.5,
-    "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №853437 от 17.12.2026 (1 094 567,50 ₽ — номер из документа ПП) | ООО \"Кристалл Джет\" → VDX, 1 094 567,50 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📩 17.12.2026 (подпись группы: 📨 Молодежь · t16828 · 25 923,62 USD Кристалл) — сумма сделки 25 923,62 USD (из сообщения группы); заявки/инвойса пока нет — 🔵, ждём документ. ПП №853437 — 1 094 567,50 ₽.",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "853437",
-      "file": "input-Р3_Лимитед_853437_261217_170521---9c5bc4fb-4900-4ac2-828c-bdf5d835bd40.pdf",
-      "date": "2026-12-17",
-      "messageId": null
-    },
-    "directToExchanger": true,
-    "pp_on_exchanger": "853437",
-    "directPpKey": "853437|2026-12-17|ооо \"кристалл джет\"|40807810500000015710",
-    "directPayer": "ООО \"Кристалл Джет\"",
-    "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000484"
-  },
-  {
-    "row": 91,
     "date": "2026-12-17",
     "sum": null,
     "currency": null,
@@ -3529,7 +3536,7 @@
     "directToExchanger": true
   },
   {
-    "row": 92,
+    "row": 91,
     "date": "2026-12-17",
     "sum": null,
     "currency": null,
@@ -3562,7 +3569,7 @@
     "rowId": "mol-000486"
   },
   {
-    "row": 93,
+    "row": 92,
     "date": "2026-12-17",
     "sum": 9617,
     "currency": "USD",
@@ -3590,7 +3597,7 @@
     "rowId": "mol-000487"
   },
   {
-    "row": 94,
+    "row": 93,
     "date": "2026-12-17",
     "sum": 6523.4,
     "currency": "USD",
@@ -3626,7 +3633,7 @@
     "companyVerified": false
   },
   {
-    "row": 95,
+    "row": 94,
     "date": "2026-12-17",
     "sum": 11833,
     "currency": "USD",
@@ -3662,7 +3669,7 @@
     "companyVerified": false
   },
   {
-    "row": 96,
+    "row": 95,
     "date": "2026-12-17",
     "sum": 5130,
     "currency": "USD",
@@ -3678,7 +3685,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 17.12.2026 (📨 Молодежь · t16837 · 5 130,00 USD Вилог, файл «PO 5130 USD SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI.docx») — PO (платёжные реквизиты): 5 130,00 USD; Beneficiary SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK); Standard Chartered Bank (Hong Kong) Ltd, SWIFT SCBLHKHH, счёт 47413626978. Компания/инвойс не пришли — 🔴, ждём.",
+    "notes": "📄 17.12.2026 (📨 Молодежь · t16837 · 5 130,00 USD Вилог, файл «PO 5130 USD SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI.docx») — PO (платёжные реквизиты): 5 130,00 USD; Beneficiary SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK); Standard Chartered Bank (Hong Kong) Ltd, SWIFT SCBLHKHH, счёт 47413626978. Компания/инвойс не пришли — 🔴, ждём. | 📄 17.12.2026 (файл «5130_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_1.pdf») — INVOICE CL20261209001 от 09.12.2026: SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK) → Buyer PQ18 Limited; комплектующие (Delta PSU, IBM/HGST/HP/HPE HDD/SAS, HPE SSD, Lenovo PSU, Fujitsu HDD, Dell HDD); Say total USD $5 130,00 (совпадает с PO и суммой строки). Компания PQ18 из инвойса; 🔴→⬜, расчёт 5 130,00 + 0,3% + 30 = 5 175,39 USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
