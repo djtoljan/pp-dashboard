@@ -3527,5 +3527,38 @@
     "rowId": "mol-000485",
     "pp_on_exchanger": "724",
     "directToExchanger": true
+  },
+  {
+    "row": 92,
+    "date": "2026-12-17",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Инвентроника",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": 605061.69,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №85 от 17.12.2026 (605 061,69 ₽ — номер из документа ПП) | ООО \"ИНВЕНТРОНИКА\" → VDX, 605 061,69 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "85",
+      "file": "input-Квитанция-13---70d0f6c9-5265-49d5-af7e-2792e38b6c2f.pdf",
+      "date": "2026-12-17",
+      "messageId": null
+    },
+    "directToExchanger": true,
+    "pp_on_exchanger": "85",
+    "directPpKey": "85|2026-12-17|ооо \"инвентроника\"|40807810500000015710",
+    "directPayer": "ООО \"ИНВЕНТРОНИКА\"",
+    "directPayeeAccount": "40807810500000015710",
+    "rowId": "mol-000486"
   }
 ]
