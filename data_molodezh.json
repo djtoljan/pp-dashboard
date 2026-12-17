@@ -3276,6 +3276,36 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
+    "sent_rubles_vdx": 3421191.97,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №801 от 17.12.2026 (3 421 191,97 ₽ — номер из документа ПП) | ООО «Сенсис» → VDX, 3 421 191,97 ₽. {VO11100} Оплата за товар по Поруч.№10 от 17.12.2026 к Агентскому Договору №9414/BSPB от 20.08.2026, Contract №SS-PN/2024/BSPB от 08.11.2024, Invoice TPI26-121701 R1 от 17.12.2026 (≈40 965,00 USD по курсу 83,515). ⚠️ Ждёт распределения по заявкам — заявки не определены.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП №801 от 17.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000478",
+    "pp_on_exchanger": "801",
+    "directToExchanger": true
+  },
+  {
+    "row": 85,
+    "date": "2026-12-17",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ООО «Сенсис»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
@@ -3285,11 +3315,11 @@
     "calc": null,
     "sumSource": {
       "source": "pp",
-      "ref": "ПП №801 от 17.12.2026",
+      "ref": "ПП №802 от 17.12.2026",
       "file": null,
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000478"
+    "rowId": "mol-000479"
   }
 ]
