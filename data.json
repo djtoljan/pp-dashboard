@@ -2722,5 +2722,33 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000750"
+  },
+  {
+    "row": 73,
+    "date": "2026-12-17",
+    "sum": 9560,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Европласт-Енисейпром",
+    "costFormula": null,
+    "extra": "📄 17.12.2026 (📨 Красноярск /Fininvest, файл «Поручение №2.pdf») — ПОРУЧЕНИЕ № 2 от 17.12.2026 (Transfer request No. 2), Приложение №1 к Агентскому договору № 08-10/26 от 08.10.2026: принципал ООО «Европласт-ЕнисейПром» → агент ОсОО «Блэкшарк Трейд»; 9 560 EUR по инвойсу 001-ENS-INV; получатель ATLAS INDUSTRIAL GROUP LTD (Piccadilly Business Centre, Unit C, Aldow Enterprise Park, Blackett Street, Manchester, M12 6AE, UK; company 16952574); банк EKTICO (OpenPayd Financial Services Malta Limited), IBAN MT23CFTE28004000000000005734091, BIC CFTEMTM1; назначение «Оплата по инвойсу № 001-ENS-INV на основе контракта 001-ENS-001»; курс 89,8602; сумма к перечислению 859 063,51 ₽; комиссия агента 100 USD / 8 372,33 ₽; срок 2–3 банковских дня. Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "Поручение № 2 от 17.12.2026 (Transfer request No. 2), инвойс 001-ENS-INV, контракт 001-ENS-001",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000753"
   }
 ]
