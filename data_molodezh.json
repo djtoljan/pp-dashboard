@@ -2641,7 +2641,7 @@
     "sum": 21339,
     "currency": "EUR",
     "company": "SAVANA",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": "(21 339,00 + 100) × 1,0708 × 1,007 = 23 118",
     "extra": null,
