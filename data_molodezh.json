@@ -3545,7 +3545,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №85 от 17.12.2026 (605 061,69 ₽ — номер из документа ПП) | ООО \"ИНВЕНТРОНИКА\" → VDX, 605 061,69 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
+    "notes": "ПП на VDX №85 от 17.12.2026 (605 061,69 ₽ — номер из документа ПП) | ООО \"ИНВЕНТРОНИКА\" → VDX, 605 061,69 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📄 17.12.2026 (📨 Молодежь · t16839 · 6 900,00 USD Инвентроника, файл «Квитанция-13.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №85 от 17.12.2026 ИСПОЛНЕН (ПАО «МТС-Банк», 17.12.2026): ООО «ИНВЕНТРОНИКА» (ИНН 7807122666, КПП 780701001, счёт 40702810600002025543) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ», счёт 40807810500000015710), 605 061,69 ₽ {VO11200} «Оплата за товар по договору № 2018/3/KG от 16.04.2018, проформа инвойс 803, по Дополнительному соглашению №19 от 16.12.2026», НДС не облагается. Прямой платёж клиента на обменник VDX; сумма сделки 6 900,00 USD справочно (из подписи группы). Клиент добавлен в clients-db → группа «Молодёжь».",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -3578,7 +3578,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 17.12.2026 (📨 Молодежь · t16834 · 9 617,00 USD Вилог, файл «PO 9617 USD HyperStor Tech Limited (1).docx») — PO (платёжные реквизиты): 9 617,00 USD; Beneficiary HyperStor Tech Limited (Rm18, 27/F Ho King CommCtr 2-16 Fayuen St Mongkok Kln, HK); The Bank of East Asia, Limited, SWIFT BEASHKHH, счёт 015-273-68034112. | 📄 17.12.2026 (файл «9617 USD INVOICE HyperStor Tech Limited (2) (1).pdf») — PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026: Seller HyperStor Tech Limited → Buyer IMEXS INTERLOGISTICS LIMITED; Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт.; Total $9 617,00. Покупатель IMEXS INTERLOGISTICS LIMITED в справочнике компаний отсутствует — компания не ставится, 🔴; вопрос Scream отправлен.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3606,7 +3606,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 17.12.2026 (📨 Молодежь · t16835 · 6 523,40 USD Вилог, файл «PO 6523,40 USD ORANGE PI CO., LIMITED (1).docx») — PO (платёжные реквизиты): 6 523,40 USD; Beneficiary ORANGE PI CO., LIMITED (Room 704, 7/F, Block A, New Mandarin Plaza, 14 Science Museum Road, Tsim Sha Tsui East, Kowloon, HK); OCBC Bank (Hong Kong) Limited, SWIFT WIHBHKHH, счёт 802-845238-831. | 📄 17.12.2026 (файл «6523,4 USD INVOICE ORANGE PI CO., LIMITED (1) (2).pdf») — PROFORMA INVOICE XC20261214090006 от 14.12.2026: ORANGE PI CO., LIMITED → Buyer PQ18 Limited; Development Board Orange Pi PC Plus и комплектующие; Shipping Cost; TOTAL US$6 523,40. Компания PQ18 из инвойса; 🔴→⬜, расчёт 6 523,40 + 0,3% + 30 = 6 572,97 USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3630,10 +3630,10 @@
     "date": "2026-12-17",
     "sum": 11833,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "11 833,00 + 0,3% + 30 = 11 898,50 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3642,7 +3642,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 17.12.2026 (📨 Молодежь · t16836 · 11 833,00 USD Вилог, файл «PO 11833 USD BEIYI INFORMATION CO.,LIMITED.docx») — PO (платёжные реквизиты): 11 833,00 USD; Beneficiary BEIYI INFORMATION CO., LIMITED (RM1002, 10/F, Easey Comm Bldg, Nos. 253-261 Hennessy Rd, Wanchai, HK); OCBC Wing Hang in Hong Kong, SWIFT WIHBHKHH, счёт 883674831. Компания/инвойс не пришли — 🔴, ждём.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3651,6 +3651,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000489"
+    "rowId": "mol-000489",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-07",
+      "ref": "RCF261207-PM",
+      "file": "11833 USD INVOICE BEIYI INFORMATION CO.,LIMITED (1) (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
