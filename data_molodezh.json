@@ -2996,12 +2996,12 @@
   {
     "row": 76,
     "date": "2026-12-16",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 3163.3,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "Смарт Агент (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "3 163,30 + 0,3% + 30 = 3 202,79 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3014,9 +3014,9 @@
     "calc": null,
     "sumSource": {
       "source": "pp",
-      "ref": "345",
-      "file": "input-YIWU_QULA_CRAFT_CO._LTD---90cb5798-dd91-4b04-8294-8095dce49e0d.pdf",
-      "date": "2026-12-16",
+      "ref": "ПП на VDX №345 от 16.12.2026, 266 330,56 ₽",
+      "file": null,
+      "date": null,
       "messageId": null
     },
     "directToExchanger": true,
@@ -3024,7 +3024,15 @@
     "directPpKey": "345|2026-12-16|ооо \"смарт-агент\"|40807810500000015710",
     "directPayer": "ООО \"Смарт-Агент\"",
     "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000467"
+    "rowId": "mol-000467",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PROFORMA INVOICE 20261215 от 15.12.2026 (YIWU QULA CRAFT CO., LTD); file=PI_20261215Invoice.pdf; date=2026-12-15; messageId=71648",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 77,
