@@ -3382,7 +3382,7 @@
     "sum": 32471.08,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Муфта Про (Молодёжь)",
     "costFormula": "32 471,08 + 0,3% + 30 = 32 598,49 USDT",
     "extra": null,
