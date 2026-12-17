@@ -705,5 +705,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 20,
+    "date": "2026-12-15",
+    "sum": 22311.07,
+    "currency": "EUR",
+    "company": "ATB",
+    "color": "FFFFFFFF",
+    "clientName": "A-BLOEMEN EN PLANTEN EXPORT B.V. (Цветы)",
+    "costFormula": null,
+    "extra": "📄 15.12.2026 (📨 Цветы, файлы «ATB A BLOEMEN 22'311,07.docx», «15-12-26 09-37-07-PRO FORMA .pdf») — ЗАЯВКА на платёж + PRO FORMA / Invoice от 15.12.2026: продавец A-Bloemen en Planten Export B.V. (Middel Broekweg 29 Unit 16 / 31A, 2675KB/2675KC Honselersdijk, Nederland; ING, IBAN NL16 INGB 0009 3461 67, SWIFT INGBNL2A, KVK 75454025, BTW NL860288808B01) → ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, Deutschland, DE463202384); OrdNr: P; «Prepayment For Cut Flowers», 1 × € 22 311,07; Payment in advance; сумма 22 311,07 EUR; подписант Leanca Anatoli. Scream 17.12.2026: ещё одна сделка на эту сумму — отдельная от строки 15.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "ATB A BLOEMEN 22 311,07.docx (заявка на платёж 22 311,07 EUR)",
+      "file": "15-12-26_09-37-07-PRO_FORMA.pdf",
+      "date": "2026-12-15",
+      "messageId": null
+    },
+    "rowId": "flw-000273",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-15",
+      "ref": "15-12-26 09-37-07 PRO FORMA",
+      "file": "15-12-26_09-37-07-PRO_FORMA.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
