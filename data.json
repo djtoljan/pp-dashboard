@@ -2787,5 +2787,33 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 75,
+    "date": "2026-12-17",
+    "sum": 2900,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Евроимпорт Запад",
+    "costFormula": null,
+    "extra": "📄 17.12.2026 (📨 ООО Евроимпорт запад - Fininvest/ЭТБ, файл «Поручение_№5_подписано_на_двух_листах.pdf», «Прошу согласовать») — ПОРУЧЕНИЕ № 5 (Transfer request No. 1) EUROIMPORT ZAPAD LLC, приложение №5 к Агентскому договору №20-07/26 от 20.07.2026: принципал ООО «Евроимпорт Запад» → агент ОсОО «Блэкшарк Трейд»; 2 900,00 EUR по фактуре №30260003 от 17.11.2026. Получатель Mamut Logistics S.L. (Calle Maldonado 4 Bajo, Torrevieja, Alicante, Spain), Banco Santander, счёт ES65 0049 2995 5125 1418 2116, Company code B10746329, VAT ESB10746329. Назначение: предоплата за экспедирование грузов, маршрут Poland–Netherlands, INVOICE Proforma INV-001030 от 10.12.2026. Курс 89,86; к перечислению 260 594 ₽; комиссия агента 13 806,98 ₽; срок 2–3 банковских дня. Подписано Мальцев Е.О. / Курьянов Т.А.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "Поручение № 5 от 17.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000755"
   }
 ]
