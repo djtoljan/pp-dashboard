@@ -3210,7 +3210,7 @@
     "sum": 40757.5,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "ООО «Сенсис»",
     "costFormula": "40 757,50 + 0,3% + 30 = 40 909,77 USDT",
     "extra": null,
