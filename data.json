@@ -2416,7 +2416,11 @@
       "messageId": null
     },
     "rowId": "main-000739",
-    "pp_on_exchanger": "784"
+    "pp_on_exchanger": "784",
+    "vdxRateSource": {
+      "kind": "scream-file",
+      "ref": "input-almeno_17.12_копия---fa20ffef-a536-40c8-8643-26f0f69cb189.xlsx (стр. 2, курс 83.85)"
+    }
   },
   {
     "row": 65,
