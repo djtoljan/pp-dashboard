@@ -3379,12 +3379,12 @@
   {
     "row": 87,
     "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 32471.08,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "Муфта Про (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "32 471,08 + 0,3% + 30 = 32 598,49 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3395,10 +3395,24 @@
     "sent_usdt": null,
     "notes": "ПП на VDX №158 от 17.12.2026 (2 745 770,76 ₽ — номер из документа ПП) | ООО «МУФТА ПРО» (ИНН 7718977902, КПП 772001001, счёт 40702810038000155160, ПАО Сбербанк) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ», счёт 40807810500000015710), 2 745 770,76 ₽ {VO11100} «для оплаты в адрес Dual Group Service System Inc. за товар по COMMERCIAL INVOICE 207-1 dated 15.12.2026 по аг.дог. № P3-1412 от 14.12.2026, поручение № 1 от 17.12.2026», НДС не облагается. ИСПОЛНЕН 17.12.2026 (ПАО Сбербанк, ЭП). Прямой платёж клиента на обменник VDX; сделка 32 471,08 USD (из сообщения группы). ⚠️ Ждёт распределения по заявкам — заявки не определены.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП №158 от 17.12.2026 — 2 745 770,76 / 84,56 = 32 471,08 USD; инвойс 207-1",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
     "rowId": "mol-000481",
     "pp_on_exchanger": "158",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-15",
+      "ref": "207-1",
+      "file": "Invoice_12_15_2026_13_25_12_for_Agent.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 88,
