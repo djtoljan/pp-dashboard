@@ -622,7 +622,7 @@
     "sum": null,
     "currency": null,
     "company": null,
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Приоритет Маркет (Цветы)",
     "costFormula": "18 985,35",
     "extra": null,
