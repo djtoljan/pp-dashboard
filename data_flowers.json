@@ -578,7 +578,7 @@
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 76864.46,
     "sent_usdt": 76576,
     "notes": "📄 16.12.2026 (📨 Заявки Цветы, файл «ATB A BLOEMEN 71'320,11.docx») — ЗАЯВКА на платёж: сумма 71 320,11 EUR; получатель A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland), счёт NL16 INGB 0009 3461 67, банк ING (Amsterdam, Nederland), SWIFT INGBNL2A; регистрационный номер 75454025, VAT NL860288808B01; директор (подписант) Leanca Anatoli; номер контракта и назначение платежа не заполнены. | 📄 16.12.2026 (📨 Заявки Цветы, файл «16-12-26 08-33-32-PRO FORMA.pdf») — Invoice A-Bloemen en Planten Export B.V. от 16-12-2026: ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, DE463202384); Prepayment For Cut Flowers — 71 320,11 EUR; Export terms Free Carrier Honselersdijk, ZERO RATED EXPORT SUPPLY. Совпадает с заявкой и суммой строки. |  | 💸 16.12.2026 (📨 Ордера и Расчеты, Payment from ATB msg 71305, файл «INV 71 320,11 EUR.pdf») — Payment from ATB: Beneficiary A-BLOEMEN EN PLANTEN EXPORT BV (Middel Broekweg 29, Unit 16, 2675KB Honselersdijk, Nederland); ING, SWIFT INGBNL2A, счёт NL16 INGB 0009 3461 67; payment details INVOICE dd 16-12-2026; 71 320,11 EUR; OUR. Invoice A-Bloemen от 16-12-2026 на 71 320,11 EUR (Prepayment For Cut Flowers). | 🧮 16.12.2026 (📨 Ордера и Расчеты !, XE.com EUR/USD 14:07: 1 EUR = 1,07080 USD) — (71 320,11 × 1,0025 + 80) × 1,0708 = 76 646,16 USDT. | 💸 17.12.2026 (📨 Ордера и Расчеты !, msg 71644) — заказ на выплату USDT: (71 320,11 EUR × 1,0025 + 80) × 1,06982 = 76 576 USDT на TRON-адрес TRZsGChVArBsin9DrCg7raWqyN85jqPGPY; расчёт записан в costFormula; sent_usdt не ставится до фактической выплаты (леджер); при OUT — привязать к этой строке. | 🛡️ 17.12.2026: движение OUT 76576 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row flowers:16).",
     "calc": null,
@@ -602,7 +602,19 @@
     "costSourceRef": {
       "ref": "📨 Ордера и Расчеты !, msg 71644, 17.12.2026",
       "date": "2026-12-17"
-    }
+    },
+    "payment_facts": [
+      {
+        "entryId": "IN_76864.46_17.12.2026_1797501344898",
+        "ref": "47c890d6aa3a8cc1fbcc8ee7b39f135983f72bdc16f88b0e1476578f174730ba",
+        "txid": "47c890d6aa3a8cc1fbcc8ee7b39f135983f72bdc16f88b0e1476578f174730ba",
+        "bobrAlertId": null,
+        "date": "17.12.2026",
+        "direction": "IN",
+        "amount": 76864.46,
+        "rowId": "flw-000267"
+      }
+    ]
   },
   {
     "row": 17,
