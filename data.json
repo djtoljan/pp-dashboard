@@ -1299,7 +1299,7 @@
     "sum": 112200,
     "currency": "USD",
     "company": null,
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Tez iz",
     "costFormula": "112 200,00 ÷ 0,9955 + 50,00 ÷ 0,9955 = 112 757,41",
     "extra": "INVOICE № R26112401 от 24.11.2026 (PO# EL-000432): VTOP GROUP LTD (RM18, 27/F, Ho King Comm Ctr, 2-16 Fayuen St, Mong Kok, Hong Kong) → Bill To / Ship To PT NAZEEF JAYA PERKASA (Jalan Sarang Bango No.39A, Marunda, Cilincing, Jakarta Utara, DKI Jakarta 14150, Indonesia); Payment way TT; позиции: WMB018N04LG2 80 000 × 0,295 = 23 600; IHLP2020CZER3R3M11 20 000 × 0,9 = 18 000; ADM2582EBRWZ-REEL7 20 870 × 1 = 20 870; ADM3251EARWZ-REEL 3 000 × 5,8 = 17 400; AD9375BBCZ 200 × 320 = 64 000; ADM2582EBRWZ-REEL7 500 × 5,16 = 2 580; PCA9505DGGY 1 000 × 3,55 = 3 550; Grand Total USD 150 000,00. Бенефициар VTOP GROUP LIMITED, счёт 015-256-68-13214-7, The Bank of East Asia Limited (10 Des Voeux Road, Central, Hong Kong), SWIFT BEASHKHH. Компания-плательщик PT NAZEEF JAYA PERKASA отсутствует в companies.json — 🔴.",
