@@ -669,5 +669,41 @@
       "kind": "scream-file",
       "ref": "almeno 17.12 — копия.xlsx, лист Нет курса Almeno: Приоритет Маркет (Цветы), 3 706 644,97 ₽, курс 83.85"
     }
+  },
+  {
+    "row": 19,
+    "date": "2026-12-17",
+    "sum": 11044.17,
+    "currency": "USD",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
+    "clientName": "Q8 Group Limited",
+    "costFormula": null,
+    "extra": "📄 17.12.2026 (📨 Цветы, файл «EBF_Invoice_11044_17_USD_17-12-2026.pdf») — COMMERCIAL INVOICE INV-17122026-01 от 17.12.2026: Seller EBF CARGO CIA LTDA (Av. Simon Bolivar s/n y via Nayon, Centro Corporativo Ekopark, Torre 1, Quito, Ecuador; +593 2 3945901; www.ebfcargo.com) → Buyer Q8 Group Limited (Room A22, 10/F, No. 52, Hung To Road, Kwun Tong, Hong Kong; company 80242882); TRANSPORTATION SERVICES (AIR-LOG) 1 × 11 044,17 = 11 044,17 USD; TOTAL USD 11 044,17; beneficiary bank PRODUBANCO (AV. AMAZONAS 4545 Y PEREIRA), SWIFT PRODECEQ, счёт 02005153421; payment details: Transportation services.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INV-17122026-01 dd 17.12.2026",
+      "file": "EBF_Invoice_11044_17_USD_17-12-2026.pdf",
+      "date": "2026-12-17",
+      "messageId": null
+    },
+    "rowId": "flw-000272",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-17",
+      "ref": "INV-17122026-01 dd 17.12.2026",
+      "file": "EBF_Invoice_11044_17_USD_17-12-2026.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
