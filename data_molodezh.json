@@ -3207,12 +3207,12 @@
   {
     "row": 82,
     "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 40757.5,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "ООО «Сенсис»",
-    "costFormula": null,
+    "costFormula": "40 757,50 + 0,3% + 30 = 40 909,77 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3225,14 +3225,22 @@
     "calc": null,
     "sumSource": {
       "source": "pp",
-      "ref": "ПП №799 от 17.12.2026",
+      "ref": "ПП №799 от 17.12.2026 — 3405289,12 / 83,55 = 40757,50 USD; инвойс 2026121605",
       "file": null,
       "date": null,
       "messageId": null
     },
     "rowId": "mol-000476",
     "pp_on_exchanger": "799",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-16",
+      "ref": "2026121605",
+      "file": "input-PI_to_PQ18_2026121605---da5087ad-70dc-4594-99cf-e65474eefd14.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 83,
@@ -3267,9 +3275,9 @@
   {
     "row": 84,
     "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
-    "company": null,
+    "sum": 40965,
+    "currency": "USD",
+    "company": "Z SOURCE",
     "color": "FF4FC3F7",
     "clientName": "ООО «Сенсис»",
     "costFormula": null,
@@ -3285,14 +3293,22 @@
     "calc": null,
     "sumSource": {
       "source": "pp",
-      "ref": "ПП №801 от 17.12.2026",
+      "ref": "ПП №801 от 17.12.2026 — 3421191,97 / 83,515 = 40965 USD; инвойс 26-121701",
       "file": null,
       "date": null,
       "messageId": null
     },
     "rowId": "mol-000478",
     "pp_on_exchanger": "801",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-17",
+      "ref": "26-121701",
+      "file": "input-PI_ZSOURCE_2026.12.17---d3ae806d-0d21-438f-9f35-6757da498e31.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 85,
@@ -3341,7 +3357,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 17.12.2026 (📨 Молодежь · t13202 · 259 572,00 CNY Роса, файл «Proforma Invoice filteras.docx») — PROFORMA INVOICE (Contract DZGLWXB20260413 от 16.12.2026): Seller Henan Dazhang Filter Equipment Co., Ltd → Buyer PQ18 Limited; пресс-фильтры BAJ50/870-25 2 шт ×  606,06 =  212,12; BMSQ6/450-30U 2 шт × ,33 =  666,67; запчасти  450,30; ИТОГО USD 39 329,09 (≈ 259 572,00 CNY). Банк Shanghai Pudong Development Bank Zhengzhou Branch, SWIFT SPDBCNSH090, счёт 1641 1454 5000 00640. | 📄 17.12.2026 (📨 Молодежь · t13202 · 259 572,00 CNY Роса, файл «PAYMENT_ORDER-filtry.pdf») — PAYMENT ORDER от 17/12/2026: AMOUNT 39 329,09 USD, PAYMENT METHOD SWIFT; Beneficiary HENAN DAZHANG FILTER EQUIPMENT CO., LTD (Yuzhou City, Wuliang Town Economic Development Zone, China), Shanghai Pudong Development Bank Zhengzhou Branch, счёт 1641 1454 5000 00640, SWIFT SPDBCNSH090; назначение «Payment for the goods for invoice DZGLWXB20260413 dd 16.12.2026». Сумма совпадает с проформой.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
