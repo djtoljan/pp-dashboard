@@ -3306,12 +3306,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": 35721.04,
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №802 от 17.12.2026 (35 721,04 ₽ — номер из документа ПП) | ООО «Сенсис» → VDX, 35 721,04 ₽. {VO21100} Оплата агентского вознаграждения по Поручению №10 от 17.12.2026 (Поручение №10, 40 965,00 USD), Агентский договор №9414/BSPB от 20.08.2026. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -3320,6 +3320,8 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000479"
+    "rowId": "mol-000479",
+    "pp_on_exchanger": "802",
+    "directToExchanger": true
   }
 ]

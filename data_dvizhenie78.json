@@ -640,7 +640,7 @@
     "sum": 24700,
     "currency": "USD",
     "company": null,
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": "24 852,00 USDT — settlement 17,12.2026",
     "extra": null,
