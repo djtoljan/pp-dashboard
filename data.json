@@ -2829,5 +2829,41 @@
     "companyProvisional": true,
     "companyVerified": false,
     "pp_on_exchanger": "262"
+  },
+  {
+    "row": 76,
+    "date": "2026-12-17",
+    "sum": 50000,
+    "currency": "EUR",
+    "company": "De Construct",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📄 17.12.2026 (📨 Ордера и Расчеты, «Payment from DE Construct❗️», файл «INV 50 000,00 EUR (4).pdf») — ордер на платёж: company De Construct; beneficiary PALOU MOTORSPORT, SL (ESB64723059, C/ QUÍMICA, 14, 08450 LLINARS DEL VALLÉS, BARCELONA); beneficiary bank CAIXABANK, SWIFT CAIXESBBXXX, счёт ES32 2100 3070 2122 0021 3745; payment details «INVOICE 26131 dd 17.12.26»; Amount 50 000,00 EUR; OUR. Вложенный INVOICE № 26131 от 17.12.2026 (PALOU MOTORSPORT, SL → DE-Constructing, s. r. o., Farska 1342/50, 949 01 Nitra, SLOVAKIA, VAT SK2123190784): Instalment 1 - Euroformula Open 2027 season — €50.000, Agreement 14/2027, Driver: Platon Kostin, VAT 0%; итого €50.000. Сумма ордера равна инвойсу. Клиент по группе «Ордера и Расчеты» не назван — строка без клиента, до уточнения.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Payment from DE Construct / INVOICE 26131 dd 17.12.26, 50 000 EUR",
+      "file": "INV_50_000_00_EUR_4.pdf",
+      "date": "2026-12-17",
+      "messageId": "71844"
+    },
+    "rowId": "main-000759",
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-17",
+      "ref": "Payment from DE Construct - INVOICE 26131 dd 17.12.26",
+      "messageId": "71844"
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
