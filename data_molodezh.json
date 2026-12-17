@@ -3594,10 +3594,10 @@
     "date": "2026-12-17",
     "sum": 6523.4,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "6 523,40 + 0,3% + 30 = 6 572,97 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3615,6 +3615,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000488"
+    "rowId": "mol-000488",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-14",
+      "ref": "XC20261214090006",
+      "file": "6523,4 USD INVOICE ORANGE PI CO., LIMITED (1) (2).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
