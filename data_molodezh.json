@@ -2347,7 +2347,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": 16170.77,
-    "notes": "📄 11.12.2026 (📨 Молодежь · t16334, файл «payment order_16 048 USD.docx») — PAYMENT ORDER от 11.12.2026: 16 048,00 USD; получатель AUTO KOR VISION Inc (Yeonsu-gu, Hambangmoe-ro 64, 1 Cheung Jwacheuk Sangga, Incheon, Korea), KOOKMIN BANK, SWIFT CZNBKRSEXXX, счёт 900968-11-022498; назначение «payment KORU-20261207-145966-3 dd 07/12/2026». Клиент — Евразия Логистика. | 📄 11.12.2026 (📨 Молодежь · t16334, файл «DA0912-1_inv 143.pdf») — COMMERCIAL INVOICE & PACKING LIST KORU-20261207-145966-3 от 07/12/2026: экспортёр AUTO KOR VISION Inc (Корея) → HILLFORD - FZCO (Dubai Silicon Oasis, UAE; JP Morgan Chase HK, SWIFT CHASUS33XX); USED CAR HYUNDAI KONA 2022/03 2.0 GASOLINE, 1 шт, 16 048,00 USD, CFR, gross 1625 kg. Бенефициар AUTO KOR VISION Inc, KOOKMIN BANK, счёт 900968-11-022498, SWIFT CZNBKRSEXXX. | 💰 11.12.2026 (Bobr, txid ca99370d…feaf41) — приход 16 256,62 USDT на Рабочий 5 от TG88nqws… = оплата клиента Евразия Логистика по этому поручению (16 048 × 1,013 = 16 256,62; наценка 1,3%). received_usdt = 16 256,62; компания-плательщик не названа — строка 🔴. |  | 📄 11.12.2026 (📨 Заявки/расчеты JP Morgan: ORDER No 136) — JP Morgan order: beneficiary AUTO KOR VISION Inc (KOOKMIN BANK, SWIFT CZNBKRSEXXX, счёт 900968-11-022498), remarks «payment KORU-20261207-145966-3 dd 07/12/2026», USD 16 048,00; payer HILLFORD - FZCO. Компания-плательщик HILLFORD - FZCO → строка ⬜; расчёт себестоимости — от оператора (формула компании не задана). | Заявки/расчеты JP Morgan: Q8-136, payer HILLFORD - FZCO; 16 048,00 ÷ 0,9955 = 16 120,54, 50,00 ÷ 0,9955 = 50,23, итого 16 170,77 USDT  | 🧮 2026-12-11 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💰 14.12.2026 (Bobr OUT 44 951,14 USDT, Рабочий 6 → TCqSno5ZmiB8x3aVb4oD9XpyyF4EUZdbYT, txid c692af66…0d81, 05:53:18 UTC) — сводная выплата на два Q8-заказа: эта часть 16 170,77 USDT (sent_usdt) + Кристалл Джет 28 780,37 USDT = 44 951,14. Q9 бухгалтеру отправлен одной суммой с разбивкой, леджер записан двумя записями с привязкой к строкам. | 📄 15.12.2026 (📨 переслано AA @RSLFLOW, пометка «Q80136», файл «TFR-UK3SXW6F USD 16048.00.PDF») — TRANSACTION RECEIPT: Sender HILLFORD - FZCO (DSO-IFZA, IFZA PROPERTIES, DUBAI SILICON OASIS, DUBAI, UAE); Beneficiary AUTO KOR VISION INC (YEONSU-GU, HAMBANGMOE-RO 64, INCHEON, SOUTH KOREA); KOOKMIN BANK (SEWOO BUILDING, YEOUIDO-DONG, YEONGDEUNGPO-GU, SEOUL), account 90096811022498, BIC/SWIFT CZNBKRSEXXX; Transaction Amount USD 16,048.00; Transaction Status PROCESSING; Date 15 DEC 2026; Remarks PAYMENT KORU-20261207-145966-3 DD 07/12/2026; Generated on 15 DEC 2026 19:32 GMT+8. Платёж по Q8-136 в статусе PROCESSING.",
+    "notes": "📄 11.12.2026 (📨 Молодежь · t16334, файл «payment order_16 048 USD.docx») — PAYMENT ORDER от 11.12.2026: 16 048,00 USD; получатель AUTO KOR VISION Inc (Yeonsu-gu, Hambangmoe-ro 64, 1 Cheung Jwacheuk Sangga, Incheon, Korea), KOOKMIN BANK, SWIFT CZNBKRSEXXX, счёт 900968-11-022498; назначение «payment KORU-20261207-145966-3 dd 07/12/2026». Клиент — Евразия Логистика. | 📄 11.12.2026 (📨 Молодежь · t16334, файл «DA0912-1_inv 143.pdf») — COMMERCIAL INVOICE & PACKING LIST KORU-20261207-145966-3 от 07/12/2026: экспортёр AUTO KOR VISION Inc (Корея) → HILLFORD - FZCO (Dubai Silicon Oasis, UAE; JP Morgan Chase HK, SWIFT CHASUS33XX); USED CAR HYUNDAI KONA 2022/03 2.0 GASOLINE, 1 шт, 16 048,00 USD, CFR, gross 1625 kg. Бенефициар AUTO KOR VISION Inc, KOOKMIN BANK, счёт 900968-11-022498, SWIFT CZNBKRSEXXX. | 💰 11.12.2026 (Bobr, txid ca99370d…feaf41) — приход 16 256,62 USDT на Рабочий 5 от TG88nqws… = оплата клиента Евразия Логистика по этому поручению (16 048 × 1,013 = 16 256,62; наценка 1,3%). received_usdt = 16 256,62; компания-плательщик не названа — строка 🔴. |  | 📄 11.12.2026 (📨 Заявки/расчеты JP Morgan: ORDER No 136) — JP Morgan order: beneficiary AUTO KOR VISION Inc (KOOKMIN BANK, SWIFT CZNBKRSEXXX, счёт 900968-11-022498), remarks «payment KORU-20261207-145966-3 dd 07/12/2026», USD 16 048,00; payer HILLFORD - FZCO. Компания-плательщик HILLFORD - FZCO → строка ⬜; расчёт себестоимости — от оператора (формула компании не задана). | Заявки/расчеты JP Morgan: Q8-136, payer HILLFORD - FZCO; 16 048,00 ÷ 0,9955 = 16 120,54, 50,00 ÷ 0,9955 = 50,23, итого 16 170,77 USDT  | 🧮 2026-12-11 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💰 14.12.2026 (Bobr OUT 44 951,14 USDT, Рабочий 6 → TCqSno5ZmiB8x3aVb4oD9XpyyF4EUZdbYT, txid c692af66…0d81, 05:53:18 UTC) — сводная выплата на два Q8-заказа: эта часть 16 170,77 USDT (sent_usdt) + Кристалл Джет 28 780,37 USDT = 44 951,14. Q9 бухгалтеру отправлен одной суммой с разбивкой, леджер записан двумя записями с привязкой к строкам. | 📄 15.12.2026 (📨 переслано AA @RSLFLOW, пометка «Q80136», файл «TFR-UK3SXW6F USD 16048.00.PDF») — TRANSACTION RECEIPT: Sender HILLFORD - FZCO (DSO-IFZA, IFZA PROPERTIES, DUBAI SILICON OASIS, DUBAI, UAE); Beneficiary AUTO KOR VISION INC (YEONSU-GU, HAMBANGMOE-RO 64, INCHEON, SOUTH KOREA); KOOKMIN BANK (SEWOO BUILDING, YEOUIDO-DONG, YEONGDEUNGPO-GU, SEOUL), account 90096811022498, BIC/SWIFT CZNBKRSEXXX; Transaction Amount USD 16,048.00; Transaction Status PROCESSING; Date 15 DEC 2026; Remarks PAYMENT KORU-20261207-145966-3 DD 07/12/2026; Generated on 15 DEC 2026 19:32 GMT+8. Платёж по Q8-136 в статусе PROCESSING. |  | 🌐 17.12.2026 (📨 Молодежь · t16334 · 16 048 USD Евразия Логистика, файл «KB_20261217_A4.pdf», SWIFT pacs.008) — Msg SWF306213501448030, Doc.ID 20261216IMTM02913, Status 90 (Ack — Network Ack, НЕ подтверждение исполнения), UETR 4ca6f729-8070-4396-82a5-de2fc54aa97d от 2026-12-16; Instructing Agent JP Morgan Chase Bank N.A. New York (CHASUS33XXX) → Instructed Agent KOOKMIN BANK SEOUL (CZNBKRSEXXX); Debtor HILLFORD - FZCO (Subang, Индонезия; счёт 2036000002, PT BANK MAYBANK INDONESIA TBK, IBBKIDJAXXX); Creditor AUTO KOR VISION Inc (счёт 90096811022498, CZNBKRSE); USD 16 048,00, charge bearer DEBT; remittance PAYMENT KORU-20261207-145966-3 DD 07/12/2026. Оплата из Индонезии (Maybank), коррбанк — JP Morgan Chase NY. ⚠️ 17.12.2026 CSAI: у клиента заморожены средства. Строка остаётся 🟡.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3323,5 +3323,41 @@
     "rowId": "mol-000479",
     "pp_on_exchanger": "802",
     "directToExchanger": true
+  },
+  {
+    "row": 86,
+    "date": "2026-12-17",
+    "sum": 259572,
+    "currency": "CNY",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Роса (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Proforma Invoice filteras / DZGLWXB20260413",
+      "file": "input-Proforma_Invoice_filteras---bb4055d8-8dba-4cdd-b56c-a27e9534822b.docx",
+      "date": "2026-12-16",
+      "messageId": null
+    },
+    "rowId": "mol-000480",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-16",
+      "ref": "Proforma Invoice filteras / DZGLWXB20260413",
+      "file": "input-Proforma_Invoice_filteras---bb4055d8-8dba-4cdd-b56c-a27e9534822b.docx"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
