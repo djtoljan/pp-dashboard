@@ -678,7 +678,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Q8 Group Limited",
-    "costFormula": "11 148,00",
+    "costFormula": "11 044,17 + 0,3% + 30 = 11 107,30",
     "extra": "📄 17.12.2026 (📨 Цветы, файл «EBF_Invoice_11044_17_USD_17-12-2026.pdf») — COMMERCIAL INVOICE INV-17122026-01 от 17.12.2026: Seller EBF CARGO CIA LTDA (Av. Simon Bolivar s/n y via Nayon, Centro Corporativo Ekopark, Torre 1, Quito, Ecuador; +593 2 3945901; www.ebfcargo.com) → Buyer Q8 Group Limited (Room A22, 10/F, No. 52, Hung To Road, Kwun Tong, Hong Kong; company 80242882); TRANSPORTATION SERVICES (AIR-LOG) 1 × 11 044,17 = 11 044,17 USD; TOTAL USD 11 044,17; beneficiary bank PRODUBANCO (AV. AMAZONAS 4545 Y PEREIRA), SWIFT PRODECEQ, счёт 02005153421; payment details: Transportation services.",
     "rubles_received": null,
     "statementRef": null,
@@ -686,7 +686,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 11107.3,
     "notes": "🧮 2026-12-17 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 🧮 18.12.2026 (📨 BAXS settlement 95 370 USDT, msg 71916): PQ18-181226 EBF CARGO CIA LTDA 11 044,17 USD → 11 148 USDT",
     "calc": null,
     "sumSource": {
@@ -708,7 +708,7 @@
     "calcStale": true,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "BAXS settlement 95 370 USDT, msg 71916, 18.12.2026",
+      "ref": "Scream 18.12.2026 msg 26348 — XFee, предыдущий расчёт BAXS недействителен",
       "date": "2026-12-18"
     }
   },
