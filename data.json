@@ -2865,27 +2865,5 @@
     },
     "companyProvisional": false,
     "companyVerified": false
-  },
-  {
-    "row": 77,
-    "date": "2026-12-18",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Стройтекинвест",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": "11385500",
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "🏦 приход по выписке: ПП №1043 от 18.12.2026, Представительство СТРОЙТЕКИНВЕСТ (ИНН 9909648483, Райффайзен) → ОсОО «Аспан Капитал» (ИНН 9909698364, БАНК НБС Иваново), 11 385 500,00 ₽, назначение {VO60081} «Пополнение брокерского счета ОсОО «Стройтекинвест» по договору b10/1125 от 28.11.25». ПРОВЕДЕНО 18.12.2026. Клиент: Стройтекинвест (Scream 18.12.2026). Синий — приход рублей, заявки/ордера позже.",
-    "calc": null,
-    "sumSource": null,
-    "rowId": "main-000760"
   }
 ]
