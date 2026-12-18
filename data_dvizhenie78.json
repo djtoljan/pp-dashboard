@@ -858,7 +858,7 @@
     "sum": 3845,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Оникс (Движение 78)",
     "costFormula": "3 845,00 + 0,3% + 30 = 3 886,53 USDT",
     "extra": null,
