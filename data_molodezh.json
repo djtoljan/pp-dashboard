@@ -2941,12 +2941,12 @@
     },
     "rowId": "mol-000464",
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": "invoice ST261216-01",
-      "file": "invoice ST261216-01.pdf"
+      "ref": "ORDER",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false,
     "pp_on_exchanger": "853435 / 853436",
     "directToExchanger": true
