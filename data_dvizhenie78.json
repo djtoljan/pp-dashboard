@@ -916,7 +916,7 @@
     "sum": 38000,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": "38 399,00 USDT — settlement 17,12.2026",
     "extra": null,
@@ -926,7 +926,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 38399,
     "notes": "| 17.12.2026 (📨 FINIVEST AI · форвард @jierui01 «Today's settlement amount: 63251USDT»): settlement NEWCONT LOGISTICS — 38 200,00 USD → 38 399,00 USDT; вторая часть 24 852,00 USDT (всего 63 251 USDT). costFormula = 38 399,00. | 📄 17.12.2026 (📨 Заявки и ПП PQ18 BAXS · Order No PQ18-17122602; файл «NEWCONT LOGISTICS LLC-38000USD.pdf») — TRANSFER RECEIPT: Payer PQ18 LIMITED → NEWCONT LOGISTICS LLC (Emirates Islamic Bank PJSC, AE410340003708461275802, счёт 3708461275802, MEBLAEADXXX); Transaction Amount 38 000 USD; Reference FO2612170906000001; Status Processing; Transaction Date 2026-12-17; Remarks «PREPAYMENT FOR CONTAINER PROVISION, INVOICE 1106 DT. 25.11.2026». Распоряжение Scream (msg 26434): повторная оплата NEWCONT 38 000 USD — отдельная строка; первая оплата (INVOICE 1093) — строка 6 (d78-000087, FO2612140924000002, Completed 14.12.2026). ◻️ — ждём EXECUTED.",
     "calc": null,
     "sumSource": {
