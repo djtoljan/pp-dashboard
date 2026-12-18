@@ -855,12 +855,12 @@
   {
     "row": 20,
     "date": "2026-12-18",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 3845,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "Оникс (Движение 78)",
-    "costFormula": null,
+    "costFormula": "3 845,00 + 0,3% + 30 = 3 886,53 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -871,7 +871,29 @@
     "sent_usdt": null,
     "notes": null,
     "calc": null,
-    "sumSource": null,
-    "rowId": "d78-000114"
+    "sumSource": {
+      "source": "order",
+      "ref": "Application for transfer YGL607 (оригинал: input-Application_for_transfer_3_845.00---c9a1ca3e-a4a5-40b1-8986-8a78757189db.docx)",
+      "file": null,
+      "date": "2026-12-18",
+      "docType": "Application for transfer",
+      "docFile": "input-Application_for_transfer_3_845.00---c9a1ca3e-a4a5-40b1-8986-8a78757189db.docx",
+      "docSha256": "556eb639868a10e22bc4403f770e25d2b1415ad7b09ff3126996f1332c48e54b",
+      "claim": "YGL607"
+    },
+    "rowId": "d78-000114",
+    "appLink": {
+      "ref": "INVOICEYGL607 dated Dec 10th,2026",
+      "doc": "input-Application_for_transfer_3_845.00---c9a1ca3e-a4a5-40b1-8986-8a78757189db.docx",
+      "date": "2026-12-18"
+    },
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-18",
+      "ref": "Transfer Receipt FO2612180730000002 (PQ18 LIMITED)",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
