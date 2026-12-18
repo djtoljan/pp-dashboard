@@ -901,8 +901,8 @@
     "date": "2026-12-17",
     "sum": null,
     "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": null,
     "extra": null,
@@ -916,6 +916,14 @@
     "notes": null,
     "calc": null,
     "sumSource": null,
-    "rowId": "d78-000115"
+    "rowId": "d78-000115",
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-17",
+      "ref": "Transfer Receipt FO2612170906000001 (PQ18 LIMITED)",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
