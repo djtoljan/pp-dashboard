@@ -2865,5 +2865,41 @@
     },
     "companyProvisional": false,
     "companyVerified": false
+  },
+  {
+    "row": 77,
+    "date": "2026-12-18",
+    "sum": 45000,
+    "currency": "EUR",
+    "company": "UK",
+    "color": "FFFFFFFF",
+    "clientName": "Джон Рембо",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Proforma 0000000002 от 07.12.2026",
+      "file": null,
+      "date": "2026-12-18",
+      "messageId": "26395"
+    },
+    "rowId": "main-000764",
+    "companySource": {
+      "source": "owner_instruction",
+      "date": "2026-12-18",
+      "ref": null,
+      "messageId": "26395"
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
