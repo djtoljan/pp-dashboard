@@ -3038,7 +3038,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Смарт Агент (Молодёжь)",
-    "costFormula": "3 240,00",
+    "costFormula": "3 163,30 + 0,3% + 30 = 3 202,79",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3047,7 +3047,7 @@
     "vdx_rate": 83.65,
     "received_usdt": 3180.68,
     "sent_usdt": null,
-    "notes": "ПП на VDX №345 от 16.12.2026 (266 330,56 ₽ — номер из документа ПП) | ООО \"Смарт-Агент\" → VDX, 266 330,56 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 📄 17.12.2026 (📨 Молодежь · t16687 · 3 163,3 USD Смарт-Агент, msg 71648/71649, файлы «PI_20261215Invoice.pdf», «Платежное поручение 163408.docx») — PROFORMA INVOICE № 20261215 от 15.12.2026: YIWU QULA CRAFT CO., LTD (4 Floor, Building 2, No 438 Chengdian Road, Yiwu, Zhejiang, China) → PQ18 Limited (18/F, The Center, 99 Queen's Road Central, Hong Kong): акриловые бусины — RW23938 110 × .18 = 569.80; RW23949 110 × .39 = 262.90; RW21985 220 × .95 = 869.00; RW26243 400 × .94 = 1 176.00; YT-31 120 × .38 = 285.60; итого 3 163,30 USD. Платёжное поручение 163408: Beneficiary YIWU QULA CRAFT CO., LTD, JP MORGAN CHASE BANK N.A. (383 Madison Avenue, New York, NY 10179), SWIFT CHASUS33, счёт 20000013042838; Payment details «PAYMENT BY PROFORMA INVOICE NO. 20261215 DD 15.12.2026 FOR STONES»; сумма 3 163,30 USD. Сумма сделки 3 163,30 USD; PQ18 (из инвойса); привязка к прямому платежу VDX ПП №345 (266 330,56 ₽). Расчёт PQ18/XFee: 3 163,30 + 0,3% + 30 = 3 202,79 USDT. | 🧮 18.12.2026 (📨 Заявки и ПП PQ18 BAXS, settlement 87 462 USDT, msg 71899): PQ18-181226 YIWU QULA CRAFT 3 163,30 USD → 3 240 USDT",
+    "notes": "ПП на VDX №345 от 16.12.2026 (266 330,56 ₽ — номер из документа ПП) | ООО \"Смарт-Агент\" → VDX, 266 330,56 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 📄 17.12.2026 (📨 Молодежь · t16687 · 3 163,3 USD Смарт-Агент, msg 71648/71649, файлы «PI_20261215Invoice.pdf», «Платежное поручение 163408.docx») — PROFORMA INVOICE № 20261215 от 15.12.2026: YIWU QULA CRAFT CO., LTD (4 Floor, Building 2, No 438 Chengdian Road, Yiwu, Zhejiang, China) → PQ18 Limited (18/F, The Center, 99 Queen's Road Central, Hong Kong): акриловые бусины — RW23938 110 × .18 = 569.80; RW23949 110 × .39 = 262.90; RW21985 220 × .95 = 869.00; RW26243 400 × .94 = 1 176.00; YT-31 120 × .38 = 285.60; итого 3 163,30 USD. Платёжное поручение 163408: Beneficiary YIWU QULA CRAFT CO., LTD, JP MORGAN CHASE BANK N.A. (383 Madison Avenue, New York, NY 10179), SWIFT CHASUS33, счёт 20000013042838; Payment details «PAYMENT BY PROFORMA INVOICE NO. 20261215 DD 15.12.2026 FOR STONES»; сумма 3 163,30 USD. Сумма сделки 3 163,30 USD; PQ18 (из инвойса); привязка к прямому платежу VDX ПП №345 (266 330,56 ₽). Расчёт PQ18/XFee: 3 163,30 + 0,3% + 30 = 3 202,79 USDT. | 🧮 18.12.2026 (📨 Заявки и ПП PQ18 BAXS, settlement 87 462 USDT, msg 71899): PQ18-181226 YIWU QULA CRAFT 3 163,30 USD → 3 240 USDT | 🧮 18.12.2026: обновлённый settlement 95 370 USDT (msg 71916) без YIWU QULA — возвращена формула PQ18 3 163,30 + 0,3% + 30 = 3 202,79 USDT  | 🧮 2026-12-18 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -3072,7 +3072,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "BAXS settlement 87 462 USDT, msg 71899, 18.12.2026",
+      "ref": "BAXS settlement 95 370 USDT, msg 71916, 18.12.2026 — YIWU QULA исключена из обновлённого расчёта",
       "date": "2026-12-18"
     }
   },
@@ -3263,7 +3263,7 @@
     "vdx_rate": 83.65,
     "received_usdt": 40668.07,
     "sent_usdt": null,
-    "notes": "ПП на VDX №799 от 17.12.2026 (3 405 289,12 ₽ — номер из документа ПП) | ООО «Сенсис» → VDX, 3 405 289,12 ₽. {VO11100} Оплата за товар по Поруч.№9 от 17.12.2026 к Агентскому Договору №9414/BSPB от 20.08.2026, Contract №STC(HK)-SS/BSPB/2024 от 08.11.2024, Invoice ST-2026121605 от 16.12.2026 (≈40 757,50 USD по курсу 83,55). ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 📄 17.12.2026 (📨 Молодежь · t16756 · 40 757,50 USD Сенсис, файл «PI  to PQ18 2026121605 .pdf») — INVOICE 2026121605 от 16.12.2026: Seaory Technology Co., Limited (F1508 Second Phase of Grand Plaza, No.625 Nathan Road, Kowloon, Hong Kong; HSBC, счёт 040846586838, SWIFT HSBC HKH HHKH) → PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK): S26 45 × $465 = $20 925,00; S28 15 × $571,50 = $8 572,50; YMCKO ribbon 400 × $27,50 = $11 000,00; Black ribbon 20 × $13 = $260,00; TOTAL US$40 757,50; 100% T/T Advance. | 📄 17.12.2026 (📨 Молодежь · t16756 · 40 757,50 USD Сенсис, файл «payment order 40 757,5 USD.docx») — PAYMENT ORDER от 17/12/2026: AMOUNT 40 757,50 USD, Payment for invoice 2026121605 dd 16/12/2026, Beneficiary Seaory Technology Co., Limited (HSBC, счёт 040846586838, SWIFT HSBC HKH HHKH), PAYMENT PURPOSE GOODS. Сумма совпадает с инвойсом. Компания PQ18 из инвойса; 🔵→⬜. | 🧮 18.12.2026 (📨 Заявки и ПП PQ18 BAXS, settlement 87 462 USDT, msg 71899): PQ18-181226 Seaory Technology 40 757,50 USD → 40 966 USDT",
+    "notes": "ПП на VDX №799 от 17.12.2026 (3 405 289,12 ₽ — номер из документа ПП) | ООО «Сенсис» → VDX, 3 405 289,12 ₽. {VO11100} Оплата за товар по Поруч.№9 от 17.12.2026 к Агентскому Договору №9414/BSPB от 20.08.2026, Contract №STC(HK)-SS/BSPB/2024 от 08.11.2024, Invoice ST-2026121605 от 16.12.2026 (≈40 757,50 USD по курсу 83,55). ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 📄 17.12.2026 (📨 Молодежь · t16756 · 40 757,50 USD Сенсис, файл «PI  to PQ18 2026121605 .pdf») — INVOICE 2026121605 от 16.12.2026: Seaory Technology Co., Limited (F1508 Second Phase of Grand Plaza, No.625 Nathan Road, Kowloon, Hong Kong; HSBC, счёт 040846586838, SWIFT HSBC HKH HHKH) → PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK): S26 45 × $465 = $20 925,00; S28 15 × $571,50 = $8 572,50; YMCKO ribbon 400 × $27,50 = $11 000,00; Black ribbon 20 × $13 = $260,00; TOTAL US$40 757,50; 100% T/T Advance. | 📄 17.12.2026 (📨 Молодежь · t16756 · 40 757,50 USD Сенсис, файл «payment order 40 757,5 USD.docx») — PAYMENT ORDER от 17/12/2026: AMOUNT 40 757,50 USD, Payment for invoice 2026121605 dd 16/12/2026, Beneficiary Seaory Technology Co., Limited (HSBC, счёт 040846586838, SWIFT HSBC HKH HHKH), PAYMENT PURPOSE GOODS. Сумма совпадает с инвойсом. Компания PQ18 из инвойса; 🔵→⬜. | 🧮 18.12.2026 (📨 Заявки и ПП PQ18 BAXS, settlement 87 462 USDT, msg 71899): PQ18-181226 Seaory Technology 40 757,50 USD → 40 966 USDT | 🧮 18.12.2026 (📨 BAXS settlement 95 370 USDT, msg 71916): PQ18-181226 Seaory Technology 40 757,50 USD → 40 966 USDT",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -3285,7 +3285,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "BAXS settlement 87 462 USDT, msg 71899, 18.12.2026",
+      "ref": "BAXS settlement 95 370 USDT, msg 71916, 18.12.2026",
       "date": "2026-12-18"
     }
   },
@@ -3409,7 +3409,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 17.12.2026 (📨 Молодежь · t13202 · 259 572,00 CNY Роса, файл «Proforma Invoice filteras.docx») — PROFORMA INVOICE (Contract DZGLWXB20260413 от 16.12.2026): Seller Henan Dazhang Filter Equipment Co., Ltd → Buyer PQ18 Limited; пресс-фильтры BAJ50/870-25 2 шт ×  606,06 =  212,12; BMSQ6/450-30U 2 шт × ,33 =  666,67; запчасти  450,30; ИТОГО USD 39 329,09 (≈ 259 572,00 CNY). Банк Shanghai Pudong Development Bank Zhengzhou Branch, SWIFT SPDBCNSH090, счёт 1641 1454 5000 00640. | 📄 17.12.2026 (📨 Молодежь · t13202 · 259 572,00 CNY Роса, файл «PAYMENT_ORDER-filtry.pdf») — PAYMENT ORDER от 17/12/2026: AMOUNT 39 329,09 USD, PAYMENT METHOD SWIFT; Beneficiary HENAN DAZHANG FILTER EQUIPMENT CO., LTD (Yuzhou City, Wuliang Town Economic Development Zone, China), Shanghai Pudong Development Bank Zhengzhou Branch, счёт 1641 1454 5000 00640, SWIFT SPDBCNSH090; назначение «Payment for the goods for invoice DZGLWXB20260413 dd 16.12.2026». Сумма совпадает с проформой. |  | 📄 17.12.2026 (📨 Молодежь · t13202 · 259 572,00 CNY Роса, файл «Purchase Filters.docx») — PURCHASE CONTRACT № DZGLWXB20260413 от 16.12.2026: Seller Henan Dazhang Filter Equipment Co., Ltd (Xiaobin Wei) → Buyer PQ18 Limited (Director Viktor Beseda; RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong; DBS Bank (Hong Kong) Limited, DHBKHKHH, счета 79807119597 USD/CNH/GBP/EUR/JPY/SGD/CAD/AUD/HKD). Поставка EXW, 90 календарных дней с даты полной оплаты; оплата безналичным переводом (расходы на перевод — на Покупателе). Реквизиты продавца: Shanghai Pudong Development Bank Zhengzhou Branch, SWIFT SPDBCNSH090, счёт 1641 1454 5000 00640. Сумма контракта = сумма его инвойсов. | 🧮 18.12.2026 (📨 Заявки и ПП PQ18 BAXS, settlement 87 462 USDT, msg 71899): PQ18-181226 HENAN DAZHANG 39 329,09 USD → 39 532 USDT",
+    "notes": "📄 17.12.2026 (📨 Молодежь · t13202 · 259 572,00 CNY Роса, файл «Proforma Invoice filteras.docx») — PROFORMA INVOICE (Contract DZGLWXB20260413 от 16.12.2026): Seller Henan Dazhang Filter Equipment Co., Ltd → Buyer PQ18 Limited; пресс-фильтры BAJ50/870-25 2 шт ×  606,06 =  212,12; BMSQ6/450-30U 2 шт × ,33 =  666,67; запчасти  450,30; ИТОГО USD 39 329,09 (≈ 259 572,00 CNY). Банк Shanghai Pudong Development Bank Zhengzhou Branch, SWIFT SPDBCNSH090, счёт 1641 1454 5000 00640. | 📄 17.12.2026 (📨 Молодежь · t13202 · 259 572,00 CNY Роса, файл «PAYMENT_ORDER-filtry.pdf») — PAYMENT ORDER от 17/12/2026: AMOUNT 39 329,09 USD, PAYMENT METHOD SWIFT; Beneficiary HENAN DAZHANG FILTER EQUIPMENT CO., LTD (Yuzhou City, Wuliang Town Economic Development Zone, China), Shanghai Pudong Development Bank Zhengzhou Branch, счёт 1641 1454 5000 00640, SWIFT SPDBCNSH090; назначение «Payment for the goods for invoice DZGLWXB20260413 dd 16.12.2026». Сумма совпадает с проформой. |  | 📄 17.12.2026 (📨 Молодежь · t13202 · 259 572,00 CNY Роса, файл «Purchase Filters.docx») — PURCHASE CONTRACT № DZGLWXB20260413 от 16.12.2026: Seller Henan Dazhang Filter Equipment Co., Ltd (Xiaobin Wei) → Buyer PQ18 Limited (Director Viktor Beseda; RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong; DBS Bank (Hong Kong) Limited, DHBKHKHH, счета 79807119597 USD/CNH/GBP/EUR/JPY/SGD/CAD/AUD/HKD). Поставка EXW, 90 календарных дней с даты полной оплаты; оплата безналичным переводом (расходы на перевод — на Покупателе). Реквизиты продавца: Shanghai Pudong Development Bank Zhengzhou Branch, SWIFT SPDBCNSH090, счёт 1641 1454 5000 00640. Сумма контракта = сумма его инвойсов. | 🧮 18.12.2026 (📨 Заявки и ПП PQ18 BAXS, settlement 87 462 USDT, msg 71899): PQ18-181226 HENAN DAZHANG 39 329,09 USD → 39 532 USDT | 🧮 18.12.2026 (📨 BAXS settlement 95 370 USDT, msg 71916): PQ18-181226 HENAN DAZHANG 39 329,09 USD → 39 532 USDT",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -3429,7 +3429,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "BAXS settlement 87 462 USDT, msg 71899, 18.12.2026",
+      "ref": "BAXS settlement 95 370 USDT, msg 71916, 18.12.2026",
       "date": "2026-12-18"
     }
   },
