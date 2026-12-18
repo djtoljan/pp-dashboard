@@ -3819,7 +3819,7 @@
     "sum": 156,
     "currency": "USD",
     "company": "Z SOURCE",
-    "color": "FF4FC3F7",
+    "color": "FFFF0000",
     "clientName": "Вилог",
     "costFormula": "156,00 + 0,3% + 30 = 186,47",
     "extra": null,
