@@ -4190,5 +4190,69 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 107,
+    "date": "2026-12-18",
+    "sum": 92592.59,
+    "currency": "EUR",
+    "company": "KIRANA GLOBAL HUB",
+    "color": "FFFFFFFF",
+    "clientName": "Акварайм (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "📄 18.12.2026 (📨 Молодежь · t16967 · 92 592,59 EUR Акварайм, файлы «ST261218-01 - Fujia 92 592,59 EUR.pdf» и «PAYMENT_ORDER FJ 18122026 92 592,59 EUR.docx») — PROFORMA INVOICE ST261218-01 от 18.12.2026: Issued to PT KIRANA GLOBAL HUB (Jalan Subak Sari 13, Desa/Kelurahan Tibubeneng, Kec. Kuta Utara, Kab. Badung, Provinsi Bali), Seller Fujia Automat Limited (305-7, Laford Centre, 838 Lai Chi Kok Road, Cheung Sha Wan, Kowloon, Hong Kong); Semi-Assembled STRO Skid Parts (производитель Xiamen Jiarong Technology Corp., Ltd.), 1 × 92 592,59 EUR = 92 592,59 EUR (в строке TOTAL документа опечатка «USD», валюта колонки и подписи — EUR). PAYMENT ORDER FJ 18122026 (дата в документе 18/12/2025): Amount 92 592,59 EUR; Beneficiary Fujia Automat Limited, Citibank, N.A., Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central, HKG), счёт 390205798, SWIFT CITIHKHX (bank code 006, branch 391); payment purpose «Payment for inv ST261218-01 dd 18.12.2026». Компания KIRANA GLOBAL HUB (Issued to / Buyer инвойса) → ⬜. ⚠️ № инвойса ST261218-01 совпадает с r100 (Кристалл Джет, 23 792,31 USD, Airport services and refueling) — отдельная сделка (другой клиент, сумма, товар), строка создана с --allow-same-sum. Расчёт ждёт кросс-курс оператора.",
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PROFORMA INVOICE ST261218-01 от 18.12.2026 (Fujia Automat Limited → PT KIRANA GLOBAL HUB), 92 592,59 EUR; PAYMENT_ORDER FJ 18122026",
+      "file": "ST261218-01 - Fujia 92 592",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000503",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "ST261218-01 (Fujia Automat)",
+      "file": "ST261218-01 - Fujia 92 592"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
+  },
+  {
+    "row": 108,
+    "date": "2026-12-18",
+    "sum": 89814.81,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Акварайм (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PAYMENT_ORDER OK 18.12.2026 89 814,81 EUR — invoice OKZS18122026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000504"
   }
 ]
