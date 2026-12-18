@@ -869,7 +869,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 18.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «ANJI CAZEN HARDWARE FACTORY LIMITED-3845USD (1).pdf») — ПОВТОРНАЯ TRANSFER RECEIPT: Payer PQ18 LIMITED → ANJI CAZEN HARDWARE FACTORY LIMITED (PING AN BANK, OSA15000106801319, SZDBCNBS); 3 845 USD; Reference FO2612180730000002; Status Processing; 2026-12-18; PAYMENT FOR INVOICE YGL607. Распоряжение Scream (msg 26434): вторая оплата — создана отдельная строка. Первая оплата — строка 14 (d78-000102, FO2612161005000002, Completed 16.12.2026, ПП Almeno №787). ◻️ — ждём EXECUTED.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -899,12 +899,12 @@
   {
     "row": 21,
     "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
+    "sum": 38000,
+    "currency": "USD",
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": null,
+    "costFormula": "38 399,00 USDT — settlement 17,12.2026",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -913,9 +913,18 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "| 17.12.2026 (📨 FINIVEST AI · форвард @jierui01 «Today's settlement amount: 63251USDT»): settlement NEWCONT LOGISTICS — 38 200,00 USD → 38 399,00 USDT; вторая часть 24 852,00 USDT (всего 63 251 USDT). costFormula = 38 399,00. | 📄 17.12.2026 (📨 Заявки и ПП PQ18 BAXS · Order No PQ18-17122602; файл «NEWCONT LOGISTICS LLC-38000USD.pdf») — TRANSFER RECEIPT: Payer PQ18 LIMITED → NEWCONT LOGISTICS LLC (Emirates Islamic Bank PJSC, AE410340003708461275802, счёт 3708461275802, MEBLAEADXXX); Transaction Amount 38 000 USD; Reference FO2612170906000001; Status Processing; Transaction Date 2026-12-17; Remarks «PREPAYMENT FOR CONTAINER PROVISION, INVOICE 1106 DT. 25.11.2026». Распоряжение Scream (msg 26434): повторная оплата NEWCONT 38 000 USD — отдельная строка; первая оплата (INVOICE 1093) — строка 6 (d78-000087, FO2612140924000002, Completed 14.12.2026). ◻️ — ждём EXECUTED.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Application for transfer 38000 (оригинал: Application_for_transfer_38_000_00---7512622f-8628-41f3-b664-2ed68949303c.docx)",
+      "file": null,
+      "date": "2026-12-18",
+      "docType": "Application for transfer",
+      "docFile": "input-Application_for_transfer_38_000_00---7512622f-8628-41f3-b664-2ed68949303c.docx",
+      "docSha256": "ec690dc2f3d762e0cbfb08c48368fab682b3a41199d1e95ecfc217ad7f06b3b8",
+      "claim": "1093"
+    },
     "rowId": "d78-000115",
     "companySource": {
       "source": "order",
@@ -924,6 +933,11 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "appLink": {
+      "ref": "prepayment container provision INVOICE 1093 Dt. 24.11.2026",
+      "doc": "input-Application_for_transfer_38_000_00---7512622f-8628-41f3-b664-2ed68949303c.docx",
+      "date": "2026-12-18"
+    }
   }
 ]
