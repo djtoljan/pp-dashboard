@@ -3808,5 +3808,33 @@
     "rowId": "mol-000493",
     "pp_on_exchanger": "727",
     "directToExchanger": true
+  },
+  {
+    "row": 99,
+    "date": "2026-12-18",
+    "sum": 544000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Акварайм (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Proforma BS1-26.03.13 от 18.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000494"
   }
 ]
