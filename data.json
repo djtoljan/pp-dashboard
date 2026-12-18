@@ -3025,5 +3025,41 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000767"
+  },
+  {
+    "row": 81,
+    "date": "2026-12-18",
+    "sum": 110000,
+    "currency": "CNY",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "ООО «ВТС»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "DML-26011118A",
+      "file": "От поставщика PI CW14 2611 2200set (1) (1).xls",
+      "date": "2026-11-18",
+      "messageId": null
+    },
+    "rowId": "main-000768",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-11-18",
+      "ref": "DML-26011118A",
+      "file": "От поставщика PI CW14 2611 2200set (1) (1).xls"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
