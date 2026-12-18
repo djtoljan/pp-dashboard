@@ -4232,8 +4232,8 @@
     "date": "2026-12-18",
     "sum": 89814.81,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
     "costFormula": null,
     "extra": null,
@@ -4244,7 +4244,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 18.12.2026 (📨 Молодежь · t16971 · 89 814,81 EUR Акварайм, файл «PAYMENT_ORDER OK 18.12.2026 89 814,81 EUR.docx») — PAYMENT ORDER от 18/12/2026: Amount 89 814,81 EUR; Beneficiary OK TEKNİK RULMAN ANONİM ŞİRKETİ (HALİL RIFAT PAŞA MAH. YÜZER HAVUZ SK. PERPA TİC MER A BLOK NO: 1 İÇ KAPI NO: 566 ŞİŞLİ/ İSTANBUL), Kuveyt Türk Katılım Bankası A.Ş. (PERPA ŞUBESİ; Perpa Ticaret Merkezi A Blok Kat: 5 No:290/A Okmeydanı ŞİŞLİ / İstanbul), EURO IBAN TR350020500009958388800103, SWIFT KTEFTRISXXX; payment purpose «invoice No OKZS18122026». Компания-плательщик не названа → 🔴, ждём инвойс OKZS18122026.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4253,6 +4253,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000504"
+    "rowId": "mol-000504",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "OKZS18122026",
+      "file": "Ok Teknik OKZS18122026 89 814,81 EUR.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
