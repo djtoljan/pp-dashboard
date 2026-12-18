@@ -3773,6 +3773,30 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
+    "sent_rubles_vdx": 320139.5,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №726 от 17.12.2026 (320 139,50 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_726.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №726 от 17.12.2026 ИСПОЛНЕНО 18:03:32 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 320 139,50 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-106-SHR-C2C20261217010M-1 от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX.",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "mol-000492",
+    "pp_on_exchanger": "726",
+    "directToExchanger": true
+  },
+  {
+    "row": 98,
+    "date": "2026-12-17",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
@@ -3781,6 +3805,6 @@
     "notes": null,
     "calc": null,
     "sumSource": null,
-    "rowId": "mol-000492"
+    "rowId": "mol-000493"
   }
 ]
