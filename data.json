@@ -2794,8 +2794,8 @@
     "statementRef": null,
     "sent_rubles_vdx": 867435.84,
     "exchange_to": "Almeno",
-    "vdx_rate": null,
-    "received_usdt": null,
+    "vdx_rate": 83.45,
+    "received_usdt": 10394.68,
     "sent_usdt": null,
     "notes": "ПП на Almeno №795 от 17.12.2026 (867 435,84 ₽ — номер из документа ПП) | Выписка АО АКИБ «ПОЧТОБАНК» 17.12.2026 (счёт 40807810100157518600): ПП №3016 от ООО «Европласт-Енисейпром» 859 063,51 ₽ {VO11200} — оплата по импортному контракту 001-ENS-001, Поручение №2; ПП №3017 8 372,33 ₽ {VO21100} — комиссия агента. Итого Кт 867 435,84 ₽. | 💸 17.12.2026 (📨 Отправки рублей ПП.): с Блэкшарк (Почтабанк) на АЛЬМЕНО 867 435,84 ₽, за клапана, заявка 149, ООО ЕВРОПЛАСТ-ЕНИСЕЙПРОМ (вход 17.12.26). sent_rubles_vdx = 867 435,84 (тело 859 063,51 + агентские 8 372,33), exchange_to = Almeno. | | 💸 17.12.2026 (📨 Отправки рублей ПП., файл «пп 795.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №795 от 17.12.2026 ИСПОЛНЕНО 17.12.2026 (АО АКИБ «ПОЧТОБАНК» г. Пермь, ЭП ПОДЛИННА): ОсОО «Блэкшарк Трейд» (ИНН 9909705614, сч. 40807810100157518600) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, АО БАНК «ЕРМАК», сч. 40807810700300000030), 867 435,84 ₽ {VO60081} «Оплата по агент.дог. № AL16062026-8 от 16.06.2026, согл. заяв.149 от 17.12.2026 за клапана. НДС не облагается». Подтверждает отправку на Альмено 867 435,84 ₽ (sent_rubles_vdx = 867435.84, exchange_to = Almeno).",
     "calc": null,
@@ -2807,7 +2807,11 @@
       "messageId": null
     },
     "rowId": "main-000753",
-    "pp_on_exchanger": "795"
+    "pp_on_exchanger": "795",
+    "vdxRateSource": {
+      "kind": "scream-file",
+      "ref": "input-almeno-18_12---b083474c-af17-470e-8e54-fbb601c0351c.xlsx (стр. 3, курс 83.45)"
+    }
   },
   {
     "row": 74,
@@ -2859,8 +2863,8 @@
     "statementRef": null,
     "sent_rubles_vdx": 272488.9,
     "exchange_to": "Almeno",
-    "vdx_rate": null,
-    "received_usdt": null,
+    "vdx_rate": 83.45,
+    "received_usdt": 3265.3,
     "sent_usdt": null,
     "notes": "ПП на Almeno №262 от 17.12.2026 (272 488,90 ₽ — номер из документа ПП) | 📄 17.12.2026 (📨 ООО Евроимпорт запад - Fininvest/ЭТБ, файл «INV-001030.pdf») — INVOICE INV-001030 от 2026-12-10: Seller Mamut Logistics S.L. (Calle Maldonado 4 Bajo Torrevieja Alicante, ES 03181, Company code B10746329, VAT ESB10746329, Banco Santander, счёт ES65 0049 2995 5125 1418 2116) → Buyer DE-CONSTRUCTING, S. R. O. (Farska 1342/50, 949 01 Nitra, SK, Company code 57 801 339, VAT SK2123190784); Route Poland–Netherlands; Payment term 2026-12-17; итого 2 900,00 EUR. Совпадает с Поручением №5 от 17.12.2026 (2 900 EUR, INV-001030). | 📄 17.12.2026 повторно (📨 ООО Евроимпорт запад - Fininvest/ЭТБ, файл «Поручение_№5_подписано_на_двух_листах_2.pdf») — обновлённое Поручение №5 (2 стр.): 2 900,00 EUR по инвойсу INV-001030 от 10.12.2026 (исправлено: ранее в первом варианте — фактура №30260003 от 17.11.2026); получатель Mamut Logistics S.L., маршрут Poland–Netherlands. Дубль по реквизитам — строка r75 уже заведена. | 📄 17.12.2026 (📨 ООО Евроимпорт запад - Fininvest/ЭТБ, файл «EUROIMPORT ZAPAD LLC_INV-001030 dated 17.11.26.pdf») — второй вариант INVOICE Proforma INV-001030 от 2026-12-10: Seller Mamut Logistics S.L. → Buyer EUROIMPORT ZAPAD LLC (в первом варианте Buyer DE-CONSTRUCTING, S.R.O. — компания De Construct); сумма 2 900,00 EUR, Cargo Forwarding Poland–Netherlands, 100% prepayment. Дубль по номеру и сумме; строка r75 не дублируется. |  | 🏦 Выписка МОСКОВСКИЙ ФКБ «ЭНЕРГОТРАНСБАНК» (АО) 17.12.2026, счёт 40807810200000034895 (ОсОО «Блэкшарк Трейд», ИНН 9909705614): ПП №70 от 17.12.2026 — ООО «Евроимпорт Запад» (ИНН 3906373173) → 260 594,00 ₽ {VO21100} «Перечисление по Поручению №5 от 17.12.2026 согласно Агентского договора №20-07/26 от 20.07.2026, по Инвойсу №INV-001030 от 10.12.2026 за экспедирование грузов»; ПП №71 — агентское вознаграждение 13 806,98 ₽ {VO21100}. Банк.ор. №5782791 — комиссия 912,08 ₽ {VO80050}. Итого Кт 274 400,98 ₽. rubles_received = 260594.00 / 13806.98. |  | 📄 17.12.2026 (📨 ООО Евроимпорт запад - Fininvest/ЭТБ, файл «INV-001030-signed.pdf») — подписанный INVOICE INV-001030 от 2026-12-10 (Seller Mamut Logistics S.L. → Buyer DE-CONSTRUCTING, S. R. O., Farska 1342/50, 949 01 Nitra, SK; Route Poland–Netherlands; Payment term 2026-12-17; итого 2 900,00 EUR). Тот же счёт, что и ранее; дубль по номеру и сумме. |  | 💸 17.12.2026 (📨 Отправки рублей ПП.) — с Блэкшарк (Энерготранс) на АЛЬМЕНО 272 488,90 ₽, назначение «за экспедирование грузов», заявка 150, ООО Евроимпорт Запад (вход 17.12.26). sent_rubles_vdx = 272 488,90, exchange_to = Альмено. | | 💸 17.12.2026 (📨 Отправки рублей ПП., файл «payment-262.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №262 от 17.12.2026, ИСПОЛНЕНО 17.12.2026 штампом МОСКОВСКИЙ ФКБ «ЭНЕРГОТРАНСБАНК» (АО), ЭП Палий К.К.: ОсОО «Блэкшарк Трейд» (ИНН 9909705614, сч. 40807810200000034895) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, АО БАНК «ЕРМАК», сч. 40807810700300000030), 272 488,90 ₽ {VO60081} «Оплата по агент.дог. № AL16062026-8 от 16.06.2026, согл. заяв. 150 от 17.12.2026 за экспедирование грузов». Без НДС. Подтверждает отправку на Альмено 272 488,90 ₽ (sent_rubles_vdx = 272488.9, exchange_to = Almeno). |  | 📄 18.12.2026 (📨 Ордера и Расчеты !, Payment from EU❗️, msg 71974, файл «INV 2 900,00 EUR.pdf») — ОРДЕР: Payment from EU; Beneficiary Mamut Logistics S.L. (Calle Maldonado 4 Bajo, Torrevieja, Alicante, ES 03181); Banco Santander, S.A., IBAN ES65 0049 2995 5125 1418 2116, SWIFT BSCHESMMXXX; payment details invoice INV-001030 dd 10.12.26; 2 900,00 EUR; OUR. Тот же счёт INV-001030 от 10.12.2026 (Seller Mamut Logistics S.L., Company code B10746329, VAT ESB10746329; Route Poland–Netherlands; 1 × 2 900,00 €). Компания-плательщик EU (по ордеру; прецедент 19.10.2026 main-000332). | 🧮 18.12.2026 (📨 Ордера и Расчеты !, msg 71982, Scream: «0.5+80»): формула EU 0,5% + 80: (2 900 × 1,005 + 80) × 1,07129 = 3 207,98 USDT (курс XE EUR/USD 1,07129 от 17.12.2026 20:41).",
     "calc": null,
@@ -2880,7 +2884,11 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "pp_on_exchanger": "262"
+    "pp_on_exchanger": "262",
+    "vdxRateSource": {
+      "kind": "scream-file",
+      "ref": "input-almeno-18_12---b083474c-af17-470e-8e54-fbb601c0351c.xlsx (стр. 4, курс 83.45)"
+    }
   },
   {
     "row": 76,
@@ -3043,7 +3051,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 18.12.2026 (📨 ВТС · t9702 · 110 000,00 CNY / заявка 79798, файл «От поставщика PI CW14 2611 2200set (1) (1).xls») — INVOICE DML-26011118A от 18.11.2026: Seller YANGJIANG DAMINGLI INDUSTRY AND TRADE CO., LTD (Building 29, Zone A4, Wanyang Zhongchuangcheng Phase I, Baisha Town, Jiangcheng District, Yangjiang City, Guangdong, China; TEL +86 18023877734; kevin.rm@foxmail.com) → Buyer Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong); CW14 14 pcs silicone utensils set — Beige 1000, White 600, Grey 300, Black 300 — 2 200 SET × 50,00 CNY = 110 000,00 CNY; EXW; PAYMENT TERM: FULL PAYMENT BEFORE SHIPMENT; DELIVERY TIME: 20 dec 2026; 10 set/ctn. Бенефициар: YANGJIANG DAMINGLI INDUSTRY AND TRADE CO., LTD, CHINA CONSTRUCTION BANK BEIJING, SWIFT PCBCCNBJXXX, A/C 44050175860800001997. Заявка 79798 (ВТС). Компания Z SOURCE (Buyer инвойса) → ⬜; расчёт от Scream.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
