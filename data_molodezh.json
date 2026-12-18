@@ -4136,7 +4136,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 18.12.2026 (📨 Молодежь · t16959 · 104 000,00 EUR Акварайм, файл «PAYMENT_ORDER SM 18.12.2026 104 000,00 EUR.docx») — PAYMENT ORDER (дата в документе 18/11/2026): Amount 104 000,00 EUR; Beneficiary SMARTSISTEMS PTE. LTD. (16 Raffles Quay #33-03 Hong Leong Building, Singapore, 048581), Citibank, N.A., Hong Kong Branch (49th Floor, Champion Tower, 3 Garden Road, Central, HKG), счёт 390205005 (код банка 006, филиал 391), SWIFT CITIHKHXXXX; payment purpose «invoice No SM261218-01». | 📄 18.12.2026 (файл «inv SM261218-01 - Smart 104 000 EUR.docx») — PROFORMA INVOICE № SM261218-01 от 18.12.2026: Sender Z SOURCE LIMITED (RM 509, 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL), Recipient SMARTSISTEMS PTE. LTD. (UEN 201828649R); Semi-Assembled STRO Skid Parts (производитель Xiamen Jiarong Technology Corp., Ltd.), 1 × 104 000,00 EUR = 104 000,00 EUR. Компания Z SOURCE (Sender инвойса) → ⬜; расчёт ждёт кросс-курс оператора.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -4154,5 +4154,33 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 106,
+    "date": "2026-12-18",
+    "sum": 120706.06,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Акварайм (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PAYMENT_ORDER SM 18.12.2026 120 706,06 EUR — invoice SM261218-02",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000502"
   }
 ]
