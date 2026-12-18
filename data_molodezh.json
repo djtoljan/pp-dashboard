@@ -4160,8 +4160,8 @@
     "date": "2026-12-18",
     "sum": 120706.06,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
     "costFormula": null,
     "extra": null,
@@ -4181,6 +4181,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000502"
+    "rowId": "mol-000502",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "SM261218-02",
+      "file": "inv SM261218-02 - Smart 120 706,06 EUR.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
