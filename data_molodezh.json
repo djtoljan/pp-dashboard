@@ -2834,7 +2834,11 @@
       "file": "6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r70 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 71,
@@ -2875,7 +2879,11 @@
       "file": "6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r71 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 72,
@@ -2954,6 +2962,10 @@
     "costSourceRef": {
       "ref": "Q8-142 msg 71901, 18.12.2026",
       "date": "2026-12-18"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r73 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -2991,7 +3003,11 @@
       "file": "Inv.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r74 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 75,
@@ -3028,7 +3044,11 @@
       "file": "Инвойс_мебель_PI_for_beside_table_and_coffee_table20261211.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r75 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 76,
@@ -3074,6 +3094,10 @@
     "costSourceRef": {
       "ref": "Scream 18.12.2026 msg 26382 — XFee BONBILL O2133809406868062208484, формула PQ18",
       "date": "2026-12-18"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r76 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -3107,7 +3131,11 @@
     "directPpKey": "347|2026-12-16|ооо \"смарт-агент\"|40807810500000015710",
     "directPayer": "ООО \"Смарт-Агент\"",
     "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000468"
+    "rowId": "mol-000468",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r77 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 78,
@@ -3137,7 +3165,11 @@
     },
     "rowId": "mol-000471",
     "pp_on_exchanger": "723",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r78 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 79,
@@ -3178,7 +3210,11 @@
       "file": "Consol invoice.#99.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r79 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 80,
@@ -3211,7 +3247,11 @@
     "directPpKey": "205|2026-12-17|ооо \"абипа кастомс\"|40807810500000015710",
     "directPayer": "ООО \"АБИПА КАСТОМС\"",
     "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000473"
+    "rowId": "mol-000473",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r80 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 81,
@@ -3244,7 +3284,11 @@
     "directPpKey": "204|2026-12-17|ооо \"абипа кастомс\"|40807810500000015710",
     "directPayer": "ООО \"АБИПА КАСТОМС\"",
     "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000474"
+    "rowId": "mol-000474",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r81 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 82,
@@ -3287,6 +3331,10 @@
     "costSourceRef": {
       "ref": "BAXS settlement 95 370 USDT, msg 71916, 18.12.2026 — верный расчёт (Scream msg 26371)",
       "date": "2026-12-18"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r82 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -3317,7 +3365,11 @@
     },
     "rowId": "mol-000477",
     "pp_on_exchanger": "800",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r83 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 84,
@@ -3360,6 +3412,10 @@
     "costSourceRef": {
       "ref": "BAXS-Zsource settlement 41 174 USDT, msg 71904, 18.12.2026",
       "date": "2026-12-18"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r84 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -3390,7 +3446,11 @@
     },
     "rowId": "mol-000479",
     "pp_on_exchanger": "802",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r85 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 86,
@@ -3754,7 +3814,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №725 от 17.12.2026 (93 088,98 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_725.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №725 от 17.12.2026 ИСПОЛНЕНО 17:14:36 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 93 088,98 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-105-SHR-C2C20261216009M от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX.",
+    "notes": "ПП на VDX №725 от 17.12.2026 (93 088,98 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_725.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №725 от 17.12.2026 ИСПОЛНЕНО 17:14:36 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 93 088,98 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-105-SHR-C2C20261216009M от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX. |  | 📄 18.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файлы «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf» и «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd..docx») — PROFORMA INVOICE SHR-C2C20261215008M от 16.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing); Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); позиции: 1) S5735-S48P4xe-v2 with power module 1 × 1075 = 1075; 2) S5755-H24UN4Y2CZ 1 × 1835 = 1835; 3) AirEngine 6776-57T 3 × 534 = 1602; 4) PAC600S56-EB 2 × 130 = 260; 5) 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License (1 AP) 3 × 52 = 156; TOTAL $4 928. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. Доля строки: поз. 1 — 1 075 USD (ПП №725: 93 088,98 ₽ ÷ 86,5944 = 1 075 USD).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -3792,7 +3852,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №726 от 17.12.2026 (320 139,50 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_726.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №726 от 17.12.2026 ИСПОЛНЕНО 18:03:32 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 320 139,50 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-106-SHR-C2C20261217010M-1 от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX.",
+    "notes": "ПП на VDX №726 от 17.12.2026 (320 139,50 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_726.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №726 от 17.12.2026 ИСПОЛНЕНО 18:03:32 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 320 139,50 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-106-SHR-C2C20261217010M-1 от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX. |  | 📄 18.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файлы «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf» и «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd..docx») — PROFORMA INVOICE SHR-C2C20261215008M от 16.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing); Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); позиции: 1) S5735-S48P4xe-v2 with power module 1 × 1075 = 1075; 2) S5755-H24UN4Y2CZ 1 × 1835 = 1835; 3) AirEngine 6776-57T 3 × 534 = 1602; 4) PAC600S56-EB 2 × 130 = 260; 5) 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License (1 AP) 3 × 52 = 156; TOTAL $4 928. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. Доля строки: поз. 2–4 — 3 697 USD (ПП №726: 320 139,50 ₽ ÷ 86,5944 = 3 697 USD).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -3830,7 +3890,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №727 от 17.12.2026 (13 508,72 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_727.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №727 от 17.12.2026 ИСПОЛНЕНО 20:18:34 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 13 508,72 ₽ {VO21100} «Оплата за лицензию по инвойсу ENT-106-SHR-C2C20261217010M-2 от 17.12.2026, по курсу 86,5944, договор NZDLWL120525-A-USD от 12.05.2025», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX.",
+    "notes": "ПП на VDX №727 от 17.12.2026 (13 508,72 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_727.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №727 от 17.12.2026 ИСПОЛНЕНО 20:18:34 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 13 508,72 ₽ {VO21100} «Оплата за лицензию по инвойсу ENT-106-SHR-C2C20261217010M-2 от 17.12.2026, по курсу 86,5944, договор NZDLWL120525-A-USD от 12.05.2025», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX. |  | 📄 18.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файлы «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf» и «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd..docx») — PROFORMA INVOICE SHR-C2C20261215008M от 16.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing); Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); позиции: 1) S5735-S48P4xe-v2 with power module 1 × 1075 = 1075; 2) S5755-H24UN4Y2CZ 1 × 1835 = 1835; 3) AirEngine 6776-57T 3 × 534 = 1602; 4) PAC600S56-EB 2 × 130 = 260; 5) 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License (1 AP) 3 × 52 = 156; TOTAL $4 928. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. Доля строки: поз. 5 (лицензия) — 156 USD (ПП №727: 13 508,72 ₽ ÷ 86,5944 = 156 USD).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -3882,67 +3942,42 @@
   {
     "row": 100,
     "date": "2026-12-18",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 23792.31,
+    "currency": "USD",
+    "company": "KIRANA GLOBAL HUB",
+    "color": "FFFF0000",
     "clientName": "Кристалл Джет (Молодёжь)",
     "costFormula": null,
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": 1033542.76,
+    "sent_rubles_vdx": "1033542.76 / 980111.46",
     "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №853440 от 18.12.2026 (1 033 542,76 ₽ — номер из документа ПП) | ООО \"Кристалл Джет\" → VDX, 1 033 542,76 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 📩 18.12.2026 (подпись группы: 📨 Молодежь · t16910 · 23 792,31 USD Кристалл) — сумма сделки 23 792,31 USD (из сообщения группы); заявки/инвойса пока нет — 🔵, ждём документ. ПП №853440 — 1 033 542,76 ₽ (часть).",
+    "notes": "ПП на VDX №853440 от 18.12.2026 (1 033 542,76 ₽ — номер из документа ПП) | ООО \"Кристалл Джет\" → VDX, 1 033 542,76 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 📩 18.12.2026 (подпись группы: 📨 Молодежь · t16910 · 23 792,31 USD Кристалл) — сумма сделки 23 792,31 USD (из сообщения группы); заявки/инвойса пока нет — 🔵, ждём документ. ПП №853440 — 1 033 542,76 ₽ (часть). | r101: ПП на VDX №853439 от 18.12.2026 (980 111,46 ₽ — номер из документа ПП) | ООО \"Кристалл Джет\" → VDX, 980 111,46 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 📩 18.12.2026 (подпись группы: 📨 Молодежь · t16910 · 23 792,31 USD Кристалл) — сумма сделки 23 792,31 USD (из сообщения группы); заявки/инвойса пока нет — 🔵, ждём документ. ПП №853439 — 980 111,46 ₽ (часть). | 🔗 2026-12-18 (Scream: «Сделка Кристалл Джет 23 792,31 USD: два ПП на Р3 Лимитед (853440 1 033 542,76 ₽ + 853439 980 111,46 ₽) — один PAYMENT_ORDER 18122026 / invoice ST261218-01; слить в одну строку») — строки 101 объединены с этой: sum = null null; rubles_received = null; sent_rubles_vdx = 1033542.76 / 980111.46; цвет = 🔵 (row 100 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000495-mol-000496_2026-12-18.json.",
     "calc": null,
     "sumSource": {
-      "source": "pp",
-      "ref": "853440",
-      "file": "input-Р3_Лимитед_853440_261218_135550---41d11e1d-a640-46ec-b394-564a43ac0dbe.pdf",
-      "date": "2026-12-18",
+      "source": "order",
+      "ref": "PAYMENT_ORDER 18122026 от 18/12/2026 — AMOUNT 23 792,31 USD, invoice No ST261218-01, FUJIA AUTOMAT LIMITED",
+      "file": null,
+      "date": null,
       "messageId": null
     },
     "directToExchanger": true,
-    "pp_on_exchanger": "853440",
+    "pp_on_exchanger": "853440 / 853439",
     "directPpKey": "853440|2026-12-18|ооо \"кристалл джет\"|40807810500000015710",
     "directPayer": "ООО \"Кристалл Джет\"",
     "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000495"
-  },
-  {
-    "row": 101,
-    "date": "2026-12-18",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Кристалл Джет (Молодёжь)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 980111.46,
-    "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №853439 от 18.12.2026 (980 111,46 ₽ — номер из документа ПП) | ООО \"Кристалл Джет\" → VDX, 980 111,46 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 📩 18.12.2026 (подпись группы: 📨 Молодежь · t16910 · 23 792,31 USD Кристалл) — сумма сделки 23 792,31 USD (из сообщения группы); заявки/инвойса пока нет — 🔵, ждём документ. ПП №853439 — 980 111,46 ₽ (часть).",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "853439",
-      "file": "input-Р3_Лимитед_853439_261218_135536---a6f6efde-f359-4d30-8c1c-7bf71bee9136.pdf",
+    "rowId": "mol-000495",
+    "companySource": {
+      "source": "invoice",
       "date": "2026-12-18",
-      "messageId": null
+      "ref": "ST261218-01",
+      "file": "invoice ST261218-01.pdf"
     },
-    "directToExchanger": true,
-    "pp_on_exchanger": "853439",
-    "directPpKey": "853439|2026-12-18|ооо \"кристалл джет\"|40807810500000015710",
-    "directPayer": "ООО \"Кристалл Джет\"",
-    "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000496"
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
