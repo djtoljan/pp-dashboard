@@ -4118,5 +4118,41 @@
     "directPayer": "ООО \"Смарт-Агент\"",
     "directPayeeAccount": "40807810500000015710",
     "rowId": "mol-000500"
+  },
+  {
+    "row": 105,
+    "date": "2026-12-18",
+    "sum": 104000,
+    "currency": "EUR",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Акварайм (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "inv SM261218-01 — PROFORMA INVOICE SM261218-01 от 18.12.2026 (104 000,00 EUR), Payment Order 18.12.2026",
+      "file": "inv SM261218-01 - Smart 104 000 EUR.docx",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000501",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "SM261218-01",
+      "file": "inv SM261218-01 - Smart 104 000 EUR.docx"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
