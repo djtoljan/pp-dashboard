@@ -675,7 +675,7 @@
     "date": "2026-12-17",
     "sum": 11044.17,
     "currency": "USD",
-    "company": "Q8 Group Limited",
+    "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Q8 Group Limited",
     "costFormula": "11 044,17 + 0,3% + 30 = 11 107,30",
@@ -700,11 +700,12 @@
     "companySource": {
       "source": "invoice",
       "date": "2026-12-17",
-      "ref": "INV-17122026-01 dd 17.12.2026",
-      "file": "EBF_Invoice_11044_17_USD_17-12-2026.pdf"
+      "ref": "INV-17122026-01",
+      "file": "EBF Invoice INV-17122026-01 11044.17 USD PQ18.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "calcStale": true
   },
   {
     "row": 20,
