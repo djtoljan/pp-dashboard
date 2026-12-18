@@ -3988,12 +3988,12 @@
   {
     "row": 101,
     "date": "2026-12-18",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 13967,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "13 967,00 + 0,3% + 30 = 14 038,90 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4004,10 +4004,24 @@
     "sent_usdt": null,
     "notes": "ПП на VDX №730 от 18.12.2026 (1 183 693,47 ₽ — номер из документа ПП) | 🏦 18.12.2026 (📨 Молодежь · t16943 · 13 967 USD welog, файл «rpp_730.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №730 от 18.12.2026 ИСПОЛНЕНО 18.12.2026 в 16:52:18 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 1 183 693,47 ₽ {VO11100} «Частичная оплата за товар по инвойсу PRM-082-20261201 от 01.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 84,7493). НДС не облагается». Прямой платёж Вилога на обменник. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки; exchange_to = VDX. Сумма сделки 13 967 USD (из подписи группы: 📨 Молодежь · t16943 · 13 967 USD welog); заявки/инвойса пока нет — ждём документ.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PO 13967 USD BEIYI INFORMATION CO.,LIMITED",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
     "rowId": "mol-000497",
     "pp_on_exchanger": "730",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "RCF26121502-PM",
+      "file": "13967 USD INVOICE BEIYI INFORMATION CO.,LIMITED (1) (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 102,
