@@ -2872,7 +2872,7 @@
     "sum": 45000,
     "currency": "EUR",
     "company": "UK",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Джон Рембо",
     "costFormula": "45 000,00 / 0,9301 / 0,9955 + 100 = 48 700,60",
     "extra": null,
