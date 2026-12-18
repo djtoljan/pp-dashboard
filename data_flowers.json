@@ -622,7 +622,7 @@
     "sum": null,
     "currency": null,
     "company": null,
-    "color": "FFFFFFFF",
+    "color": "FF4FC3F7",
     "clientName": "Приоритет Маркет (Цветы)",
     "costFormula": "18 985,35",
     "extra": null,
@@ -698,12 +698,12 @@
     },
     "rowId": "flw-000272",
     "companySource": {
-      "source": "invoice",
-      "date": "2026-12-17",
-      "ref": "INV-17122026-01",
-      "file": "EBF Invoice INV-17122026-01 11044.17 USD PQ18.pdf"
+      "source": "owner_instruction",
+      "date": "18.12.2026",
+      "ref": "ордер 18.12.2026 Заявки и ПП PQ18 BAXS",
+      "messageId": "26340"
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false,
     "calcStale": true
   },
