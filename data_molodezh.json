@@ -3740,12 +3740,12 @@
   {
     "row": 96,
     "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 1075,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFF0000",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "1 075,00 + 0,3% + 30 = 1 108,23",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3756,20 +3756,34 @@
     "sent_usdt": null,
     "notes": "ПП на VDX №725 от 17.12.2026 (93 088,98 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_725.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №725 от 17.12.2026 ИСПОЛНЕНО 17:14:36 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 93 088,98 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-105-SHR-C2C20261216009M от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "SHR-C2C20261215008M (стр. 1: S5735-S48P4xe-v2 with power module 1075 USD; ПП 725: 93 088,98 ₽ / 86,5944 = 1075 USD)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
     "rowId": "mol-000491",
     "pp_on_exchanger": "725",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-16",
+      "ref": "SHR-C2C20261215008M",
+      "file": "4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 97,
     "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
-    "company": null,
+    "sum": 3697,
+    "currency": "USD",
+    "company": "Z SOURCE",
     "color": "FF4FC3F7",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "3 697,00 + 0,3% + 30 = 3 738,09",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3780,20 +3794,34 @@
     "sent_usdt": null,
     "notes": "ПП на VDX №726 от 17.12.2026 (320 139,50 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_726.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №726 от 17.12.2026 ИСПОЛНЕНО 18:03:32 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 320 139,50 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-106-SHR-C2C20261217010M-1 от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "SHR-C2C20261215008M (стр. 2-4: S5755-H24UN4Y2CZ 1835 + AirEngine 6776-57T 1602 + PAC600S56-EB 260 = 3697 USD; ПП 726: 320 139,50 ₽ / 86,5944)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
     "rowId": "mol-000492",
     "pp_on_exchanger": "726",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-16",
+      "ref": "SHR-C2C20261215008M",
+      "file": "4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 98,
     "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
-    "company": null,
+    "sum": 156,
+    "currency": "USD",
+    "company": "Z SOURCE",
     "color": "FF4FC3F7",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "156,00 + 0,3% + 30 = 186,47",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3804,10 +3832,24 @@
     "sent_usdt": null,
     "notes": "ПП на VDX №727 от 17.12.2026 (13 508,72 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_727.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №727 от 17.12.2026 ИСПОЛНЕНО 20:18:34 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 13 508,72 ₽ {VO21100} «Оплата за лицензию по инвойсу ENT-106-SHR-C2C20261217010M-2 от 17.12.2026, по курсу 86,5944, договор NZDLWL120525-A-USD от 12.05.2025», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "SHR-C2C20261215008M (стр. 5: 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License 3 x 52 = 156 USD; ПП 727: 13 508,72 ₽ / 86,5944)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
     "rowId": "mol-000493",
     "pp_on_exchanger": "727",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-16",
+      "ref": "SHR-C2C20261215008M",
+      "file": "4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 99,
