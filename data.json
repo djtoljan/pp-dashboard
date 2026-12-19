@@ -1384,34 +1384,6 @@
   {
     "row": 35,
     "date": "2026-12-09",
-    "sum": 28350,
-    "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
-    "clientName": "ИП Осипенко",
-    "costFormula": null,
-    "extra": "INVOICE № 2404405 от 16.09.2026 к Контракту № GUEL-23/07 от 23.07.2026: продавец «GUEL» LLC (83/48 Zhumabek str, 720011 Bishkek, Kyrgyzstan) → покупатель ИП Осипенко В.П. (ИНН 391800053601, Глазунова 11-34, Калининград); товар — картофельный крахмал Emox C70S, HS 3505105000, 21 т × 132 799,095 ₽ = 2 788 781,00 ₽ (эквивалент 28 350,00 EUR); условия поставки FCA Pruszcz Gdański, Польша; страна происхождения Германия; Total for advance payment — 2 788 781,00 ₽. Компания-плательщик не названа — 🔴.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 09.12.2026 (📨 Fininvest — ИП Осипенко, файл «инвойс 103230202911265087059.pdf») — INVOICE № 2404405 от 16.09.2026 к Контракту № GUEL-23/07 от 23.07.2026: продавец «GUEL» LLC (83/48 Zhumabek str, 720011 Bishkek, Kyrgyzstan) → покупатель ИП Осипенко В.П. (ИНН 391800053601, Глазунова 11-34, Калининград); картофельный крахмал Emox C70S, HS 3505105000, 21 т × 132 799,095 ₽ = 2 788 781,00 ₽, эквивалент 28 350,00 EUR; FCA Pruszcz Gdański, Польша; страна происхождения Германия; условие — авансовый платёж 2 788 781,00 ₽. Реквизиты оплаты в инвойсе не указаны. Компания-плательщик не названа — 🔴. |  | 📄 09.12.2026 (📨 Fininvest — ИП Осипенко, файл «Поручение № 21.pdf») — ПОРУЧЕНИЕ №21 от 09.12.2026: доплата 337,50 EUR по инвойсу №2404405 от 16.09.2026 к ГТД 10323020/291126/5087059 включена в платёж 36 037,50 EUR по счёту 2404401 (см. Main r141). Сумма строки (28 350 EUR) не меняется — доплата отдельной частью.",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "INVOICE № 2404405 от 16.09.2026",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000708"
-  },
-  {
-    "row": 36,
-    "date": "2026-12-09",
     "sum": 19412,
     "currency": "USD",
     "company": "PQ18",
@@ -1459,7 +1431,7 @@
     ]
   },
   {
-    "row": 37,
+    "row": 36,
     "date": "2026-12-09",
     "sum": 18250,
     "currency": "USD",
@@ -1509,7 +1481,7 @@
     "companyVerified": true
   },
   {
-    "row": 38,
+    "row": 37,
     "date": "2026-12-09",
     "sum": 73847.34,
     "currency": "USD",
@@ -1546,7 +1518,7 @@
     "pp_on_exchanger": "254"
   },
   {
-    "row": 39,
+    "row": 38,
     "date": "2026-12-10",
     "sum": 22800,
     "currency": "USD",
@@ -1596,7 +1568,7 @@
     "companyVerified": true
   },
   {
-    "row": 40,
+    "row": 39,
     "date": "2026-12-10",
     "sum": 15500,
     "currency": "USD",
@@ -1646,7 +1618,7 @@
     "companyVerified": true
   },
   {
-    "row": 41,
+    "row": 40,
     "date": "2026-12-10",
     "sum": 2148,
     "currency": "USD",
@@ -1682,35 +1654,7 @@
     "companyVerified": false
   },
   {
-    "row": 42,
-    "date": "2026-12-10",
-    "sum": 183542,
-    "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
-    "clientName": "Tez Iz",
-    "costFormula": null,
-    "extra": "📨 Tez IZ · файл «Заявка Канада.docx» — ЗАЯВКА на платёж: 183 542,00 долларов США; получатель DEART MANAGEMENT INC. (150 King Street West, Office 347, Toronto, Ontario, M5H1J9, Canada; Ontario Corporation Number 1000542252), банк TD Canada (Toronto Dominion Tower, 55 King Street West and Bay Street, Toronto, Canada), SWIFT TDOMCATTTOR, счёт 00307 7304266; назначение «Payment against contract, Invoice: 2026-117 Date: November 2 2026». Компания-плательщик не названа — 🔴. Вопрос клиента: принесёт наличные доллары — какая наценка сверху.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 10.12.2026 (📨 Tez IZ · файл «Заявка Канада.docx») — ЗАЯВКА на платёж: 183 542,00 долларов США; получатель DEART MANAGEMENT INC. (150 King Street West, Office 347, Toronto, Ontario, M5H1J9, Canada; Ontario Corporation Number 1000542252), банк TD Canada (Toronto Dominion Tower, 55 King Street West and Bay Street, Toronto, Canada), SWIFT TDOMCATTTOR, счёт 00307 7304266; назначение «Payment against contract, Invoice: 2026-117 Date: November 2 2026». Сумма строки = заявке; компания-плательщик не названа — 🔴. Вопрос клиента: если принесёт наличные доллары — какая наценка сверху за оплату в Канаду (ответ — за владельцем).",
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "Заявка Канада.docx (183 542 USD)",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000715"
-  },
-  {
-    "row": 43,
+    "row": 41,
     "date": "2026-12-10",
     "sum": null,
     "currency": null,
@@ -1733,7 +1677,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 44,
+    "row": 42,
     "date": "2026-12-10",
     "sum": 305800,
     "currency": "USD",
@@ -1769,7 +1713,7 @@
     "companyVerified": false
   },
   {
-    "row": 45,
+    "row": 43,
     "date": "2026-12-10",
     "sum": 16701.24,
     "currency": "EUR",
@@ -1797,7 +1741,7 @@
     "rowId": "main-000720"
   },
   {
-    "row": 46,
+    "row": 44,
     "date": "2026-12-11",
     "sum": 7591.2,
     "currency": "EUR",
@@ -1851,7 +1795,7 @@
     ]
   },
   {
-    "row": 47,
+    "row": 45,
     "date": "2026-12-11",
     "sum": 26124.94,
     "currency": "RUB",
@@ -1879,7 +1823,7 @@
     "rowId": "main-000719"
   },
   {
-    "row": 48,
+    "row": 46,
     "date": "2026-12-11",
     "sum": 46747.53,
     "currency": "RUB",
@@ -1907,7 +1851,7 @@
     "rowId": "main-000721"
   },
   {
-    "row": 49,
+    "row": 47,
     "date": "2026-12-11",
     "sum": 69478.3,
     "currency": "EUR",
@@ -1943,7 +1887,7 @@
     "companyVerified": false
   },
   {
-    "row": 50,
+    "row": 48,
     "date": "2026-12-11",
     "sum": 171545,
     "currency": "EUR",
@@ -1979,7 +1923,7 @@
     "companyVerified": false
   },
   {
-    "row": 51,
+    "row": 49,
     "date": "2026-12-11",
     "sum": null,
     "currency": null,
@@ -2007,7 +1951,7 @@
     "rowId": "main-000724"
   },
   {
-    "row": 52,
+    "row": 50,
     "date": "2026-12-11",
     "sum": null,
     "currency": null,
@@ -2043,7 +1987,7 @@
     ]
   },
   {
-    "row": 53,
+    "row": 51,
     "date": "2026-12-11",
     "sum": 200000,
     "currency": "USD",
@@ -2097,7 +2041,7 @@
     }
   },
   {
-    "row": 54,
+    "row": 52,
     "date": "2026-12-11",
     "sum": 33082.4,
     "currency": "USD",
@@ -2135,7 +2079,7 @@
     "companyProvisional": false
   },
   {
-    "row": 55,
+    "row": 53,
     "date": "2026-12-11",
     "sum": 12534.69,
     "currency": "USD",
@@ -2173,7 +2117,7 @@
     "companyProvisional": false
   },
   {
-    "row": 56,
+    "row": 54,
     "date": "2026-12-11",
     "sum": 10950,
     "currency": "USD",
@@ -2202,35 +2146,7 @@
     "pp_on_exchanger": "264"
   },
   {
-    "row": 57,
-    "date": "2026-12-14",
-    "sum": 2609.37,
-    "currency": "RUB",
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "ООО «ВТС»",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": "2609.37",
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 14.12.2026 (📨 ВТС · t7389 · 96 473,00 USD / заявка 78556, 7 поставщиков, файл «3.pdf») — СЧЁТ НА ОПЛАТУ № 14122026/1 от 14.12.2026: поставщик ОсОО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001, Бишкек), покупатель ООО «ВТС» (ИНН/КПП 7735171132/772601001, Москва, Новоданиловская наб. 4А), основание — Агентский договор 27062025TК/1 от 24.06.2025; «Доплата по поручению № 78556 от 13.11.2026» — 2 614,06 ₽, в т.ч. НДС 20%. Поручение № 78556 (96 473,00 USD, заявка 78556, 7 поставщиков) — ноябрь, архив main-000509. Строка 🔵, ждём оплату. | 📄 15.12.2026 (📨 ВТС · t7389 · 96 473,00 USD / заявка 78556 (7 поставщиков), файл «4.pdf») — СЧЁТ НА ОПЛАТУ № 14122026/1 от 15.12.2026: поставщик ОсОО «БиТрейд Кей Джи» (ИНН 9909705572, КПП 772887001), покупатель ООО «ВТС» (ИНН/КПП 7735171132/772601001), основание — Агентский договор 27062025TК/1 от 24.06.2025; «Доплата по поручению № 78556 от 13.11.2026» — 2 609,37 ₽, в т.ч. НДС 20%. Сумма обновлена: было 2 614,06 ₽ (счёт от 14.12.2026) → 2 609,37 ₽. Строка 🔵, ждём оплату. | | 📄 15.12.2026 (📨 ВТС · t7389 · 96 473,00 USD / заявка 78556 (7 поставщиков), файл «C9300L-STACK-KIT - PQ18 Limited (1).doc») — Proforma Invoice PI-XMY-SET261111-04 от 11.11.2026: продавец Beijing Xinmingyuan Technology CO., LTD (Hong Kong, Unit C 9/F Winning House, 72-76 Win Lok Street, Sheung Wan); consignee PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong); C9300L-STACK-KIT 5 шт × $225 = $1 125,00 (Cisco New Original with Plastic Bag); DBS Bank (Hong Kong) Limited, счёт 79807122214, SWIFT DHBKHKHH. 7-й поставщик заявки 78556; ранее (ноябрь) учтён в архивной main-000509, платёж 1 125 USD возвращён. Новой строки не создаём. | | 📄 15.12.2026 (📨 ВТС · t7389 · 96 473,00 USD / заявка 78556 (7 поставщиков), файл «6_Реквизиты_Beijing_Xinmingyuan_Technology_CO_,_LTD_78556.docx») — ПРИЛОЖЕНИЕ № 1 к Заявке агента № 78556 от 12.12.2026: AMOUNT 1 125 USD; BENEFICIARY Beijing Xinmingyuan Technology CO., LTD (Room 406A1, 4th Floor, Building 4, Yard 8, Fazhan Road, Changping District, Beijing, China); ACCOUNT 79807122214; DBS Bank (Hong Kong) Limited (18/F, The Center, 99 Queen's Road Central, Hong Kong), SWIFT DHBKHKHH; PAYMENT BY PROFORMA INVOICE NO: PI-XMY-SET261111-04 DATE: 11-11-2026. Принципал ООО «Сетион» (подпись Смыслов Михаил Владимирович, М.П.). 7-й поставщик заявки 78556. | ⚠️ 15.12.2026 (уточнение к записи выше): Приложение № 1 — к Заявке агента № 78556 от 12.11.2026 (в записи выше опечатка «12.12.2026»; в документе дата 12.11.2026). | 🏦 25.09.2026 (statement-distribution-guard): rubles_received заполнен из выписки — ПП №5529 (2 609,37 ₽) = итого 2 609,37 ₽.",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "счёт № 14122026/1 от 15.12.2026",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000732"
-  },
-  {
-    "row": 58,
+    "row": 55,
     "date": "2026-12-14",
     "sum": 2148,
     "currency": "USD",
@@ -2266,7 +2182,7 @@
     "companyVerified": false
   },
   {
-    "row": 59,
+    "row": 56,
     "date": "2026-12-14",
     "sum": 112868.35,
     "currency": "CNY",
@@ -2302,7 +2218,7 @@
     "companyVerified": false
   },
   {
-    "row": 60,
+    "row": 57,
     "date": "2026-12-14",
     "sum": null,
     "currency": null,
@@ -2324,7 +2240,7 @@
     "rowId": "main-000735"
   },
   {
-    "row": 61,
+    "row": 58,
     "date": "2026-12-14",
     "sum": null,
     "currency": null,
@@ -2346,7 +2262,7 @@
     "rowId": "main-000740"
   },
   {
-    "row": 62,
+    "row": 59,
     "date": "2026-12-15",
     "sum": 43391.08,
     "currency": "USD",
@@ -2387,7 +2303,7 @@
     ]
   },
   {
-    "row": 63,
+    "row": 60,
     "date": "2026-12-15",
     "sum": 24040,
     "currency": "EUR",
@@ -2429,7 +2345,7 @@
     ]
   },
   {
-    "row": 64,
+    "row": 61,
     "date": "2026-12-15",
     "sum": 5600,
     "currency": "EUR",
@@ -2475,7 +2391,7 @@
     ]
   },
   {
-    "row": 65,
+    "row": 62,
     "date": "2026-12-15",
     "sum": 22800,
     "currency": "USD",
@@ -2511,7 +2427,7 @@
     "companyVerified": false
   },
   {
-    "row": 66,
+    "row": 63,
     "date": "2026-12-15",
     "sum": 28200,
     "currency": "USD",
@@ -2547,7 +2463,7 @@
     "companyVerified": false
   },
   {
-    "row": 67,
+    "row": 64,
     "date": "2026-12-15",
     "sum": 33600,
     "currency": "USD",
@@ -2583,7 +2499,7 @@
     "companyVerified": false
   },
   {
-    "row": 68,
+    "row": 65,
     "date": "2026-12-15",
     "sum": 22500,
     "currency": "USD",
@@ -2619,7 +2535,7 @@
     "companyVerified": false
   },
   {
-    "row": 69,
+    "row": 66,
     "date": "2026-12-15",
     "sum": 50243,
     "currency": "EUR",
@@ -2673,7 +2589,7 @@
     ]
   },
   {
-    "row": 70,
+    "row": 67,
     "date": "2026-12-16",
     "sum": 55985.07,
     "currency": "USD",
@@ -2709,7 +2625,7 @@
     "companyVerified": false
   },
   {
-    "row": 71,
+    "row": 68,
     "date": "2026-12-16",
     "sum": 1125,
     "currency": "USD",
@@ -2758,7 +2674,7 @@
     ]
   },
   {
-    "row": 72,
+    "row": 69,
     "date": "2026-12-16",
     "sum": null,
     "currency": null,
@@ -2781,7 +2697,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 73,
+    "row": 70,
     "date": "2026-12-17",
     "sum": 9560,
     "currency": "EUR",
@@ -2814,7 +2730,7 @@
     }
   },
   {
-    "row": 74,
+    "row": 71,
     "date": "2026-12-17",
     "sum": 2900,
     "currency": "EUR",
@@ -2860,7 +2776,7 @@
     }
   },
   {
-    "row": 75,
+    "row": 72,
     "date": "2026-12-17",
     "sum": 50000,
     "currency": "EUR",
@@ -2896,7 +2812,7 @@
     "companyVerified": false
   },
   {
-    "row": 76,
+    "row": 73,
     "date": "2026-12-18",
     "sum": 45000,
     "currency": "EUR",
@@ -2937,7 +2853,7 @@
     }
   },
   {
-    "row": 77,
+    "row": 74,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -2960,7 +2876,7 @@
     "pp_on_exchanger": "263"
   },
   {
-    "row": 78,
+    "row": 75,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -2982,7 +2898,7 @@
     "rowId": "main-000766"
   },
   {
-    "row": 79,
+    "row": 76,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -3004,7 +2920,7 @@
     "rowId": "main-000767"
   },
   {
-    "row": 80,
+    "row": 77,
     "date": "2026-12-18",
     "sum": 110000,
     "currency": "CNY",
