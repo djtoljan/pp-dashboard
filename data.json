@@ -2816,42 +2816,6 @@
   {
     "row": 74,
     "date": "2026-12-17",
-    "sum": 49290.25,
-    "currency": "EUR",
-    "company": "De Construct",
-    "color": "FFFFFFFF",
-    "clientName": null,
-    "costFormula": null,
-    "extra": "📄 17.12.2026 (📨 Ордера и Расчеты !, msg 71636, Payment from DE Construct❗️; файл «INV 49 290,25 EUR.pdf») — ордер на платёж: company De Construct; beneficiary GOOD DEALS SPOT EOOD (Ami Boue 84 street, floor 3 apartment 17, Hipodruma 1612, Sofia, Bulgaria); beneficiary bank FIRST INVESTMENT BANK AD (Dragan Tzankov Blvd 37, Sofia, Bulgaria), SWIFT FINVBGSFXXX, счёт BG25FINV91501017926697; payment details «INVOICE 1412-GDS-26DC dd 14.12.26»; Amount 49 290,25 EUR; OUR. Вложенный INVOICE № 1412-GDS-26DC от 14.12.2026 (GOOD DEALS SPOT EOOD → DE-Constructing, s.r.o., Farska 1342/50, 949 01 Nitra, Slovak Republic): запчасти для Netstal HP-3500/3550-R — Throttle check valve 19 × 350,00 = 6 650,00; Dual Encoder EC Interface Card 17 × 1 720,00 = 29 240,00; TC12M160TTL0 12 inch Supervision TTL CRT Monitor 17 × 788,25 = 13 400,25; итого 49 290,25 EUR; prepayment within 15 business days. Сумма ордера равна инвойсу. Клиент по группе «Ордера и Расчеты» не назван — строка без клиента, до уточнения. | ⚠️ Ранее приходил INVOICE 1412-GDS-26DC/1 от 14.12.2026 на 38 543,25 EUR (другие позиции) — отдельный документ.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "Payment from DE Construct❗️, INVOICE 1412-GDS-26DC dd 14.12.26, 49 290,25 EUR",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000754",
-    "companySource": {
-      "source": "order",
-      "date": null,
-      "ref": "Payment from DE Construct❗️ / INVOICE 1412-GDS-26DC dd 14.12.26; file=INV 49 290",
-      "messageId": null
-    },
-    "companyProvisional": false,
-    "companyVerified": false
-  },
-  {
-    "row": 75,
-    "date": "2026-12-17",
     "sum": 2900,
     "currency": "EUR",
     "company": "EU",
@@ -2896,7 +2860,7 @@
     }
   },
   {
-    "row": 76,
+    "row": 75,
     "date": "2026-12-17",
     "sum": 50000,
     "currency": "EUR",
@@ -2932,7 +2896,7 @@
     "companyVerified": false
   },
   {
-    "row": 77,
+    "row": 76,
     "date": "2026-12-18",
     "sum": 45000,
     "currency": "EUR",
@@ -2973,7 +2937,7 @@
     }
   },
   {
-    "row": 78,
+    "row": 77,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -2996,7 +2960,7 @@
     "pp_on_exchanger": "263"
   },
   {
-    "row": 79,
+    "row": 78,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -3018,7 +2982,7 @@
     "rowId": "main-000766"
   },
   {
-    "row": 80,
+    "row": 79,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -3040,7 +3004,7 @@
     "rowId": "main-000767"
   },
   {
-    "row": 81,
+    "row": 80,
     "date": "2026-12-18",
     "sum": 110000,
     "currency": "CNY",
