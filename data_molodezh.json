@@ -3078,7 +3078,7 @@
     "date": "2026-12-16",
     "sum": 26500,
     "currency": "USD",
-    "company": null,
+    "company": "IMEXS INTERLOGISTICS LIMITED",
     "color": "FFFFFF00",
     "clientName": "Вилог",
     "costFormula": null,
@@ -3105,7 +3105,15 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 склейка r78 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
+    },
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "HW PI020",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 77,
@@ -3473,8 +3481,8 @@
     "date": "2026-12-17",
     "sum": 9617,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "IMEXS INTERLOGISTICS LIMITED",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
     "costFormula": null,
     "extra": null,
@@ -3494,7 +3502,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000487"
+    "rowId": "mol-000487",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": null,
+      "file": "/Users/mac/.openclaw/media/turn-input-4b38dec5-072d-43c0-acc2-5b5c80e464bc/media/inbound/openclaw-staged-e5ecb8ad-d82e-4a6f-a487-ef164bcb198f/input-9617_USD_INVOICE_HyperStor_Tech_Limited_2_1---c3f47f78-49b3-4cf0-8e10-252b98e73bc1.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 87,
@@ -3837,8 +3853,8 @@
     "date": "2026-12-18",
     "sum": 29425,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "IMEXS INTERLOGISTICS LIMITED",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
     "costFormula": null,
     "extra": null,
@@ -3861,7 +3877,15 @@
     "rowId": "mol-000498",
     "pp_on_exchanger": "728",
     "directToExchanger": true,
-    "vdxRateSource": null
+    "vdxRateSource": null,
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PI-ENT26121",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 97,
