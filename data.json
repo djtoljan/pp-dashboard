@@ -3084,5 +3084,27 @@
       "messageId": null
     },
     "rowId": "main-000774"
+  },
+  {
+    "row": 82,
+    "date": "2026-12-21",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ФИНИНВЕСТ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "1716777.90",
+    "statementRef": "Выписка Почтабанк 21.12.2026, ПП №133, счёт 40807810100157518600 (ОсОО «Блэкшарк Трейд»)",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Выписка Почтабанк 21.12.2026, ПП №133, счёт 40807810100157518600 (ОсОО «Блэкшарк Трейд»)",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000775"
   }
 ]
