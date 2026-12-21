@@ -1071,8 +1071,8 @@
     "date": "2026-12-08",
     "sum": 78732.02,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
     "clientName": "ООО «Альфатехформ»",
     "costFormula": null,
     "extra": null,
@@ -1107,7 +1107,16 @@
         "amount": 85837.78,
         "rowId": "main-000689"
       }
-    ]
+    ],
+    "companySource": {
+      "source": "foreign_pp",
+      "file": null,
+      "txid": "O2097930937701629952728",
+      "ref": "BONBILL Payment Certificate O2097930937701629952728",
+      "date": "2026-12-09"
+    },
+    "companyProvisional": false,
+    "companyVerified": true
   },
   {
     "row": 28,
