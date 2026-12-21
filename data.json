@@ -2819,7 +2819,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": 53810.9,
-    "notes": " | 📨 17.12.2026 20:41 (Ордера и Расчеты): XE.com EUR/USD 1 EUR = 1,07129 USD / 1 USD = 0,93345 EUR; −(50 000 × 1,003 + 80) × 1,07129 = 53 810,90 USDT; кошелёк TMVj4Pe2PxWLbkB76qJJHd2FPyxB1AfsaT.  | 🧮 2026-12-17 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 🛡️ 17.12.2026: движение OUT 53810.9 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row main:76).",
+    "notes": " | 📨 17.12.2026 20:41 (Ордера и Расчеты): XE.com EUR/USD 1 EUR = 1,07129 USD / 1 USD = 0,93345 EUR; −(50 000 × 1,003 + 80) × 1,07129 = 53 810,90 USDT; кошелёк TMVj4Pe2PxWLbkB76qJJHd2FPyxB1AfsaT.  | 🧮 2026-12-17 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 🛡️ 17.12.2026: движение OUT 53810.9 USDT привязано к строке — поле sent_usdt проставлено в одном вызове с леджером (wallet-record.js --row main:76). |  | 🏦 21.12.2026 (📨 Платежные Поручения, файл «Transaction export (4).pdf») — Tatra banka, a.s. Movement detail: Payment Sent, Account DE-Constructing, s. (IBAN SK61 1100 0000 0002 9493 12536), Beneficiary PALOU MOTORSPORT, SL (ES32 2100 3070 2122 0021 3745, SWIFT CAIXESBBXXX); Post Date 21.12.2026, Value date 21.12.2026; Amount 50 000,00 EUR; INVOICE 26131; Description PLATBA VA26122105235; ref VA26122105235. Оплата исполнена → 🟢 (type=3, EXECUTED).",
     "calc": null,
     "sumSource": {
       "source": "order",

@@ -3368,7 +3368,11 @@
       "file": "Invoice_12_15_2026_13_25_12_for_Agent.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r82 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 83,
@@ -3409,7 +3413,11 @@
       "file": "invoice ST261217-01.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r83 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 84,
@@ -3433,7 +3441,11 @@
     "sumSource": null,
     "rowId": "mol-000485",
     "pp_on_exchanger": "724",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r84 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 85,
@@ -3474,7 +3486,11 @@
       "file": "6900 USD INVOICE KONKUR GmbH.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r85 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 86,
@@ -3623,7 +3639,7 @@
   {
     "row": 90,
     "date": "2026-12-17",
-    "sum": 1075,
+    "sum": 4928,
     "currency": "USD",
     "company": "Z SOURCE",
     "color": "FF92D050",
@@ -3632,12 +3648,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": 93088.98,
+    "sent_rubles_vdx": "93088.98 / 320139.50 / 13508.72",
     "exchange_to": "VDX",
-    "vdx_rate": 83.4,
-    "received_usdt": 1115.06,
+    "vdx_rate": "83.4 / 83.4 / 83.4",
+    "received_usdt": "1115.06 / 3834.76 / 161.81",
     "sent_usdt": null,
-    "notes": "ПП на VDX №725 от 17.12.2026 (93 088,98 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_725.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №725 от 17.12.2026 ИСПОЛНЕНО 17:14:36 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 93 088,98 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-105-SHR-C2C20261216009M от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX. |  | 📄 18.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файлы «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf» и «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd..docx») — PROFORMA INVOICE SHR-C2C20261215008M от 16.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing); Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); позиции: 1) S5735-S48P4xe-v2 with power module 1 × 1075 = 1075; 2) S5755-H24UN4Y2CZ 1 × 1835 = 1835; 3) AirEngine 6776-57T 3 × 534 = 1602; 4) PAC600S56-EB 2 × 130 = 260; 5) 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License (1 AP) 3 × 52 = 156; TOTAL $4 928. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. Доля строки: поз. 1 — 1 075 USD (ПП №725: 93 088,98 ₽ ÷ 86,5944 = 1 075 USD). | 📄 20.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «PO 4928 USD Beijing Sihuaer Technology Co., Ltd..docx») — PAYMENT ORDER: Beneficiary Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing, China); JPMorgan Chase Bank N.A., Hong Kong Branch (16/F Tower 2 The Quayside, 77 Hoi Bun Road, Kwun Tong, Hong Kong), SWIFT CHASHKHH, account 200000001138171; Amount 4 928 USD. Реквизиты совпадают с инвойсом SHR-C2C20261215008M и ПП №725/726/727; сумма 4 928 USD = 1 075 + 3 697 + 156 (строки 90–92). Отдельная строка не создаётся. |  | 🏦 21.12.2026 (📨 ПП компании Q8/Z-source, файл «4928.00.pdf») — Zantech Limited Payment Certificate (鲸易付 XFEEPAY): Transaction ID O2134897388157009920581, Payment Time 2026-12-21 14:22:56; Payer Z SOURCE LIMITED → Payee Beijing Sihuaer Technology Co., Ltd. (JPMORGAN CHASE BANK, N.A., счёт 200000001138171); USD 4 928,00; Invoice SHRC2C20261215008MDD16122026ForTechParts = SHR-C2C20261215008M от 16.12.2026. Оплата исполнена → 🟢 (type=7, txid=O2134897388157009920581); сумма 4 928 = 1 075 + 3 697 + 156 (строки 90–92).",
+    "notes": "ПП на VDX №725 от 17.12.2026 (93 088,98 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_725.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №725 от 17.12.2026 ИСПОЛНЕНО 17:14:36 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 93 088,98 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-105-SHR-C2C20261216009M от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX. |  | 📄 18.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файлы «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf» и «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd..docx») — PROFORMA INVOICE SHR-C2C20261215008M от 16.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing); Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); позиции: 1) S5735-S48P4xe-v2 with power module 1 × 1075 = 1075; 2) S5755-H24UN4Y2CZ 1 × 1835 = 1835; 3) AirEngine 6776-57T 3 × 534 = 1602; 4) PAC600S56-EB 2 × 130 = 260; 5) 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License (1 AP) 3 × 52 = 156; TOTAL $4 928. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. Доля строки: поз. 1 — 1 075 USD (ПП №725: 93 088,98 ₽ ÷ 86,5944 = 1 075 USD). | 📄 20.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «PO 4928 USD Beijing Sihuaer Technology Co., Ltd..docx») — PAYMENT ORDER: Beneficiary Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing, China); JPMorgan Chase Bank N.A., Hong Kong Branch (16/F Tower 2 The Quayside, 77 Hoi Bun Road, Kwun Tong, Hong Kong), SWIFT CHASHKHH, account 200000001138171; Amount 4 928 USD. Реквизиты совпадают с инвойсом SHR-C2C20261215008M и ПП №725/726/727; сумма 4 928 USD = 1 075 + 3 697 + 156 (строки 90–92). Отдельная строка не создаётся. |  | 🏦 21.12.2026 (📨 ПП компании Q8/Z-source, файл «4928.00.pdf») — Zantech Limited Payment Certificate (鲸易付 XFEEPAY): Transaction ID O2134897388157009920581, Payment Time 2026-12-21 14:22:56; Payer Z SOURCE LIMITED → Payee Beijing Sihuaer Technology Co., Ltd. (JPMORGAN CHASE BANK, N.A., счёт 200000001138171); USD 4 928,00; Invoice SHRC2C20261215008MDD16122026ForTechParts = SHR-C2C20261215008M от 16.12.2026. Оплата исполнена → 🟢 (type=7, txid=O2134897388157009920581); сумма 4 928 = 1 075 + 3 697 + 156 (строки 90–92). | r91: ПП на VDX №726 от 17.12.2026 (320 139,50 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_726.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №726 от 17.12.2026 ИСПОЛНЕНО 18:03:32 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 320 139,50 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-106-SHR-C2C20261217010M-1 от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX. |  | 📄 18.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файлы «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf» и «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd..docx») — PROFORMA INVOICE SHR-C2C20261215008M от 16.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing); Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); позиции: 1) S5735-S48P4xe-v2 with power module 1 × 1075 = 1075; 2) S5755-H24UN4Y2CZ 1 × 1835 = 1835; 3) AirEngine 6776-57T 3 × 534 = 1602; 4) PAC600S56-EB 2 × 130 = 260; 5) 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License (1 AP) 3 × 52 = 156; TOTAL $4 928. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. Доля строки: поз. 2–4 — 3 697 USD (ПП №726: 320 139,50 ₽ ÷ 86,5944 = 3 697 USD). | 📄 20.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «PO 4928 USD Beijing Sihuaer Technology Co., Ltd..docx») — PAYMENT ORDER: Beneficiary Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing, China); JPMorgan Chase Bank N.A., Hong Kong Branch (16/F Tower 2 The Quayside, 77 Hoi Bun Road, Kwun Tong, Hong Kong), SWIFT CHASHKHH, account 200000001138171; Amount 4 928 USD. Реквизиты совпадают с инвойсом SHR-C2C20261215008M и ПП №725/726/727; сумма 4 928 USD = 1 075 + 3 697 + 156 (строки 90–92). Отдельная строка не создаётся. | r92: ПП на VDX №727 от 17.12.2026 (13 508,72 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_727.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №727 от 17.12.2026 ИСПОЛНЕНО 20:18:34 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 13 508,72 ₽ {VO21100} «Оплата за лицензию по инвойсу ENT-106-SHR-C2C20261217010M-2 от 17.12.2026, по курсу 86,5944, договор NZDLWL120525-A-USD от 12.05.2025», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX. |  | 📄 18.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файлы «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf» и «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd..docx») — PROFORMA INVOICE SHR-C2C20261215008M от 16.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing); Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); позиции: 1) S5735-S48P4xe-v2 with power module 1 × 1075 = 1075; 2) S5755-H24UN4Y2CZ 1 × 1835 = 1835; 3) AirEngine 6776-57T 3 × 534 = 1602; 4) PAC600S56-EB 2 × 130 = 260; 5) 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License (1 AP) 3 × 52 = 156; TOTAL $4 928. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. Доля строки: поз. 5 (лицензия) — 156 USD (ПП №727: 13 508,72 ₽ ÷ 86,5944 = 156 USD). | 📄 20.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «PO 4928 USD Beijing Sihuaer Technology Co., Ltd..docx») — PAYMENT ORDER: Beneficiary Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing, China); JPMorgan Chase Bank N.A., Hong Kong Branch (16/F Tower 2 The Quayside, 77 Hoi Bun Road, Kwun Tong, Hong Kong), SWIFT CHASHKHH, account 200000001138171; Amount 4 928 USD. Реквизиты совпадают с инвойсом SHR-C2C20261215008M и ПП №725/726/727; сумма 4 928 USD = 1 075 + 3 697 + 156 (строки 90–92). Отдельная строка не создаётся. | 🔗 2026-12-21 (Scream: «Scream: Вилог — три строки одного инвойса SHR-C2C20261215008M (t16857) объединить в mol-000491 (там сертификат исполнения)») — строки 91, 92 объединены с этой: sum = 4928 USD; rubles_received = null; sent_rubles_vdx = 93088.98 / 320139.50 / 13508.72; цвет = 🟢 (row 90 (выжившая), понижение запрещено). Доказательства прежних строк: r91 (⬜): 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_726.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №726 от 17.12.2026 ИСПОЛНЕНО 18:03:32 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 408078105000 | r92 (⬜): 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_727.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №727 от 17.12.2026 ИСПОЛНЕНО 20:18:34 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 408078105000. Полные notes прежних строк — в Molodezh.removed-rows_mol-000491-mol-000492-mol-000493_2026-12-21.json.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -3647,7 +3663,7 @@
       "messageId": null
     },
     "rowId": "mol-000491",
-    "pp_on_exchanger": "725",
+    "pp_on_exchanger": "725 / 726 / 727",
     "directToExchanger": true,
     "companySource": {
       "source": "invoice",
@@ -3656,86 +3672,14 @@
       "file": "4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434#26707"
+    }
   },
   {
     "row": 91,
-    "date": "2026-12-17",
-    "sum": 3697,
-    "currency": "USD",
-    "company": "Z SOURCE",
-    "color": "FFFFFFFF",
-    "clientName": "Вилог",
-    "costFormula": "3 697,00 + 0,3% + 30 = 3 738,09",
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 320139.5,
-    "exchange_to": "VDX",
-    "vdx_rate": 83.4,
-    "received_usdt": 3834.76,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №726 от 17.12.2026 (320 139,50 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_726.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №726 от 17.12.2026 ИСПОЛНЕНО 18:03:32 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 320 139,50 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-106-SHR-C2C20261217010M-1 от 17.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 86,5944)», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX. |  | 📄 18.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файлы «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf» и «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd..docx») — PROFORMA INVOICE SHR-C2C20261215008M от 16.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing); Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); позиции: 1) S5735-S48P4xe-v2 with power module 1 × 1075 = 1075; 2) S5755-H24UN4Y2CZ 1 × 1835 = 1835; 3) AirEngine 6776-57T 3 × 534 = 1602; 4) PAC600S56-EB 2 × 130 = 260; 5) 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License (1 AP) 3 × 52 = 156; TOTAL $4 928. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. Доля строки: поз. 2–4 — 3 697 USD (ПП №726: 320 139,50 ₽ ÷ 86,5944 = 3 697 USD). | 📄 20.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «PO 4928 USD Beijing Sihuaer Technology Co., Ltd..docx») — PAYMENT ORDER: Beneficiary Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing, China); JPMorgan Chase Bank N.A., Hong Kong Branch (16/F Tower 2 The Quayside, 77 Hoi Bun Road, Kwun Tong, Hong Kong), SWIFT CHASHKHH, account 200000001138171; Amount 4 928 USD. Реквизиты совпадают с инвойсом SHR-C2C20261215008M и ПП №725/726/727; сумма 4 928 USD = 1 075 + 3 697 + 156 (строки 90–92). Отдельная строка не создаётся.",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "SHR-C2C20261215008M (стр. 2-4: S5755-H24UN4Y2CZ 1835 + AirEngine 6776-57T 1602 + PAC600S56-EB 260 = 3697 USD; ПП 726: 320 139,50 ₽ / 86,5944)",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000492",
-    "pp_on_exchanger": "726",
-    "directToExchanger": true,
-    "companySource": {
-      "source": "invoice",
-      "date": "2026-12-16",
-      "ref": "SHR-C2C20261215008M",
-      "file": "4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
-    },
-    "companyProvisional": true,
-    "companyVerified": false
-  },
-  {
-    "row": 92,
-    "date": "2026-12-17",
-    "sum": 156,
-    "currency": "USD",
-    "company": "Z SOURCE",
-    "color": "FFFFFFFF",
-    "clientName": "Вилог",
-    "costFormula": "156,00 + 0,3% + 30 = 186,47",
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 13508.72,
-    "exchange_to": "VDX",
-    "vdx_rate": 83.4,
-    "received_usdt": 161.81,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №727 от 17.12.2026 (13 508,72 ₽ — номер из документа ПП) | 🏦 17.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «rpp_727.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №727 от 17.12.2026 ИСПОЛНЕНО 20:18:34 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 13 508,72 ₽ {VO21100} «Оплата за лицензию по инвойсу ENT-106-SHR-C2C20261217010M-2 от 17.12.2026, по курсу 86,5944, договор NZDLWL120525-A-USD от 12.05.2025», НДС не облагается. ⚠️ Заявки нет — 🔵 отправка на VDX без заявки. exchange_to = VDX. |  | 📄 18.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файлы «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf» и «4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd..docx») — PROFORMA INVOICE SHR-C2C20261215008M от 16.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing); Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); позиции: 1) S5735-S48P4xe-v2 with power module 1 × 1075 = 1075; 2) S5755-H24UN4Y2CZ 1 × 1835 = 1835; 3) AirEngine 6776-57T 3 × 534 = 1602; 4) PAC600S56-EB 2 × 130 = 260; 5) 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License (1 AP) 3 × 52 = 156; TOTAL $4 928. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. Доля строки: поз. 5 (лицензия) — 156 USD (ПП №727: 13 508,72 ₽ ÷ 86,5944 = 156 USD). | 📄 20.12.2026 (📨 Молодежь · t16857 · 4 928,00 USD Вилог, файл «PO 4928 USD Beijing Sihuaer Technology Co., Ltd..docx») — PAYMENT ORDER: Beneficiary Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing, China); JPMorgan Chase Bank N.A., Hong Kong Branch (16/F Tower 2 The Quayside, 77 Hoi Bun Road, Kwun Tong, Hong Kong), SWIFT CHASHKHH, account 200000001138171; Amount 4 928 USD. Реквизиты совпадают с инвойсом SHR-C2C20261215008M и ПП №725/726/727; сумма 4 928 USD = 1 075 + 3 697 + 156 (строки 90–92). Отдельная строка не создаётся.",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "SHR-C2C20261215008M (стр. 5: 88035WEY L-AIRAC-1AP AirEngine Access Controller AP Resource License 3 x 52 = 156 USD; ПП 727: 13 508,72 ₽ / 86,5944)",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000493",
-    "pp_on_exchanger": "727",
-    "directToExchanger": true,
-    "companySource": {
-      "source": "invoice",
-      "date": "2026-12-16",
-      "ref": "SHR-C2C20261215008M",
-      "file": "4928 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
-    },
-    "companyProvisional": true,
-    "companyVerified": false
-  },
-  {
-    "row": 93,
     "date": "2026-12-18",
     "sum": 544000,
     "currency": "USD",
@@ -3768,7 +3712,7 @@
     }
   },
   {
-    "row": 94,
+    "row": 92,
     "date": "2026-12-18",
     "sum": 23792.31,
     "currency": "USD",
@@ -3807,10 +3751,14 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "topicKey": "молодежь:t16910"
+    "topicKey": "молодежь:t16910",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r92 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 95,
+    "row": 93,
     "date": "2026-12-18",
     "sum": 13967,
     "currency": "USD",
@@ -3849,7 +3797,7 @@
     "vdxRateSource": null
   },
   {
-    "row": 96,
+    "row": 94,
     "date": "2026-12-18",
     "sum": 29425,
     "currency": "USD",
@@ -3888,7 +3836,7 @@
     "companyVerified": false
   },
   {
-    "row": 97,
+    "row": 95,
     "date": "2026-12-18",
     "sum": 44993.71,
     "currency": "USD",
@@ -3926,10 +3874,14 @@
       "file": "PI.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r95 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 98,
+    "row": 96,
     "date": "2026-12-18",
     "sum": 104000,
     "currency": "EUR",
@@ -3965,7 +3917,7 @@
     "companyVerified": false
   },
   {
-    "row": 99,
+    "row": 97,
     "date": "2026-12-18",
     "sum": 120706.06,
     "currency": "EUR",
@@ -4001,7 +3953,7 @@
     "companyVerified": false
   },
   {
-    "row": 100,
+    "row": 98,
     "date": "2026-12-18",
     "sum": 92592.59,
     "currency": "EUR",
@@ -4037,7 +3989,7 @@
     "companyVerified": false
   },
   {
-    "row": 101,
+    "row": 99,
     "date": "2026-12-18",
     "sum": 89814.81,
     "currency": "EUR",
@@ -4073,7 +4025,7 @@
     "companyVerified": false
   },
   {
-    "row": 102,
+    "row": 100,
     "date": "2026-12-19",
     "sum": 12883,
     "currency": "USD",
@@ -4110,7 +4062,7 @@
     "companyVerified": false
   },
   {
-    "row": 103,
+    "row": 101,
     "date": "2026-12-19",
     "sum": 11194.72,
     "currency": "EUR",
@@ -4148,7 +4100,7 @@
     "costSource": "payout"
   },
   {
-    "row": 104,
+    "row": 102,
     "date": "2026-12-21",
     "sum": null,
     "currency": null,
@@ -4177,7 +4129,7 @@
     "topicKey": "молодежь:t16955"
   },
   {
-    "row": 105,
+    "row": 103,
     "date": "2026-12-21",
     "sum": null,
     "currency": null,
