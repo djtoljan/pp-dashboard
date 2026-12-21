@@ -4253,11 +4253,11 @@
   {
     "row": 106,
     "date": "2026-12-21",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": null,
+    "sum": 13037.45,
+    "currency": "USD",
+    "company": "PT KIRANA GLOBAL HUB",
+    "color": "FFFF0000",
+    "clientName": "Кристалл Джет",
     "costFormula": null,
     "extra": "📩 📨 Молодежь · t17125",
     "rubles_received": null,
@@ -4271,12 +4271,20 @@
     "calc": null,
     "sumSource": {
       "source": "order",
-      "ref": "PAYMENT ORDER invoice No ST261221-01",
+      "ref": "invoice ST261221-01.pdf — Proforma Invoice ST261221-01 от 21/12/2026 (сумма подтверждает PAYMENT ORDER 21122026: 13,037.45 USD)",
       "file": null,
       "date": null,
       "messageId": null
     },
     "rowId": "mol-000513",
-    "topicKey": "молодежь:t17125"
+    "topicKey": "молодежь:t17125",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-21",
+      "ref": "ST261221-01",
+      "file": "invoice ST261221-01.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
