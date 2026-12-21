@@ -2980,7 +2980,8 @@
       "file": "От поставщика PI CW14 2611 2200set (1) (1).xls"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "266"
   },
   {
     "row": 78,
