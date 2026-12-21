@@ -4139,7 +4139,7 @@
     "sum": 19120,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "АБИПА КАСТОМС (Молодёжь)",
     "costFormula": "19 120,00 + 0,3% + 30 = 19 207,36 USDT",
     "extra": null,
