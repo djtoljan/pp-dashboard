@@ -4157,7 +4157,19 @@
     "costSourceRef": {
       "ref": "settlement 12203 USDT — таблица оператора (скрин DIGISAT), msg 26783, 21.12.2026",
       "date": "2026-12-21"
-    }
+    },
+    "payment_facts": [
+      {
+        "entryId": "OUT_12203_21.12.2026_1797834520990",
+        "ref": "7110dda5dbba024183489eb0f228144441683a07a0ff5ed0b37492d7f581c7bb",
+        "txid": "7110dda5dbba024183489eb0f228144441683a07a0ff5ed0b37492d7f581c7bb",
+        "bobrAlertId": null,
+        "date": "21.12.2026",
+        "direction": "OUT",
+        "amount": 12203,
+        "rowId": "mol-000506"
+      }
+    ]
   },
   {
     "row": 102,
