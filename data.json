@@ -3011,7 +3011,7 @@
     "currency": "RUB",
     "company": null,
     "color": "FFFF0000",
-    "clientName": null,
+    "clientName": "",
     "costFormula": null,
     "extra": null,
     "rubles_received": null,
