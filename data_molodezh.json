@@ -4212,38 +4212,5 @@
     "docKeys": [
       "209|2026-12-21|ооо \"абипа кастомс\"|40807810500000015710"
     ]
-  },
-  {
-    "row": 106,
-    "date": "2026-12-21",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "АБИПА КАСТОМС (Молодёжь)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 1595483.7,
-    "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №209 от 21.12.2026 (1 595 483,70 ₽ — номер из документа ПП) | ООО \"АБИПА КАСТОМС\" → VDX, 1 595 483,70 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "209",
-      "file": "input-Оплата_за_товар---3143e671-eda1-4306-9208-a8f5bb4f96b4.pdf",
-      "date": "2026-12-21",
-      "messageId": null
-    },
-    "directToExchanger": true,
-    "pp_on_exchanger": "209",
-    "directPpKey": "209|2026-12-21|ооо \"абипа кастомс\"|40807810500000015710",
-    "directPayer": "ООО \"АБИПА КАСТОМС\"",
-    "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000509"
   }
 ]
