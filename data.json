@@ -3033,5 +3033,27 @@
     "rowId": "main-000771",
     "sendKind": "invoice_payment",
     "payee": "ИП Фараджев В.И."
+  },
+  {
+    "row": 80,
+    "date": "2026-12-21",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ОсОО «Аспан Капитал»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "11297000",
+    "statementRef": "Выписка ВТБ 21.12.2026, операция 42, счёт 40807810825640000009 (ОсОО «Блэкшарк Трейд»)",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Выписка ВТБ 21.12.2026, операция 42, счёт 40807810825640000009 (ОсОО «Блэкшарк Трейд»)",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000772"
   }
 ]

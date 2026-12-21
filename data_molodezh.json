@@ -3644,7 +3644,7 @@
     "company": "Z SOURCE",
     "color": "FF92D050",
     "clientName": "Вилог",
-    "costFormula": "1 075,00 + 0,3% + 30 = 1 108,23",
+    "costFormula": "4 928,00 × 1.003 + 30 = 4 972,78",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3676,6 +3676,11 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434#26707"
+    },
+    "costSource": "xfee",
+    "costSourceRef": {
+      "ref": "SHR-C2C20261215008M invoice; Zantech Payment Certificate O2134897388157009920581 (XFEE Pay), 21.12.2026, 4 928 USD; XFee формула сумма x1,003 + 30",
+      "date": "2026-12-21"
     }
   },
   {
