@@ -3051,9 +3051,37 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "🏦 приход по выписке: Выписка ВТБ 21.12.2026, операция 42, счёт 40807810825640000009 (ОсОО «Блэкшарк Трейд»)",
+    "notes": "🏦 приход по выписке: Выписка ВТБ 21.12.2026, операция 42, счёт 40807810825640000009 (ОсОО «Блэкшарк Трейд») |  | 🏦 21.12.2026 (📨 Платежи из Мира Привелегий · t23693, файл «VTB_блэкшарк _21.12.2026_157485.pdf») — выписка ВТБ по счёту 40807810825640000009 (ОсОО «Блэкшарк Трейд») за 21.12.2026: КРЕДИТ 11 297 000,00 ₽ (операция 42, ВО 01) от ОсОО «Аспан Капитал» (ИНН 9909698364, счёт 40807810900000000118, БИК 040702760). Входящий остаток на 21.12.2026 — 410 523,39 ₽, дебет 0,00. rubles_received = 11 297 000,00. Строка заведена 🔵 (guard-before-create пройден): компания, сумма сделки в валюте и назначение не названы — ждём поручение/инвойс.",
     "calc": null,
     "sumSource": null,
     "rowId": "main-000772"
+  },
+  {
+    "row": 81,
+    "date": "2026-12-21",
+    "sum": 3484757.6,
+    "currency": "CNY",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ЛОГИС",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "P/I HWG2026-1203-01PI dd 03.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000774"
   }
 ]
