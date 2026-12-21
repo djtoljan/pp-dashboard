@@ -4169,5 +4169,42 @@
     "docKeys": [
       "209|2026-12-21|ооо \"абипа кастомс\"|40807810500000015710"
     ]
+  },
+  {
+    "row": 104,
+    "date": "2026-12-21",
+    "sum": 3224,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE SZHSE2610032 5А от 16.10.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000511",
+    "topicKey": "молодежь:t17083",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE SZHSE2610032 5А от 16.10.2026",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
