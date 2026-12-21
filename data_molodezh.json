@@ -4153,7 +4153,11 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "costSource": "payout"
+    "costSource": "payout",
+    "costSourceRef": {
+      "ref": "settlement 12203 USDT — таблица оператора (скрин, msg 26783), 2026-12-21",
+      "date": "2026-12-21"
+    }
   },
   {
     "row": 102,
