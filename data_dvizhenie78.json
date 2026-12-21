@@ -968,5 +968,27 @@
       "doc": "input-Application_for_transfer_38_000_00---7512622f-8628-41f3-b664-2ed68949303c.docx",
       "date": "2026-12-18"
     }
+  },
+  {
+    "row": 22,
+    "date": "2026-12-21",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "537842.50 / 13791.25",
+    "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 21.12.2026, счёт 40807810100157518600, Кт ПП №3480 от ООО «БАЛТИК ЛЭНД» (тело) / ПП №3481 (агентское)",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: АО АКИБ «ПОЧТОБАНК» выписка 21.12.2026, счёт 40807810100157518600, Кт ПП №3480 от ООО «БАЛТИК ЛЭНД» (тело) / ПП №3481 (агентское)",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "d78-000116"
   }
 ]
