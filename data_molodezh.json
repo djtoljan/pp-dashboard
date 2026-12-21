@@ -1379,7 +1379,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 07.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит; файл «INVOICE_from_PT JARI JARI GROUP.xlsx») — INVOICE от PT JARI JARI GROUP (ScanStation, номер в файле не указан), позиции (справочно): SSM100 ScanStation Modular (SSM) Base — $52 301,66; SSM102 доп. 35mm гейт — $21 890,00; SSM108 доп. 16/S16mm гейт — $21 890,00; SS126 Optical Sound/KeyKode Reader — $11 366,00; LG112 RAID-6 16TB (6×4TB) — $2 556,00; LG124 10Gb NIC — $866,00; итог инвойса $110 869,66 (расхождение с суммой сделки 109 555,00 USD на $1 314,66 — для оператора). | 📄 07.12.2026 (📨 Молодежь · t15913; файл «UAI banks.pdf», «Вот реквизиты») — BANK ACCOUNT DETAILS: United Assets Investments SPC (P.O. Box 111, PC 101, Muscat, Oman; CR 1660862), Sohar International Bank SAOG, SWIFT BSHROMRUXXX; USD счёт 043020111866, IBAN OM15 0300 0000 4302 0111 866; назначение — со ссылкой на инвойс/контракт. Транзит через UAI (Oman). Компания/заявка пока не названы — 🔴, ждём заявку. |  | 📄 08.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «INV_PT_JARI_JARI_GROUP_UNITED_ASSETS_INVESTMENTS_SPC_110_869_66.pdf») — INVOICE № 0812-26/4JJ от 08.12.2026: продавец PT JARI JARI GROUP (Jalan Batu Bidak No. 88B, Kerobokan Kaja, Kuta Utara, Badung, Bali; BANK MANDIRI (PERSERO), счёт 1750004739883 USD, SWIFT BMRIIDJA, директор Nita Norista Kotabumi) → покупатель UNITED ASSETS INVESTMENTS SPC (P.O. Box 111, PC 101, Muscat, Oman, CR 1660862); ScanStation: SSM100  301,66; SSM102  890,00; SSM108  890,00; SS126  366,00; LG112  556,00; LG124 ,00; Total 110 869,66 USD; «The services are provided outside the Indonesia». Расхождение с суммой сделки 109 555,00 USD — 1 314,66 (для оператора); компания-плательщик не названа — строка 🔴. |  | 📄 21.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «INV_PT_JARI_JARI_GROUP_UNITED_ASSETS_INVESTMENTS_SPC_110_869_66.pdf») — повторно прислан INVOICE 0812-26/4JJ от 08.12.2026 (PT JARI JARI GROUP → UNITED ASSETS INVESTMENTS SPC) в другой редакции: SSM100 ScanStation Modular Base — 40 714,74; SSM102 доп. 35mm — 21 890,00; SSM108 доп. 16/S16mm — 21 890,00; SS126 Optical Sound/KeyKode — 11 366,00; LG112 RAID-6 16TB — 2 556,00; LG124 10Gb NIC — 866,00; Total 99 282,74 USD. Прежняя редакция в notes: SSM100 52 301,66, итог 110 869,66 USD. Сумма сделки 109 555,00 USD не меняется — расхождение с обеими редакциями (99 282,74 / 110 869,66) для оператора. Цвет 🔴 не меняю.",
+    "notes": "📄 07.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит; файл «INVOICE_from_PT JARI JARI GROUP.xlsx») — INVOICE от PT JARI JARI GROUP (ScanStation, номер в файле не указан), позиции (справочно): SSM100 ScanStation Modular (SSM) Base — $52 301,66; SSM102 доп. 35mm гейт — $21 890,00; SSM108 доп. 16/S16mm гейт — $21 890,00; SS126 Optical Sound/KeyKode Reader — $11 366,00; LG112 RAID-6 16TB (6×4TB) — $2 556,00; LG124 10Gb NIC — $866,00; итог инвойса $110 869,66 (расхождение с суммой сделки 109 555,00 USD на $1 314,66 — для оператора). | 📄 07.12.2026 (📨 Молодежь · t15913; файл «UAI banks.pdf», «Вот реквизиты») — BANK ACCOUNT DETAILS: United Assets Investments SPC (P.O. Box 111, PC 101, Muscat, Oman; CR 1660862), Sohar International Bank SAOG, SWIFT BSHROMRUXXX; USD счёт 043020111866, IBAN OM15 0300 0000 4302 0111 866; назначение — со ссылкой на инвойс/контракт. Транзит через UAI (Oman). Компания/заявка пока не названы — 🔴, ждём заявку. |  | 📄 08.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «INV_PT_JARI_JARI_GROUP_UNITED_ASSETS_INVESTMENTS_SPC_110_869_66.pdf») — INVOICE № 0812-26/4JJ от 08.12.2026: продавец PT JARI JARI GROUP (Jalan Batu Bidak No. 88B, Kerobokan Kaja, Kuta Utara, Badung, Bali; BANK MANDIRI (PERSERO), счёт 1750004739883 USD, SWIFT BMRIIDJA, директор Nita Norista Kotabumi) → покупатель UNITED ASSETS INVESTMENTS SPC (P.O. Box 111, PC 101, Muscat, Oman, CR 1660862); ScanStation: SSM100  301,66; SSM102  890,00; SSM108  890,00; SS126  366,00; LG112  556,00; LG124 ,00; Total 110 869,66 USD; «The services are provided outside the Indonesia». Расхождение с суммой сделки 109 555,00 USD — 1 314,66 (для оператора); компания-плательщик не названа — строка 🔴. |  | 📄 21.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «INV_PT_JARI_JARI_GROUP_UNITED_ASSETS_INVESTMENTS_SPC_110_869_66.pdf») — повторно прислан INVOICE 0812-26/4JJ от 08.12.2026 (PT JARI JARI GROUP → UNITED ASSETS INVESTMENTS SPC) в другой редакции: SSM100 ScanStation Modular Base — 40 714,74; SSM102 доп. 35mm — 21 890,00; SSM108 доп. 16/S16mm — 21 890,00; SS126 Optical Sound/KeyKode — 11 366,00; LG112 RAID-6 16TB — 2 556,00; LG124 10Gb NIC — 866,00; Total 99 282,74 USD. Прежняя редакция в notes: SSM100 52 301,66, итог 110 869,66 USD. Сумма сделки 109 555,00 USD не меняется — расхождение с обеими редакциями (99 282,74 / 110 869,66) для оператора. Цвет 🔴 не меняю. |  | 💳 21.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «TXN_043020111866731797860387820.pdf») — Payment Advice (computer generated): Remitter UNITED ASSETS INVESTMENTS SPC (debit account 043020111866) → Beneficiary PT JARI JARI GROUP (account 1750004739883, BANK MANDIRI (PERSERO), Swift BMRIIDJAXXX); Transfer Date 21/12/2026 17:39:23; Amount USD 99 282,74; Charge OUR; Customer Reference INV 0812 26 4JJ. Оплата по инвойсу 0812-26/4JJ (редакция на 99 282,74 USD). Сумма сделки в таблице — 109 555,00 USD: расхождение 10 272,26; компания-плательщик в справочнике не названа — цвет 🔴 не меняю.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -3455,7 +3455,7 @@
     "company": "Lok KEE",
     "color": "FFFFFFFF",
     "clientName": "Инвентроника",
-    "costFormula": null,
+    "costFormula": "(6 900,00 + 65) / 0,9965 = 6 989",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3464,7 +3464,7 @@
     "vdx_rate": 83.4,
     "received_usdt": 7247.68,
     "sent_usdt": null,
-    "notes": "ПП на VDX №85 от 17.12.2026 (605 061,69 ₽ — номер из документа ПП) | ООО \"ИНВЕНТРОНИКА\" → VDX, 605 061,69 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📄 17.12.2026 (📨 Молодежь · t16839 · 6 900,00 USD Инвентроника, файл «Квитанция-13.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №85 от 17.12.2026 ИСПОЛНЕН (ПАО «МТС-Банк», 17.12.2026): ООО «ИНВЕНТРОНИКА» (ИНН 7807122666, КПП 780701001, счёт 40702810600002025543) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ», счёт 40807810500000015710), 605 061,69 ₽ {VO11200} «Оплата за товар по договору № 2018/3/KG от 16.04.2018, проформа инвойс 803, по Дополнительному соглашению №19 от 16.12.2026», НДС не облагается. Прямой платёж клиента на обменник VDX; сумма сделки 6 900,00 USD справочно (из подписи группы). Клиент добавлен в clients-db → группа «Молодёжь». | 📄 17.12.2026 (📨 Молодежь · t16839 · 6 900,00 USD Инвентроника, файл «6900 USD INVOICE KONKUR GmbH.pdf») — INVOICE #803 от 25.07.2026 (проформа): продавец KONKUR GmbH (Benzstraße 9, 61352 Bad Homburg v.d.Höhe; VAT DE 271 607 949) → BILL TO LOK KEE TRADING LIMITED (3F, Workington Tower, 78 Bonham Strand, Sheung Wan, Hong Kong); FTR-C1CB012G Electromechanical Relay 1A 12 VDC, 10 000 шт × 0,69 = 6 900,00 USD; Subtotal 6 900,00 USD; EXW Bad Homburg, 30 days; банк Nassauische Sparkasse, SWIFT NASSDE55XXX, IBAN DE13 5105 0015 0645 0725 39. Сумма и компания Lok KEE подтверждены. | 📄 17.12.2026 (📨 Молодежь · t16839 · 6 900,00 USD Инвентроника, файл «PO 6900 USD KONKUR GmbH.docx») — PAYMENT DETAILS (PO): beneficiary KONKUR GmbH, Benzstr. 9, 61352 Bad Homburg v.d.Höhe; банк Nassauische Sparkasse, Rheinstraße 42–46, 65185 Wiesbaden, SWIFT NASSDE55XXX; IBAN DE13 5105 0015 0645 0725 39; Amount 6 900,00 USD. Реквизиты совпадают с INVOICE #803. | 📨 21.12.2026 (📨 Ордера и Расчеты: «Payment from LOK KEE❗️») — INVOICE #803 от 25.07.2026: Konkur GmbH (Benzstraße 9, 61352 Bad Homburg v.d. Höhe; VAT DE 271 607 949) → BILL TO LOK KEE TRADING LIMITED (3F, Workington Tower, 78 Bonham Strand, Sheung Wan, Hong Kong): FTR-C1CB012G Electromechanical Relay 1A 12 VDC (Country of origin JAPAN, tariff 8536411000), 10 000 × 0,69 USD = 6 900,00 USD; EXW Bad Homburg; Terms 30 days. Ордер: Beneficiary KONKUR GmbH; Nassauische Sparkasse (Rheinstraße 42–46, 65185 Wiesbaden), SWIFT NASSDE55XXX, IBAN DE13 5105 0015 0645 0725 39; Payment details inv 803 dd 25.07.26; Amount 6 900,00 USD; OUR. Совпадает со строкой 85 (Инвентроника, Lok KEE, 6 900 USD).",
+    "notes": "ПП на VDX №85 от 17.12.2026 (605 061,69 ₽ — номер из документа ПП) | ООО \"ИНВЕНТРОНИКА\" → VDX, 605 061,69 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📄 17.12.2026 (📨 Молодежь · t16839 · 6 900,00 USD Инвентроника, файл «Квитанция-13.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №85 от 17.12.2026 ИСПОЛНЕН (ПАО «МТС-Банк», 17.12.2026): ООО «ИНВЕНТРОНИКА» (ИНН 7807122666, КПП 780701001, счёт 40702810600002025543) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ», счёт 40807810500000015710), 605 061,69 ₽ {VO11200} «Оплата за товар по договору № 2018/3/KG от 16.04.2018, проформа инвойс 803, по Дополнительному соглашению №19 от 16.12.2026», НДС не облагается. Прямой платёж клиента на обменник VDX; сумма сделки 6 900,00 USD справочно (из подписи группы). Клиент добавлен в clients-db → группа «Молодёжь». | 📄 17.12.2026 (📨 Молодежь · t16839 · 6 900,00 USD Инвентроника, файл «6900 USD INVOICE KONKUR GmbH.pdf») — INVOICE #803 от 25.07.2026 (проформа): продавец KONKUR GmbH (Benzstraße 9, 61352 Bad Homburg v.d.Höhe; VAT DE 271 607 949) → BILL TO LOK KEE TRADING LIMITED (3F, Workington Tower, 78 Bonham Strand, Sheung Wan, Hong Kong); FTR-C1CB012G Electromechanical Relay 1A 12 VDC, 10 000 шт × 0,69 = 6 900,00 USD; Subtotal 6 900,00 USD; EXW Bad Homburg, 30 days; банк Nassauische Sparkasse, SWIFT NASSDE55XXX, IBAN DE13 5105 0015 0645 0725 39. Сумма и компания Lok KEE подтверждены. | 📄 17.12.2026 (📨 Молодежь · t16839 · 6 900,00 USD Инвентроника, файл «PO 6900 USD KONKUR GmbH.docx») — PAYMENT DETAILS (PO): beneficiary KONKUR GmbH, Benzstr. 9, 61352 Bad Homburg v.d.Höhe; банк Nassauische Sparkasse, Rheinstraße 42–46, 65185 Wiesbaden, SWIFT NASSDE55XXX; IBAN DE13 5105 0015 0645 0725 39; Amount 6 900,00 USD. Реквизиты совпадают с INVOICE #803. | 📨 21.12.2026 (📨 Ордера и Расчеты: «Payment from LOK KEE❗️») — INVOICE #803 от 25.07.2026: Konkur GmbH (Benzstraße 9, 61352 Bad Homburg v.d. Höhe; VAT DE 271 607 949) → BILL TO LOK KEE TRADING LIMITED (3F, Workington Tower, 78 Bonham Strand, Sheung Wan, Hong Kong): FTR-C1CB012G Electromechanical Relay 1A 12 VDC (Country of origin JAPAN, tariff 8536411000), 10 000 × 0,69 USD = 6 900,00 USD; EXW Bad Homburg; Terms 30 days. Ордер: Beneficiary KONKUR GmbH; Nassauische Sparkasse (Rheinstraße 42–46, 65185 Wiesbaden), SWIFT NASSDE55XXX, IBAN DE13 5105 0015 0645 0725 39; Payment details inv 803 dd 25.07.26; Amount 6 900,00 USD; OUR. Совпадает со строкой 85 (Инвентроника, Lok KEE, 6 900 USD). |  | 🧮 21.12.2026 (📨 Ордера и Расчеты !: «(6 900,00 USD + 65) / 0,9965 = 6989», кошелёк TLGt1JTFcYNkaftfQd8g9toEpVePf7X6BB) — расчёт себестоимости: (6 900,00 + 65) / 0,9965 = 6 989 USDT; costFormula записан, sent_usdt не ставлю — факт выплаты (USDT-выплаты в леджере ещё нет).",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -4215,5 +4215,39 @@
     "companyProvisional": true,
     "companyVerified": false,
     "pp_on_exchanger": "732"
+  },
+  {
+    "row": 105,
+    "date": "2026-12-21",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Фри Лайнс Компани (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": 3245960.58,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №5737 от 21.12.2026 (3 245 960,58 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 3 245 960,58 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 💳 21.12.2026 (📨 Молодежь · t17100 · 49 881,01 USD Фри Лайнс, файл «R3 Limited 3.245.960,58.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5737 от 21.12.2026, ПРОВЕДЕНО 21.12.2026 (АО ЮНИКРЕДИТ БАНК г. Москва, БИК 044525545): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО «БАНК ПСБ» г. Ярославль, БИК 044525555, счёт 40807810500000015710), 3 245 960,58 ₽ {VO21200} (ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract «ADL-230223-FLC» от 23.02.2023 for forwarding services, НДС не облагается. Прямой платёж клиента на обменник VDX; сумма сделки 49 881,01 USD из подписи темы — заявка не пришла, строка 🔵. sent_rubles_vdx = 3 245 960,58, exchange_to = VDX, pp_on_exchanger = 5737.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "5737",
+      "file": "R3_Limited_3.245.960_58---0d608196-3110-4580-af37-b85e12c84cf0.pdf",
+      "date": "2026-12-21",
+      "messageId": null
+    },
+    "directToExchanger": true,
+    "pp_on_exchanger": "5737",
+    "directPpKey": "5737|2026-12-21|ао \"фри лайнс компани\"|40807810500000015710",
+    "directPayer": "АО \"Фри Лайнс Компани\"",
+    "directPayeeAccount": "40807810500000015710",
+    "topicKey": "молодежь:t17100",
+    "rowId": "mol-000512"
   }
 ]
