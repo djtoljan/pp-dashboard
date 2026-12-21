@@ -2307,8 +2307,8 @@
     "date": "2026-12-15",
     "sum": 24040,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
     "clientName": "ЛОГИС",
     "costFormula": null,
     "extra": null,
@@ -2342,7 +2342,16 @@
         "amount": 26464.11,
         "rowId": "main-000738"
       }
-    ]
+    ],
+    "companySource": {
+      "source": "foreign_pp",
+      "file": null,
+      "txid": "O2097930937701629952728",
+      "ref": "BONBILL Payment Certificate O2097930937701629952728",
+      "date": "2026-12-15"
+    },
+    "companyProvisional": false,
+    "companyVerified": true
   },
   {
     "row": 61,
