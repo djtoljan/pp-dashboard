@@ -3194,16 +3194,16 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Евгений UK",
-    "costFormula": null,
+    "costFormula": "101 400,00 + 0,3% + 30 = 101 734,20",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 101921.3,
     "sent_usdt": null,
-    "notes": null,
+    "notes": " | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файл «Invoice ATP20261125001ZLT-1 TREEPEAK 101400 USD.pdf») — PROFORMA INVOICE PI # ATP20261125001ZLT-1 от 15.12.2026, PO # 20261125001: TREEPEAK TRADING LIMITED (ROOM 204C, 2/F, SHIU FAT INDUSTRIAL BUILDING, 139-141 WAI YIP STREET, KWUN TONG KL; China Construction Bank (Asia) Co., Ltd, счёт 846210243173, SWIFT CCBQHKAX, HK) → Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui KL); товар: Renesas ISL55210IRTZ 5 200 шт × $19,50 = $101 400,00; условия: 300K USD net 15 days since shipping, excess USD 1 723 150,00 — partial prepayment upon issuance of the PI. Инвойс получен; ордер BAXS - Zsource PAYMENTS (t5): Payer Z SOURCE LIMITED → TREEPEAK TRADING LIMITED, 101 400,00 USD, PAYMENT FOR INVOICE ATP20261125001ZLT-1. Клиент Евгений UK (Scream 21.12.2026: «Евгений UK под заявку 101,400.00»), входящие USDT 21,3 + 101 900 = 101 921,3 USDT (txid 153c0692…f441a, 95b4bf38…b5c8).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3220,6 +3220,28 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "payment_facts": [
+      {
+        "entryId": "IN_21.3_21.12.2026_1797871343628",
+        "ref": "153c06920fac709f7777f273b300dc1d2ed318f5ed3e26044f5ae7e51f9f441a",
+        "txid": "153c06920fac709f7777f273b300dc1d2ed318f5ed3e26044f5ae7e51f9f441a",
+        "bobrAlertId": null,
+        "date": "21.12.2026",
+        "direction": "IN",
+        "amount": 21.3,
+        "rowId": "main-000779"
+      },
+      {
+        "entryId": "IN_101900_21.12.2026_1797871358761",
+        "ref": "95b4bf38fb23a7316822a6d7dc7e9ebb927dbfbf133ac718a8d5dc1ad522b5c8",
+        "txid": "95b4bf38fb23a7316822a6d7dc7e9ebb927dbfbf133ac718a8d5dc1ad522b5c8",
+        "bobrAlertId": null,
+        "date": "21.12.2026",
+        "direction": "IN",
+        "amount": 101900,
+        "rowId": "main-000779"
+      }
+    ]
   }
 ]
