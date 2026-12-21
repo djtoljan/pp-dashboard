@@ -3375,7 +3375,7 @@
     },
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "BAXS settlement 99 505 USDT, msg 26781, 21.12.2026 — таблица оператора (скрин): DUAL GROUP 32 650",
+      "ref": "settlement 32650 USDT — таблица оператора, 2026-12-21",
       "date": "2026-12-21"
     }
   },
@@ -3583,7 +3583,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "BAXS settlement 99 505 USDT, msg 26781, 21.12.2026 — таблица оператора (скрин): ORANGE PI 6 612",
+      "ref": "settlement 6612 USDT — таблица оператора, 2026-12-21",
       "date": "2026-12-21"
     }
   },
@@ -3624,7 +3624,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "BAXS settlement 99 505 USDT, msg 26781, 21.12.2026 — таблица оператора (скрин): BEIYI 11 940",
+      "ref": "settlement 11940 USDT — таблица оператора, 2026-12-21",
       "date": "2026-12-21"
     }
   },
@@ -3665,7 +3665,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "BAXS settlement 99 505 USDT, msg 26781, 21.12.2026 — таблица оператора (скрин): SHEN ZHEN SHI NI ZHOU 5 213",
+      "ref": "settlement 5213 USDT — таблица оператора, 2026-12-21",
       "date": "2026-12-21"
     }
   },
@@ -4113,7 +4113,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "BAXS settlement 99 505 USDT, msg 26781, 21.12.2026 — таблица оператора (скрин): NINGBO RUNWIN 12 993",
+      "ref": "settlement 12993 USDT — таблица оператора, 2026-12-21",
       "date": "2026-12-21"
     }
   },
@@ -4153,9 +4153,9 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "costSource": "payout",
+    "costSource": "operator",
     "costSourceRef": {
-      "ref": "settlement 12203 USDT — таблица оператора (скрин, msg 26783), 2026-12-21",
+      "ref": "settlement 12203 USDT — таблица оператора (скрин DIGISAT), msg 26783, 21.12.2026",
       "date": "2026-12-21"
     }
   },
