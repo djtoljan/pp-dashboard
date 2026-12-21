@@ -3145,5 +3145,42 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 84,
+    "date": "2026-12-21",
+    "sum": 10861.1,
+    "currency": "EUR",
+    "company": "EU",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INV 2026/12/07 и 2026/12/08 dd 14.12.2026 (United 8 Sp. z o.o.)",
+      "file": null,
+      "date": "21.12.2026",
+      "messageId": "72381"
+    },
+    "rowId": "main-000778",
+    "companySource": {
+      "source": "topic",
+      "date": "21.12.2026",
+      "topic": "Ордера и Расчеты",
+      "messageId": "72381",
+      "file": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
