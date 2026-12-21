@@ -3163,7 +3163,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 21.12.2026 (📨 Ордера и Расчеты, «Payment from EU❗️», файл «INV 10 861,10 EUR.pdf») — заявка на платёж: Payment from EU; beneficiary United 8 Sp. z o.o. (ul. Ludwika Zamenhofa 29 lok., U3 15-435 Białystok, Poland; PKO Bank Polski, SWIFT BPKOPLPW, счёт PL54102013320000100213796406); payment details «INV. 2026/12/07, 2026/12/08 dd 14.12.26»; Amount 10 861,10 EUR; OUR. Инвойсы United 8 Sp. z o.o. (Regon 9004366614, NIP LT100015640012) от 14.12.2026: № 2026/12/07 — 194 шт = 2 622,49 EUR; № 2026/12/08 — 586 шт = 8 238,61 EUR; итого 10 861,10 EUR; Prepayment, CPT Kaliningrad. Компания-плательщик EU (Payment from EU); клиент в документе не назван — строка в Main без клиента. Расчёт по EUR — только от оператора.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
