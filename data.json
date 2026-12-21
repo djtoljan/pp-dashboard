@@ -3073,7 +3073,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 21.12.2026 (📨 Логис/Fininvest, файл «PI_LOGIS LLC_460MT_03.12.2026.pdf») — PROFORMA INVOICE P/I HWG2026-1203-01PI от 03.12.2026 (CONTRACT THC2026-1203-01C от 03.12.2026): SELLER HAEWON GLOBAL Co., Ltd. (14117 #13-215, LS-ro 92, Dongan-gu, Anyang-si, Gyeonggi-do, Korea; Hana Bank, SWIFT KOEXKRSE, счёт 426-910022-12338) → BUYER «LOGIS» LLC (107150, Москва, ул. Донецкая, 34К3, кв. 715); PET CHIPS grade YS-W01 (IV 0.80), HS 3907610000, 460 MT × RMB 7 575,56 = RMB 3 484 757,60; FOB DALIAN, порт выгрузки Владивосток; 100% оплата до 30.12.2026 (частичные платежи допускаются); банковская комиссия вне Кореи — за счёт покупателя. Тип 1 → 🔴 Step 0: компания-плательщик не названа, ждём заявку/поручение. Сумма в CNY (RMB); расчёт — только от оператора.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
