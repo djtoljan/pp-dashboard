@@ -1969,7 +1969,7 @@
     "sum": 2138.6,
     "currency": "USD",
     "company": "TOMO",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Профилаб Тест",
     "costFormula": "(2 138,60 + 100) × 1,005 = 2 250,00",
     "extra": null,
@@ -4083,7 +4083,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": 12203,
-    "notes": "📄 19.12.2026 (📨 Молодежь · t16740 · 11 194,72 EUR Абипа, файлы «R9048,26 proforma 17,12,2026.pdf» + «payment order 3.docx») — PROFORMA INVOICE No R9048/26 от 17.12.2026: SELLER DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI. (YESILBAYIR MAH. YAPI CAD. NO:20 IC KAPI NO:1 ARNAVUTKOY, ISTANBUL, TÜRKIYE; IS BANKASI A.S., SWIFT ISBKTRISXXX, IBAN TR17 0006 4000 0021 2240 4299 41) → THE BUYER: Z SOURCE LIMITED (RM 509 5/F THE CLOUD 111 TUNG CHAU STREET TAI KOK TSUI KL HONG KONG). Предоплата за товар (spare parts) по Спецификации №2 от 16.12.2026 к контракту № AC-10-2026-160 от 26.10.2026. Итого 11 194,72 EUR, 100% prepayment, EXW Albollote, Spain. PAYMENT ORDER от 17.12.2026: Amount 11 194,72 EUR, beneficiary DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI., PAYMENT PURPOSE «For goods, PI No R9048/26 dd 17.12.2026, Contract № AC-10-2026-160 dd 26.10.2026». Тип 4 (Заявка: проформа + ордер) → ⬜, компания Z SOURCE (buyer из инвойса). | 💸 14.11.2026 (payout-link): факт выплаты — txid 7110dda5dbba024183489eb0f228144441683a07a0ff5ed0b37492d7f581c7bb = 12203.00 USDT (costSource = payout); расчёт себестоимости не изменялся.",
+    "notes": "📄 19.12.2026 (📨 Молодежь · t16740 · 11 194,72 EUR Абипа, файлы «R9048,26 proforma 17,12,2026.pdf» + «payment order 3.docx») — PROFORMA INVOICE No R9048/26 от 17.12.2026: SELLER DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI. (YESILBAYIR MAH. YAPI CAD. NO:20 IC KAPI NO:1 ARNAVUTKOY, ISTANBUL, TÜRKIYE; IS BANKASI A.S., SWIFT ISBKTRISXXX, IBAN TR17 0006 4000 0021 2240 4299 41) → THE BUYER: Z SOURCE LIMITED (RM 509 5/F THE CLOUD 111 TUNG CHAU STREET TAI KOK TSUI KL HONG KONG). Предоплата за товар (spare parts) по Спецификации №2 от 16.12.2026 к контракту № AC-10-2026-160 от 26.10.2026. Итого 11 194,72 EUR, 100% prepayment, EXW Albollote, Spain. PAYMENT ORDER от 17.12.2026: Amount 11 194,72 EUR, beneficiary DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI., PAYMENT PURPOSE «For goods, PI No R9048/26 dd 17.12.2026, Contract № AC-10-2026-160 dd 26.10.2026». Тип 4 (Заявка: проформа + ордер) → ⬜, компания Z SOURCE (buyer из инвойса). | 💸 14.11.2026 (payout-link): факт выплаты — txid 7110dda5dbba024183489eb0f228144441683a07a0ff5ed0b37492d7f581c7bb = 12203.00 USDT (costSource = payout); расчёт себестоимости не изменялся. |  | 💳 21.12.2026 (📨 Молодежь · t16740 · 11 194,72 EUR Абипа, файл «91_11,194_72EUR_DIGISAT_TEKNOLOJILERI_PAZARLAMA_IHRACAT_ITHALAT_.pdf») — Transfer Receipt: Payer Z SOURCE LIMITED → DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI. (IS BANKASI A.S., Turkey, счёт TR17 0006 4000 0021 2240 4299 41, SWIFT ISBKTRISXXX); Transaction Amount 11 194,72 EUR; Reference FO2612210955000002; Status Processing; Transaction Date 2026-12-21; Remarks «For goods, PI No R9048/26 dd 17.12.2026, Contract No AC-10-2026-160 dd 26.10.2026». Статус Processing — не исполнение → ⬜→🟡, ждём EXECUTED.",
     "calc": null,
     "sumSource": {
       "source": "order",
