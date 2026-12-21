@@ -1003,5 +1003,27 @@
       "doc": "input-Application_for_transfer_3_686_07---429fe285-1089-4fff-a856-7f63ddc468a5.docx",
       "date": "2026-12-21"
     }
+  },
+  {
+    "row": 23,
+    "date": "2026-12-21",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Оникс (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 21.12.2026, счёт 40807810100157518600, Кт ПП №307 от ООО «ОНИКС» (тело) / ПП №308 (агентское)",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: АО АКИБ «ПОЧТОБАНК» выписка 21.12.2026, счёт 40807810100157518600, Кт ПП №307 от ООО «ОНИКС» (тело) / ПП №308 (агентское)",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "d78-000118"
   }
 ]
