@@ -2425,7 +2425,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «1 inv Prodema Z Source DBS 10-11-26 2600124.pdf», скан — читал вижном) — INVOICE № 2600124 от 10.11.2026: PRODEMA LIMITED (Unit 1411, 14/F, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): консалтинговые услуги 28.10–04.11.2026, 19 часов × 200 = US$ 22 800,00; Payment as per Agreement 19-10-2026; банк DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 22 800,00 + 0,3% + 30 = 22 898,40. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам).",
+    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «1 inv Prodema Z Source DBS 10-11-26 2600124.pdf», скан — читал вижном) — INVOICE № 2600124 от 10.11.2026: PRODEMA LIMITED (Unit 1411, 14/F, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): консалтинговые услуги 28.10–04.11.2026, 19 часов × 200 = US$ 22 800,00; Payment as per Agreement 19-10-2026; банк DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 22 800,00 + 0,3% + 30 = 22 898,40. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам). |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5: ORDER No — пустой): Beneficiary Prodema Limited (Unit 1411, 14/Floor, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; DBS Bank (Hong Kong) Limited, Swift DHBKHKHH, счёт 7965-0987-8); Remarks PAYMENT FOR INVOICE 2600124; USD 22 800,00; Payer Z SOURCE LIMITED. Ордер Z SOURCE на оплату инвойса 2600124 — совпадает со строкой 62 (22 800 USD, Z SOURCE). Цвет ⬜ не меняю. |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файл «Invoice 2600124 Prodema 22,800.00 USD.pdf» — скан, без текстового слоя, прочитан вижном) — INVOICE № 2600124 от 10.11.2026: PRODEMA LIMITED (Unit 1411, 14/Floor, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): Consulting services 28.10–04.11.2026, 19 ч × $1 200/ч = $22 800,00; DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Повтор инвойса строки 62 (сумма совпадает).",
     "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
@@ -2461,7 +2461,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «2 inv Prodema Z Source SCB 24-11-26 2600125.pdf», скан — читал вижном) — INVOICE № 2600125 от 24.11.2026: PRODEMA LIMITED → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): консалтинговые услуги 09–18.11.2026, 23,5 часа × 200 = US$ 28 200,00; Payment as per Agreement 19-10-2026; банк Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 28 200,00 + 0,3% + 30 = 28 314,60. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам).",
+    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «2 inv Prodema Z Source SCB 24-11-26 2600125.pdf», скан — читал вижном) — INVOICE № 2600125 от 24.11.2026: PRODEMA LIMITED → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): консалтинговые услуги 09–18.11.2026, 23,5 часа × 200 = US$ 28 200,00; Payment as per Agreement 19-10-2026; банк Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 28 200,00 + 0,3% + 30 = 28 314,60. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам). |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файл «Invoice 2600125 Prodema 28,200.00 USD.pdf» — скан, без текстового слоя, прочитан вижном) — INVOICE № 2600125 от 24.11.2026: PRODEMA LIMITED (Unit 1411, 14/Floor, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): Consulting services 09–18.11.2026, 23,5 ч × $1 200/ч = $28 200,00; Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Повтор инвойса строки 63 (сумма совпадает).",
     "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
@@ -2497,7 +2497,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «3 inv Prodema Z Source SCB 30-11-26 2600126.pdf», скан — читал вижном) — INVOICE № 2600126 от 30.11.2026: PRODEMA LIMITED → Z SOURCE LIMITED: консалтинговые услуги 23–27.11.2026, 28 часов × 200 = US$ 33 600,00; Payment as per Agreement 19-10-2026; банк Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 33 600,00 + 0,3% + 30 = 33 730,80. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам).",
+    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «3 inv Prodema Z Source SCB 30-11-26 2600126.pdf», скан — читал вижном) — INVOICE № 2600126 от 30.11.2026: PRODEMA LIMITED → Z SOURCE LIMITED: консалтинговые услуги 23–27.11.2026, 28 часов × 200 = US$ 33 600,00; Payment as per Agreement 19-10-2026; банк Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 33 600,00 + 0,3% + 30 = 33 730,80. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам). |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файл «Invoice 2600126 Prodema 33,600.00 USD.pdf» — скан, без текстового слоя, прочитан вижном) — INVOICE № 2600126 от 30.11.2026: PRODEMA LIMITED (Unit 1411, 14/Floor, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): Consulting services 23–27.11.2026, 28 ч × $1 200/ч = $33 600,00; Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Повтор инвойса строки 64 (сумма совпадает).",
     "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
@@ -2533,7 +2533,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «3 inv Prodema PQ18 DBS 26-11-26 2600123.pdf», скан — читал вижном) — INVOICE № 2600123 от 26.11.2026: PRODEMA LIMITED → PQ18 LIMITED (Rm 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong): консалтинговые услуги 17–20.11.2026, 18,75 часа × 200 = US$ 22 500,00; Payment as per Agreement 1-11-2026; банк DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Клиент КГ бр (Аренда), компания PQ18. Формула: 22 500,00 + 0,3% + 30 = 22 597,50. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам).",
+    "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «3 inv Prodema PQ18 DBS 26-11-26 2600123.pdf», скан — читал вижном) — INVOICE № 2600123 от 26.11.2026: PRODEMA LIMITED → PQ18 LIMITED (Rm 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong): консалтинговые услуги 17–20.11.2026, 18,75 часа × 200 = US$ 22 500,00; Payment as per Agreement 1-11-2026; банк DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Клиент КГ бр (Аренда), компания PQ18. Формула: 22 500,00 + 0,3% + 30 = 22 597,50. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам). |  | 📄 21.12.2026 (📨 Заявки и ПП PQ18 BAXS: ORDER No — пустой): Beneficiary Prodema Limited (Unit 1411, 14/Floor, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; DBS Bank (Hong Kong) Limited, Swift DHBKHKHH, счёт 7965-0987-8); Remarks PAYMENT FOR INVOICE 2600123; USD 22 500,00; Payer PQ18 LIMITED. Ордер PQ18 на оплату инвойса 2600123. Цвет ⬜ не меняю. |  | 📄 21.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «Invoice 2600123 Prodema 22,500.00 USD.pdf» — скан, без текстового слоя, прочитан вижном) — INVOICE № 2600123 от 26.11.2026: PRODEMA LIMITED (Unit 1411, 14/Floor, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → PQ18 LIMITED (Rm 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong): Consulting services 17–20.11.2026, 18,75 ч × $1 200/ч = $22 500,00; DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Повтор инвойса строки 65 (сумма совпадает).",
     "calc": "ТЕЗ",
     "sumSource": {
       "source": "invoice",
@@ -3182,6 +3182,42 @@
       "topic": "Ордера и Расчеты",
       "messageId": "72381",
       "file": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
+  },
+  {
+    "row": 85,
+    "date": "2026-12-21",
+    "sum": 101400,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Евгений UK",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "BAXS - Zsource PAYMENTS t5: TREEPEAK TRADING LIMITED 101 400 USD, инвойс ATP20261125001ZLT-1, Payer Z SOURCE LIMITED",
+      "file": null,
+      "date": "2026-12-21",
+      "messageId": null
+    },
+    "rowId": "main-000779",
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-21",
+      "ref": "BAXS - Zsource PAYMENTS t5 ORDER (TREEPEAK TRADING LIMITED",
+      "messageId": null
     },
     "companyProvisional": false,
     "companyVerified": false
