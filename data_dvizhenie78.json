@@ -797,8 +797,8 @@
     "date": "2026-12-16",
     "sum": 2269.12,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": null,
     "extra": "Application for transfer (Заявление о переводе): Currency USD; Amount (Sum) 2 269,12; Beneficiary QIANFANJING LOGISTICS (HK) CO., LIMITED (Room 2203, 22/F, CFC Tower, 28 Mody Road, Tsim Sha Tsui, Kowloon, Hong Kong); ZHEJIANG CHOUZHOU COMMERCIAL BANK CO., LTD (13F, CHOUYIN MANSION NO.158 WANGCHAO RD SHANGCHENG DISTRICT HANGZHOU CHINA, 310016), IBAN NRA18801142010500018360, SWIFT CZCBCN2XXX; Purpose «PAYMENT FOR FREIGHT INVOICE DEBIT26110649 Dt. 2026-11-11»; Remark «ООО «Балтик Лэнд»». Клиент Балтик Лэнд (Движение 78), компания не названа — 🔴.",
@@ -830,7 +830,15 @@
     "vdxRateSource": {
       "kind": "scream-file",
       "ref": "input-almeno_17.12_копия---fa20ffef-a536-40c8-8643-26f0f69cb189.xlsx (стр. 8, курс 83.85)"
-    }
+    },
+    "companySource": {
+      "source": "order",
+      "date": "2026-12-21",
+      "ref": "BAXS - Zsource PAYMENTS t5 ORDER (Shenzhen Wanchen Logistics, 2 269,12 USD, invoice DEBIT26110649)",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 19,
