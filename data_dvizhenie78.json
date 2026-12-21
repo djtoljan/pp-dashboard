@@ -848,7 +848,7 @@
     "company": "PQ18",
     "color": "FFFFFF00",
     "clientName": "Оникс (Движение 78)",
-    "costFormula": "29 926,45 + 0,3% + 30 = 30 046,23 USDT",
+    "costFormula": "30 097,00",
     "extra": null,
     "rubles_received": "2528785.03 / 78209.82",
     "statementRef": "Выписка АО АКИБ «ПОЧТОБАНК» 17.12.2026, счёт 40807810100157518600: Кт ПП №307 (2 528 785, 03 ₽) / ПП №308 (78 209, 82 ₽) от ООО «ОНИКС»",
@@ -887,7 +887,12 @@
       "file": "Invoice_27AG396AW-JA_ARTIE_GARDEN.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "BAXS settlement 99 505 USDT, msg 26781, 21.12.2026 — таблица оператора (скрин): ARTIE GARDEN 30 097",
+      "date": "2026-12-21"
+    }
   },
   {
     "row": 20,
