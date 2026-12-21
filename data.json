@@ -3114,8 +3114,8 @@
     "date": "2026-12-21",
     "sum": 84058.5,
     "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
     "clientName": "ВТС",
     "costFormula": null,
     "extra": null,
@@ -3126,7 +3126,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 21.12.2026 (📨 ВТС · t9732 · 84 058,50 EUR / заявка 73656, файл «INV_025 (6).xlsx») — INVOICE Document № 025 от 31.07.2026: шапка Q8 GROUP LIMITED (DBS Bank (Hong Kong) Limited, 18/F The Center, 99 Queen's Road Central, Central, Hong Kong; SWIFT DHBKHKHH, счёт 79807111801; e-mail kalinacargo@gmail.com); scent composition / raw materials, 32 позиции (CRYSTAL AIR, EXOTIC TOUCH, FLORA IN BLOOM и др.), 1 620 kg, Net Total = Gross Total 84 058,50 EUR (VAT 0), payment terms 180 days from invoice date, HS Code 33029090. Тип 1 → 🔴 Step 0: поручение/заявка на оплату ещё не пришло, компания-плательщик в документе не названа; сумма в EUR — расчёт только от оператора. ⚠️ Похожий INV_024 dd 31.07.2026 (KALINA KARGO OOD → Q8 GROUP LIMITED, 62 162,50 EUR) оплачен частично 29 600 EUR 13.10.2026 (архив October, main-000263). |  | 📄 21.12.2026 (📨 ВТС · t9732, файл «Q8_Group_Limited_Change_Name_on_TRADECOM_LOGISTICS_LIMITED_NNC2.pdf») — Companies Registry (Hong Kong) Certificate of Change of Name № 80242882 от 09.12.2026: Q8 Group Limited по special resolution от 27.11.2026 (Form NNC2, BRN 80242882) переименована в TRADECOM LOGISTICS LIMITED. Business Registration Certificate: TRADECOM LOGISTICS LIMITED, Room A22, 10/F, No. 52, Hung To Road, Kwun Tong, KL; import/export trade, international logistics; commencement 21.04.2026, expiry 20.04.2027; Certificate No. 80242882-000-04-26-6.",
+    "notes": "📄 21.12.2026 (📨 ВТС · t9732 · 84 058,50 EUR / заявка 73656, файл «INV_025 (6).xlsx») — INVOICE Document № 025 от 31.07.2026: шапка Q8 GROUP LIMITED (DBS Bank (Hong Kong) Limited, 18/F The Center, 99 Queen's Road Central, Central, Hong Kong; SWIFT DHBKHKHH, счёт 79807111801; e-mail kalinacargo@gmail.com); scent composition / raw materials, 32 позиции (CRYSTAL AIR, EXOTIC TOUCH, FLORA IN BLOOM и др.), 1 620 kg, Net Total = Gross Total 84 058,50 EUR (VAT 0), payment terms 180 days from invoice date, HS Code 33029090. Тип 1 → 🔴 Step 0: поручение/заявка на оплату ещё не пришло, компания-плательщик в документе не названа; сумма в EUR — расчёт только от оператора. ⚠️ Похожий INV_024 dd 31.07.2026 (KALINA KARGO OOD → Q8 GROUP LIMITED, 62 162,50 EUR) оплачен частично 29 600 EUR 13.10.2026 (архив October, main-000263). |  | 📄 21.12.2026 (📨 ВТС · t9732, файл «Q8_Group_Limited_Change_Name_on_TRADECOM_LOGISTICS_LIMITED_NNC2.pdf») — Companies Registry (Hong Kong) Certificate of Change of Name № 80242882 от 09.12.2026: Q8 Group Limited по special resolution от 27.11.2026 (Form NNC2, BRN 80242882) переименована в TRADECOM LOGISTICS LIMITED. Business Registration Certificate: TRADECOM LOGISTICS LIMITED, Room A22, 10/F, No. 52, Hung To Road, Kwun Tong, KL; import/export trade, international logistics; commencement 21.04.2026, expiry 20.04.2027; Certificate No. 80242882-000-04-26-6. |  | 📄 21.12.2026 (📨 ВТС · t9732 · 84 058,50 EUR / заявка 73656, файл «инвойс услуги Би трейд 73656 3ч.pdf») — ИНВОЙС № 73656 от 21.12.2026 (ОсОО «БиТрейд Кей Джи», ИНН/КПП 9909705572/772887001, договор 27062025TК/1 от 24.06.2025) → Покупатель ООО «ВТС» (ИНН 7735171132): посреднические услуги по проведению расчётов с иностранным поставщиком, курс EUR 89,3788 — 1 260,88 EUR = 112 695,72 ₽; ИТОГО 112 695,72 ₽ (р/с 40807810525640000008, ВТБ, БИК 044525411). Комиссия агента по заявке 73656 (1,5% от 84 058,50 EUR). Цвет не меняю (🔴, ждём поручение).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -3136,6 +3136,14 @@
       "messageId": null
     },
     "rowId": "main-000776",
-    "topicKey": "втс:t9732"
+    "topicKey": "втс:t9732",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE 025 dd 31.07.2026",
+      "file": "INV_025 (6).xlsx"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
