@@ -4136,9 +4136,9 @@
   {
     "row": 103,
     "date": "2026-12-21",
-    "sum": null,
-    "currency": null,
-    "company": null,
+    "sum": 19120,
+    "currency": "USD",
+    "company": "PQ18",
     "color": "FF4FC3F7",
     "clientName": "АБИПА КАСТОМС (Молодёжь)",
     "costFormula": null,
@@ -4153,10 +4153,10 @@
     "notes": "ПП на VDX №209 от 21.12.2026 (1 595 483,70 ₽ — номер из документа ПП) | ПП на VDX №210 от 21.12.2026 (71 796,77 ₽ — номер из документа ПП) | ООО \"АБИПА КАСТОМС\" → VDX, 71 796,77 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
     "calc": null,
     "sumSource": {
-      "source": "pp",
-      "ref": "210",
-      "file": "Оплата_за_комиссию---62d7ea36-a859-4434-bfa4-7623a456bac6.pdf",
-      "date": "2026-12-21",
+      "source": "order",
+      "ref": "PAYMENT ORDER от 21.12.2026, 19 120,00 USD, PI LT20261258X dd 17.12.2026",
+      "file": null,
+      "date": null,
       "messageId": null
     },
     "directToExchanger": true,
@@ -4168,7 +4168,15 @@
     "rowId": "mol-000508",
     "docKeys": [
       "209|2026-12-21|ооо \"абипа кастомс\"|40807810500000015710"
-    ]
+    ],
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PI LT20261258X dd 17.12.2026",
+      "file": "PI-ABIPA-LT20261258X-2026.12.17_to agent.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 104,
