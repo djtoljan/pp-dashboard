@@ -3153,7 +3153,7 @@
     "currency": "EUR",
     "company": "EU",
     "color": "FFFFFFFF",
-    "clientName": null,
+    "clientName": "Евроимпорт Запад",
     "costFormula": "(10 861,10 × 1,003 + 60) × 1,0707 = 11 728,11",
     "extra": null,
     "rubles_received": null,
