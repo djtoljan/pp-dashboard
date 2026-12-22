@@ -3271,7 +3271,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 22.12.2026 (📨 ИП Мазуренко И.А. - Fininvest/ЭТБ, файл «Mazurenko sąsk 12.pdf») — PVМ sąskaita faktūra Serija EUPA nr. 8225 от 17.12.2026: UAB «Eurokusta» (Vilnius, LT08424; Įm. k. 300153942; PVM LT100002141018; SEB bankas, SWIFT CBVILT2X, IBAN LT357044060005218553) → IP Mazurenko Ivan Aleksejevič (236006 Kaliningrad, Naberežnaja Karbyševa, Rusija; Įm. k. 390701068179): State duty for veterinary services (CVED) — 15 000,00 EUR, VAT 0%, Total Due 15 000,00 EUR. Тип 1 (проформа-инвойс, поручения/заявки с компанией нет) → 🔴 Step 0: клиент ИП Мазуренко И.А., компания не названа, расчёт ждём.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
