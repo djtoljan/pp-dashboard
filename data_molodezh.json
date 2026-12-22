@@ -3564,7 +3564,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 17.12.2026 (📨 Молодежь · t16835 · 6 523,40 USD Вилог, файл «PO 6523,40 USD ORANGE PI CO., LIMITED (1).docx») — PO (платёжные реквизиты): 6 523,40 USD; Beneficiary ORANGE PI CO., LIMITED (Room 704, 7/F, Block A, New Mandarin Plaza, 14 Science Museum Road, Tsim Sha Tsui East, Kowloon, HK); OCBC Bank (Hong Kong) Limited, SWIFT WIHBHKHH, счёт 802-845238-831. | 📄 17.12.2026 (файл «6523,4 USD INVOICE ORANGE PI CO., LIMITED (1) (2).pdf») — PROFORMA INVOICE XC20261214090006 от 14.12.2026: ORANGE PI CO., LIMITED → Buyer PQ18 Limited; Development Board Orange Pi PC Plus и комплектующие; Shipping Cost; TOTAL US$6 523,40. Компания PQ18 из инвойса; 🔴→⬜, расчёт 6 523,40 + 0,3% + 30 = 6 572,97 USDT. |  | 💳 21.12.2026 (📨 Заявки и ПП PQ18 BAXS · Payment Receipt, Order No PQ18-21122601, файл «ORANGE PI CO., LIMITED-6523.4USD.pdf») — Transfer Receipt: Payer PQ18 LIMITED → ORANGE PI CO., LIMITED (OCBC Bank (Hong Kong) Limited, счёт 802-845238-831, SWIFT WIHBHKHH); Transaction Amount 6 523,40 USD; Reference FO2612210929000001; Status Processing; Transaction Date 2026-12-21; Remarks «PAYMENT FOR INVOICE XC20261214090006». Статус Processing — не исполнение → ⬜→🟡, ждём EXECUTED.",
+    "notes": "📄 17.12.2026 (📨 Молодежь · t16835 · 6 523,40 USD Вилог, файл «PO 6523,40 USD ORANGE PI CO., LIMITED (1).docx») — PO (платёжные реквизиты): 6 523,40 USD; Beneficiary ORANGE PI CO., LIMITED (Room 704, 7/F, Block A, New Mandarin Plaza, 14 Science Museum Road, Tsim Sha Tsui East, Kowloon, HK); OCBC Bank (Hong Kong) Limited, SWIFT WIHBHKHH, счёт 802-845238-831. | 📄 17.12.2026 (файл «6523,4 USD INVOICE ORANGE PI CO., LIMITED (1) (2).pdf») — PROFORMA INVOICE XC20261214090006 от 14.12.2026: ORANGE PI CO., LIMITED → Buyer PQ18 Limited; Development Board Orange Pi PC Plus и комплектующие; Shipping Cost; TOTAL US$6 523,40. Компания PQ18 из инвойса; 🔴→⬜, расчёт 6 523,40 + 0,3% + 30 = 6 572,97 USDT. |  | 💳 21.12.2026 (📨 Заявки и ПП PQ18 BAXS · Payment Receipt, Order No PQ18-21122601, файл «ORANGE PI CO., LIMITED-6523.4USD.pdf») — Transfer Receipt: Payer PQ18 LIMITED → ORANGE PI CO., LIMITED (OCBC Bank (Hong Kong) Limited, счёт 802-845238-831, SWIFT WIHBHKHH); Transaction Amount 6 523,40 USD; Reference FO2612210929000001; Status Processing; Transaction Date 2026-12-21; Remarks «PAYMENT FOR INVOICE XC20261214090006». Статус Processing — не исполнение → ⬜→🟡, ждём EXECUTED. | 🏦 22.12.2026 (📨 Заявки и ПП PQ18 BAXS, [Receipt Update] Order No PQ18-21122601, файл «ORANGE PI CO., LIMITED-6523.4USD.pdf») — Transfer Receipt: Payer PQ18 LIMITED → ORANGE PI CO., LIMITED (OCBC Bank (Hong Kong) Limited, счёт 802-845238-831, SWIFT WIHBHKHH); Amount 6 523,40 USD; Reference FO2612210929000001; Transaction Status Completed; Date 2026-12-21; Remarks «PAYMENT FOR INVOICE XC20261214090006»; UETR cc4f0ff4-ca44-496b-b585-6a891c057dee. Статус Completed — исполнено → 🟡→🟢 (документ-триггер type=7, source=PQ18).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3635,7 +3635,7 @@
     "sum": 5130,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Вилог",
     "costFormula": "5 213,00",
     "extra": null,
