@@ -2496,7 +2496,7 @@
     "sum": 28200,
     "currency": "USD",
     "company": "Z SOURCE",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "КГ бр (Аренда)",
     "costFormula": "28 200,00 + 0,3% + 30 = 28 314,60",
     "extra": null,
