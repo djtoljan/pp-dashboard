@@ -1221,8 +1221,8 @@
   {
     "row": 28,
     "date": "2026-12-22",
-    "sum": null,
-    "currency": null,
+    "sum": 26840,
+    "currency": "USD",
     "company": null,
     "color": "FF4FC3F7",
     "clientName": "Балтик Лэнд (Движение 78)",
@@ -1235,9 +1235,22 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "🏦 приход по выписке: выписка Почтабанк 22.12.2026 (ПП №3552, пор. 125) | 🏦 22.12.2026 (выписка Почтабанк за 22.12.2026, счёт 40807810100157518600, файл «ОсОО_Блэкшарк_Трейд_,_ПОЧТОБАНК_iBank_для_Бизнеса.pdf») — ПОСТУПЛЕНИЕ от ООО «БАЛТИК ЛЭНД» (ИНН 7813456956): ПП №3552 61 143,69 ₽ {VO21100} «Агентское вознаграждение по пор. 125 от 22.12.2026 к аг. договору 120525-B от 12.05.2025». rubles_received = 61 143,69 (только агентская часть поручения №125; тело поручения №125 в выписке отсутствует). ⚠️ ждём документы поручения №125. | 📄 22.12.2026 (📨 Движение 78 · t2738 · 26 840 USD Балтик Лэнд Фрахт, msg 2740, файл «Поручение_Балтик_лэнд_Wotu_№125_от_22_12.pdf») — ПОРУЧЕНИЕ №125 от 22.12.2026 (приложение к агентскому договору 120525-B от 12.05.2025): ООО «Балтик лэнд» → ОсОО «Блэкшарк Трейд». Спецификация: услуги по контракту 06052026/1 от 06.05.2026. Получатель: Shenzhen Wotu International Logistics Co., Ltd. (Room 502, Lianfa Commercial Center, 2-12 Queen's Road West, Sheung Wan, Hong Kong), OCBC Bank (Hong Kong) Limited, SWIFT WIHBHKHH, счёт 802-403044-831. Всего 29 220,51 USD = перевод 28 490,00 USD (2 384 613,00 ₽) + агентское 2,5% 730,51 USD (61 143,69 ₽), курс 83,70 ₽/USD. Совпадает с пакетом инвойсов Shenzhen Wotu BL-28/41/45/46/49/52 (28 490 USD) и rubles_received 61 143,69 (ПП №3552). ⚠️ подпись темы 26 840 USD расходится с поручением/инвойсами (28 490 USD). | 📄 22.12.2026 (📨 Движение 78 · t2738, msg 2739, файл «Счета.pdf») — пакет INVOICE Shenzhen Wotu International Logistics Co., Ltd. (深圳沃途国际物流有限公司; бенефициар SW CHINA LIMITED, OCBC Bank (Hong Kong) Limited, счёт 802-403044-831, SWIFT WIHBHKHH; ATTN «Baltic Land Ltd», PIC Konstantin): BL-28 от 16.10.2026 — 7 630 USD (контейнер XHLTC034321, Qingdao → СПб, ETD 04.10.2026); BL-41 от 11.11.2026 — 1 900 USD (CSLU1493120, Xiamen → Владивосток, ETD 29.10.2026); BL-45 от 24.11.2026 — 3 830 USD (Xingang → VYP, ETD 04.11.2026); BL-46 от 24.11.2026 — 7 660 USD (WTCKU1599620/WAPZU3393169, Xingang → VYP, ETD 04.11.2026); BL-49 от 14.12.2026 — 2 720 USD (HNKU6255015, Chongqing → СПб, ETD 02.11.2026); BL-52 от 23.11.2026 — 4 750 USD (Ningbo → VYP, ETD 15.11.2026). Итого 28 490 USD = тело поручения №125.",
+    "notes": "🏦 приход по выписке: выписка Почтабанк 22.12.2026 (ПП №3552, пор. 125) | 🏦 22.12.2026 (выписка Почтабанк за 22.12.2026, счёт 40807810100157518600, файл «ОсОО_Блэкшарк_Трейд_,_ПОЧТОБАНК_iBank_для_Бизнеса.pdf») — ПОСТУПЛЕНИЕ от ООО «БАЛТИК ЛЭНД» (ИНН 7813456956): ПП №3552 61 143,69 ₽ {VO21100} «Агентское вознаграждение по пор. 125 от 22.12.2026 к аг. договору 120525-B от 12.05.2025». rubles_received = 61 143,69 (только агентская часть поручения №125; тело поручения №125 в выписке отсутствует). ⚠️ ждём документы поручения №125. | 📄 22.12.2026 (📨 Движение 78 · t2738 · 26 840 USD Балтик Лэнд Фрахт, msg 2740, файл «Поручение_Балтик_лэнд_Wotu_№125_от_22_12.pdf») — ПОРУЧЕНИЕ №125 от 22.12.2026 (приложение к агентскому договору 120525-B от 12.05.2025): ООО «Балтик лэнд» → ОсОО «Блэкшарк Трейд». Спецификация: услуги по контракту 06052026/1 от 06.05.2026. Получатель: Shenzhen Wotu International Logistics Co., Ltd. (Room 502, Lianfa Commercial Center, 2-12 Queen's Road West, Sheung Wan, Hong Kong), OCBC Bank (Hong Kong) Limited, SWIFT WIHBHKHH, счёт 802-403044-831. Всего 29 220,51 USD = перевод 28 490,00 USD (2 384 613,00 ₽) + агентское 2,5% 730,51 USD (61 143,69 ₽), курс 83,70 ₽/USD. Совпадает с пакетом инвойсов Shenzhen Wotu BL-28/41/45/46/49/52 (28 490 USD) и rubles_received 61 143,69 (ПП №3552). ⚠️ подпись темы 26 840 USD расходится с поручением/инвойсами (28 490 USD). | 📄 22.12.2026 (📨 Движение 78 · t2738, msg 2739, файл «Счета.pdf») — пакет INVOICE Shenzhen Wotu International Logistics Co., Ltd. (深圳沃途国际物流有限公司; бенефициар SW CHINA LIMITED, OCBC Bank (Hong Kong) Limited, счёт 802-403044-831, SWIFT WIHBHKHH; ATTN «Baltic Land Ltd», PIC Konstantin): BL-28 от 16.10.2026 — 7 630 USD (контейнер XHLTC034321, Qingdao → СПб, ETD 04.10.2026); BL-41 от 11.11.2026 — 1 900 USD (CSLU1493120, Xiamen → Владивосток, ETD 29.10.2026); BL-45 от 24.11.2026 — 3 830 USD (Xingang → VYP, ETD 04.11.2026); BL-46 от 24.11.2026 — 7 660 USD (WTCKU1599620/WAPZU3393169, Xingang → VYP, ETD 04.11.2026); BL-49 от 14.12.2026 — 2 720 USD (HNKU6255015, Chongqing → СПб, ETD 02.11.2026); BL-52 от 23.11.2026 — 4 750 USD (Ningbo → VYP, ETD 15.11.2026). Итого 28 490 USD = тело поручения №125. | 📄 22.12.2026 (📨 Движение 78 · t2738, msg 2741, файл «Письмо товары 2.pdf») — письмо ООО «Балтик Лэнд» от 22.12.2026: оплата по контракту № 06052026/1 от 06.05.2026 за транспортировку товара «СОЛИ КОМПЛЕКСООБРАЗУЮЩИХ АМИНОКИСЛОТ (хелаты) в виде кристаллических порошков; применяются в химической промышленности как сырьё для производства удобрений», ТН ВЭД 2922498500. Гендиректор Иванова И.В. Соответствует поручению №125. | 💰 22.12.2026 (📨 Движение 78 · t2738, msg 2743, файл «rpp_3552.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №3552 от 22.12.2026 ИСПОЛНЕНО (Филиал «Центральный» Банка ВТБ (ПАО)): ООО «БАЛТИК ЛЭНД» (ИНН 7813456956, КПП 781301001, счёт 40702810217350005081) → ОсОО «Блэкшарк Трейд» (АО АКИБ «ПОЧТОБАНК»), 61 143,69 ₽, {VO21100} «Агентское вознаграждение по пор. 125 от 22.12.2026 к аг. договору 120525-B». Подтверждает rubles_received 61 143,69 (агентская часть поручения №125) строки 28. | 📄 22.12.2026 (📨 Движение 78 · t2738, msg 2744, файл «Application for transfer 26840_00.docx») — APPLICATION FOR TRANSFER: 26 840,00 USD; Beneficiary Shenzhen T-star Logistics Co., Ltd. (1401G25, West Block, Tian'an Innovation and Technology Plaza No. 2, Tairan 10th Road, Futian District, Shenzhen); China Construction Bank Shenzhen Baocheng Branch (L1-J037/038, L2-J019/020, L1 Floor, Yifang Center, Xinhu Road, Xin'an Street, Bao'an District, Shenzhen), счёт 44250100001100009765, SWIFT PCBCCNBJSZX; Purpose: PAYMENT INVOICE BL-45 DATE:2026.11.24; Remark: ООО «Балтик Лэнд». ⚠️ Расхождение: Application 26 840 USD vs поручение №125 (Wotu, 28 490 USD) — 1 650 USD; бенефициар в Application — Shenzhen T-star Logistics, а не Wotu.",
     "calc": null,
-    "sumSource": null,
-    "rowId": "d78-000126"
+    "sumSource": {
+      "source": "order",
+      "ref": "Application for transfer BL-45 (оригинал: input-Application_for_transfer_26840_00---d2c9ad36-ac23-4aa4-8696-8d79e4345bd9.docx)",
+      "file": null,
+      "date": "2026-12-22",
+      "docType": "Application for transfer",
+      "docFile": "input-Application_for_transfer_26840_00---d2c9ad36-ac23-4aa4-8696-8d79e4345bd9.docx",
+      "docSha256": "28fc073d30bdafe12472ec00d772d903d92d759031591116473eff0ef9ed2ec1"
+    },
+    "rowId": "d78-000126",
+    "appLink": {
+      "ref": "PAYMENT INVOICE BL-45 DATE:2026.11.24",
+      "doc": "input-Application_for_transfer_26840_00---d2c9ad36-ac23-4aa4-8696-8d79e4345bd9.docx",
+      "date": "2026-12-22"
+    }
   }
 ]
