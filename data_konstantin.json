@@ -607,10 +607,10 @@
     "date": "2026-12-22",
     "sum": 50000,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Константин (Просто группа)",
-    "costFormula": null,
+    "costFormula": "50 000,00 + 0,3% + 30 = 50 180,00 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -628,6 +628,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "kon-000171"
+    "rowId": "kon-000171",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "EL261221TP от 21.12.2026",
+      "file": "EL261221TP - PQ18 Limited.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
