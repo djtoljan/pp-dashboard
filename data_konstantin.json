@@ -571,7 +571,7 @@
     "vdx_rate": null,
     "received_usdt": 67490.26,
     "sent_usdt": null,
-    "notes": " | 📄 17.12.2026 (📨 Константин Просто Группа, файлы «Инв 50тыс. 形式发票.pdf», «67152,81 USD (16.12.2026).xlsx») — INVOICE № 1111 (Bill Number 1126): YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD → PQ18 LIMITED; cosmetic goods, China, 5, USD 67 152,81; бенефициар YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD, ZHEJIANG CHOUZHOU COMMERCIAL BANK CO., LTD, SWIFT CZCBCN2X, счёт 15702002010090013443. Компания PQ18 из инвойса; расчёт PQ18/XFee.  | 🧮 2026-12-17 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
+    "notes": " | 📄 17.12.2026 (📨 Константин Просто Группа, файлы «Инв 50тыс. 形式发票.pdf», «67152,81 USD (16.12.2026).xlsx») — INVOICE № 1111 (Bill Number 1126): YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD → PQ18 LIMITED; cosmetic goods, China, 5, USD 67 152,81; бенефициар YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD, ZHEJIANG CHOUZHOU COMMERCIAL BANK CO., LTD, SWIFT CZCBCN2X, счёт 15702002010090013443. Компания PQ18 из инвойса; расчёт PQ18/XFee.  | 🧮 2026-12-17 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 📄 22.12.2026 (📨 Константин Просто Группа, msg 72601, файл «PQ18 Limited-Change Name to IMPEX SOLUTIONS LIMITED-NNC2.pdf») — Companies Registry (Hong Kong): Certificate of Change of Name № 81383443 от 11.12.2026 — PQ18 Limited по special resolution от 27.11.2026 переименована в IMPEX SOLUTIONS LIMITED (Form NNC2, BRN 81383443). Business Registration: IMPEX SOLUTIONS LIMITED, RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK; nature INTERNATIONAL LOGISTICS / INTERNATIONAL TRADE, CONSULTING; commencement 14.10.2026, expiry 13.10.2027; Certificate No. 81383443-000-10-26-0. Компания в строке остаётся PQ18 (канон справочника).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -619,7 +619,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 22.12.2026 (📨 Константин Просто Группа, msg 72599, файл «EL261221TP - PQ18 Limited.pdf») — INVOICE № EL261221TP от 21.12.2026, Shanghai EuroLink Supply Chain Management Co., Ltd. (Room 1313, Tianhong Business Building, No. 682 Shuidian Road, Hongkou District, Shanghai; USCC 91310110MAKNRPM85Q) → PQ18 Limited (Hong Kong); due date 24.12.2026; contract FRW260928 dd 28.09.2026; freight forwarding services (международные перевозки) 1 × 50 000,00 USD; VAT 0. Банк INDUSTRIAL BANK CO., LTD., SHANGHAI BRANCH, USD счёт 216221400100134359, SWIFT FJIBCNBA600, CNAPS 3092 9000 0199. Тип 4 (инвойс, BILL TO PQ18 = компания) → 🔴→⬜, компания PQ18 (companySource=invoice). Расчёт — от оператора. ⚠️ Отдельная поставка от EL261203TP от 03.12.2026 (kon r5). | 📄 22.12.2026 (📨 Константин Просто Группа, msg 72601, файл «PQ18 Limited-Change Name to IMPEX SOLUTIONS LIMITED-NNC2.pdf») — Companies Registry (Hong Kong): Certificate of Change of Name № 81383443 от 11.12.2026 — PQ18 Limited по special resolution от 27.11.2026 переименована в IMPEX SOLUTIONS LIMITED (Form NNC2, BRN 81383443). Business Registration: IMPEX SOLUTIONS LIMITED, RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK; nature INTERNATIONAL LOGISTICS / INTERNATIONAL TRADE, CONSULTING; commencement 14.10.2026, expiry 13.10.2027; Certificate No. 81383443-000-10-26-0. Компания в строке остаётся PQ18 (канон справочника).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
