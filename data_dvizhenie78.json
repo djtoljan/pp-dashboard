@@ -800,7 +800,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": null,
+    "costFormula": "2 342,00",
     "extra": "Application for transfer (Заявление о переводе): Currency USD; Amount (Sum) 2 269,12; Beneficiary QIANFANJING LOGISTICS (HK) CO., LIMITED (Room 2203, 22/F, CFC Tower, 28 Mody Road, Tsim Sha Tsui, Kowloon, Hong Kong); ZHEJIANG CHOUZHOU COMMERCIAL BANK CO., LTD (13F, CHOUYIN MANSION NO.158 WANGCHAO RD SHANGCHENG DISTRICT HANGZHOU CHINA, 310016), IBAN NRA18801142010500018360, SWIFT CZCBCN2XXX; Purpose «PAYMENT FOR FREIGHT INVOICE DEBIT26110649 Dt. 2026-11-11»; Remark «ООО «Балтик Лэнд»». Клиент Балтик Лэнд (Движение 78), компания не названа — 🔴.",
     "rubles_received": "329444.40 / 8447.70",
     "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 16.12.2026, счёт 40807810100157518600, Кт ПП №3472 от ООО «БАЛТИК ЛЭНД»",
@@ -838,7 +838,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 2342 USDT — таблица оператора (скрин, msg 72545), 2026-12-22",
+      "date": "2026-12-22"
+    }
   },
   {
     "row": 19,
@@ -990,7 +995,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": null,
+    "costFormula": "3 764,00",
     "extra": null,
     "rubles_received": "537842.50 / 13791.25",
     "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 21.12.2026, счёт 40807810100157518600, Кт ПП №3480 от ООО «БАЛТИК ЛЭНД» (тело) / ПП №3481 (агентское)",
@@ -1023,7 +1028,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 3764 USDT — таблица оператора (скрин, msg 72545), 2026-12-22",
+      "date": "2026-12-22"
+    }
   },
   {
     "row": 23,

@@ -3944,7 +3944,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "113 015,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3970,7 +3970,12 @@
       "file": "inv SM261218-01 - Smart 104 000 EUR.docx"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 113015 USDT — таблица оператора (скрин, msg 72545), 2026-12-22",
+      "date": "2026-12-22"
+    }
   },
   {
     "row": 97,
@@ -4052,7 +4057,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "97 609,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4078,7 +4083,12 @@
       "file": "Ok Teknik OKZS18122026 89 814,81 EUR.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 97609 USDT — таблица оператора (скрин, msg 72545), 2026-12-22",
+      "date": "2026-12-22"
+    }
   },
   {
     "row": 100,
@@ -4377,7 +4387,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "АБИПА КАСТОМС (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "100 626,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4403,6 +4413,11 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 100626 USDT — таблица оператора (скрин, msg 72545), 2026-12-22",
+      "date": "2026-12-22"
+    }
   }
 ]
