@@ -4573,5 +4573,33 @@
     },
     "rowId": "mol-000519",
     "topicKey": "молодежь:t17163"
+  },
+  {
+    "row": 111,
+    "date": "2026-12-22",
+    "sum": 10155,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PO 10 155 USD SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000520"
   }
 ]
