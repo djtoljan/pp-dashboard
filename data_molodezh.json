@@ -3516,7 +3516,7 @@
     "date": "2026-12-17",
     "sum": 9617,
     "currency": "USD",
-    "company": "IMEXS INTERLOGISTICS LIMITED",
+    "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
     "costFormula": null,
@@ -3528,7 +3528,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 17.12.2026 (📨 Молодежь · t16834 · 9 617,00 USD Вилог, файл «PO 9617 USD HyperStor Tech Limited (1).docx») — PO (платёжные реквизиты): 9 617,00 USD; Beneficiary HyperStor Tech Limited (Rm18, 27/F Ho King CommCtr 2-16 Fayuen St Mongkok Kln, HK); The Bank of East Asia, Limited, SWIFT BEASHKHH, счёт 015-273-68034112. | 📄 17.12.2026 (файл «9617 USD INVOICE HyperStor Tech Limited (2) (1).pdf») — PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026: Seller HyperStor Tech Limited → Buyer IMEXS INTERLOGISTICS LIMITED; Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт.; Total $9 617,00. Покупатель IMEXS INTERLOGISTICS LIMITED в справочнике компаний отсутствует — компания не ставится, 🔴; вопрос Scream отправлен.",
+    "notes": "📄 17.12.2026 (📨 Молодежь · t16834 · 9 617,00 USD Вилог, файл «PO 9617 USD HyperStor Tech Limited (1).docx») — PO (платёжные реквизиты): 9 617,00 USD; Beneficiary HyperStor Tech Limited (Rm18, 27/F Ho King CommCtr 2-16 Fayuen St Mongkok Kln, HK); The Bank of East Asia, Limited, SWIFT BEASHKHH, счёт 015-273-68034112. | 📄 17.12.2026 (файл «9617 USD INVOICE HyperStor Tech Limited (2) (1).pdf») — PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026: Seller HyperStor Tech Limited → Buyer IMEXS INTERLOGISTICS LIMITED; Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт.; Total $9 617,00. Покупатель IMEXS INTERLOGISTICS LIMITED в справочнике компаний отсутствует — компания не ставится, 🔴; вопрос Scream отправлен. | 📄 22.12.2026 (📨 Молодежь · t16834 · 9 617,00 USD Вилог, msg 72644, файл «9617 USD INVOICE HyperStor Tech Limited (3).pdf») — новая версия PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026: HyperStor Tech Limited → Buyer Z SOURCE LIMITED (ранее в версии (2) Buyer IMEXS INTERLOGISTICS LIMITED); Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт × $163,00 = $9 617,00. Компания строки изменена на Z SOURCE (companySource=invoice, версия 3).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3541,8 +3541,8 @@
     "companySource": {
       "source": "invoice",
       "date": null,
-      "ref": null,
-      "file": "/Users/mac/.openclaw/media/turn-input-4b38dec5-072d-43c0-acc2-5b5c80e464bc/media/inbound/openclaw-staged-e5ecb8ad-d82e-4a6f-a487-ef164bcb198f/input-9617_USD_INVOICE_HyperStor_Tech_Limited_2_1---c3f47f78-49b3-4cf0-8e10-252b98e73bc1.pdf"
+      "ref": "PI YX04J261216-180 от 16.12.2026 (файл 3)",
+      "file": "9617 USD INVOICE HyperStor Tech Limited (3).pdf"
     },
     "companyProvisional": true,
     "companyVerified": false
