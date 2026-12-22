@@ -4507,7 +4507,8 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000517"
+    "rowId": "mol-000517",
+    "pp_on_exchanger": "807"
   },
   {
     "row": 109,
@@ -4543,7 +4544,8 @@
       "file": "QF—PQ18 Invoice 42 324,45 $.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "pp_on_exchanger": "806"
   },
   {
     "row": 110,
@@ -4591,7 +4593,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 22.12.2026 (📨 Молодежь · t17204 · 10 155 USD welog, msg 72657/72658) — PO (платёжные реквизиты): SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK), Standard Chartered Bank (Hong Kong) Ltd, SWIFT SCBLHKHH, счёт 47413626978, 10 155 USD. INVOICE CL2026111101 от 11.11.2026: Seller SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI → Buyer PQ18 Limited; HP 240GB SATA SSD 2×110=220; HP 3.5 HDD 16TB 14×690=9660; HPE Ethernet 10Gb 2-port adapter 1×255; HPE 10GB SR SFP+ 2×10=20; итого $10 155,00. Тип 4 (инвойс + PO, покупатель PQ18 Limited) → 🔴→⬜, компания PQ18 (invoice), расчёт 10 215,46 (10 155,00 + 0,3% + 30).",
     "calc": null,
     "sumSource": {
       "source": "order",
