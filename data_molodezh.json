@@ -3472,7 +3472,7 @@
     "sum": 6900,
     "currency": "USD",
     "company": "Lok KEE",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Инвентроника",
     "costFormula": "(6 900,00 + 65) / 0,9965 = 6 989",
     "extra": null,
