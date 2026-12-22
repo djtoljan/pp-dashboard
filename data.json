@@ -2424,7 +2424,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 22945,
     "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «1 inv Prodema Z Source DBS 10-11-26 2600124.pdf», скан — читал вижном) — INVOICE № 2600124 от 10.11.2026: PRODEMA LIMITED (Unit 1411, 14/F, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): консалтинговые услуги 28.10–04.11.2026, 19 часов × 200 = US$ 22 800,00; Payment as per Agreement 19-10-2026; банк DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 22 800,00 + 0,3% + 30 = 22 898,40. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам). |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5: ORDER No — пустой): Beneficiary Prodema Limited (Unit 1411, 14/Floor, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; DBS Bank (Hong Kong) Limited, Swift DHBKHKHH, счёт 7965-0987-8); Remarks PAYMENT FOR INVOICE 2600124; USD 22 800,00; Payer Z SOURCE LIMITED. Ордер Z SOURCE на оплату инвойса 2600124 — совпадает со строкой 62 (22 800 USD, Z SOURCE). Цвет ⬜ не меняю. |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файл «Invoice 2600124 Prodema 22,800.00 USD.pdf» — скан, без текстового слоя, прочитан вижном) — INVOICE № 2600124 от 10.11.2026: PRODEMA LIMITED (Unit 1411, 14/Floor, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): Consulting services 28.10–04.11.2026, 19 ч × $1 200/ч = $22 800,00; DBS Bank (Hong Kong) Limited, счёт 7965-0987-8, SWIFT DHBKHKHH. Повтор инвойса строки 62 (сумма совпадает).",
     "calc": "ТЕЗ",
     "sumSource": {
@@ -2447,7 +2447,19 @@
     "costSourceRef": {
       "ref": "settlement 22945 USDT — таблица оператора (скрин, msg 72545), 2026-12-22",
       "date": "2026-12-22"
-    }
+    },
+    "payment_facts": [
+      {
+        "entryId": "OUT_492507_22.12.2026_1797920257714",
+        "ref": "c36424c85e6f0789c08938859da614db2e84bef562248455268bfac72f572033",
+        "txid": "c36424c85e6f0789c08938859da614db2e84bef562248455268bfac72f572033",
+        "bobrAlertId": null,
+        "date": "22.12.2026",
+        "direction": "OUT",
+        "amount": 22945,
+        "rowId": "main-000741"
+      }
+    ]
   },
   {
     "row": 63,
@@ -2501,7 +2513,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
+    "sent_usdt": 33783,
     "notes": "📄 15.12.2026 (📨 КГ бр (Аренда), файл «3 inv Prodema Z Source SCB 30-11-26 2600126.pdf», скан — читал вижном) — INVOICE № 2600126 от 30.11.2026: PRODEMA LIMITED → Z SOURCE LIMITED: консалтинговые услуги 23–27.11.2026, 28 часов × 200 = US$ 33 600,00; Payment as per Agreement 19-10-2026; банк Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Клиент КГ бр (Аренда), компания Z SOURCE. Формула: 33 600,00 + 0,3% + 30 = 33 730,80. | ✏️ Ставка по инвойсу: $1 200/час (уточнение к реквизитам). |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файл «Invoice 2600126 Prodema 33,600.00 USD.pdf» — скан, без текстового слоя, прочитан вижном) — INVOICE № 2600126 от 30.11.2026: PRODEMA LIMITED (Unit 1411, 14/Floor, Cosco Tower, 183 Queen's Road Central, Sheung Wan, Hong Kong; CR 3293131) → Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong): Consulting services 23–27.11.2026, 28 ч × $1 200/ч = $33 600,00; Standard Chartered Bank (Hong Kong) Limited, счёт 36896597748, SWIFT SCBLHKHH. Повтор инвойса строки 64 (сумма совпадает).",
     "calc": "ТЕЗ",
     "sumSource": {
@@ -2524,7 +2536,19 @@
     "costSourceRef": {
       "ref": "settlement 33783 USDT — таблица оператора (скрин, msg 72545), 2026-12-22",
       "date": "2026-12-22"
-    }
+    },
+    "payment_facts": [
+      {
+        "entryId": "OUT_492507_22.12.2026_1797920257714",
+        "ref": "c36424c85e6f0789c08938859da614db2e84bef562248455268bfac72f572033",
+        "txid": "c36424c85e6f0789c08938859da614db2e84bef562248455268bfac72f572033",
+        "bobrAlertId": null,
+        "date": "22.12.2026",
+        "direction": "OUT",
+        "amount": 33783,
+        "rowId": "main-000743"
+      }
+    ]
   },
   {
     "row": 65,
@@ -2977,7 +3001,7 @@
     "exchange_to": "Almeno",
     "vdx_rate": 83.2,
     "received_usdt": 16726.82,
-    "sent_usdt": null,
+    "sent_usdt": 16601,
     "notes": "📄 18.12.2026 (📨 ВТС · t9702 · 110 000,00 CNY / заявка 79798, файл «От поставщика PI CW14 2611 2200set (1) (1).xls») — INVOICE DML-26011118A от 18.11.2026: Seller YANGJIANG DAMINGLI INDUSTRY AND TRADE CO., LTD (Building 29, Zone A4, Wanyang Zhongchuangcheng Phase I, Baisha Town, Jiangcheng District, Yangjiang City, Guangdong, China; TEL +86 18023877734; kevin.rm@foxmail.com) → Buyer Z SOURCE LIMITED (RM18, 27/F, Ho King Comm CTR, 2-16 Fayuen ST, Mong Kok, Hong Kong); CW14 14 pcs silicone utensils set — Beige 1000, White 600, Grey 300, Black 300 — 2 200 SET × 50,00 CNY = 110 000,00 CNY; EXW; PAYMENT TERM: FULL PAYMENT BEFORE SHIPMENT; DELIVERY TIME: 20 dec 2026; 10 set/ctn. Бенефициар: YANGJIANG DAMINGLI INDUSTRY AND TRADE CO., LTD, CHINA CONSTRUCTION BANK BEIJING, SWIFT PCBCCNBJXXX, A/C 44050175860800001997. Заявка 79798 (ВТС). Компания Z SOURCE (Buyer инвойса) → ⬜; расчёт от Scream. |  | 📄 18.12.2026 (📨 ВТС · t9702 · 110 000,00 CNY / заявка 79798, файл «инвойс услуги Би трейд 79798.pdf») — ИНВОЙС ОсОО «БиТрейд Кей Джи» (BiTrade KG LLC, ИНН/КПП 9909705572/772887001) № 79798 от 18.12.2026, договор 27062025TК/1 от 24.06.2025; Покупатель ООО «ВТС» (ИНН/КПП 7735171132/772601001); услуги: 1) Посреднические услуги по проведению расчётов с иностранным поставщиком, курс CNY 83,2800 — 1 650,00 — 20 443,50 ₽; 2) Посреднические услуги по проведению расчётов с иностранным поставщиком, курс USD 83,2800 — 100 — 8 328,00 ₽; ИТОГО 28 771,50 ₽. Банк: ВТБ (ПАО), р/с 40807810525640000008 (RUB), БИК 044525411. Заявка 79798 — та же сделка 110 000,00 CNY (INVOICE DML-26011118A, строка 81); новая строка не создаётся. |  | 📄 18.12.2026 (переслала Алина, файл «Поручение 79798.pdf») — ПОРУЧЕНИЕ № 79798 от 18.12.2026 (Transfer request No 79798 from 18.12.2026; Приложение № 2 к договору на оказание посреднических услуг № 27062025TК/1 от 24.06.2025): ООО «ВТС» → ОсОО «БиТрейд Кей Джи» (Кыргызская Республика), платёж по инвойсу INVOICE: DML-26011118A DATE: 18/11/2026 — 110 000,00 CNY; получатель YANGJIANG DAMINGLI INDUSTRY AND TRADE CO., LTD (Building 29, Zone A4, Wanyang Zhongchuangcheng Phase I, Baisha Town, Jiangcheng District, Yangjiang City, Guangdong, China); банк CHINA CONSTRUCTION BANK BEIJING, SWIFT PCBCCNBJXXX, счёт 44050175860800001997; курс конвертации 12,39; сумма к перечислению 1 362 900,00 RUB; комиссия агента 1,5% + 100 USD; срок исполнения 5–10 банковских дней с момента исполнения Поручения. Подписи: Бондарев А.П. (ООО «ВТС»), Курьянов А.А. (ОсОО «БиТрейд Кей Джи»). | 🏦 приход по выписке: ВТБ (ПАО), выписка по счёту 40807810525640000008 (ОсОО «БиТрейд Кей Джи») за 18.12.2026-21.12.2026: Кт 18.12.2026 ПП №5592 — 1 362 900,00 ₽ (тело) и ПП №5593 — 28 771,50 ₽ (агентское) от ООО «ВТС» (ИНН 7735171132, БИК 044525225, счёт 40702810738000140608). rubles_received = 1 362 900 / 28 771,50 (заявка 79798, сумма к перечислению 1 362 900,00 ₽ и инвойс услуг БиТрейд 28 771,50 ₽ в notes). | 💸 21.12.2026 (📨 Отправки рублей ПП.: «С БиТрейд ВТБ на Альмено, сумма 1 391 671,50 — кухонные принадлежности, заявка 101», папка ВЭД\\\\БиТрейдКейДжи\\\\ВТС\\\\вход 18.12.26, ООО ВТС) — отправка с БиТрейд (ВТБ) на Альмено 1 391 671,50 ₽ = тело 1 362 900,00 + агентское 28 771,50 (вся сумма прихода строки 77), заявка 101. sent_rubles_vdx = 1 391 671,50, exchange_to = Almeno. | ПП на Альмено №266 от 21.12.2026 (1 391 671,50 ₽ — номер из документа ПП) | 💰 ПП №266 от 21.12.2026 ИСПОЛНЕН 21.12.2026 в 10:51:06 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411): ОсОО «БиТрейд Кей Джи» (ИНН 9909705572, счёт 40807810525640000008) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, АО БАНК «ЕРМАК» г. Нижневартовск, БИК 047102742, счёт 40807810700300000030), 1 391 671,50 ₽ {VO60081} «Оплата по агент.дог. № AL17062026-3 от 17.06.2026, согл. заяв. 101 от 21.12.2026 за кухонные принадлежности, НДС не облагается» — подтверждает sent_rubles_vdx = 1 391 671,50 (Almeno), заявка 101. |  | 🏦 21.12.2026 (📨 Платежи из Мира Привелегий · t23693, файл «VTB_битрейд_21.12.2026_312670.pdf») — выписка ВТБ БиТрейд (счёт 40807810525640000008) за 21.12.2026: ДЕБЕТ №266 1 391 671,50 ₽ на АЛЬМЕНО КО., ЛТД — подтверждает sent_rubles_vdx = 1 391 671,50; Дт №1211494 1 697,84 ₽ — комиссия банка ВТБ (ВО 02). |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t6, файл «Invoice DML-26011118A YANGJIANG DAMINGLI 110000.00 CNY.pdf») — INVOICE DML-26011118A: YANGJIANG DAMINGLI INDUSTRY AND TRADE CO., LTD → Buyer Z SOURCE LIMITED; CW14 silicone utensils set 2 200 SET × 50,00 CNY = 110 000,00 CNY; EXW, FULL PAYMENT BEFORE SHIPMENT, отгрузка 20 dec 2026; BENEFICIARY CHINA CONSTRUCTION BANK BEIJING (PCBCCNBJXXX). Повтор инвойса строки 77 (сумма совпадает). |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t6, заказ: ORDER No — пустой): Beneficiary YANGJIANG DAMINGLI INDUSTRY AND TRADE CO., LTD (Building 29, Zone A4, Wanyang Zhongchuangcheng Phase I, Baisha Town, Jiangcheng District, Yangjiang City, Guangdong, China; CHINA CONSTRUCTION BANK BEIJING, NO.25 Finance Street, Xicheng District, Beijing, SWIFT PCBCCNBJXXX, счёт 44050175860800001997); Remarks «PAYMENT BY INVOICE: No. DML-26011118A DATE: 18/11/2026»; CNY 110 000,00; Payer Z SOURCE LIMITED. Совпадает со строкой 77 (110 000 CNY, инвойс DML-26011118A).",
     "calc": null,
     "sumSource": {
@@ -3001,7 +3025,19 @@
     "costSourceRef": {
       "ref": "settlement 16601 USDT — таблица оператора (скрин, msg 72545), 2026-12-22",
       "date": "2026-12-22"
-    }
+    },
+    "payment_facts": [
+      {
+        "entryId": "OUT_492507_22.12.2026_1797920257714",
+        "ref": "c36424c85e6f0789c08938859da614db2e84bef562248455268bfac72f572033",
+        "txid": "c36424c85e6f0789c08938859da614db2e84bef562248455268bfac72f572033",
+        "bobrAlertId": null,
+        "date": "22.12.2026",
+        "direction": "OUT",
+        "amount": 16601,
+        "rowId": "main-000768"
+      }
+    ]
   },
   {
     "row": 78,
@@ -3227,7 +3263,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": 101921.3,
-    "sent_usdt": null,
+    "sent_usdt": 101821,
     "notes": " | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файл «Invoice ATP20261125001ZLT-1 TREEPEAK 101400 USD.pdf») — PROFORMA INVOICE PI # ATP20261125001ZLT-1 от 15.12.2026, PO # 20261125001: TREEPEAK TRADING LIMITED (ROOM 204C, 2/F, SHIU FAT INDUSTRIAL BUILDING, 139-141 WAI YIP STREET, KWUN TONG KL; China Construction Bank (Asia) Co., Ltd, счёт 846210243173, SWIFT CCBQHKAX, HK) → Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui KL); товар: Renesas ISL55210IRTZ 5 200 шт × $19,50 = $101 400,00; условия: 300K USD net 15 days since shipping, excess USD 1 723 150,00 — partial prepayment upon issuance of the PI. Инвойс получен; ордер BAXS - Zsource PAYMENTS (t5): Payer Z SOURCE LIMITED → TREEPEAK TRADING LIMITED, 101 400,00 USD, PAYMENT FOR INVOICE ATP20261125001ZLT-1. Клиент Евгений UK (Scream 21.12.2026: «Евгений UK под заявку 101,400.00»), входящие USDT 21,3 + 101 900 = 101 921,3 USDT (txid 153c0692…f441a, 95b4bf38…b5c8). |  | 📄 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, повторный ордер, ORDER No — пустой): Beneficiary TREE PEAK PRIVATE LIMITED (Unit 135, 1/F, 143 Wai Yip Street, Kwun Tong, Hong Kong; China Construction Bank (Asia) Co., Ltd, счёт 846210243173, Swift CCBQHKAX); Remarks PAYMENT FOR INVOICE ATP20261125001ZLT-1; USD 101 400,00; Payer Z SOURCE LIMITED. ⚠️ Наименование бенефициара отличается от первого ордера (TREEPEAK TRADING LIMITED, ROOM 204C, 2/F, Shiu Fat Industrial Building, 139-141 Wai Yip Street) — счёт, банк и SWIFT те же (846210243173 / CCB (Asia) / CCBQHKAX); проформа PI ATP20261125001ZLT-1 выставлена TREEPEAK TRADING LIMITED. Сумма/инвойс те же — строка 85.",
     "calc": null,
     "sumSource": {
@@ -3265,6 +3301,16 @@
         "date": "21.12.2026",
         "direction": "IN",
         "amount": 101900,
+        "rowId": "main-000779"
+      },
+      {
+        "entryId": "OUT_492507_22.12.2026_1797920257714",
+        "ref": "c36424c85e6f0789c08938859da614db2e84bef562248455268bfac72f572033",
+        "txid": "c36424c85e6f0789c08938859da614db2e84bef562248455268bfac72f572033",
+        "bobrAlertId": null,
+        "date": "22.12.2026",
+        "direction": "OUT",
+        "amount": 101821,
         "rowId": "main-000779"
       }
     ],
