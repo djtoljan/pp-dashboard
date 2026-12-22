@@ -2524,7 +2524,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "КГ бр (Аренда)",
-    "costFormula": "22 500,00 + 0,3% + 30 = 22 597,50",
+    "costFormula": "22 644,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2550,7 +2550,12 @@
       "file": null
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 22644 USDT — таблица оператора, 2026-12-22",
+      "date": "2026-12-22"
+    }
   },
   {
     "row": 66,
@@ -3118,7 +3123,7 @@
     "company": "Q8 Group Limited",
     "color": "FFFFFFFF",
     "clientName": "ВТС",
-    "costFormula": null,
+    "costFormula": "91 357,00",
     "extra": null,
     "rubles_received": "7513047.86 / 112695.72",
     "statementRef": null,
@@ -3147,7 +3152,12 @@
     "companyProvisional": true,
     "companyVerified": false,
     "vdx_request": "102",
-    "pp_on_exchanger": "267"
+    "pp_on_exchanger": "267",
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 91357 USDT — таблица оператора, 2026-12-22",
+      "date": "2026-12-22"
+    }
   },
   {
     "row": 84,
@@ -3243,5 +3253,33 @@
         "rowId": "main-000779"
       }
     ]
+  },
+  {
+    "row": 86,
+    "date": "2026-12-22",
+    "sum": 15000,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ИП Мазуренко И.А.",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "EUPA nr. 8225 от 17.12.2026 (UAB Eurokusta)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000781"
   }
 ]

@@ -3816,7 +3816,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": "13 967,00 + 0,3% + 30 = 14 038,90 USDT",
+    "costFormula": "14 081,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3845,7 +3845,12 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "vdxRateSource": null
+    "vdxRateSource": null,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 14081 USDT — таблица оператора, 2026-12-22",
+      "date": "2026-12-22"
+    }
   },
   {
     "row": 94,
@@ -4208,7 +4213,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "АБИПА КАСТОМС (Молодёжь)",
-    "costFormula": "19 120,00 + 0,3% + 30 = 19 207,36",
+    "costFormula": "19 252,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4243,7 +4248,12 @@
       "file": "PI-ABIPA-LT20261258X-2026.12.17_to agent.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 19252 USDT — таблица оператора, 2026-12-22",
+      "date": "2026-12-22"
+    }
   },
   {
     "row": 104,
