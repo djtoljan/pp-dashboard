@@ -4647,7 +4647,7 @@
     "sum": 5123.73,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "ИП Крылов",
     "costFormula": "5 123,73 + 0,3% + 30 = 5 169,10 USDT",
     "extra": null,
