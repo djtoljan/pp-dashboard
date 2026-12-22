@@ -4521,12 +4521,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": 36268.57,
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №807 от 22.12.2026 (36 268,57 ₽ — номер из документа ПП) | 💰 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72613, файл «807_22122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №807 от 22.12.2026 ИСПОЛНЕНО 22.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 36 268,57 ₽, {VO21100} «Опл аген вознагр по Поруч №11 от 22.12.2026 на сумму 36 268.57 руб., к Агентскому Договору №9414/BSPB от 20.08.26 г.», НДС не облагается. Агентское вознаграждение по Поручению №11 (42 324,45 USD, Сенсис). sent_rubles_vdx = 36 268,57 (VDX), заявки нет — 🔵.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -4536,5 +4536,33 @@
       "messageId": null
     },
     "rowId": "mol-000517"
+  },
+  {
+    "row": 110,
+    "date": "2026-12-22",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ООО «Сенсис»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "ПП №806 от 22.12.2026 (Сенсис → VDX, тело по Поручению №11)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000518"
   }
 ]
