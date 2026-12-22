@@ -4512,12 +4512,12 @@
   {
     "row": 109,
     "date": "2026-12-22",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 42324.45,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "ООО «Сенсис»",
-    "costFormula": null,
+    "costFormula": "42 324,45 + 0,3% + 30 = 42 481,42 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4526,16 +4526,24 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №806 от 22.12.2026 (3 499 914,58 ₽ — номер из документа ПП) | 💰 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72614, файл «806_22122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №806 от 22.12.2026 ИСПОЛНЕНО 22.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 3 499 914,58 ₽, {VO11100} «Оплата за товар по Поруч.№11 от 22.12.2026 к Агентскому Договору №9414/BSPB от 20.08.2026». Тело по Поручению №11 (42 324,45 USD, Сенсис). sent_rubles_vdx = 3 499 914,58 (VDX), заявки нет — 🔵.",
+    "notes": "ПП на VDX №806 от 22.12.2026 (3 499 914,58 ₽ — номер из документа ПП) | 💰 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72614, файл «806_22122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №806 от 22.12.2026 ИСПОЛНЕНО 22.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 3 499 914,58 ₽, {VO11100} «Оплата за товар по Поруч.№11 от 22.12.2026 к Агентскому Договору №9414/BSPB от 20.08.2026». Тело по Поручению №11 (42 324,45 USD, Сенсис). sent_rubles_vdx = 3 499 914,58 (VDX), заявки нет — 🔵. | 📄 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72638, файл «payment order 42 324,45 USD.docx») — PAYMENT ORDER от 22/12/2026: AMOUNT 42 324,45 USD; PAYMENT METHOD «Payment for invoice 202612220005 dd 22/12/2026»; BENEFICIARY QF ELECTRONICS LIMITED (Flat/Room 803B, 8/F, West Coast International Bldg, 290-296 Un Chau Street, Cheung Sha Wan, Kowloon, Hong Kong); BENEFICIARY BANK HSBC BANK (CHINA) GUANGZHOU BRANCH (Unit 01 GF, 27F&28F, Taikoohui Tower 2, No. 381, Tianhe Road, Tianhe District, Guangzhou); ACCOUNT NUMBER 009-264763-055; SWIFT HSBCCNSHGZH; PAYMENT PURPOSE GOODS. Тип 2 (DOCX-сопровождение) — реквизиты, цвет 🔵 не меняю.",
     "calc": null,
     "sumSource": {
       "source": "pp",
-      "ref": "ПП №806 от 22.12.2026 (Сенсис → VDX, тело по Поручению №11)",
+      "ref": "ПП №806 от 22.12.2026 (3 499 914,58 ₽) + инвойс QF 202612220005 (42 324,45 USD)",
       "file": null,
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000518"
+    "rowId": "mol-000518",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "202612220005 от 22.12.2026",
+      "file": "QF—PQ18 Invoice 42 324,45 $.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 110,
