@@ -987,8 +987,8 @@
     "date": "2026-12-21",
     "sum": 3686.07,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": null,
     "extra": null,
@@ -1015,7 +1015,15 @@
       "ref": "PAYMENT INVOICE SALSE2612-100A Dt. 2026-12-18",
       "doc": "input-Application_for_transfer_3_686_07---429fe285-1089-4fff-a856-7f63ddc468a5.docx",
       "date": "2026-12-21"
-    }
+    },
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "BAXS - Zsource PAYMENTS t5 ORDER NECO GLOBAL LIMITED 3 686",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 23,
