@@ -4358,5 +4358,41 @@
     ],
     "pp_on_exchanger": "853441",
     "directToExchanger": true
+  },
+  {
+    "row": 107,
+    "date": "2026-12-22",
+    "sum": 92592.59,
+    "currency": "EUR",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "АБИПА КАСТОМС (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "E26/18-12-1 dd 18.12.2026 PI, 92 592,59 EUR",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000515",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "BAXS-Zsource PAYMENTS t7 order PAYMENT BY INVOICE E26/18-12-1 dd 18.12.2026",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
