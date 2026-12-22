@@ -4046,7 +4046,7 @@
     "company": "KIRANA GLOBAL HUB",
     "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "(92592.59 + 100) × 1.0713 × 1.007 = 99997.00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4676,7 +4676,9 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "46 / 47 / 44"
+    "pp_on_exchanger": "46 / 47 / 44",
+    "invoiceId": "20261690",
+    "invoiceFile": "VAL-SERV05INV_FINAL_INV_19---3dd01b77-5f3b-4ba8-9ed8-e7a8676dbde2.pdf"
   },
   {
     "row": 114,
