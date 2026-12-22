@@ -4640,5 +4640,33 @@
     },
     "rowId": "mol-000521",
     "topicKey": "молодежь:t16967"
+  },
+  {
+    "row": 113,
+    "date": "2026-12-22",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ИП Крылов",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "подпись топика «Молодежь · t17216 · 5 123,73 USD ИП Крылов»",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000523"
   }
 ]
