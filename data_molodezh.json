@@ -4579,10 +4579,10 @@
     "date": "2026-12-22",
     "sum": 10155,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "10 155,00 + 0,3% + 30 = 10 215,46 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4600,6 +4600,14 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000520"
+    "rowId": "mol-000520",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "CL2026111101 от 11.11.2026",
+      "file": "10155_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
