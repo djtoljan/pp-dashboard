@@ -1116,7 +1116,11 @@
       "date": "2026-12-09"
     },
     "companyProvisional": false,
-    "companyVerified": true
+    "companyVerified": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r27 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 28,
@@ -1437,7 +1441,11 @@
         "amount": 19545,
         "rowId": "main-000709"
       }
-    ]
+    ],
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r35 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 36,
@@ -1487,7 +1495,11 @@
       "date": "2026-12-11"
     },
     "companyProvisional": false,
-    "companyVerified": true
+    "companyVerified": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r36 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 37,
@@ -1524,7 +1536,11 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "254"
+    "pp_on_exchanger": "254",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r37 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 38,
@@ -1574,7 +1590,11 @@
       "date": "2026-12-11"
     },
     "companyProvisional": false,
-    "companyVerified": true
+    "companyVerified": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r38 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 39,
@@ -1624,7 +1644,11 @@
       "date": "2026-12-11"
     },
     "companyProvisional": false,
-    "companyVerified": true
+    "companyVerified": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r39 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 40,
@@ -1632,7 +1656,7 @@
     "sum": 2148,
     "currency": "USD",
     "company": "Z SOURCE",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Логис",
     "costFormula": "2 148,00 + 50,00 + 50,00 ÷ 0,9955 = 2 248,23",
     "extra": "🏦 10.12.2026 (📨 Платежи из Мира Привелегий · t23693, предварительная выписка АО АКИБ «Почтобанк» по счёту 40807810100157518600 за 10.12.2026): Кт №1564 — 179 035,80 ₽ {VO11200} от ООО «ЛОГИС» (ИНН 9723248070, счёт 40702810338710003943) — оплата по инвойсу №2026092101А за оборудование; Кт №1563 — 19 355,53 ₽ {VO21100} — комиссия агента по агентскому договору №14-04/26 от 14.04.2026 по поручению №12 от 10.12.2026. Итого 198 391,33 ₽. Заявки/поручения в таблицах нет — ждём документы поставщика.",
@@ -1643,7 +1667,7 @@
     "vdx_rate": 83.15,
     "received_usdt": 2385.95,
     "sent_usdt": 2248.23,
-    "notes": "🏦 приход по предварительной выписке АО АКИБ «Почтобанк» (счёт 40807810100157518600) 10.12.2026: Кт №1564 — 179 035,80 ₽ {VO11200} от ООО «ЛОГИС» (ИНН 9723248070, счёт 40702810338710003943) — оплата по инвойсу №2026092101А за оборудование; Кт №1563 — 19 355,53 ₽ {VO21100} — комиссия агента по агентскому договору №14-04/26 от 14.04.2026 по поручению №12 от 10.12.2026. rubles_received = 179035.80 / 19355.53. Заявки/поручения в таблицах нет — ждём документы поставщика; цвет 🔵. |  | 💸 10.12.2026 (📨 Отправки рублей ПП.: «С Блэкшарк Почтабанк на Альмено, сумма 198 391,33 — наконечник сопла, заявка 128, ООО ЛОГИС, вход 10.12.26») — отправка на обменник Альмено 198 391,33 ₽ = полный приход по строке (179 035,80 + 19 355,53). sent_rubles_vdx проставлен, маршрут Almeno, заявка 128. Цвет строки не меняется (рубли статус не двигают). |  | 📨 10.12.2026 (📨 Отправки рублей ПП., файл «запрос.pdf») — письмо АО АКИБ «ПОЧТОБАНК» №193 от 10.12.2026 (реестры платежей, счёт 40807810100157518600): «Re: Документы к пп 768 от 10.12.2026» — банк просит прислать Агентский договор № 14-04/26 от 14.04.2026; ранее клиент направлял «Документы на вход логиc, заявка». Действие: договор 14-04/26 нужно отправить в банк, иначе ПП №768 не пройдёт. Суммы по строке не меняются. |  | 💸 10.12.2026 (📨 Отправки рублей ПП. исп, файл «пп 768.pdf») — ПП на Almeno №768 от 10.12.2026 (оригинал, доставлено iBank 16:28, ИСПОЛНЕНО Почтобанк): ОсОО «Блэкшарк Трейд» (ИНН 9909705614, счёт 40807810100157518600) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, АО БАНК «ЕРМАК», БИК 047102742, счёт 40807810700300000030), 198 391,33 ₽, назначение «Оплата по агент.дог. № AL16062026-8 от 16.06.2026, согл. заяв.128 от 10.12.2026 за наконечник сопла, НДС не облагается». Совпадает с проведённой отправкой по строке (198 391,33 ₽) — сумма не меняется. | 🧮 14.12.2026 (📨 Заявки/расчеты JP Morgan, Q8 - 138; 📨 Поручение 12 Логис (1).pdf, ТОВАР.pdf, КОМИССИЯ.pdf, ПОРУЧЕНИЕ 12 ОТ 10.12.2026.pdf) — ПОРУЧЕНИЕ №12 от 10.12.2026 (Агентский договор 14-04/26 от 14.04.2026): принципал ООО «ЛОГИС» → агент ОсОО «Блэкшарк Трейд», 2 148 USD по инвойсу № 2026092101A, получатель Foshan Lihe Precise Machinery Co., Ltd (Foshan, Guangdong), бенефициар LUCKY TRADE INTERNATIONAL LIMITED (International Bank of Chicago, счёт 8206225830, SWIFT IBOCUS44), курс 83,35 → 179 035,80 ₽, комиссия агента 1,5% + 200 USD = 19 355,53 ₽. Приходы: ПП №1564 от 10.12.2026 — 179 035,80 ₽ (инвойс 2026092101А, оборудование) и ПП №1563 от 10.12.2026 — 19 355,53 ₽ (комиссия агента), Сбербанк, исполнены 10.12.2026. Расчёт Q8-138: 2 148,00 + 50,00 (min fee) = 2 198,00; 50,00 ÷ 0,9955 = 50,23; итого 2 248,23 USDT. Выплата: Bobr OUT 2 248,23 USDT (Рабочий 6 → TCqSno5ZmiB8x3aVb4oD9XpyyF4EUZdbYT, txid 14f5d299…0781, 14.12.2026 09:17:57 UTC); Q9 отправлен (ЛОГИС). sent_usdt = 2 248,23 (факт). | 📄 17.12.2026 (📨 Логис/Fininvest, файл «ОПЛАТА 210 ЗАКАЗ.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №1564 от 10.12.2026, ИСПОЛНЕНО ПАО «Сбербанк» 10.12.2026 (СберБизнес 003.03.01-8475, 11.12.2026): ООО «ЛОГИС» (ИНН 9723248070, КПП 772301001, счёт 40702810338710003943, ПАО Сбербанк, БИК 044525225) → ОсОО «Блэкшарк Трейд» (ИНН 9909705614, счёт 40807810100157518600, АО АКИБ «ПОЧТОБАНК», БИК 045773705), 179 035,80 ₽ {VO11200} «Оплата по Инвойсу №2026092101А за оборудование. НДС не облагается». Подтверждает приход по строке (rubles_received = 179 035,80 / 19 355,53); цвет не меняется.",
+    "notes": "🏦 приход по предварительной выписке АО АКИБ «Почтобанк» (счёт 40807810100157518600) 10.12.2026: Кт №1564 — 179 035,80 ₽ {VO11200} от ООО «ЛОГИС» (ИНН 9723248070, счёт 40702810338710003943) — оплата по инвойсу №2026092101А за оборудование; Кт №1563 — 19 355,53 ₽ {VO21100} — комиссия агента по агентскому договору №14-04/26 от 14.04.2026 по поручению №12 от 10.12.2026. rubles_received = 179035.80 / 19355.53. Заявки/поручения в таблицах нет — ждём документы поставщика; цвет 🔵. |  | 💸 10.12.2026 (📨 Отправки рублей ПП.: «С Блэкшарк Почтабанк на Альмено, сумма 198 391,33 — наконечник сопла, заявка 128, ООО ЛОГИС, вход 10.12.26») — отправка на обменник Альмено 198 391,33 ₽ = полный приход по строке (179 035,80 + 19 355,53). sent_rubles_vdx проставлен, маршрут Almeno, заявка 128. Цвет строки не меняется (рубли статус не двигают). |  | 📨 10.12.2026 (📨 Отправки рублей ПП., файл «запрос.pdf») — письмо АО АКИБ «ПОЧТОБАНК» №193 от 10.12.2026 (реестры платежей, счёт 40807810100157518600): «Re: Документы к пп 768 от 10.12.2026» — банк просит прислать Агентский договор № 14-04/26 от 14.04.2026; ранее клиент направлял «Документы на вход логиc, заявка». Действие: договор 14-04/26 нужно отправить в банк, иначе ПП №768 не пройдёт. Суммы по строке не меняются. |  | 💸 10.12.2026 (📨 Отправки рублей ПП. исп, файл «пп 768.pdf») — ПП на Almeno №768 от 10.12.2026 (оригинал, доставлено iBank 16:28, ИСПОЛНЕНО Почтобанк): ОсОО «Блэкшарк Трейд» (ИНН 9909705614, счёт 40807810100157518600) → АЛЬМЕНО КО., ЛТД (ИНН 9909691746, АО БАНК «ЕРМАК», БИК 047102742, счёт 40807810700300000030), 198 391,33 ₽, назначение «Оплата по агент.дог. № AL16062026-8 от 16.06.2026, согл. заяв.128 от 10.12.2026 за наконечник сопла, НДС не облагается». Совпадает с проведённой отправкой по строке (198 391,33 ₽) — сумма не меняется. | 🧮 14.12.2026 (📨 Заявки/расчеты JP Morgan, Q8 - 138; 📨 Поручение 12 Логис (1).pdf, ТОВАР.pdf, КОМИССИЯ.pdf, ПОРУЧЕНИЕ 12 ОТ 10.12.2026.pdf) — ПОРУЧЕНИЕ №12 от 10.12.2026 (Агентский договор 14-04/26 от 14.04.2026): принципал ООО «ЛОГИС» → агент ОсОО «Блэкшарк Трейд», 2 148 USD по инвойсу № 2026092101A, получатель Foshan Lihe Precise Machinery Co., Ltd (Foshan, Guangdong), бенефициар LUCKY TRADE INTERNATIONAL LIMITED (International Bank of Chicago, счёт 8206225830, SWIFT IBOCUS44), курс 83,35 → 179 035,80 ₽, комиссия агента 1,5% + 200 USD = 19 355,53 ₽. Приходы: ПП №1564 от 10.12.2026 — 179 035,80 ₽ (инвойс 2026092101А, оборудование) и ПП №1563 от 10.12.2026 — 19 355,53 ₽ (комиссия агента), Сбербанк, исполнены 10.12.2026. Расчёт Q8-138: 2 148,00 + 50,00 (min fee) = 2 198,00; 50,00 ÷ 0,9955 = 50,23; итого 2 248,23 USDT. Выплата: Bobr OUT 2 248,23 USDT (Рабочий 6 → TCqSno5ZmiB8x3aVb4oD9XpyyF4EUZdbYT, txid 14f5d299…0781, 14.12.2026 09:17:57 UTC); Q9 отправлен (ЛОГИС). sent_usdt = 2 248,23 (факт). | 📄 17.12.2026 (📨 Логис/Fininvest, файл «ОПЛАТА 210 ЗАКАЗ.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №1564 от 10.12.2026, ИСПОЛНЕНО ПАО «Сбербанк» 10.12.2026 (СберБизнес 003.03.01-8475, 11.12.2026): ООО «ЛОГИС» (ИНН 9723248070, КПП 772301001, счёт 40702810338710003943, ПАО Сбербанк, БИК 044525225) → ОсОО «Блэкшарк Трейд» (ИНН 9909705614, счёт 40807810100157518600, АО АКИБ «ПОЧТОБАНК», БИК 045773705), 179 035,80 ₽ {VO11200} «Оплата по Инвойсу №2026092101А за оборудование. НДС не облагается». Подтверждает приход по строке (rubles_received = 179 035,80 / 19 355,53); цвет не меняется. | r55: 📄 14.12.2026 (📨 Заявки/расчеты JP Morgan: «PI 2026092101A Plastiform 2148 USD.pdf» + ORDER) — PROFORMA INVOICE № 2026092101A от 21.09.2026: продавец Foshan Lihe Precise Machinery Co., Ltd (Foshan, Guangdong), покупатель Z SOURCE LIMITED (RM 509, 5/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL, HK); HTW Mold Spare Parts — HTW Cap Mold Hot Runner Part, 1 Nozzle tip 50 шт = US 148,00; Ex-works, оплата в течение 30 дней после прихода груза, срок изготовления 35 дней. ORDER: Beneficiary LUCKY TRADE INTERNATIONAL LIMITED (RM 1307, 13/F, Kenbo Commercial Building, 335-339 Queen's Road West, HK), International Bank of Chicago (5069 N. Broadway, Chicago, IL 60640, USA), SWIFT IBOCUS44, счёт 8206225830 (USD), remarks PAYMENT FOR INVOICE 2026092101A, Payer Z SOURCE LIMITED. Компания Z SOURCE — из ордера/инвойса → ⬜; клиент не назван (в имени файла «Plastiform»). | 📄 14.12.2026 (📨 Заявки/расчеты JP Morgan, ORDER No 138): Beneficiary LUCKY TRADE INTERNATIONAL LIMITED (RM 1307, 13/F., Kenbo Commercial Building, 335-339 Queen's Road West, HK), International Bank of Chicago (5069 N. Broadway, Chicago, IL 60640, USA), SWIFT IBOCUS44, счёт 8206225830, remarks PAYMENT FOR INVOICE 2026092101A, USD 2 148,00, Payer Z SOURCE LIMITED — тот же ордер, теперь с номером 138; подтверждает компанию Z SOURCE и строку. Клиент не назван. | 🧮 14.12.2026 (📨 Заявки/расчеты JP Morgan, Q8 - 138): 2 148,00 + 50,00 (min fee) = 2 198,00; 50,00 ÷ 0,9955 = 50,23; итого 2 248,23 USDT. Выплаты пока нет — sent_usdt не ставится (факт = Bobr/леджер).  | 🧮 2026-12-14 (Scream, чистка расчёта): убрано из колонки себестоимости — (min fee). | 📄 15.12.2026 (📨 переслано AA @RSLFLOW, пометка «Q80138», файл «TFR-U4VYHFKB USD 2148.00.PDF») — TRANSACTION RECEIPT: Payer Z SOURCE LIMITED (RM 509, 5/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, KL, HONG KONG); Beneficiary LUCKY TRADE INTERNATIONAL LIMITED (RM 1307, 13/F, KENBO COMMERCIAL BUILDING, 335-339 QUEENS ROAD WEST, HONG KONG); INTERNATIONAL BANK OF CHICAGO (5069 N. BROADWAY, CHICAGO, ILLINOIS 60640, USA), account 8206225830, BIC/SWIFT IBOCUS44XXX; Transaction Amount USD 2,148.00; Transaction Status PROCESSING; Date 15 DEC 2026; Remarks PAYMENT FOR INVOICE 2026092101A; Generated on 15 DEC 2026 19:33 GMT+8. Платёж по Q8-138 в статусе PROCESSING (в процессе исполнения). | ✅ 22.12.2026 (📨 ПП банка JP Morgan, «Q80138», msg 72616, файл «TFR-U4VYHFKB USD 2148.00.PDF») — TRANSACTION RECEIPT: Sender Z SOURCE LIMITED (RM 509, 5/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, KL, HK) → LUCKY TRADE INTERNATIONAL LIMITED (RM 1307, 13/F, Kenbo Commercial Building, 335-339 Queens Road West, HK; INTERNATIONAL BANK OF CHICAGO, счёт 8206225830, BIC IBOCUS44XXX); Transaction Amount USD 2 148,00; Transaction Status SUCCESS; Date 22 DEC 2026; Remarks PAYMENT FOR INVOICE 2026092101A; UETR 9e9459b2-530c-44ce-ba8c-60a0d18f3fa2. Статус PROCESSING → SUCCESS: строка 55 🟡→🟢. | 🔗 2026-12-22 (Scream: «Scream 22.12.2026: r40 и r55 одна сделка (2148 USD, инвойс 2026092101A, LUCKY TRADE 8206225830), сохранить клиента Логис и зелёный статус») — строки 55 объединены с этой: sum = 2148 USD; rubles_received = 179035.80 / 19355.53; sent_rubles_vdx = 198391.33; цвет = 🟢 (row 55 (удаляемая), понижение запрещено). Доказательства прежних строк: r55 (🟢): 📄 14.12.2026 (📨 Заявки/расчеты JP Morgan: «PI 2026092101A Plastiform 2148 USD.pdf» + ORDER) — PROFORMA INVOICE № 2026092101A от 21.09.2026: продавец Foshan Lihe Precise Machinery Co., Ltd (Foshan, Guangdong), покупатель Z SOURCE LIMITED (RM 509, 5/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL, HK); HTW Mold Spare Parts — HTW Cap Mold Hot Runner Part, 1 Nozzle tip 50 шт = US 148,00; Ex-wor. Полные notes прежних строк — в Main.removed-rows_main-000714-main-000733_2026-12-22.json.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -1660,7 +1684,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r40 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    },
+    "topicKey": "заявки/расчеты jp morgan:t23693"
   },
   {
     "row": 41,
@@ -1801,7 +1830,11 @@
         "amount": 8260,
         "rowId": "main-000718"
       }
-    ]
+    ],
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r44 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 45,
@@ -1893,7 +1926,11 @@
       "file": "Data Flow invoice 69478,30 евро.xlsx"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r47 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 48,
@@ -1929,7 +1966,11 @@
       "file": "SODK20974_PFI.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r48 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 49,
@@ -1993,7 +2034,11 @@
         "amount": 9585.42,
         "rowId": "main-000725"
       }
-    ]
+    ],
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r50 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 51,
@@ -2047,6 +2092,10 @@
     "costSourceRef": {
       "ref": "BAXS settlement 361 886 USDT, msg 70932/70940",
       "date": "2026-12-15"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r51 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
@@ -2085,7 +2134,11 @@
       "date": "14.12.2026"
     },
     "companyVerified": true,
-    "companyProvisional": false
+    "companyProvisional": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r52 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 53,
@@ -2123,7 +2176,11 @@
       "date": null
     },
     "companyVerified": true,
-    "companyProvisional": false
+    "companyProvisional": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r53 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 54,
@@ -2152,46 +2209,14 @@
       "messageId": null
     },
     "rowId": "main-000730",
-    "pp_on_exchanger": "264"
+    "pp_on_exchanger": "264",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r54 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
     "row": 55,
-    "date": "2026-12-14",
-    "sum": 2148,
-    "currency": "USD",
-    "company": "Z SOURCE",
-    "color": "FF92D050",
-    "clientName": null,
-    "costFormula": "2 148,00 + 50,00 + 50,00 ÷ 0,9955 = 2 248,23",
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 14.12.2026 (📨 Заявки/расчеты JP Morgan: «PI 2026092101A Plastiform 2148 USD.pdf» + ORDER) — PROFORMA INVOICE № 2026092101A от 21.09.2026: продавец Foshan Lihe Precise Machinery Co., Ltd (Foshan, Guangdong), покупатель Z SOURCE LIMITED (RM 509, 5/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL, HK); HTW Mold Spare Parts — HTW Cap Mold Hot Runner Part, 1 Nozzle tip 50 шт = US 148,00; Ex-works, оплата в течение 30 дней после прихода груза, срок изготовления 35 дней. ORDER: Beneficiary LUCKY TRADE INTERNATIONAL LIMITED (RM 1307, 13/F, Kenbo Commercial Building, 335-339 Queen's Road West, HK), International Bank of Chicago (5069 N. Broadway, Chicago, IL 60640, USA), SWIFT IBOCUS44, счёт 8206225830 (USD), remarks PAYMENT FOR INVOICE 2026092101A, Payer Z SOURCE LIMITED. Компания Z SOURCE — из ордера/инвойса → ⬜; клиент не назван (в имени файла «Plastiform»). | 📄 14.12.2026 (📨 Заявки/расчеты JP Morgan, ORDER No 138): Beneficiary LUCKY TRADE INTERNATIONAL LIMITED (RM 1307, 13/F., Kenbo Commercial Building, 335-339 Queen's Road West, HK), International Bank of Chicago (5069 N. Broadway, Chicago, IL 60640, USA), SWIFT IBOCUS44, счёт 8206225830, remarks PAYMENT FOR INVOICE 2026092101A, USD 2 148,00, Payer Z SOURCE LIMITED — тот же ордер, теперь с номером 138; подтверждает компанию Z SOURCE и строку. Клиент не назван. | 🧮 14.12.2026 (📨 Заявки/расчеты JP Morgan, Q8 - 138): 2 148,00 + 50,00 (min fee) = 2 198,00; 50,00 ÷ 0,9955 = 50,23; итого 2 248,23 USDT. Выплаты пока нет — sent_usdt не ставится (факт = Bobr/леджер).  | 🧮 2026-12-14 (Scream, чистка расчёта): убрано из колонки себестоимости — (min fee). | 📄 15.12.2026 (📨 переслано AA @RSLFLOW, пометка «Q80138», файл «TFR-U4VYHFKB USD 2148.00.PDF») — TRANSACTION RECEIPT: Payer Z SOURCE LIMITED (RM 509, 5/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, KL, HONG KONG); Beneficiary LUCKY TRADE INTERNATIONAL LIMITED (RM 1307, 13/F, KENBO COMMERCIAL BUILDING, 335-339 QUEENS ROAD WEST, HONG KONG); INTERNATIONAL BANK OF CHICAGO (5069 N. BROADWAY, CHICAGO, ILLINOIS 60640, USA), account 8206225830, BIC/SWIFT IBOCUS44XXX; Transaction Amount USD 2,148.00; Transaction Status PROCESSING; Date 15 DEC 2026; Remarks PAYMENT FOR INVOICE 2026092101A; Generated on 15 DEC 2026 19:33 GMT+8. Платёж по Q8-138 в статусе PROCESSING (в процессе исполнения).",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "/Users/mac/.openclaw/workspace/pp-agent/media/inbound/openclaw-staged-3ba010f1-6584-4b5f-aab9-92a0782c18b7/input-PI_2026092101A_Plastiform_2148_USD---6cd32c33-04ec-4806-8bff-23f44ed67bbf.pdf (PI 2026092101A, 2 148,00 USD)",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "main-000733",
-    "companySource": {
-      "source": "order",
-      "date": null,
-      "ref": "ORDER JP Morgan (Q80131?)",
-      "messageId": null
-    },
-    "companyProvisional": false,
-    "companyVerified": false
-  },
-  {
-    "row": 56,
     "date": "2026-12-14",
     "sum": 112868.35,
     "currency": "CNY",
@@ -2227,7 +2252,7 @@
     "companyVerified": false
   },
   {
-    "row": 57,
+    "row": 56,
     "date": "2026-12-14",
     "sum": null,
     "currency": null,
@@ -2249,7 +2274,7 @@
     "rowId": "main-000735"
   },
   {
-    "row": 58,
+    "row": 57,
     "date": "2026-12-14",
     "sum": null,
     "currency": null,
@@ -2271,7 +2296,7 @@
     "rowId": "main-000740"
   },
   {
-    "row": 59,
+    "row": 58,
     "date": "2026-12-15",
     "sum": 43391.08,
     "currency": "USD",
@@ -2312,7 +2337,7 @@
     ]
   },
   {
-    "row": 60,
+    "row": 59,
     "date": "2026-12-15",
     "sum": 24040,
     "currency": "EUR",
@@ -2360,10 +2385,14 @@
       "date": "2026-12-15"
     },
     "companyProvisional": false,
-    "companyVerified": true
+    "companyVerified": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r59 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 61,
+    "row": 60,
     "date": "2026-12-15",
     "sum": 5600,
     "currency": "EUR",
@@ -2409,7 +2438,7 @@
     ]
   },
   {
-    "row": 62,
+    "row": 61,
     "date": "2026-12-15",
     "sum": 22800,
     "currency": "USD",
@@ -2462,7 +2491,7 @@
     ]
   },
   {
-    "row": 63,
+    "row": 62,
     "date": "2026-12-15",
     "sum": 28200,
     "currency": "USD",
@@ -2498,7 +2527,7 @@
     "companyVerified": false
   },
   {
-    "row": 64,
+    "row": 63,
     "date": "2026-12-15",
     "sum": 33600,
     "currency": "USD",
@@ -2551,7 +2580,7 @@
     ]
   },
   {
-    "row": 65,
+    "row": 64,
     "date": "2026-12-15",
     "sum": 22500,
     "currency": "USD",
@@ -2604,7 +2633,7 @@
     ]
   },
   {
-    "row": 66,
+    "row": 65,
     "date": "2026-12-15",
     "sum": 50243,
     "currency": "EUR",
@@ -2655,10 +2684,14 @@
         "amount": 54020,
         "rowId": "main-000745"
       }
-    ]
+    ],
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r65 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 67,
+    "row": 66,
     "date": "2026-12-16",
     "sum": 55985.07,
     "currency": "USD",
@@ -2694,7 +2727,7 @@
     "companyVerified": false
   },
   {
-    "row": 68,
+    "row": 67,
     "date": "2026-12-16",
     "sum": 1125,
     "currency": "USD",
@@ -2743,7 +2776,7 @@
     ]
   },
   {
-    "row": 69,
+    "row": 68,
     "date": "2026-12-16",
     "sum": null,
     "currency": null,
@@ -2766,7 +2799,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 70,
+    "row": 69,
     "date": "2026-12-17",
     "sum": 9560,
     "currency": "EUR",
@@ -2808,7 +2841,7 @@
     "companyVerified": true
   },
   {
-    "row": 71,
+    "row": 70,
     "date": "2026-12-17",
     "sum": 2900,
     "currency": "EUR",
@@ -2854,7 +2887,7 @@
     }
   },
   {
-    "row": 72,
+    "row": 71,
     "date": "2026-12-17",
     "sum": 50000,
     "currency": "EUR",
@@ -2890,7 +2923,7 @@
     "companyVerified": false
   },
   {
-    "row": 73,
+    "row": 72,
     "date": "2026-12-18",
     "sum": 45000,
     "currency": "EUR",
@@ -2931,7 +2964,7 @@
     }
   },
   {
-    "row": 74,
+    "row": 73,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -2951,10 +2984,14 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000765",
-    "pp_on_exchanger": "263"
+    "pp_on_exchanger": "263",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r73 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 75,
+    "row": 74,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -2976,7 +3013,7 @@
     "rowId": "main-000766"
   },
   {
-    "row": 76,
+    "row": 75,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -2998,7 +3035,7 @@
     "rowId": "main-000767"
   },
   {
-    "row": 77,
+    "row": 76,
     "date": "2026-12-18",
     "sum": 110000,
     "currency": "CNY",
@@ -3049,32 +3086,14 @@
         "amount": 16601,
         "rowId": "main-000768"
       }
-    ]
+    ],
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r76 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 78,
-    "date": "2026-12-21",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Логолок",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": "53776.36",
-    "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 21.12.2026, счёт 40807810100157518600, Кт ПП №314 от ООО «ЛОГОЛОК» — агентское вознаграждение по агентскому договору №02-09/25 от 02.09.2025, Поручение №26 от 03.12.2026 (в ред. 18.12.2026)",
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "🏦 приход по выписке: АО АКИБ «ПОЧТОБАНК» выписка 21.12.2026, счёт 40807810100157518600, Кт ПП №314 от ООО «ЛОГОЛОК» — агентское вознаграждение по агентскому договору №02-09/25 от 02.09.2025, Поручение №26 от 03.12.2026 (в ред. 18.12.2026)",
-    "calc": null,
-    "sumSource": null,
-    "rowId": "main-000769"
-  },
-  {
-    "row": 79,
+    "row": 77,
     "date": "2026-12-18",
     "sum": 543036.13,
     "currency": "RUB",
@@ -3104,7 +3123,29 @@
     "payee": "ИП Фараджев В.И."
   },
   {
-    "row": 80,
+    "row": 78,
+    "date": "2026-12-21",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Логолок",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "53776.36",
+    "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 21.12.2026, счёт 40807810100157518600, Кт ПП №314 от ООО «ЛОГОЛОК» — агентское вознаграждение по агентскому договору №02-09/25 от 02.09.2025, Поручение №26 от 03.12.2026 (в ред. 18.12.2026)",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: АО АКИБ «ПОЧТОБАНК» выписка 21.12.2026, счёт 40807810100157518600, Кт ПП №314 от ООО «ЛОГОЛОК» — агентское вознаграждение по агентскому договору №02-09/25 от 02.09.2025, Поручение №26 от 03.12.2026 (в ред. 18.12.2026)",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000769"
+  },
+  {
+    "row": 79,
     "date": "2026-12-21",
     "sum": null,
     "currency": null,
@@ -3125,10 +3166,14 @@
     "sumSource": null,
     "rowId": "main-000772",
     "vdx_request": "154",
-    "pp_on_exchanger": "95"
+    "pp_on_exchanger": "95",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r79 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 81,
+    "row": 80,
     "date": "2026-12-21",
     "sum": 3484757.6,
     "currency": "CNY",
@@ -3156,7 +3201,7 @@
     "rowId": "main-000774"
   },
   {
-    "row": 82,
+    "row": 81,
     "date": "2026-12-21",
     "sum": null,
     "currency": null,
@@ -3179,7 +3224,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 83,
+    "row": 82,
     "date": "2026-12-21",
     "sum": 84058.5,
     "currency": "EUR",
@@ -3220,10 +3265,14 @@
     "costSourceRef": {
       "ref": "settlement 91357 USDT — таблица оператора, 2026-12-22",
       "date": "2026-12-22"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r82 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
     }
   },
   {
-    "row": 84,
+    "row": 83,
     "date": "2026-12-21",
     "sum": 10861.1,
     "currency": "EUR",
@@ -3260,7 +3309,7 @@
     "companyVerified": false
   },
   {
-    "row": 85,
+    "row": 84,
     "date": "2026-12-21",
     "sum": 101400,
     "currency": "USD",
@@ -3333,7 +3382,7 @@
     }
   },
   {
-    "row": 86,
+    "row": 85,
     "date": "2026-12-22",
     "sum": 15000,
     "currency": "EUR",

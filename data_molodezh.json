@@ -3435,7 +3435,8 @@
         "amount": 26154,
         "rowId": "mol-000483"
       }
-    ]
+    ],
+    "topicKey": "молодежь:t16828"
   },
   {
     "row": 84,
@@ -4487,35 +4488,6 @@
     "currency": null,
     "company": null,
     "color": "FF4FC3F7",
-    "clientName": null,
-    "costFormula": null,
-    "extra": "📩 📨 Молодежь · t16828",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "invoice /",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000516",
-    "topicKey": "молодежь:t16828"
-  },
-  {
-    "row": 109,
-    "date": "2026-12-22",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
     "clientName": "ООО «Сенсис»",
     "costFormula": null,
     "extra": null,
@@ -4538,7 +4510,7 @@
     "rowId": "mol-000517"
   },
   {
-    "row": 110,
+    "row": 109,
     "date": "2026-12-22",
     "sum": null,
     "currency": null,
