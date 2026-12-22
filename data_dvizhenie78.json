@@ -1122,5 +1122,27 @@
     },
     "rowId": "d78-000119",
     "topicKey": "движение 78:t2665"
+  },
+  {
+    "row": 25,
+    "date": "2026-12-22",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "828630 / 21247.25",
+    "statementRef": "Выписка Почтабанк 22.12.2026, ПП №3547 и №3548 (ООО Балтик Лэнд, поручение 122)",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Выписка Почтабанк 22.12.2026, ПП №3547 и №3548 (ООО Балтик Лэнд, поручение 122)",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "d78-000120"
   }
 ]
