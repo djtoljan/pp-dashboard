@@ -1756,7 +1756,7 @@
     "sum": 16701.24,
     "currency": "EUR",
     "company": null,
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Неско (ЭТБ)",
     "costFormula": "(16 701,24 × 1,0025 + 80) × 1,07815 = 18 138",
     "extra": null,
