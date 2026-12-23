@@ -4389,7 +4389,9 @@
     "directPayer": "АО \"Фри Лайнс Компани\"",
     "directPayeeAccount": "40807810500000015710",
     "topicKey": "молодежь:t17100",
-    "rowId": "mol-000512"
+    "rowId": "mol-000512",
+    "invoiceId": "INV202610002",
+    "invoiceFile": "input-Invoice_INV202610002_completed---c5d9e443-d766-429e-b600-d04264dfb5c3.pdf"
   },
   {
     "row": 106,
