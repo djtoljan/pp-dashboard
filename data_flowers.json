@@ -783,5 +783,33 @@
     "sumSource": null,
     "rowId": "flw-000274",
     "sendKind": "internal_transfer"
+  },
+  {
+    "row": 22,
+    "date": "2026-12-23",
+    "sum": 165170.45,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Gulf Flowers FZCO (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE 3011-RW от 30.11.2026, Gulf Flowers FZCO → ROCK WALL TRADING LIMITED",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000276"
   }
 ]
