@@ -4749,5 +4749,33 @@
     },
     "rowId": "mol-000525",
     "topicKey": "молодежь:t17168"
+  },
+  {
+    "row": 116,
+    "date": "2026-12-23",
+    "sum": 37230,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ТРЕЙДМАРКЕТ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "Поручение №6 от 23.12.2026, инвойс JKIP2601 от 15.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000527"
   }
 ]
