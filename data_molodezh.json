@@ -4764,12 +4764,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": 3081244.15,
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 23.12.2026 (📨 Молодежь · t17376 · 37 230 USD Мосты, файл «Поручение 6.pdf») — ПОРУЧЕНИЕ № 6 от 23.12.2026 (Transfer request No 6, Приложение № 1 к Агентскому договору № Р3-19/11/2026 от 19.11.2026): Принципал ООО «ТРЕЙДМАРКЕТ» → агент Limited Liability Company «R3 Limited»; платёж 37 230 USD по инвойсу № JKIP2601 от 15.12.2026; получатель JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5 Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu); Bank of Jiangsu Co., Ltd, SWIFT BOJSCNBN, счёт 20311488000028250; назначение — контракт D3_1/0713-24-1 от 15.01.2024; курс 82,7624 → 3 081 244,15 ₽; комиссия агента 45 251,17 ₽. Ждём рубли (тело + агентское).",
+    "notes": "📄 23.12.2026 (📨 Молодежь · t17376 · 37 230 USD Мосты, файл «Поручение 6.pdf») — ПОРУЧЕНИЕ № 6 от 23.12.2026 (Transfer request No 6, Приложение № 1 к Агентскому договору № Р3-19/11/2026 от 19.11.2026): Принципал ООО «ТРЕЙДМАРКЕТ» → агент Limited Liability Company «R3 Limited»; платёж 37 230 USD по инвойсу № JKIP2601 от 15.12.2026; получатель JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5 Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu); Bank of Jiangsu Co., Ltd, SWIFT BOJSCNBN, счёт 20311488000028250; назначение — контракт D3_1/0713-24-1 от 15.01.2024; курс 82,7624 → 3 081 244,15 ₽; комиссия агента 45 251,17 ₽. Ждём рубли (тело + агентское). |  | ПП на VDX №604 от 23.12.2026 (3 081 244,15 ₽ — номер из документа ПП) | ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №604 от 23.12.2026 ИСПОЛНЕНО (АО «Альфа-Банк», ДО «Добрынинский»): ООО «ТРЕЙДМАРКЕТ» (ИНН 7727477092, счёт 40702810801300058956) → Р3 ЛИМИТЕД (ИНН 9909762500, ПАО «Банк ПСБ», счёт 40807810500000015710), 3 081 244,15 ₽, {VO11200} «Предопл Дог.№ 24010255/1481/1948/2/1_D3_1/0713-24-1 от 15.01.2024 по агентскому договору № Р3-19/11/2026 от 19.11.2026 для исполнения поручений № 6 от 23.12.2026. БЕЗ НДС», НДС не облагается. Клиент оплатил обменнику напрямую (directToExchanger), rubles_received не заполняется; sent_rubles_vdx = 3 081 244,15 (VDX) — тело по поручению №6, курс 82,7624; агентское 45 251,17 ₽ ждём отдельным ПП.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -4946,5 +4946,27 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 122,
+    "date": "2026-12-23",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ТРЕЙДМАРКЕТ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": null,
+    "rowId": "mol-000533"
   }
 ]
