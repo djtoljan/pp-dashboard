@@ -4709,8 +4709,8 @@
   {
     "row": 114,
     "date": "2026-12-22",
-    "sum": null,
-    "currency": null,
+    "sum": 36060,
+    "currency": "USD",
     "company": null,
     "color": "FFFFFF00",
     "clientName": "ООО «Сенсис»",
@@ -4727,7 +4727,7 @@
     "calc": null,
     "sumSource": {
       "source": "scream",
-      "ref": "подпись топика «Молодежь · t17168 · 36 060,00 USD Сенсис»",
+      "ref": "ПП №809 от 22.12.2026 / Поручение №12, 36 060 USD, ООО «Сенсис»",
       "file": null,
       "date": null,
       "messageId": null
