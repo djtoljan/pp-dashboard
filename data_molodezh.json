@@ -5005,5 +5005,34 @@
     "directPayeeAccount": "40807810500000015710",
     "topicKey": "молодежь:t17478",
     "rowId": "mol-000534"
+  },
+  {
+    "row": 124,
+    "date": "2026-12-23",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t17425",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PAYMENT ORDER Inv JKIP2601 dd 15.12.26",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000535",
+    "topicKey": "молодежь:t17425"
   }
 ]
