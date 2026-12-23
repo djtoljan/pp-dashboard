@@ -760,5 +760,27 @@
       "ref": "Ордера и Расчеты !, msg 72092, 18.12.2026 18:15 (XE EUR/USD 1,06796)",
       "date": "2026-12-18"
     }
+  },
+  {
+    "row": 21,
+    "date": "2026-12-23",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Приоритет Маркет (Цветы)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": null,
+    "rowId": "flw-000274"
   }
 ]
