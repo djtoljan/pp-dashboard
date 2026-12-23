@@ -4518,7 +4518,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "ООО «Сенсис»",
-    "costFormula": "42 324,45 + 0,3% + 30 = 42 481,42 USDT",
+    "costFormula": "42 538,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4545,7 +4545,12 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "806"
+    "pp_on_exchanger": "806",
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 42538 USDT — таблица оператора, 2026-12-23",
+      "date": "2026-12-23"
+    }
   },
   {
     "row": 110,
