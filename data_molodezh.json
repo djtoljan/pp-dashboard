@@ -4596,7 +4596,7 @@
     "sum": 10155,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Вилог",
     "costFormula": "10 256,00",
     "extra": null,
@@ -4607,7 +4607,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 22.12.2026 (📨 Молодежь · t17204 · 10 155 USD welog, msg 72657/72658) — PO (платёжные реквизиты): SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK), Standard Chartered Bank (Hong Kong) Ltd, SWIFT SCBLHKHH, счёт 47413626978, 10 155 USD. INVOICE CL2026111101 от 11.11.2026: Seller SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI → Buyer PQ18 Limited; HP 240GB SATA SSD 2×110=220; HP 3.5 HDD 16TB 14×690=9660; HPE Ethernet 10Gb 2-port adapter 1×255; HPE 10GB SR SFP+ 2×10=20; итого $10 155,00. Тип 4 (инвойс + PO, покупатель PQ18 Limited) → 🔴→⬜, компания PQ18 (invoice), расчёт 10 215,46 (10 155,00 + 0,3% + 30).  | 🧮 2026-12-23 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
+    "notes": "📄 22.12.2026 (📨 Молодежь · t17204 · 10 155 USD welog, msg 72657/72658) — PO (платёжные реквизиты): SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (RM1801 Easey Comm Bldg, 253-261 Hennessy Road, Wanchai, HK), Standard Chartered Bank (Hong Kong) Ltd, SWIFT SCBLHKHH, счёт 47413626978, 10 155 USD. INVOICE CL2026111101 от 11.11.2026: Seller SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI → Buyer PQ18 Limited; HP 240GB SATA SSD 2×110=220; HP 3.5 HDD 16TB 14×690=9660; HPE Ethernet 10Gb 2-port adapter 1×255; HPE 10GB SR SFP+ 2×10=20; итого $10 155,00. Тип 4 (инвойс + PO, покупатель PQ18 Limited) → 🔴→⬜, компания PQ18 (invoice), расчёт 10 215,46 (10 155,00 + 0,3% + 30).  | 🧮 2026-12-23 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 📄 23.12.2026 (📨 Заявки и ПП PQ18 BAXS, [Payment Receipt] Order No PQ18-23122601, файл «SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI-10155USD.pdf») — TRANSFER RECEIPT: Payer IMPEX SOLUTIONS LIMITED → SHEN ZHEN SHI NI ZHOU KE JI YOU XIAN GONG SI (Standard Chartered Bank (Hong Kong) Ltd, счёт 47413626978, SWIFT SCBLHKHH); 10 155 USD; Status Processing; 2026-12-23; Reference FO2612231011000002; Remarks «INV CL2026111101». Processing → ⬜→🟡, ждём Completed.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4800,7 +4800,8 @@
     "notes": "ПП на VDX №812 от 23.12.2026 (19 234,28 ₽ — номер из документа ПП) | 💰 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «812_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №812 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 19 234,28 ₽, {VO21100} «Опл аген вознагр по Поруч №13 от 23.12.2026 на сумму 19 234.28 руб., к Агентскому Договору №9414/BSPB от 20.08.26 г.», НДС не облагается. Агентское вознаграждение по Поручению №13 (14 823,00 USD, Сенсис). sent_rubles_vdx = 19 234,28 (VDX), заявки нет — 🔵.",
     "calc": null,
     "sumSource": null,
-    "rowId": "mol-000528"
+    "rowId": "mol-000528",
+    "pp_on_exchanger": "812"
   },
   {
     "row": 118,
@@ -4828,7 +4829,8 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000529"
+    "rowId": "mol-000529",
+    "pp_on_exchanger": "811"
   },
   {
     "row": 119,
