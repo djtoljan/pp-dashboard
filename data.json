@@ -2638,7 +2638,7 @@
     "sum": 50243,
     "currency": "EUR",
     "company": "ATB",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Неско (ЭТБ)",
     "costFormula": "(50 243,00 × 1,0025 + 80) × 1,0708 = 54 020",
     "extra": null,
