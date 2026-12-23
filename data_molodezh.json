@@ -4696,7 +4696,7 @@
     "sum": null,
     "currency": null,
     "company": null,
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "ООО «Сенсис»",
     "costFormula": "36 252,00",
     "extra": null,
