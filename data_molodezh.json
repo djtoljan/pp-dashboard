@@ -4010,7 +4010,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Акварайм (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "130 941,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4036,7 +4036,12 @@
       "file": "inv SM261218-02 - Smart 120 706,06 EUR.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 130941 USDT — таблица оператора, 2026-12-23",
+      "date": "2026-12-23"
+    }
   },
   {
     "row": 98,
