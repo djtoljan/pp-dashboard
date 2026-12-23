@@ -1305,8 +1305,8 @@
   {
     "row": 30,
     "date": "2026-12-23",
-    "sum": null,
-    "currency": null,
+    "sum": 12600,
+    "currency": "CNY",
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Оникс (Движение 78)",
@@ -1319,9 +1319,17 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "🏦 23.12.2026 (выписка АО АКИБ «ПОЧТОБАНК» 23.12.2026, счёт 40807810100157518600, сформировано 18:11) — Кт ПП №311 — 160 020,00 ₽ {VO11100} от ООО «ОНИКС» (ИНН 7839125772): «Оплата за товар по инвойсу KX26773-2 от 18.12.2026, перевод ДС ПА поруч. 45 от 23.12.2026, к аг. договору 020425-B от 02.04.2025, НДС не облагается» — тело; Кт ПП №312 — 12 700,00 ₽ {VO21100} «Оплата за агентское вознаграждение по аг. договору 020425-B от 02.04.2025, поручение 45 от 23.12.2026» — агентское. rubles_received = 160 020,00 / 12 700,00; поручение 45 отдельно не приходило — 🔵 (ждём поручение/ордер). | 📄 23.12.2026 (📨 Движение 78 · t2809 · 12 600 CNY Балтик Лэнд — подпись неверна, документ от Оникса; msg 2810, файл «ПОРУЧЕНИЕ 12600.pdf») — ПОРУЧЕНИЕ № 45 от 23.12.2026 (Приложение к Агентскому договору № 020425-B от 02.04.2025): Принципал ООО «Оникс» (ИНН 7839125772) → Агент ОсОО «Блэкшарк Трейд»; товары согласно инвойсу № KX26773-2 от 18.12.2026; валюта CNY; Всего 13 600,00 CNY = перевод 12 600,00 CNY (160 020,00 ₽) + агентское 2,5% 1 000,00 CNY (12 700,00 ₽); курс 12,70 ₽/CNY. Получатель TAIZHOU KEXING IMPORT AND EXPORT CO., LTD (Zhejiang Tailong Commercial Bank, счёт 33010150201000008484, SWIFT ZJTLCNBH). Совпадает со строкой 30 (ПП №311/№312); сумму в Движении 78 ставлю только по Application for transfer — ждём. | 📄 23.12.2026 (📨 Движение 78 · t2809 · 12 600 CNY, msg 2811, файл «PI-KX26773-2 fiverays.ru (1).pdf») — PROFORMA INVOICE № KX26773-2 от 18.12.2026: TAIZHOU KEXING IMPORT AND EXPORT CO., LTD (No.1909, Haifeng Rd, Binhai Industrial Zone, Jiaojiang, Taizhou, Zhejiang) → TO: PQ18 LIMITED, SHIP TO: Onix LLC (Санкт-Петербург); esd plastic wheels / antistatic rollers (esd mark), 3 000 шт × 4,2 CNY = 12 600,0 CNY; 100% T/T in advance, EXW, lead time 7 days; Zhejiang Tailong Commercial Bank, счёт 33010150201000008484, SWIFT ZJTLCNBH. Компания PQ18 подтверждена (TO инвойса); строка 30 🔵 → 🔴 → ⬜.",
+    "notes": "🏦 23.12.2026 (выписка АО АКИБ «ПОЧТОБАНК» 23.12.2026, счёт 40807810100157518600, сформировано 18:11) — Кт ПП №311 — 160 020,00 ₽ {VO11100} от ООО «ОНИКС» (ИНН 7839125772): «Оплата за товар по инвойсу KX26773-2 от 18.12.2026, перевод ДС ПА поруч. 45 от 23.12.2026, к аг. договору 020425-B от 02.04.2025, НДС не облагается» — тело; Кт ПП №312 — 12 700,00 ₽ {VO21100} «Оплата за агентское вознаграждение по аг. договору 020425-B от 02.04.2025, поручение 45 от 23.12.2026» — агентское. rubles_received = 160 020,00 / 12 700,00; поручение 45 отдельно не приходило — 🔵 (ждём поручение/ордер). | 📄 23.12.2026 (📨 Движение 78 · t2809 · 12 600 CNY Балтик Лэнд — подпись неверна, документ от Оникса; msg 2810, файл «ПОРУЧЕНИЕ 12600.pdf») — ПОРУЧЕНИЕ № 45 от 23.12.2026 (Приложение к Агентскому договору № 020425-B от 02.04.2025): Принципал ООО «Оникс» (ИНН 7839125772) → Агент ОсОО «Блэкшарк Трейд»; товары согласно инвойсу № KX26773-2 от 18.12.2026; валюта CNY; Всего 13 600,00 CNY = перевод 12 600,00 CNY (160 020,00 ₽) + агентское 2,5% 1 000,00 CNY (12 700,00 ₽); курс 12,70 ₽/CNY. Получатель TAIZHOU KEXING IMPORT AND EXPORT CO., LTD (Zhejiang Tailong Commercial Bank, счёт 33010150201000008484, SWIFT ZJTLCNBH). Совпадает со строкой 30 (ПП №311/№312); сумму в Движении 78 ставлю только по Application for transfer — ждём. | 📄 23.12.2026 (📨 Движение 78 · t2809 · 12 600 CNY, msg 2811, файл «PI-KX26773-2 fiverays.ru (1).pdf») — PROFORMA INVOICE № KX26773-2 от 18.12.2026: TAIZHOU KEXING IMPORT AND EXPORT CO., LTD (No.1909, Haifeng Rd, Binhai Industrial Zone, Jiaojiang, Taizhou, Zhejiang) → TO: PQ18 LIMITED, SHIP TO: Onix LLC (Санкт-Петербург); esd plastic wheels / antistatic rollers (esd mark), 3 000 шт × 4,2 CNY = 12 600,0 CNY; 100% T/T in advance, EXW, lead time 7 days; Zhejiang Tailong Commercial Bank, счёт 33010150201000008484, SWIFT ZJTLCNBH. Компания PQ18 подтверждена (TO инвойса); строка 30 🔵 → 🔴 → ⬜. | 📄 23.12.2026 (📨 Движение 78 · t2809 · msg 2812, файл «rpp_311.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №311 от 23.12.2026: ООО «ОНИКС» (ИНН 7839125772, КПП 783901001, счёт 40702810526620000300, ВТБ) → ОсОО «Блэкшарк Трейд» (ИНН 9909705614, КПП 772887001, Почтабанк, счёт 40807810100157518600), 160 020,00 ₽, {VO11100} «Оплата за товар по инвойсу KX26773-2 от 18.12.2026, перевод ДС ПА поруч. 45 от 23.12.2026, к аг. договору 020425-B от 02.04.2025», НДС не облагается — тело по Поручению №45. Подтверждает rubles_received строки 30 (160 020,00 / 12 700,00). | 📄 23.12.2026 (📨 Движение 78 · t2809 · msg 2813, файл «rpp_312.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №312 от 23.12.2026: ООО «ОНИКС» → ОсОО «Блэкшарк Трейд» (ИНН 9909705614, Почтабанк, счёт 40807810100157518600), 12 700,00 ₽, {VO21100} «Оплата за агентское вознаграждение по аг. договору 020425-B от 02.04.2025, поручение 45 от 23.12.2026», НДС не облагается — агентское по Поручению №45. Подтверждает rubles_received строки 30 (160 020,00 / 12 700,00). | 📄 23.12.2026 (📨 Движение 78 · t2809 · msg 2814, файл «Application for transfer 12600.docx») — APPLICATION FOR TRANSFER (Заявление о переводе): Currency CNY, Amount 12 600,00; Beneficiary TAIZHOU KEXING IMPORT AND EXPORT CO., LTD (No.1909, Haifeng Rd, Binhai Industrial Zone, Jiaojiang, Taizhou, Zhejiang); ZHEJIANG TAILONG COMMERCIAL BANK CO., LTD, счёт 33010150201000008484, SWIFT ZJTLCNBH; Purpose «INVOICEKX26773-2 dated 2026-12-18»; Remark «ООО «Оникс»». Сумма/валюта строки 30 = 12 600 CNY (sumSource order, Application for transfer), appLink INVOICEKX26773-2.",
     "calc": null,
-    "sumSource": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Application for transfer KX26773-2 (оригинал: input-Application_for_transfer_12600---9c626a5f-fed0-41a2-a84a-b65fec22b69b.docx)",
+      "file": null,
+      "date": "2026-12-23",
+      "docType": "Application for transfer",
+      "docFile": "input-Application_for_transfer_12600---9c626a5f-fed0-41a2-a84a-b65fec22b69b.docx",
+      "docSha256": "354d757db9a81ec7a30998798d64eb32e0f7ec9f077240a301a6892cf8b8ba12"
+    },
     "rowId": "d78-000129",
     "companySource": {
       "source": "invoice",
@@ -1330,7 +1338,12 @@
       "file": "PI-KX26773-2 fiverays.ru (1).pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "appLink": {
+      "ref": "INVOICEKX26773-2 dated 2026-12-18",
+      "doc": "input-Application_for_transfer_12600---9c626a5f-fed0-41a2-a84a-b65fec22b69b.docx",
+      "date": "2026-12-23"
+    }
   },
   {
     "row": 31,
