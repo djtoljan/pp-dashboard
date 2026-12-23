@@ -4792,6 +4792,28 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
+    "sent_rubles_vdx": 19234.28,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №812 от 23.12.2026 (19 234,28 ₽ — номер из документа ПП) | 💰 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «812_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №812 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 19 234,28 ₽, {VO21100} «Опл аген вознагр по Поруч №13 от 23.12.2026 на сумму 19 234.28 руб., к Агентскому Договору №9414/BSPB от 20.08.26 г.», НДС не облагается. Агентское вознаграждение по Поручению №13 (14 823,00 USD, Сенсис). sent_rubles_vdx = 19 234,28 (VDX), заявки нет — 🔵.",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "mol-000528"
+  },
+  {
+    "row": 118,
+    "date": "2026-12-23",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ООО «Сенсис»",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
@@ -4800,6 +4822,6 @@
     "notes": null,
     "calc": null,
     "sumSource": null,
-    "rowId": "mol-000528"
+    "rowId": "mol-000529"
   }
 ]
