@@ -3410,5 +3410,27 @@
     },
     "rowId": "main-000781",
     "pp_on_exchanger": "264"
+  },
+  {
+    "row": 86,
+    "date": "2026-12-22",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ФИНИНВЕСТ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "2515430.99",
+    "statementRef": "АО АКИБ «ПОЧТОБАНК» выписка 22–23.12.2026, Кт ПП №134",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: АО АКИБ «ПОЧТОБАНК» выписка 22–23.12.2026, Кт ПП №134",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000782"
   }
 ]
