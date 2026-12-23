@@ -1312,6 +1312,28 @@
     "clientName": "Оникс (Движение 78)",
     "costFormula": null,
     "extra": null,
+    "rubles_received": "160020.00 / 12700.00",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 23.12.2026 (выписка АО АКИБ «ПОЧТОБАНК» 23.12.2026, счёт 40807810100157518600, сформировано 18:11) — Кт ПП №311 — 160 020,00 ₽ {VO11100} от ООО «ОНИКС» (ИНН 7839125772): «Оплата за товар по инвойсу KX26773-2 от 18.12.2026, перевод ДС ПА поруч. 45 от 23.12.2026, к аг. договору 020425-B от 02.04.2025, НДС не облагается» — тело; Кт ПП №312 — 12 700,00 ₽ {VO21100} «Оплата за агентское вознаграждение по аг. договору 020425-B от 02.04.2025, поручение 45 от 23.12.2026» — агентское. rubles_received = 160 020,00 / 12 700,00; поручение 45 отдельно не приходило — 🔵 (ждём поручение/ордер).",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "d78-000129"
+  },
+  {
+    "row": 31,
+    "date": "2026-12-23",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": null,
     "rubles_received": null,
     "statementRef": null,
     "sent_rubles_vdx": null,
@@ -1322,6 +1344,6 @@
     "notes": null,
     "calc": null,
     "sumSource": null,
-    "rowId": "d78-000129"
+    "rowId": "d78-000130"
   }
 ]
