@@ -1191,7 +1191,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": "40 050,00 + 0,3% + 30 = 40 200,15 USDT",
+    "costFormula": "40 050,00 / 0,9950 + 50,00 / 0,9950 = 40 301,51",
     "extra": null,
     "rubles_received": "3389850 / 86919.10",
     "statementRef": "выписка Почтабанк 22.12.2026 (ПП №3552/3554, пор. 124/125)",
@@ -1224,7 +1224,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "JP Morgan Q8-144, msg 72943, 23.12.2026",
+      "date": "2026-12-23"
+    }
   },
   {
     "row": 28,
