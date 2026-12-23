@@ -4836,7 +4836,7 @@
     "sum": 20000,
     "currency": "USD",
     "company": "Lok KEE",
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Инвентроника",
     "costFormula": null,
     "extra": null,
