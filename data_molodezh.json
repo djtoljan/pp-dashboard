@@ -5059,12 +5059,12 @@
     "extra": "ПП на VDX №366 от 23.12.2026 (3 354 898,09 ₽) | ПП на VDX №367 от 23.12.2026 (58 682,50 ₽ — агентское вознаграждение, заявка №3, агентский договор R3-68427)",
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": "3354898.09 / 58682.50",
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №366 от 23.12.2026 (3 354 898,09 ₽ — тело; контракт 18122026 / PROF.INV. №HZH2026E60680 от 21.09.2026 / аг.дог. № R3-68427 от 08.12.2026, получатель ZHEJIANG HAOZHONGHAO HEALTH PRODUCT CO. LTD) | ПП на VDX №367 от 23.12.2026 (58 682,50 ₽ — агентское вознаграждение по заявке №3 от 23.12.2026 / агентский договор № R3-68427 от 08.12.2026) | 📄 23.12.2026 выписка ПСБ (счёт 40807810500000015710, Р3 ЛИМИТЕД): ООО «Смарт-Агент» (ИНН 5074093111) → Р3 ЛИМИТЕД. ⚠️ Ждёт распределения по заявкам — сумма/валюта сделки не определены.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -5074,33 +5074,5 @@
       "messageId": null
     },
     "rowId": "mol-000536"
-  },
-  {
-    "row": 126,
-    "date": "2026-12-23",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Смарт Агент (Молодёжь)",
-    "costFormula": null,
-    "extra": "note",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "scream",
-      "ref": "t",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000537"
   }
 ]
