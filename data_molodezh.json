@@ -4971,5 +4971,39 @@
     "sumSource": null,
     "rowId": "mol-000533",
     "pp_on_exchanger": "605"
+  },
+  {
+    "row": 123,
+    "date": "2026-12-23",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Фри Лайнс Компани (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": 3983050.47,
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №5767 от 23.12.2026 (3 983 050,47 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 3 983 050,47 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "5767",
+      "file": "3.983.050_47---82ccf0db-84a8-4b00-9198-f45e0228c463.pdf",
+      "date": "2026-12-23",
+      "messageId": null
+    },
+    "directToExchanger": true,
+    "pp_on_exchanger": "5767",
+    "directPpKey": "5767|2026-12-23|ао \"фри лайнс компани\"|40807810500000015710",
+    "directPayer": "АО \"Фри Лайнс Компани\"",
+    "directPayeeAccount": "40807810500000015710",
+    "topicKey": "молодежь:t17478",
+    "rowId": "mol-000534"
   }
 ]
