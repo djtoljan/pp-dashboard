@@ -3433,5 +3433,33 @@
     "sumSource": null,
     "rowId": "main-000782",
     "sendKind": "internal_transfer"
+  },
+  {
+    "row": 87,
+    "date": "2026-12-09",
+    "sum": 35700,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ИП Осипенко",
+    "costFormula": null,
+    "extra": "PROFORMA INVOICE 2413080 от 09.12.2026: продавец Emsland-Stärke GmbH (Германия) → LLC «Guel» (Бишкек, Кыргызстан); Emjel EP 820 C (ES25_1000 weiß), 21 000,00 KG × 1,70 EUR = 35 700,00 EUR; Order 10074; Delivery Date 04.01.2027; 840 мешков по 25 кг, 21 паллета; BTN 35051050; покупатель/принципал ИП Осипенко В.П. Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Proforma Invoice 2413080 от 09.12.2026",
+      "file": "Proforma Invoice 0002413080.pdf",
+      "date": "2026-12-09",
+      "messageId": null
+    },
+    "rowId": "main-000783"
   }
 ]

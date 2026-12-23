@@ -4431,7 +4431,9 @@
       "853441|2026-12-21|ооо \"кристалл джет\"|40807810500000015710"
     ],
     "pp_on_exchanger": "853441",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "invoiceId": "ST261221-01",
+    "invoiceFile": "input-INV_13_037_45_USD---0eb3c0c3-4da1-4f91-8348-d6e508dbc1c0.pdf"
   },
   {
     "row": 107,
