@@ -1392,8 +1392,8 @@
     "date": "2026-12-23",
     "sum": 24700,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": null,
     "extra": null,
@@ -1420,6 +1420,14 @@
       "ref": "PAYMENT INVOICE WS2612000983 DATE:2026.11.22",
       "doc": "input-Application_for_transfer_24_700_00---d21d8119-93d6-4dc5-bef2-9c5195731b35.docx",
       "date": "2026-12-23"
-    }
+    },
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-22",
+      "ref": "Debit Notes WS2611004097 / WS2612000983",
+      "file": "Debit_Notes_WS2611004097_WS2612000983_Container_Transaction_2470.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
