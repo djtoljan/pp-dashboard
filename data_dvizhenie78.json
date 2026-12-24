@@ -1043,8 +1043,8 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "settlement 3764 USDT — таблица оператора, 2026-12-23",
-      "date": "2026-12-23"
+      "ref": "settlement 3764 USDT — таблица оператора, 2026-12-24",
+      "date": "2026-12-24"
     },
     "payment_facts": [
       {
@@ -1162,7 +1162,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": null,
+    "costFormula": "15 049,00",
     "extra": null,
     "rubles_received": "1481071.50 / 37976.36",
     "statementRef": "Выписка Почтабанк 22.12.2026, ПП №3549 и №3550 (ООО Балтик Лэнд, поручение 123)",
@@ -1200,7 +1200,12 @@
       "file": "Debit_Note_LSNBFD26110002_Ningbo_Fendi_14931.77_USD.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 15049 USDT — таблица оператора, 2026-12-24",
+      "date": "2026-12-24"
+    }
   },
   {
     "row": 26,
@@ -1376,7 +1381,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": null,
+    "costFormula": "24 852,00",
     "extra": null,
     "rubles_received": "2091675.00 / 53632.89",
     "statementRef": "Выписка Почтабанк 23.12.2026: Кт ПП №3555 — 2 091 675,00 ₽ (тело, пор. 126) и Кт ПП №3556 — 53 632,89 ₽ (агентское, пор. 126)",
@@ -1410,6 +1415,11 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "vdx_request": "164"
+    "vdx_request": "164",
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 24852 USDT — таблица оператора (скрин, msg 73265), 2026-12-24",
+      "date": "2026-12-24"
+    }
   }
 ]

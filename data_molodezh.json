@@ -3359,7 +3359,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": "9 617,00 + 0,3% + 30 = 9 675,85",
+    "costFormula": "9 716,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -3391,7 +3391,12 @@
       "ref": "telegram:7206154434#27790"
     },
     "directToExchanger": true,
-    "pp_on_exchanger": "722 / 721"
+    "pp_on_exchanger": "722 / 721",
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 9716 USDT — таблица оператора, 2026-12-24",
+      "date": "2026-12-24"
+    }
   },
   {
     "row": 82,
@@ -3892,8 +3897,8 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "settlement 130941 USDT — таблица оператора, 2026-12-23",
-      "date": "2026-12-23"
+      "ref": "settlement 130941 USDT — таблица оператора, 2026-12-24",
+      "date": "2026-12-24"
     }
   },
   {
@@ -4197,6 +4202,11 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 склейка r103 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    },
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 3301 USDT — таблица оператора, 2026-12-24",
+      "date": "2026-12-24"
     }
   },
   {

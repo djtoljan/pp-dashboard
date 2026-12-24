@@ -3180,7 +3180,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "ЛОГИС",
-    "costFormula": "523 568,00",
+    "costFormula": "522 153,00",
     "extra": null,
     "rubles_received": "43112724.07 / 431127.24",
     "statementRef": null,
@@ -3207,7 +3207,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 522153 USDT — таблица оператора, 2026-12-24",
+      "date": "2026-12-24"
+    }
   },
   {
     "row": 81,
