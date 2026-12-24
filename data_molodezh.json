@@ -4205,9 +4205,9 @@
     "sum": 49881.01,
     "currency": "USD",
     "company": null,
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "50 121,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4237,6 +4237,11 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 склейка r104 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    },
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 50121 USDT — таблица оператора, 2026-12-24",
+      "date": "2026-12-24"
     }
   },
   {

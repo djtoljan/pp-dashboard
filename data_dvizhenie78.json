@@ -1117,7 +1117,7 @@
     "company": null,
     "color": "FFFF0000",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": null,
+    "costFormula": "9 348,00",
     "extra": null,
     "rubles_received": "828630 / 21247.25",
     "statementRef": "Выписка Почтабанк 22.12.2026, ПП №3547 и №3548 (ООО Балтик Лэнд, поручение 122)",
@@ -1147,6 +1147,11 @@
     "vdxRateSource": {
       "kind": "scream-file",
       "ref": "input-almeno-23.12---04e033c2-a9f5-4f63-a527-1baf947b45d7.xlsx (стр. 6, курс 82.75)"
+    },
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 9348 USDT — таблица оператора, 2026-12-24",
+      "date": "2026-12-24"
     }
   },
   {
@@ -1258,7 +1263,7 @@
     "company": null,
     "color": "FFFF0000",
     "clientName": "Балтик Лэнд (Движение 78)",
-    "costFormula": null,
+    "costFormula": "26 999,00",
     "extra": null,
     "rubles_received": "2384613.00 / 61143.69",
     "statementRef": "выписка Почтабанк 22.12.2026 (ПП №3552, пор. 125)",
@@ -1288,7 +1293,12 @@
       "kind": "scream-file",
       "ref": "input-almeno-23.12---04e033c2-a9f5-4f63-a527-1baf947b45d7.xlsx (стр. 3, курс 82.75)"
     },
-    "pp_on_exchanger": "805"
+    "pp_on_exchanger": "805",
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 26999 USDT — таблица оператора, 2026-12-24",
+      "date": "2026-12-24"
+    }
   },
   {
     "row": 28,
