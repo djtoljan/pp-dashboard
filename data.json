@@ -3534,16 +3534,16 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Евгений UK",
-    "costFormula": null,
+    "costFormula": "302 790,00",
     "extra": "📄 24.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файлы «Invoice ATP20261125001ZLT-2 TREEPEAK Z-SOURCE 301665 USD.pdf» и текстовый ордер ORDER) — PROFORMA INVOICE PI # ATP20261125001ZLT-2 от 21.12.2026, PO # 20261125001: TREE PEAK PRIVATE LIMITED (Unit 135, 1/F, 143 Wai Yip Street, Kwun Tong, Hong Kong; China Construction Bank (Asia) Co., Ltd, счёт 846210243173, SWIFT CCBQHKAX, HK) → Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui KL); товар: Renesas ISL55210IRTZ 15 470 шт × ,50 =  665,00; условия PO#20261125001 (300K USD net 15 days since shipping). Ордер BAXS - Zsource PAYMENTS (t5): Payer Z SOURCE LIMITED → TREE PEAK PRIVATE LIMITED, 301 665,00 USD, PAYMENT FOR INVOICE ATP20261125001ZLT-2. Клиент — Евгений UK (как по PI ZLT-1, строка 84). Заявка получена → ⬜.",
     "rubles_received": null,
     "statementRef": null,
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 303087.78,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "| 📊 24.12.2026 (📨 BAXS - Zsource PAYMENTS t4, скриншот таблицы заказов) — Order Number Z SOURCE-24122606: TREE PEAK PRIVATE LIMITED, 301 665 USD → 结算金额 (settlement) 302 790. Строка 90.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -3560,7 +3560,34 @@
       "file": "Invoice ATP20261125001ZLT-2 TREEPEAK Z-SOURCE 301665 USD.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "payment_facts": [
+      {
+        "entryId": "IN_570.85_24.12.2026_1798100722502",
+        "ref": "f14e5fe89e6cff6088025326c624bcd1d3c6e2e5ce13a2f0f4f87ac5b9486ccc",
+        "txid": "f14e5fe89e6cff6088025326c624bcd1d3c6e2e5ce13a2f0f4f87ac5b9486ccc",
+        "bobrAlertId": null,
+        "date": "24.12.2026",
+        "direction": "IN",
+        "amount": 570.85,
+        "rowId": "main-000789"
+      },
+      {
+        "entryId": "IN_407000_24.12.2026_1798101091127",
+        "ref": "b61f593be5c3c459f88656e89c036c11fe7c31e934853070296429afc7472cdb",
+        "txid": "b61f593be5c3c459f88656e89c036c11fe7c31e934853070296429afc7472cdb",
+        "bobrAlertId": null,
+        "date": "24.12.2026",
+        "direction": "IN",
+        "amount": 302516.93,
+        "rowId": "main-000789"
+      }
+    ],
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 302790 USDT — таблица оператора (скрин, msg 73343), 2026-12-24",
+      "date": "2026-12-24"
+    }
   },
   {
     "row": 91,
@@ -3570,16 +3597,16 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Евгений UK",
-    "costFormula": null,
+    "costFormula": "104 380,00",
     "extra": "📄 24.12.2026 (📨 BAXS - Zsource PAYMENTS t5\\, файлы «Invoice BSTLV1223 Velmont 103950.00 USD.pdf» и текстовый ордер ORDER) — COMMERCIAL INVOICE № BSTLV1223 от 22.12.2026: PT VELMONT GLOBAL TRADING (Jalan Sunset Road No 819\\, Bali Ruko Sunset Indah II No 10\\, Kuta Badung\\, Bali 80361; PT. BANK MANDIRI (PERSERO)\\, TBK.\\, Denpasar Gajah Mada\\, Branch Code 14501\\, счёт 1450018535894\\, SWIFT BMRIIDJAXXX) → Z SOURCE LIMITED (18/F\\, The Center\\, 99 Queen's Road Central\\, Hong Kong); товар: AD9755ASTZ-RL-C 750 × 67\\,00 = 50 250\\,00; LTC5542IUH#TRPBF 1000 × 19\\,70 = 19 700\\,00; LTM4613IY#PBF 1000 × 34\\,00 = 34 000\\,00; ИТОГО 103 950\\,00 USD. Условия: 100% предоплата\\, 71A OUR\\, EXW. Ордер BAXS - Zsource PAYMENTS (t5): Payer Z SOURCE LIMITED → PT VELMONT GLOBAL TRADING\\, 103 950\\,00 USD\\, PAYMENT FOR INVOICE BSTLV1223. Заявка получена → ⬜. Клиент — Евгений UK (Scream\\, 24.12.2026).",
     "rubles_received": null,
     "statementRef": null,
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 104483.07,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "| 📊 24.12.2026 (📨 BAXS - Zsource PAYMENTS t4, скриншот таблицы заказов) — Order Number Z SOURCE-24122607: PT VELMONT GLOBAL TRADING, 103 950 USD → 结算金额 (settlement) 104 380. Строка 91. Итого по двум заказам 407 170.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -3596,7 +3623,24 @@
       "file": "Invoice BSTLV1223 Velmont 103950.00 USD.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "payment_facts": [
+      {
+        "entryId": "IN_407000_24.12.2026_1798101091127",
+        "ref": "b61f593be5c3c459f88656e89c036c11fe7c31e934853070296429afc7472cdb",
+        "txid": "b61f593be5c3c459f88656e89c036c11fe7c31e934853070296429afc7472cdb",
+        "bobrAlertId": null,
+        "date": "24.12.2026",
+        "direction": "IN",
+        "amount": 104483.07,
+        "rowId": "main-000790"
+      }
+    ],
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 104380 USDT — таблица оператора (скрин, msg 73343), 2026-12-24",
+      "date": "2026-12-24"
+    }
   },
   {
     "row": 92,

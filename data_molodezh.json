@@ -4695,10 +4695,10 @@
   {
     "row": 111,
     "date": "2026-12-23",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 267540,
+    "currency": "CNY",
+    "company": "TOMO",
+    "color": "FFFF0000",
     "clientName": "Смарт Агент (Молодёжь)",
     "costFormula": null,
     "extra": "ПП на VDX №366 от 23.12.2026 (3 354 898,09 ₽) | ПП на VDX №367 от 23.12.2026 (58 682,50 ₽ — агентское вознаграждение, заявка №3, агентский договор R3-68427)",
@@ -4713,13 +4713,21 @@
     "calc": null,
     "sumSource": {
       "source": "scream",
-      "ref": "telegram:7206154434#27563",
+      "ref": "PROFORMA INVOICE HZH2026E60680 от 21.09.2026 (267 540 CNY)",
       "file": null,
       "date": null,
       "messageId": null
     },
     "rowId": "mol-000536",
-    "pp_on_exchanger": "366 / 367"
+    "pp_on_exchanger": "366 / 367",
+    "companySource": {
+      "source": "owner_instruction",
+      "date": "2026-12-24",
+      "ref": "Scream: Да почему спрашиваешь?",
+      "messageId": "27853"
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 112,
