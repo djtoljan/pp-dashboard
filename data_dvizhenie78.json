@@ -1337,7 +1337,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Оникс (Движение 78)",
-    "costFormula": null,
+    "costFormula": "12600 CNY / 6.5732 = 1916.87 USD; 1916.87 + 100.50 = 2017.37; 50.00 / 0.9950 = 50.25; итого 2067.62 USDT; 2067.62 - 31.43 = 2036.19 USDT (JP Morgan / отправляю)",
     "extra": null,
     "rubles_received": "160020.00 / 12700.00",
     "statementRef": null,

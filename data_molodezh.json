@@ -4785,5 +4785,34 @@
     },
     "rowId": "mol-000540",
     "sendKind": "exchanger"
+  },
+  {
+    "row": 114,
+    "date": "2026-12-24",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t17555",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "invoice The",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000541",
+    "topicKey": "молодежь:t17555"
   }
 ]
