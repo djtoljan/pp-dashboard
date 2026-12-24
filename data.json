@@ -3551,7 +3551,7 @@
     "vdx_rate": null,
     "received_usdt": 303087.78,
     "sent_usdt": 302790,
-    "notes": "| 📊 24.12.2026 (📨 BAXS - Zsource PAYMENTS t4, скриншот таблицы заказов) — Order Number Z SOURCE-24122606: TREE PEAK PRIVATE LIMITED, 301 665 USD → 结算金额 (settlement) 302 790. Строка 90.",
+    "notes": "| 📊 24.12.2026 (📨 BAXS - Zsource PAYMENTS t4, скриншот таблицы заказов) — Order Number Z SOURCE-24122606: TREE PEAK PRIVATE LIMITED, 301 665 USD → 结算金额 (settlement) 302 790. Строка 90. | 📄 24.12.2026 (📨 BAXS - Zsource PAYMENTS, [Payment Receipt] Order No Z SOURCE-24122606, файл «TREE PEAK PRIVATE LIMITED-301665USD.pdf») — PAYMENT RECEIPT: → TREE PEAK PRIVATE LIMITED (China Construction Bank (Asia) Co., Ltd, Гонконг, счёт 846210243173, SWIFT CCBQHKAX); 301 665 USD; Status Processing; 2026-12-24; Ref FO2612240933000001; Remarks «INV ATP20261125001ZLT-2». Processing → ⬜→🟡, ждём Completed.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -3613,7 +3613,7 @@
     "sum": 103950,
     "currency": "USD",
     "company": "Z SOURCE",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Евгений UK",
     "costFormula": "104 380,00",
     "extra": "📄 24.12.2026 (📨 BAXS - Zsource PAYMENTS t5\\, файлы «Invoice BSTLV1223 Velmont 103950.00 USD.pdf» и текстовый ордер ORDER) — COMMERCIAL INVOICE № BSTLV1223 от 22.12.2026: PT VELMONT GLOBAL TRADING (Jalan Sunset Road No 819\\, Bali Ruko Sunset Indah II No 10\\, Kuta Badung\\, Bali 80361; PT. BANK MANDIRI (PERSERO)\\, TBK.\\, Denpasar Gajah Mada\\, Branch Code 14501\\, счёт 1450018535894\\, SWIFT BMRIIDJAXXX) → Z SOURCE LIMITED (18/F\\, The Center\\, 99 Queen's Road Central\\, Hong Kong); товар: AD9755ASTZ-RL-C 750 × 67\\,00 = 50 250\\,00; LTC5542IUH#TRPBF 1000 × 19\\,70 = 19 700\\,00; LTM4613IY#PBF 1000 × 34\\,00 = 34 000\\,00; ИТОГО 103 950\\,00 USD. Условия: 100% предоплата\\, 71A OUR\\, EXW. Ордер BAXS - Zsource PAYMENTS (t5): Payer Z SOURCE LIMITED → PT VELMONT GLOBAL TRADING\\, 103 950\\,00 USD\\, PAYMENT FOR INVOICE BSTLV1223. Заявка получена → ⬜. Клиент — Евгений UK (Scream\\, 24.12.2026).",
