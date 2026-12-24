@@ -1904,7 +1904,7 @@
     "date": "2026-12-10",
     "sum": 28600.85,
     "currency": "USD",
-    "company": null,
+    "company": "PT GLOBAL CREATION NUSANTARA",
     "color": "FF92D050",
     "clientName": "Кристалл Джет",
     "costFormula": "28 600,85 ÷ 0,9955 + 50,00 ÷ 0,9955 = 28 780,37",
@@ -1931,7 +1931,15 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 склейка r50 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
+    },
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER №137 JP Morgan: Payer PT GLOBAL CREATION NUSANTARA → FUJIA AUTOMAT LIMITED",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 50,
@@ -4711,7 +4719,7 @@
     "date": "2026-12-22",
     "sum": 36060,
     "currency": "USD",
-    "company": null,
+    "company": "PQ18",
     "color": "FFFFFF00",
     "clientName": "ООО «Сенсис»",
     "costFormula": "36 252,00",
@@ -4733,7 +4741,15 @@
       "messageId": null
     },
     "rowId": "mol-000524",
-    "pp_on_exchanger": "809 / 810"
+    "pp_on_exchanger": "809 / 810",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE 20261221002 от 18.12.2026 + 20261221W001 от 21.12.2026",
+      "file": "PI-YCL20261221PQ18 10 075 USD.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 115,
