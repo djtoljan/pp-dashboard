@@ -1114,8 +1114,8 @@
     "date": "2026-12-22",
     "sum": 9250,
     "currency": "USD",
-    "company": null,
-    "color": "FFFFFFFF",
+    "company": "PQ18",
+    "color": "FFFFFF00",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": "9 348,00",
     "extra": null,
@@ -1152,7 +1152,16 @@
     "costSourceRef": {
       "ref": "settlement 9348 USDT — таблица оператора, 2026-12-24",
       "date": "2026-12-24"
-    }
+    },
+    "companySource": {
+      "source": "foreign_pp",
+      "date": null,
+      "ref": "370_PAK_YUET_INTERNATIONAL_LIMITED-9250USD---4c2f45f0-8224-476d-8a9b-929b9a4188d1.pdf",
+      "file": "/Users/mac/.openclaw/media/inbound/370_PAK_YUET_INTERNATIONAL_LIMITED-9250USD---4c2f45f0-8224-476d-8a9b-929b9a4188d1.pdf",
+      "payerName": "PQ18"
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 25,
