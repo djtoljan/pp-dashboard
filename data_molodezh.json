@@ -4814,5 +4814,33 @@
     },
     "rowId": "mol-000541",
     "topicKey": "молодежь:t17555"
+  },
+  {
+    "row": 115,
+    "date": "2026-12-24",
+    "sum": 13939.51,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ИП Крылов (Молодёжь)",
+    "costFormula": null,
+    "extra": "📄 24.12.2026 (📨 Молодежь · t17562 · 13 939,51 USD ИП Крылов, файл «20261224_111634.PDF», скан) — ПОРУЧЕНИЕ № 4 от 24.12.2026 (Transfer request No. 4) к Агентскому договору № 041126-001 от 04.11.2026: принципал Индивидуальный предприниматель Крылов Никита Сергеевич → Limited Liability Company «R3 Limited» на осуществление платежа в иностранной валюте по инвойсам №165/11/2026 от 16.11.2026 (товар), 171/11/2026 от 29.11.2026 (товар), 179/12/2026 от 14.12.2026 (товар), INVOICE-SERV № 2026/12 от 24.12.2026 (услуги). Сумма платежа 13 939,51 USD. Получатель WHITE CRANE CO., LTD. (11/7 Moo 21 Suwintawong Rd., Saladan, Bangnamphriew; BANGKOK BANK, Bangkok 10500 333 Silom Road Bangruk, счёт 386-8-11335-2, SWIFT BKKBTHBK). Назначение: Payment for goods and services provided. Курс конвертации 82,34; сумма в рублях 1 147 779,25 ₽; комиссия агента 22 007,35 ₽. Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "Поручение №4 от 24.12.2026 (Transfer request), ИП Крылов",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000542"
   }
 ]
