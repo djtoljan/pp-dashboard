@@ -798,10 +798,10 @@
     "statementRef": null,
     "sent_rubles_vdx": null,
     "exchange_to": null,
-    "vdx_rate": null,
+    "vdx_rate": 83.5,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 23.12.2026 (📨 Цветы, файл «INVOICE 165 170.45 $ to Islamic.pdf») — INVOICE № 3011-RW от 30.11.2026: продавец Gulf Flowers FZCO (Unit 4WB 336, Building 4WB (West Side), Dubai Airport Free Zone, Dubai, UAE; Register 1713, Licence 3471, VAT 1000472048600003; EMIRATES ISLAMIC BANK, SWIFT MEBLAEAD, IBAN AE200340003528243426702) → покупатель ROCK WALL TRADING LIMITED (RM 023, 9/F BLK G KWAI SHING IND BLDG (STAGE2) 42-46 TAI LIN PAI RD KWAI CHUNG NT, CHINA; Registration number 3338230); контракт GF-RW/2024/07/08 dd 08 July 2024, FCA Amsterdam/Aalsmeer, The Netherlands, INCOTERMS 2010, OPEN ACCOUNT, Place of delivery Amsterdam; 223095 colli cut flowers and greens, 15 616,00 кг; TOTAL 165 170,45 USD. Компания-плательщик не названа — 🔴 (ждём заявку/компанию).",
+    "notes": "📄 23.12.2026 (📨 Цветы, файл «INVOICE 165 170.45 $ to Islamic.pdf») — INVOICE № 3011-RW от 30.11.2026: продавец Gulf Flowers FZCO (Unit 4WB 336, Building 4WB (West Side), Dubai Airport Free Zone, Dubai, UAE; Register 1713, Licence 3471, VAT 1000472048600003; EMIRATES ISLAMIC BANK, SWIFT MEBLAEAD, IBAN AE200340003528243426702) → покупатель ROCK WALL TRADING LIMITED (RM 023, 9/F BLK G KWAI SHING IND BLDG (STAGE2) 42-46 TAI LIN PAI RD KWAI CHUNG NT, CHINA; Registration number 3338230); контракт GF-RW/2024/07/08 dd 08 July 2024, FCA Amsterdam/Aalsmeer, The Netherlands, INCOTERMS 2010, OPEN ACCOUNT, Place of delivery Amsterdam; 223095 colli cut flowers and greens, 15 616,00 кг; TOTAL 165 170,45 USD. Компания-плательщик не названа — 🔴 (ждём заявку/компанию). |  | 🏦 24.12.2026 (📨 от Scream, файл «OUT0000000057855_165170.45.pdf») — SWIFT MT103 (FIN ASB1261224000019, :20:ASB1261224000019, :23B:CRED): :32A: 261224 USD 165 170,45; :50F: Q8 GROUP LIMITED (/KZ109990172USD001949; KWUN TONG RM A22 10/F HUNG TO ROAD, 52, HK; TXID 80242882); :57A: MEBLAEADXXX (Emirates Islamic Bank); :59: AE200340003528243426702 GULF FLOWERS FZCO; :70: «BENEFRES/AE//GDE/PREPAYMENT FOR THE FLOWERS, CNTR GF-Q8G/2026/05/21 DD 21/05/26 INVOICE 3011-Q8G DATED 30.11.2026»; :71A: OUR. Компания = Q8 Group Limited (плательщик MT103); расчёт Q8: 165 170,45 + 0,3% + 30 = 165 695,96 USDT. Исполнение (MT103) → строка ⬜→🟢 (документ-триггер type=3 EXECUTED, MT103 bankRef ASB1261224000019).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -819,6 +819,10 @@
       "date": null
     },
     "companyProvisional": false,
-    "companyVerified": true
+    "companyVerified": true,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 msg 73493 @ 2026-12-24T14:16:42"
+    }
   }
 ]
