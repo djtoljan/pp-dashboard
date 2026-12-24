@@ -3720,5 +3720,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 94,
+    "date": "2026-12-24",
+    "sum": 165000,
+    "currency": "CNY",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📄 24.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «2 (5).pdf») — COMMERCIAL INVOICE No. CH1012 от 10/12/2026: CHANGXING AIFUTE TEXTILE CO., LTD (1102A, 11th floor, Block A, Senfu Building, No.2787-1, Zhong Yang Avenue, Taihu Street, Changxing County, Huzhou City, Zhejiang, China; ZHEJIANG RURAL COMMERCIAL UNITED BANK CO., LTD, счёт 201000269703648, SWIFT ZJRCCN2N) → PQ18 Limited (DBS Bank (Hong Kong) Limited, счёт 79807119597, SWIFT DHBKHKHH). Товар: 100% polyester microfiber pigment printing 55 gsm × 220 cm, 107 828 M; TOTAL 107 828 M, RMB 165 000,00. Компания PQ18 — ⬜. Клиент не назван — уточняется.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "COMMERCIAL INVOICE CH1012 от 10.12.2026, 165 000 CNY",
+      "file": "2 (5).pdf",
+      "date": "2026-12-10",
+      "messageId": null
+    },
+    "rowId": "main-000793",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-10",
+      "ref": "CH1012",
+      "file": "2 (5).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
