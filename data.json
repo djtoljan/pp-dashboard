@@ -3561,5 +3561,41 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 91,
+    "date": "2026-12-24",
+    "sum": 103950,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📄 24.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файлы «Invoice BSTLV1223 Velmont 103950.00 USD.pdf» и текстовый ордер ORDER) — COMMERCIAL INVOICE № BSTLV1223 от 22.12.2026: PT VELMONT GLOBAL TRADING (Jalan Sunset Road No 819, Bali Ruko Sunset Indah II No 10, Kuta Badung, Bali 80361; PT. BANK MANDIRI (PERSERO), TBK., Denpasar Gajah Mada, Branch Code 14501, счёт 1450018535894, SWIFT BMRIIDJAXXX) → Z SOURCE LIMITED (18/F, The Center, 99 Queen's Road Central, Hong Kong); товар: AD9755ASTZ-RL-C 750 × 67,00 = 50 250,00; LTC5542IUH#TRPBF 1000 × 19,70 = 19 700,00; LTM4613IY#PBF 1000 × 34,00 = 34 000,00; ИТОГО 103 950,00 USD. Условия: 100% предоплата, 71A OUR, EXW. Ордер BAXS - Zsource PAYMENTS (t5): Payer Z SOURCE LIMITED → PT VELMONT GLOBAL TRADING, 103 950,00 USD, PAYMENT FOR INVOICE BSTLV1223. Заявка получена → ⬜. ⚠️ клиент не назван — уточняется у Scream.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Invoice BSTLV1223 от 22.12.2026",
+      "file": "Invoice BSTLV1223 Velmont 103950.00 USD.pdf",
+      "date": "2026-12-22",
+      "messageId": null
+    },
+    "rowId": "main-000790",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-22",
+      "ref": "BSTLV1223",
+      "file": "Invoice BSTLV1223 Velmont 103950.00 USD.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
