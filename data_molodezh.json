@@ -4221,7 +4221,7 @@
     "date": "2026-12-21",
     "sum": 49881.01,
     "currency": "USD",
-    "company": null,
+    "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": "50 121,00",
@@ -4259,7 +4259,16 @@
     "costSourceRef": {
       "ref": "settlement 50121 USDT — таблица оператора, 2026-12-24",
       "date": "2026-12-24"
-    }
+    },
+    "companySource": {
+      "source": "foreign_pp",
+      "file": "369_GOBEST_SUPPLY_CHAIN_MANAGEMENT_LIMITED-49881.01USD---ff79a267-4a37-481d-a566-4c00b990348e.pdf",
+      "txid": null,
+      "ref": null,
+      "date": null
+    },
+    "companyProvisional": false,
+    "companyVerified": true
   },
   {
     "row": 100,
