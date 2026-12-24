@@ -3684,5 +3684,41 @@
     "sumSource": null,
     "rowId": "main-000791",
     "sendKind": "internal_transfer"
+  },
+  {
+    "row": 93,
+    "date": "2026-12-24",
+    "sum": 260000,
+    "currency": "CNY",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📄 24.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «1 (4).pdf») — INVOICE № INV X26298 от 25.11.2026: JIANGSU GOOSTARS HOMETEXTILES CO., LTD (CHANGSHU RURAL COMMERCIAL BANK, счёт 0145797441120100089038, SWIFT CSCBCNSHXXX) → PQ18 Limited (DBS Bank (Hong Kong) Limited, счёт 79807119597, SWIFT DHBKHKHH). Товар: FABRIC A 75gsm polyster 29 608 M; TTL AMOUNT RMB 260 000,00; FROM SHANGHAI, CHINA. Компания PQ18 — ⬜. Клиент не назван — уточняется.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE INV X26298 от 25.11.2026, 260 000 CNY",
+      "file": "1 (4).pdf",
+      "date": "2026-11-25",
+      "messageId": null
+    },
+    "rowId": "main-000792",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-11-25",
+      "ref": "INV X26298",
+      "file": "1 (4).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
