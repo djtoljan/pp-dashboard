@@ -3542,7 +3542,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": 303087.78,
-    "sent_usdt": null,
+    "sent_usdt": 302790,
     "notes": "| 📊 24.12.2026 (📨 BAXS - Zsource PAYMENTS t4, скриншот таблицы заказов) — Order Number Z SOURCE-24122606: TREE PEAK PRIVATE LIMITED, 301 665 USD → 结算金额 (settlement) 302 790. Строка 90.",
     "calc": null,
     "sumSource": {
@@ -3581,6 +3581,16 @@
         "direction": "IN",
         "amount": 302516.93,
         "rowId": "main-000789"
+      },
+      {
+        "entryId": "OUT_407170_24.12.2026_1798101520208",
+        "ref": "204f34857dd9dc81550204d1e99a1adc190357f4864ab654182d28ca573eef21",
+        "txid": "204f34857dd9dc81550204d1e99a1adc190357f4864ab654182d28ca573eef21",
+        "bobrAlertId": null,
+        "date": "24.12.2026",
+        "direction": "OUT",
+        "amount": 302790,
+        "rowId": "main-000789"
       }
     ],
     "costSource": "operator",
@@ -3605,7 +3615,7 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": 104483.07,
-    "sent_usdt": null,
+    "sent_usdt": 104380,
     "notes": "| 📊 24.12.2026 (📨 BAXS - Zsource PAYMENTS t4, скриншот таблицы заказов) — Order Number Z SOURCE-24122607: PT VELMONT GLOBAL TRADING, 103 950 USD → 结算金额 (settlement) 104 380. Строка 91. Итого по двум заказам 407 170.",
     "calc": null,
     "sumSource": {
@@ -3633,6 +3643,16 @@
         "date": "24.12.2026",
         "direction": "IN",
         "amount": 104483.07,
+        "rowId": "main-000790"
+      },
+      {
+        "entryId": "OUT_407170_24.12.2026_1798101520208",
+        "ref": "204f34857dd9dc81550204d1e99a1adc190357f4864ab654182d28ca573eef21",
+        "txid": "204f34857dd9dc81550204d1e99a1adc190357f4864ab654182d28ca573eef21",
+        "bobrAlertId": null,
+        "date": "24.12.2026",
+        "direction": "OUT",
+        "amount": 104380,
         "rowId": "main-000790"
       }
     ],
