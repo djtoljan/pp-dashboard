@@ -789,10 +789,10 @@
     "date": "2026-12-23",
     "sum": 165170.45,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
     "clientName": "Gulf Flowers FZCO (Цветы)",
-    "costFormula": null,
+    "costFormula": "165 170,45 + 0,3% + 30 = 165 695,96 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -810,6 +810,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "flw-000276"
+    "rowId": "flw-000276",
+    "companySource": {
+      "source": "foreign_pp",
+      "file": "OUT0000000057855_165170.45.pdf",
+      "txid": null,
+      "ref": "ASB1261224000019",
+      "date": null
+    },
+    "companyProvisional": false,
+    "companyVerified": true
   }
 ]
