@@ -1261,7 +1261,7 @@
     "sum": 26840,
     "currency": "USD",
     "company": null,
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": "26 999,00",
     "extra": null,
