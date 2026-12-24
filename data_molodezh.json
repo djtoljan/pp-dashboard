@@ -166,39 +166,6 @@
   {
     "row": 5,
     "date": "2026-12-01",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 64265.46,
-    "exchange_to": "VDX",
-    "vdx_rate": 83.15,
-    "received_usdt": 772.11,
-    "sent_usdt": null,
-    "notes": "📄 01.12.2026 (📨 Молодежь · t15445, файл «VDX.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5467 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль) — агентское вознаграждение по поручению № 37 от 01.12.2026 (агентский договор, дата 09.02.2026); ПП на VDX №5467 (64 265,46 ₽ — номер из документа ПП). Отдельная строка: тело сделки — см. r6.",
-    "calc": null,
-    "sumSource": {
-      "source": "scream",
-      "ref": "t15445",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000375",
-    "pp_on_exchanger": "5467",
-    "vdxRateSource": {
-      "kind": "scream-order",
-      "ref": "telegram:7206154434 склейка r5 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
-  },
-  {
-    "row": 6,
-    "date": "2026-12-01",
     "sum": 40000,
     "currency": "EUR",
     "company": "ATB",
@@ -208,12 +175,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": 3672312,
+    "sent_rubles_vdx": "3672312 / 64265.46",
     "exchange_to": "VDX",
-    "vdx_rate": 83.15,
-    "received_usdt": 44120.74,
+    "vdx_rate": "83.15 / 83.15",
+    "received_usdt": "44120.74 / 772.11",
     "sent_usdt": null,
-    "notes": "📄 01.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «M&M Militzer & Muench Latvia SIA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5466 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 40 000 EUR (курс ≈ 91,81 ₽/EUR), ПП на VDX №5466 (3 672 312,00 ₽ — номер из документа ПП). Назначение: перечисление M&M Militzer & Muench Latvia SIA по invoice № A11.26/285 (справочно) от 23.11.2026, контракт № FLK011026, агентский договор № 09-02-3/26. | 📄 04.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «InvoiceNoA11.26_285 _ 40000 EUR.pdf») — инвойс № A11.26/285 от 23.11.2026, DUE 08.12.2026: поставщик M&M Militzer & Muench Latvia SIA (Rīga; VAT LV40003878585; Commerzbank AG Hof, SWIFT COBADEFFXXX, IBAN DE93780400810789106200 EUR) → плательщик ATB Service GmbH (Berlin; VAT DE463202384); Freight charges 40 000,00 EUR, reverse charge EU VAT; Sequence OZOA11.26/285. Подтверждает сделку 40 000 EUR (ПП на VDX №5466); новой строки нет. | 💳 04.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «Payment_Order_37.docx») — payment order DATE 01/12/26: AMOUNT 40 000,00 EUR, BENEFICIARY M&M Militzer & Muench Latvia SIA (Zemitāna iela 9, LV-1012 Rīga), Commerzbank AG Hof branch, SWIFT COBADEFFXXX, IBAN DE93780400810789106200; PAYMENT PURPOSE: payment under invoice A11.26/285 dd 2026-11-23. Подтверждает сделку 40 000 EUR (ПП на VDX №5466); новой строки нет. | 💳 04.12.2026 (📨 Ордера и Расчеты, файл «INV 40 000,00 EUR (2).pdf», текст «Payment from ATB») — ПЛАТЁЖНЫЙ ОРДЕР: Payment from ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, DE463202384); получатель M&M Militzer & Muench Latvia SIA (Zemitāna iela 9, LV-1012 Rīga, ID 40003878585, VAT LV40003878585); банк Commerzbank AG Hof branch, SWIFT COBADEFFXXX, IBAN DE93780400810789106200; Payment details: Payment under invoice A11.26/285 dd 2026-11-23; Amount 40 000,00 EUR; OUR. Инвойс A11.26/285 от 23.11.2026 (Freight charges 40 000,00 EUR, reverse charge EU VAT, due 08.12.2026) подтверждён; компания ATB по ордеру. | 🧮 04.12.2026 (📨 Ордера и Расчеты, 14:27) — расчёт XFee по заявке 40 000,00 EUR: (40 000,00 × 1,0025 + 80) × 1,08002 = 43 395,20 USDT. В составе общего ордера 127 817 USDT на TJkPXHsjGpnJQ7ii7oPLxUHtLSycjADhwq; отправка/исполнение ещё не подтверждены. | 📄 04.12.2026 (📨 Платежные Поручения, файл «40 000.pdf») — Commerzbank Überweisung, Ref CCB.338.UE.POS00239257: ATB Service GmbH (DE43 1004 0000 0453 3493 00) → M&M Militzer & Muench Latvia SIA (DE93 7804 0081 0789 1062 00, Commerzbank Hof Saale, COBADEFFXXX), 40 000,00 EUR, Verwendungszweck «invoice A11.26/285 dd 2026-11-23», Ausführungsdatum 04.12.2026, статус «Ihre Überweisung wird ausgeführt» (подвешенное ПП, не подтверждение исполнения). Строка 6, заявка 40 000,00 EUR; цвет ⬜→🟡. | 📄 04.12.2026 (📨 Платежные Поручения, файл «40 000.pdf») — Commerzbank Überweisung, Ref CCB.338.UE.POS00239257: ATB Service GmbH (DE43 1004 0000 0453 3493 00) → M&M Militzer & Muench Latvia SIA (DE93 7804 0081 0789 1062 00, Commerzbank Hof Saale, COBADEFFXXX), 40 000,00 EUR, Verwendungszweck «invoice A11.26/285 dd 2026-11-23», Ausführungsdatum 04.12.2026, статус «Ihre Überweisung wird ausgeführt» (подвешенное ПП, не подтверждение исполнения). Строка 6, заявка 40 000,00 EUR; цвет ⬜→🟡.",
+    "notes": "📄 01.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «M&M Militzer & Muench Latvia SIA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5466 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 40 000 EUR (курс ≈ 91,81 ₽/EUR), ПП на VDX №5466 (3 672 312,00 ₽ — номер из документа ПП). Назначение: перечисление M&M Militzer & Muench Latvia SIA по invoice № A11.26/285 (справочно) от 23.11.2026, контракт № FLK011026, агентский договор № 09-02-3/26. | 📄 04.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «InvoiceNoA11.26_285 _ 40000 EUR.pdf») — инвойс № A11.26/285 от 23.11.2026, DUE 08.12.2026: поставщик M&M Militzer & Muench Latvia SIA (Rīga; VAT LV40003878585; Commerzbank AG Hof, SWIFT COBADEFFXXX, IBAN DE93780400810789106200 EUR) → плательщик ATB Service GmbH (Berlin; VAT DE463202384); Freight charges 40 000,00 EUR, reverse charge EU VAT; Sequence OZOA11.26/285. Подтверждает сделку 40 000 EUR (ПП на VDX №5466); новой строки нет. | 💳 04.12.2026 (📨 Молодежь · t15445 · 40 000 EUR Фрилайнс, файл «Payment_Order_37.docx») — payment order DATE 01/12/26: AMOUNT 40 000,00 EUR, BENEFICIARY M&M Militzer & Muench Latvia SIA (Zemitāna iela 9, LV-1012 Rīga), Commerzbank AG Hof branch, SWIFT COBADEFFXXX, IBAN DE93780400810789106200; PAYMENT PURPOSE: payment under invoice A11.26/285 dd 2026-11-23. Подтверждает сделку 40 000 EUR (ПП на VDX №5466); новой строки нет. | 💳 04.12.2026 (📨 Ордера и Расчеты, файл «INV 40 000,00 EUR (2).pdf», текст «Payment from ATB») — ПЛАТЁЖНЫЙ ОРДЕР: Payment from ATB Service GmbH (Nonnendammallee 22, 13599 Berlin, DE463202384); получатель M&M Militzer & Muench Latvia SIA (Zemitāna iela 9, LV-1012 Rīga, ID 40003878585, VAT LV40003878585); банк Commerzbank AG Hof branch, SWIFT COBADEFFXXX, IBAN DE93780400810789106200; Payment details: Payment under invoice A11.26/285 dd 2026-11-23; Amount 40 000,00 EUR; OUR. Инвойс A11.26/285 от 23.11.2026 (Freight charges 40 000,00 EUR, reverse charge EU VAT, due 08.12.2026) подтверждён; компания ATB по ордеру. | 🧮 04.12.2026 (📨 Ордера и Расчеты, 14:27) — расчёт XFee по заявке 40 000,00 EUR: (40 000,00 × 1,0025 + 80) × 1,08002 = 43 395,20 USDT. В составе общего ордера 127 817 USDT на TJkPXHsjGpnJQ7ii7oPLxUHtLSycjADhwq; отправка/исполнение ещё не подтверждены. | 📄 04.12.2026 (📨 Платежные Поручения, файл «40 000.pdf») — Commerzbank Überweisung, Ref CCB.338.UE.POS00239257: ATB Service GmbH (DE43 1004 0000 0453 3493 00) → M&M Militzer & Muench Latvia SIA (DE93 7804 0081 0789 1062 00, Commerzbank Hof Saale, COBADEFFXXX), 40 000,00 EUR, Verwendungszweck «invoice A11.26/285 dd 2026-11-23», Ausführungsdatum 04.12.2026, статус «Ihre Überweisung wird ausgeführt» (подвешенное ПП, не подтверждение исполнения). Строка 6, заявка 40 000,00 EUR; цвет ⬜→🟡. | 📄 04.12.2026 (📨 Платежные Поручения, файл «40 000.pdf») — Commerzbank Überweisung, Ref CCB.338.UE.POS00239257: ATB Service GmbH (DE43 1004 0000 0453 3493 00) → M&M Militzer & Muench Latvia SIA (DE93 7804 0081 0789 1062 00, Commerzbank Hof Saale, COBADEFFXXX), 40 000,00 EUR, Verwendungszweck «invoice A11.26/285 dd 2026-11-23», Ausführungsdatum 04.12.2026, статус «Ihre Überweisung wird ausgeführt» (подвешенное ПП, не подтверждение исполнения). Строка 6, заявка 40 000,00 EUR; цвет ⬜→🟡. | r5: 📄 01.12.2026 (📨 Молодежь · t15445, файл «VDX.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5467 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль) — агентское вознаграждение по поручению № 37 от 01.12.2026 (агентский договор, дата 09.02.2026); ПП на VDX №5467 (64 265,46 ₽ — номер из документа ПП). Отдельная строка: тело сделки — см. r6. | 🔗 2026-12-24 (Scream: «Фри Лайнс, поручение №37 (40 000 EUR, ATB): ПП 5466 (тело) и ПП 5467 (агентское, 64 265,46 ₽) — одна сделка, t15445») — строки 5 объединены с этой: sum = 40000 EUR; rubles_received = null; sent_rubles_vdx = 3672312 / 64265.46; цвет = 🟡 (row 6 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000375-mol-000376_2026-12-24.json.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -231,41 +198,14 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "pp_on_exchanger": "5466",
+    "pp_on_exchanger": "5466 / 5467",
     "vdxRateSource": {
       "kind": "scream-order",
-      "ref": "telegram:7206154434 склейка r6 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+      "ref": "telegram:7206154434#27764"
     }
   },
   {
-    "row": 7,
-    "date": "2026-12-01",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 24745.21,
-    "exchange_to": "VDX",
-    "vdx_rate": 83.15,
-    "received_usdt": 297.3,
-    "sent_usdt": null,
-    "notes": "📄 01.12.2026 (📨 Молодежь · t15448 · файл «VDX.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5465 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль) — агентское вознаграждение по поручению № 36 от 01.12.2026 (агентский договор, дата 09.02.2026); ПП на VDX №5465 (24 745,21 ₽ — номер из документа ПП). Тело сделки 13 063,12 USD (справочно) — придёт отдельным ПП. | ✅ Тело пришло отдельным ПП №5464 от 01.12.2026 (1 092 255,80 ₽) — см. r8; сделка 13 063,12 USD (справочно).",
-    "calc": null,
-    "sumSource": null,
-    "rowId": "mol-000377",
-    "pp_on_exchanger": "5465",
-    "vdxRateSource": {
-      "kind": "scream-order",
-      "ref": "telegram:7206154434 склейка r7 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
-  },
-  {
-    "row": 8,
+    "row": 6,
     "date": "2026-12-01",
     "sum": 13063.12,
     "currency": "USD",
@@ -276,12 +216,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": 1092255.8,
+    "sent_rubles_vdx": "1092255.8 / 24745.21",
     "exchange_to": "VDX",
-    "vdx_rate": 83.15,
-    "received_usdt": 13122.83,
+    "vdx_rate": "83.15 / 83.15",
+    "received_usdt": "13122.83 / 297.3",
     "sent_usdt": 13132.31,
-    "notes": "📄 01.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «JS INTERNATIONAL KOREA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5464 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 13 063,12 USD; ПП на VDX №5464 (1 092 255,80 ₽ — номер из документа ПП). Назначение {VO21400}: перечисление JS INTERNATIONAL KOREA по invoice 54210387624SVO (справочно) от 26.11.2026, поручение №36, агентский договор 09-02-3/26. Агентское вознаграждение — отдельная строка (row 121). | 💳 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «payment order 7.docx») — PAYMENT ORDER DATE 04/12/26: AMOUNT 13 063,12 USD, 100% afterpayment; BENEFICIARY JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238); KEB HANA BANK (35 Eulji-ro, Jung-gu, Seoul), SWIFT KOEXKRSE, счёт 756-910002-27038; PAYMENT PURPOSE: Payment for transport service under invoice 54210387624SVO dd 2026-11-26. Совпадает со строкой 122 (13 063,12 USD); новой строки нет. | 📄 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «DEBIT NOTE 542-1038 7624.pdf») — DEBIT NOTE JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238): TO PQ18 LIMITED; INV(CR/DR) NO 54210387624SVO от 26.11.2026; DEBIT USD 13 063,12; состав: AIR FREIGHT 5,81 × 2 176 = 12 642,56; PER MAWB 50,00; HANDLING 0,06 × 2 176 = 130,56; AIR WAYBILL FEE 10,00; PICK UP 160,00; AIR PROFIT SHARE 70,00; SUBTOTAL/GRAND TOTAL 13 063,12; банк KEB HANA BANK, счёт 756-910002-27038, SWIFT KOEXKRSE. Сумма совпадает со строкой 122; новой строки нет. | 🧾 04.12.2026 (📨 ПП компании Q8/Z-source, файл «13063.12.pdf») — BONBILL Payment Certificate: PQ18 Limited → JS INTERNATIONAL KOREA, USD 13 063,12, инвойс 54210387624SVO (Invoice54210387624SVODD26112026ForTransportServices), KEB HANA BANK, счёт 75691000227038; Payment Time 04.12.2026 17:19:44; Transaction ID O2128781288348450816574. Исполнение по строке 122; 🟢.",
+    "notes": "📄 01.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «JS INTERNATIONAL KOREA.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5464 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль): тело сделки 13 063,12 USD; ПП на VDX №5464 (1 092 255,80 ₽ — номер из документа ПП). Назначение {VO21400}: перечисление JS INTERNATIONAL KOREA по invoice 54210387624SVO (справочно) от 26.11.2026, поручение №36, агентский договор 09-02-3/26. Агентское вознаграждение — отдельная строка (row 121). | 💳 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «payment order 7.docx») — PAYMENT ORDER DATE 04/12/26: AMOUNT 13 063,12 USD, 100% afterpayment; BENEFICIARY JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238); KEB HANA BANK (35 Eulji-ro, Jung-gu, Seoul), SWIFT KOEXKRSE, счёт 756-910002-27038; PAYMENT PURPOSE: Payment for transport service under invoice 54210387624SVO dd 2026-11-26. Совпадает со строкой 122 (13 063,12 USD); новой строки нет. | 📄 04.12.2026 (📨 Молодежь · t15448 · 13 063,12 USD Фрилайнс, файл «DEBIT NOTE 542-1038 7624.pdf») — DEBIT NOTE JS INTERNATIONAL KOREA (5F, 786 Gukhoe-daero, Yeongdeungpo-gu, Seoul 07238): TO PQ18 LIMITED; INV(CR/DR) NO 54210387624SVO от 26.11.2026; DEBIT USD 13 063,12; состав: AIR FREIGHT 5,81 × 2 176 = 12 642,56; PER MAWB 50,00; HANDLING 0,06 × 2 176 = 130,56; AIR WAYBILL FEE 10,00; PICK UP 160,00; AIR PROFIT SHARE 70,00; SUBTOTAL/GRAND TOTAL 13 063,12; банк KEB HANA BANK, счёт 756-910002-27038, SWIFT KOEXKRSE. Сумма совпадает со строкой 122; новой строки нет. | 🧾 04.12.2026 (📨 ПП компании Q8/Z-source, файл «13063.12.pdf») — BONBILL Payment Certificate: PQ18 Limited → JS INTERNATIONAL KOREA, USD 13 063,12, инвойс 54210387624SVO (Invoice54210387624SVODD26112026ForTransportServices), KEB HANA BANK, счёт 75691000227038; Payment Time 04.12.2026 17:19:44; Transaction ID O2128781288348450816574. Исполнение по строке 122; 🟢. | r6: 📄 01.12.2026 (📨 Молодежь · t15448 · файл «VDX.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 5465 от 01.12.2026: плательщик АО «Фри Лайнс Компани» → VDX SERVICES - FZCO (ПАО Банк ПСБ Ярославль) — агентское вознаграждение по поручению № 36 от 01.12.2026 (агентский договор, дата 09.02.2026); ПП на VDX №5465 (24 745,21 ₽ — номер из документа ПП). Тело сделки 13 063,12 USD (справочно) — придёт отдельным ПП. | ✅ Тело пришло отдельным ПП №5464 от 01.12.2026 (1 092 255,80 ₽) — см. r8; сделка 13 063,12 USD (справочно). | 🔗 2026-12-24 (Scream: «Фри Лайнс, поручение №36 (13 063,12 USD, PQ18): ПП 5464 (тело) и ПП 5465 (агентское, 24 745,21 ₽) — одна сделка, t15448») — строки 6 объединены с этой: sum = 13063.12 USD; rubles_received = null; sent_rubles_vdx = 1092255.8 / 24745.21; цвет = 🟢 (row 7 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000377-mol-000378_2026-12-24.json.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -300,14 +240,14 @@
     },
     "companyVerified": true,
     "companyProvisional": false,
-    "pp_on_exchanger": "5464",
+    "pp_on_exchanger": "5464 / 5465",
     "vdxRateSource": {
       "kind": "scream-order",
-      "ref": "telegram:7206154434 склейка r8 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+      "ref": "telegram:7206154434#27764"
     }
   },
   {
-    "row": 9,
+    "row": 7,
     "date": "2026-12-01",
     "sum": null,
     "currency": null,
@@ -334,7 +274,7 @@
     }
   },
   {
-    "row": 10,
+    "row": 8,
     "date": "2026-12-02",
     "sum": 153500,
     "currency": "EUR",
@@ -376,7 +316,7 @@
     }
   },
   {
-    "row": 11,
+    "row": 9,
     "date": "2026-12-02",
     "sum": 34500,
     "currency": "USD",
@@ -418,7 +358,7 @@
     }
   },
   {
-    "row": 12,
+    "row": 10,
     "date": "2026-12-02",
     "sum": 9776,
     "currency": "USD",
@@ -459,7 +399,7 @@
     }
   },
   {
-    "row": 13,
+    "row": 11,
     "date": "2026-12-02",
     "sum": 90000,
     "currency": "USD",
@@ -495,7 +435,7 @@
     "companyVerified": false
   },
   {
-    "row": 14,
+    "row": 12,
     "date": "2026-12-02",
     "sum": 42852,
     "currency": "USD",
@@ -536,7 +476,7 @@
     }
   },
   {
-    "row": 15,
+    "row": 13,
     "date": "2026-12-02",
     "sum": 5834000,
     "currency": "JPY",
@@ -572,7 +512,7 @@
     "companyVerified": false
   },
   {
-    "row": 16,
+    "row": 14,
     "date": "2026-12-02",
     "sum": 496500,
     "currency": "JPY",
@@ -608,7 +548,7 @@
     "companyVerified": false
   },
   {
-    "row": 17,
+    "row": 15,
     "date": "2026-12-03",
     "sum": 42000,
     "currency": "USD",
@@ -649,7 +589,7 @@
     }
   },
   {
-    "row": 18,
+    "row": 16,
     "date": "2026-12-03",
     "sum": 355536.4,
     "currency": "USD",
@@ -695,7 +635,7 @@
     }
   },
   {
-    "row": 19,
+    "row": 17,
     "date": "2026-12-03",
     "sum": 5421.08,
     "currency": "USD",
@@ -737,7 +677,7 @@
     }
   },
   {
-    "row": 20,
+    "row": 18,
     "date": "2026-12-03",
     "sum": 8000,
     "currency": "USD",
@@ -779,7 +719,7 @@
     }
   },
   {
-    "row": 21,
+    "row": 19,
     "date": "2026-12-03",
     "sum": 20705.88,
     "currency": "USD",
@@ -820,7 +760,7 @@
     }
   },
   {
-    "row": 22,
+    "row": 20,
     "date": "2026-12-03",
     "sum": 3785000,
     "currency": "JPY",
@@ -856,7 +796,7 @@
     "companyVerified": false
   },
   {
-    "row": 23,
+    "row": 21,
     "date": "2026-12-04",
     "sum": 39685,
     "currency": "USD",
@@ -892,7 +832,7 @@
     "companyVerified": false
   },
   {
-    "row": 24,
+    "row": 22,
     "date": "2026-12-04",
     "sum": 69325,
     "currency": "USD",
@@ -933,7 +873,7 @@
     }
   },
   {
-    "row": 25,
+    "row": 23,
     "date": "2026-12-04",
     "sum": 11460,
     "currency": "USD",
@@ -974,7 +914,7 @@
     }
   },
   {
-    "row": 26,
+    "row": 24,
     "date": "2026-12-04",
     "sum": 350000,
     "currency": "CNY",
@@ -1015,7 +955,7 @@
     }
   },
   {
-    "row": 27,
+    "row": 25,
     "date": "2026-12-04",
     "sum": 3370,
     "currency": "USD",
@@ -1051,7 +991,7 @@
     "companyVerified": false
   },
   {
-    "row": 28,
+    "row": 26,
     "date": "2026-12-04",
     "sum": 14170,
     "currency": "EUR",
@@ -1093,7 +1033,7 @@
     }
   },
   {
-    "row": 29,
+    "row": 27,
     "date": "2026-12-04",
     "sum": 67750,
     "currency": "USD",
@@ -1134,7 +1074,7 @@
     }
   },
   {
-    "row": 30,
+    "row": 28,
     "date": "2026-12-07",
     "sum": 71212,
     "currency": "USD",
@@ -1175,7 +1115,7 @@
     "companyVerified": false
   },
   {
-    "row": 31,
+    "row": 29,
     "date": "2026-12-07",
     "sum": 10591.69,
     "currency": "USD",
@@ -1216,7 +1156,7 @@
     }
   },
   {
-    "row": 32,
+    "row": 30,
     "date": "2026-12-07",
     "sum": 12561,
     "currency": "USD",
@@ -1258,7 +1198,7 @@
     }
   },
   {
-    "row": 33,
+    "row": 31,
     "date": "2026-12-07",
     "sum": 25824,
     "currency": "USD",
@@ -1294,7 +1234,7 @@
     "companyVerified": false
   },
   {
-    "row": 34,
+    "row": 32,
     "date": "2026-12-07",
     "sum": 65175.98,
     "currency": "USD",
@@ -1336,7 +1276,7 @@
     }
   },
   {
-    "row": 35,
+    "row": 33,
     "date": "2026-12-07",
     "sum": null,
     "currency": null,
@@ -1363,15 +1303,15 @@
     }
   },
   {
-    "row": 36,
+    "row": 34,
     "date": "2026-12-07",
     "sum": 109555,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Lok KEE",
+    "color": "FFFFFFFF",
     "clientName": "Имэксипрофи",
     "costFormula": null,
-    "extra": null,
+    "extra": "📩 📨 Молодежь · t15913",
     "rubles_received": null,
     "statementRef": null,
     "sent_rubles_vdx": null,
@@ -1379,7 +1319,7 @@
     "vdx_rate": null,
     "received_usdt": 99183.46,
     "sent_usdt": null,
-    "notes": "📄 07.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит; файл «INVOICE_from_PT JARI JARI GROUP.xlsx») — INVOICE от PT JARI JARI GROUP (ScanStation, номер в файле не указан), позиции (справочно): SSM100 ScanStation Modular (SSM) Base — $52 301,66; SSM102 доп. 35mm гейт — $21 890,00; SSM108 доп. 16/S16mm гейт — $21 890,00; SS126 Optical Sound/KeyKode Reader — $11 366,00; LG112 RAID-6 16TB (6×4TB) — $2 556,00; LG124 10Gb NIC — $866,00; итог инвойса $110 869,66 (расхождение с суммой сделки 109 555,00 USD на $1 314,66 — для оператора). | 📄 07.12.2026 (📨 Молодежь · t15913; файл «UAI banks.pdf», «Вот реквизиты») — BANK ACCOUNT DETAILS: United Assets Investments SPC (P.O. Box 111, PC 101, Muscat, Oman; CR 1660862), Sohar International Bank SAOG, SWIFT BSHROMRUXXX; USD счёт 043020111866, IBAN OM15 0300 0000 4302 0111 866; назначение — со ссылкой на инвойс/контракт. Транзит через UAI (Oman). Компания/заявка пока не названы — 🔴, ждём заявку. |  | 📄 08.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «INV_PT_JARI_JARI_GROUP_UNITED_ASSETS_INVESTMENTS_SPC_110_869_66.pdf») — INVOICE № 0812-26/4JJ от 08.12.2026: продавец PT JARI JARI GROUP (Jalan Batu Bidak No. 88B, Kerobokan Kaja, Kuta Utara, Badung, Bali; BANK MANDIRI (PERSERO), счёт 1750004739883 USD, SWIFT BMRIIDJA, директор Nita Norista Kotabumi) → покупатель UNITED ASSETS INVESTMENTS SPC (P.O. Box 111, PC 101, Muscat, Oman, CR 1660862); ScanStation: SSM100  301,66; SSM102  890,00; SSM108  890,00; SS126  366,00; LG112  556,00; LG124 ,00; Total 110 869,66 USD; «The services are provided outside the Indonesia». Расхождение с суммой сделки 109 555,00 USD — 1 314,66 (для оператора); компания-плательщик не названа — строка 🔴. |  | 📄 21.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «INV_PT_JARI_JARI_GROUP_UNITED_ASSETS_INVESTMENTS_SPC_110_869_66.pdf») — повторно прислан INVOICE 0812-26/4JJ от 08.12.2026 (PT JARI JARI GROUP → UNITED ASSETS INVESTMENTS SPC) в другой редакции: SSM100 ScanStation Modular Base — 40 714,74; SSM102 доп. 35mm — 21 890,00; SSM108 доп. 16/S16mm — 21 890,00; SS126 Optical Sound/KeyKode — 11 366,00; LG112 RAID-6 16TB — 2 556,00; LG124 10Gb NIC — 866,00; Total 99 282,74 USD. Прежняя редакция в notes: SSM100 52 301,66, итог 110 869,66 USD. Сумма сделки 109 555,00 USD не меняется — расхождение с обеими редакциями (99 282,74 / 110 869,66) для оператора. Цвет 🔴 не меняю. |  | 💳 21.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «TXN_043020111866731797860387820.pdf») — Payment Advice (computer generated): Remitter UNITED ASSETS INVESTMENTS SPC (debit account 043020111866) → Beneficiary PT JARI JARI GROUP (account 1750004739883, BANK MANDIRI (PERSERO), Swift BMRIIDJAXXX); Transfer Date 21/12/2026 17:39:23; Amount USD 99 282,74; Charge OUR; Customer Reference INV 0812 26 4JJ. Оплата по инвойсу 0812-26/4JJ (редакция на 99 282,74 USD). Сумма сделки в таблице — 109 555,00 USD: расхождение 10 272,26; компания-плательщик в справочнике не названа — цвет 🔴 не меняю. |  | 💳 23.12.2026 (Bobr-алерт, Рабочий 7): поступило 99 183,46 USDT от THbAFYujw2m5CsJDT8i7Q3uF1qUfmxFQ3D (клиент Имэкспрофи по подтверждению Scream) — в леджер IN_99183.46_23.12.2026_1798041804799, q9_sent=true, txid 05970a067b59e009c879d60754deeabeabd518789731e9fe51bf07519ad14fa4; received_usdt = 99 183,46. Ориентир: Payment Advice 21.12.2026 на 99 282,74 USD (UAI → PT JARI JARI).",
+    "notes": "📄 07.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит; файл «INVOICE_from_PT JARI JARI GROUP.xlsx») — INVOICE от PT JARI JARI GROUP (ScanStation, номер в файле не указан), позиции (справочно): SSM100 ScanStation Modular (SSM) Base — $52 301,66; SSM102 доп. 35mm гейт — $21 890,00; SSM108 доп. 16/S16mm гейт — $21 890,00; SS126 Optical Sound/KeyKode Reader — $11 366,00; LG112 RAID-6 16TB (6×4TB) — $2 556,00; LG124 10Gb NIC — $866,00; итог инвойса $110 869,66 (расхождение с суммой сделки 109 555,00 USD на $1 314,66 — для оператора). | 📄 07.12.2026 (📨 Молодежь · t15913; файл «UAI banks.pdf», «Вот реквизиты») — BANK ACCOUNT DETAILS: United Assets Investments SPC (P.O. Box 111, PC 101, Muscat, Oman; CR 1660862), Sohar International Bank SAOG, SWIFT BSHROMRUXXX; USD счёт 043020111866, IBAN OM15 0300 0000 4302 0111 866; назначение — со ссылкой на инвойс/контракт. Транзит через UAI (Oman). Компания/заявка пока не названы — 🔴, ждём заявку. |  | 📄 08.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «INV_PT_JARI_JARI_GROUP_UNITED_ASSETS_INVESTMENTS_SPC_110_869_66.pdf») — INVOICE № 0812-26/4JJ от 08.12.2026: продавец PT JARI JARI GROUP (Jalan Batu Bidak No. 88B, Kerobokan Kaja, Kuta Utara, Badung, Bali; BANK MANDIRI (PERSERO), счёт 1750004739883 USD, SWIFT BMRIIDJA, директор Nita Norista Kotabumi) → покупатель UNITED ASSETS INVESTMENTS SPC (P.O. Box 111, PC 101, Muscat, Oman, CR 1660862); ScanStation: SSM100  301,66; SSM102  890,00; SSM108  890,00; SS126  366,00; LG112  556,00; LG124 ,00; Total 110 869,66 USD; «The services are provided outside the Indonesia». Расхождение с суммой сделки 109 555,00 USD — 1 314,66 (для оператора); компания-плательщик не названа — строка 🔴. |  | 📄 21.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «INV_PT_JARI_JARI_GROUP_UNITED_ASSETS_INVESTMENTS_SPC_110_869_66.pdf») — повторно прислан INVOICE 0812-26/4JJ от 08.12.2026 (PT JARI JARI GROUP → UNITED ASSETS INVESTMENTS SPC) в другой редакции: SSM100 ScanStation Modular Base — 40 714,74; SSM102 доп. 35mm — 21 890,00; SSM108 доп. 16/S16mm — 21 890,00; SS126 Optical Sound/KeyKode — 11 366,00; LG112 RAID-6 16TB — 2 556,00; LG124 10Gb NIC — 866,00; Total 99 282,74 USD. Прежняя редакция в notes: SSM100 52 301,66, итог 110 869,66 USD. Сумма сделки 109 555,00 USD не меняется — расхождение с обеими редакциями (99 282,74 / 110 869,66) для оператора. Цвет 🔴 не меняю. |  | 💳 21.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит, файл «TXN_043020111866731797860387820.pdf») — Payment Advice (computer generated): Remitter UNITED ASSETS INVESTMENTS SPC (debit account 043020111866) → Beneficiary PT JARI JARI GROUP (account 1750004739883, BANK MANDIRI (PERSERO), Swift BMRIIDJAXXX); Transfer Date 21/12/2026 17:39:23; Amount USD 99 282,74; Charge OUR; Customer Reference INV 0812 26 4JJ. Оплата по инвойсу 0812-26/4JJ (редакция на 99 282,74 USD). Сумма сделки в таблице — 109 555,00 USD: расхождение 10 272,26; компания-плательщик в справочнике не названа — цвет 🔴 не меняю. |  | 💳 23.12.2026 (Bobr-алерт, Рабочий 7): поступило 99 183,46 USDT от THbAFYujw2m5CsJDT8i7Q3uF1qUfmxFQ3D (клиент Имэкспрофи по подтверждению Scream) — в леджер IN_99183.46_23.12.2026_1798041804799, q9_sent=true, txid 05970a067b59e009c879d60754deeabeabd518789731e9fe51bf07519ad14fa4; received_usdt = 99 183,46. Ориентир: Payment Advice 21.12.2026 на 99 282,74 USD (UAI → PT JARI JARI). | r115: 📄 23.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит) — PAYMENT ORDER от 23.12.2026: 109 555,00 USD, получатель Galileo Digital LLC (206 Stone Brook Way, South Lebanon, OH 45065-8705); JP Morgan Chase, 270 Park Avenue, NY, счёт 122 172 361, SWIFT CHASUS33; назначение «Payment for invoice 1289 dated 09/30/2026». | 📄 23.12.2026 (файл «INVOICE_1289_from_Galileo Digital LLC-2-for payment.xlsx») — INVOICE № 1289 от 30.09.2026: Galileo Digital LLC → BILL TO / SHIP TO LOK KEE TRADING LIMITED (3F, Workington Tower, 78 Bonham Strand, Sheung Wan, Hong Kong); ScanStation Modular SSM100 54 301,00; 35mm Gate SSM102 22 733,00; 16/S16mm Gate SSM108 22 733,00; Optical Sound/KeyKode Reader SS126 11 366,00; Internal RAID-6 16TB LG112 2 556,00; 10Gb NIC LG124 866,00; Discount −5 000,00; Total  555,00; Terms 30% Deposit, 70% due 10 days prior to shipment, due 10/10/2026. Компания Lok KEE (BILL TO); цвет 🔵 → 🔴 → ⬜. | ⚠️ Уточнение к записи выше (INVOICE 1289): Total USD 109 555,00. | extra r115: 📩 📨 Молодежь · t15913 | 🔗 2026-12-24 (Scream: «Имэксипрофи, 109 555 USD: одна сделка (инвойс Galileo 1289 / PT JARI JARI, получатель совпадает); t15913 — ключ сделки») — строки 115 объединены с этой: sum = 109555 USD; rubles_received = null; sent_rubles_vdx = null; цвет = ⬜ (row 115 (удаляемая), понижение запрещено). Доказательства прежних строк: r115 (⬜): 📄 23.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит) — PAYMENT ORDER от 23.12.2026: 109 555,00 USD, получатель Galileo Digital LLC (206 Stone Brook Way, South Lebanon, OH 45065-8705); JP Morgan Chase, 270 Park Avenue, NY, счёт 122 172 361, SWIFT CHASUS33; назначение «Payment for invoice 1289 dated 09/30/2026».  📄 23.12.2026 (файл «INVOICE_1289_from_Galileo Digital LLC-2-for pa. Полные notes прежних строк — в Molodezh.removed-rows_mol-000532-mol-000411_2026-12-24.json.",
     "calc": null,
     "sumSource": {
       "source": "scream",
@@ -1400,10 +1340,17 @@
         "amount": 99183.46,
         "rowId": "mol-000411"
       }
-    ]
+    ],
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-09-30",
+      "ref": "INVOICE 1289 из Galileo Digital LLC от 30.09.2026",
+      "file": "INVOICE_1289_from_Galileo Digital LLC-2-for payment.xlsx"
+    },
+    "topicKey": "молодежь:t15913"
   },
   {
-    "row": 37,
+    "row": 35,
     "date": "2026-12-08",
     "sum": 37436,
     "currency": "USD",
@@ -1445,7 +1392,7 @@
     }
   },
   {
-    "row": 38,
+    "row": 36,
     "date": "2026-12-08",
     "sum": 38168.94,
     "currency": "USD",
@@ -1490,7 +1437,7 @@
     }
   },
   {
-    "row": 39,
+    "row": 37,
     "date": "2026-12-08",
     "sum": 243190,
     "currency": "CNY",
@@ -1532,7 +1479,7 @@
     }
   },
   {
-    "row": 40,
+    "row": 38,
     "date": "2026-12-08",
     "sum": 15577,
     "currency": "USD",
@@ -1568,7 +1515,7 @@
     "companyVerified": false
   },
   {
-    "row": 41,
+    "row": 39,
     "date": "2026-12-08",
     "sum": 3685,
     "currency": "USD",
@@ -1604,7 +1551,7 @@
     "companyVerified": false
   },
   {
-    "row": 42,
+    "row": 40,
     "date": "2026-12-08",
     "sum": 2100,
     "currency": "USD",
@@ -1640,7 +1587,7 @@
     "companyVerified": false
   },
   {
-    "row": 43,
+    "row": 41,
     "date": "2026-12-08",
     "sum": null,
     "currency": null,
@@ -1667,7 +1614,7 @@
     }
   },
   {
-    "row": 44,
+    "row": 42,
     "date": "2026-12-09",
     "sum": 6120.06,
     "currency": "USD",
@@ -1721,7 +1668,7 @@
     }
   },
   {
-    "row": 45,
+    "row": 43,
     "date": "2026-12-09",
     "sum": 6250,
     "currency": "USD",
@@ -1757,7 +1704,7 @@
     "companyVerified": false
   },
   {
-    "row": 46,
+    "row": 44,
     "date": "2026-12-09",
     "sum": 5717.4,
     "currency": "USD",
@@ -1793,7 +1740,7 @@
     "companyVerified": false
   },
   {
-    "row": 47,
+    "row": 45,
     "date": "2026-12-09",
     "sum": 11216,
     "currency": "USD",
@@ -1834,7 +1781,7 @@
     }
   },
   {
-    "row": 48,
+    "row": 46,
     "date": "2026-12-10",
     "sum": 3500000,
     "currency": "USD",
@@ -1900,7 +1847,7 @@
     }
   },
   {
-    "row": 49,
+    "row": 47,
     "date": "2026-12-10",
     "sum": 28600.85,
     "currency": "USD",
@@ -1942,7 +1889,7 @@
     "companyVerified": false
   },
   {
-    "row": 50,
+    "row": 48,
     "date": "2026-12-10",
     "sum": 4500,
     "currency": "USD",
@@ -1984,7 +1931,7 @@
     }
   },
   {
-    "row": 51,
+    "row": 49,
     "date": "2026-12-10",
     "sum": 2138.6,
     "currency": "USD",
@@ -2025,7 +1972,7 @@
     }
   },
   {
-    "row": 52,
+    "row": 50,
     "date": "2026-12-10",
     "sum": 1830000,
     "currency": "JPY",
@@ -2061,7 +2008,7 @@
     "companyVerified": false
   },
   {
-    "row": 53,
+    "row": 51,
     "date": "2026-12-10",
     "sum": 50636,
     "currency": "USD",
@@ -2097,7 +2044,7 @@
     "companyVerified": false
   },
   {
-    "row": 54,
+    "row": 52,
     "date": "2026-12-10",
     "sum": 3000,
     "currency": "USD",
@@ -2146,7 +2093,7 @@
     ]
   },
   {
-    "row": 55,
+    "row": 53,
     "date": "2026-12-11",
     "sum": 2751000,
     "currency": "USD",
@@ -2191,7 +2138,7 @@
     }
   },
   {
-    "row": 56,
+    "row": 54,
     "date": "2026-12-11",
     "sum": 9700000,
     "currency": "USD",
@@ -2237,7 +2184,7 @@
     }
   },
   {
-    "row": 57,
+    "row": 55,
     "date": "2026-12-11",
     "sum": 68500,
     "currency": "EUR",
@@ -2278,7 +2225,7 @@
     }
   },
   {
-    "row": 58,
+    "row": 56,
     "date": "2026-12-11",
     "sum": 25000,
     "currency": "USD",
@@ -2336,7 +2283,7 @@
     }
   },
   {
-    "row": 59,
+    "row": 57,
     "date": "2026-12-11",
     "sum": 16048,
     "currency": "USD",
@@ -2372,7 +2319,7 @@
     "companyVerified": false
   },
   {
-    "row": 60,
+    "row": 58,
     "date": "2026-12-11",
     "sum": 14569.9,
     "currency": "USD",
@@ -2430,7 +2377,7 @@
     }
   },
   {
-    "row": 61,
+    "row": 59,
     "date": "2026-12-11",
     "sum": 34866.31,
     "currency": "USD",
@@ -2477,7 +2424,7 @@
     }
   },
   {
-    "row": 62,
+    "row": 60,
     "date": "2026-12-11",
     "sum": null,
     "currency": null,
@@ -2511,7 +2458,7 @@
     }
   },
   {
-    "row": 63,
+    "row": 61,
     "date": "2026-12-14",
     "sum": 5434.63,
     "currency": "EUR",
@@ -2564,7 +2511,7 @@
     }
   },
   {
-    "row": 64,
+    "row": 62,
     "date": "2026-12-14",
     "sum": 49763.85,
     "currency": "USD",
@@ -2617,7 +2564,7 @@
     }
   },
   {
-    "row": 65,
+    "row": 63,
     "date": "2026-12-14",
     "sum": 250000,
     "currency": "CNY",
@@ -2653,7 +2600,7 @@
     "companyVerified": false
   },
   {
-    "row": 66,
+    "row": 64,
     "date": "2026-12-14",
     "sum": 21339,
     "currency": "EUR",
@@ -2699,7 +2646,7 @@
     }
   },
   {
-    "row": 67,
+    "row": 65,
     "date": "2026-12-15",
     "sum": 48825.73,
     "currency": "USD",
@@ -2753,7 +2700,7 @@
     }
   },
   {
-    "row": 68,
+    "row": 66,
     "date": "2026-12-15",
     "sum": 275786,
     "currency": "USD",
@@ -2789,7 +2736,7 @@
     "companyVerified": false
   },
   {
-    "row": 69,
+    "row": 67,
     "date": "2026-12-16",
     "sum": 6813,
     "currency": "USD",
@@ -2834,7 +2781,7 @@
     }
   },
   {
-    "row": 70,
+    "row": 68,
     "date": "2026-12-16",
     "sum": 100,
     "currency": "USD",
@@ -2879,7 +2826,7 @@
     }
   },
   {
-    "row": 71,
+    "row": 69,
     "date": "2026-12-16",
     "sum": 10452.56,
     "currency": "USD",
@@ -2915,7 +2862,7 @@
     "companyVerified": false
   },
   {
-    "row": 72,
+    "row": 70,
     "date": "2026-12-16",
     "sum": 23052.07,
     "currency": "USD",
@@ -2962,7 +2909,7 @@
     }
   },
   {
-    "row": 73,
+    "row": 71,
     "date": "2026-12-16",
     "sum": 95233.85,
     "currency": "USD",
@@ -3003,7 +2950,7 @@
     }
   },
   {
-    "row": 74,
+    "row": 72,
     "date": "2026-12-16",
     "sum": 12000,
     "currency": "USD",
@@ -3044,7 +2991,7 @@
     }
   },
   {
-    "row": 75,
+    "row": 73,
     "date": "2026-12-16",
     "sum": 3163.3,
     "currency": "USD",
@@ -3094,7 +3041,7 @@
     }
   },
   {
-    "row": 76,
+    "row": 74,
     "date": "2026-12-16",
     "sum": 26500,
     "currency": "USD",
@@ -3136,7 +3083,7 @@
     "companyVerified": false
   },
   {
-    "row": 77,
+    "row": 75,
     "date": "2026-12-16",
     "sum": 222862,
     "currency": "CNY",
@@ -3181,7 +3128,7 @@
     }
   },
   {
-    "row": 78,
+    "row": 76,
     "date": "2026-12-17",
     "sum": null,
     "currency": null,
@@ -3218,7 +3165,7 @@
     }
   },
   {
-    "row": 79,
+    "row": 77,
     "date": "2026-12-17",
     "sum": 40757.5,
     "currency": "USD",
@@ -3265,7 +3212,7 @@
     }
   },
   {
-    "row": 80,
+    "row": 78,
     "date": "2026-12-17",
     "sum": 40965,
     "currency": "USD",
@@ -3312,7 +3259,7 @@
     }
   },
   {
-    "row": 81,
+    "row": 79,
     "date": "2026-12-17",
     "sum": 259572,
     "currency": "CNY",
@@ -3353,7 +3300,7 @@
     }
   },
   {
-    "row": 82,
+    "row": 80,
     "date": "2026-12-17",
     "sum": 32471.08,
     "currency": "USD",
@@ -3400,7 +3347,7 @@
     }
   },
   {
-    "row": 83,
+    "row": 81,
     "date": "2026-12-17",
     "sum": 25923.62,
     "currency": "USD",
@@ -3459,7 +3406,7 @@
     "topicKey": "молодежь:t16828"
   },
   {
-    "row": 84,
+    "row": 82,
     "date": "2026-12-17",
     "sum": null,
     "currency": null,
@@ -3487,7 +3434,7 @@
     }
   },
   {
-    "row": 85,
+    "row": 83,
     "date": "2026-12-17",
     "sum": 6900,
     "currency": "USD",
@@ -3532,7 +3479,7 @@
     }
   },
   {
-    "row": 86,
+    "row": 84,
     "date": "2026-12-17",
     "sum": 9617,
     "currency": "USD",
@@ -3568,7 +3515,7 @@
     "companyVerified": false
   },
   {
-    "row": 87,
+    "row": 85,
     "date": "2026-12-17",
     "sum": 6523.4,
     "currency": "USD",
@@ -3609,7 +3556,7 @@
     }
   },
   {
-    "row": 88,
+    "row": 86,
     "date": "2026-12-17",
     "sum": 11833,
     "currency": "USD",
@@ -3650,7 +3597,7 @@
     }
   },
   {
-    "row": 89,
+    "row": 87,
     "date": "2026-12-17",
     "sum": 5130,
     "currency": "USD",
@@ -3691,7 +3638,7 @@
     }
   },
   {
-    "row": 90,
+    "row": 88,
     "date": "2026-12-17",
     "sum": 4928,
     "currency": "USD",
@@ -3738,7 +3685,7 @@
     }
   },
   {
-    "row": 91,
+    "row": 89,
     "date": "2026-12-18",
     "sum": 544000,
     "currency": "USD",
@@ -3771,7 +3718,7 @@
     }
   },
   {
-    "row": 92,
+    "row": 90,
     "date": "2026-12-18",
     "sum": 23792.31,
     "currency": "USD",
@@ -3830,7 +3777,7 @@
     ]
   },
   {
-    "row": 93,
+    "row": 91,
     "date": "2026-12-18",
     "sum": 13967,
     "currency": "USD",
@@ -3866,7 +3813,10 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "vdxRateSource": null,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r93 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    },
     "costSource": "operator",
     "costSourceRef": {
       "ref": "settlement 14081 USDT — таблица оператора, 2026-12-22",
@@ -3886,7 +3836,7 @@
     ]
   },
   {
-    "row": 94,
+    "row": 92,
     "date": "2026-12-18",
     "sum": 29425,
     "currency": "USD",
@@ -3914,7 +3864,10 @@
     "rowId": "mol-000498",
     "pp_on_exchanger": "728",
     "directToExchanger": true,
-    "vdxRateSource": null,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r94 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    },
     "companySource": {
       "source": "invoice",
       "date": null,
@@ -3925,7 +3878,7 @@
     "companyVerified": false
   },
   {
-    "row": 95,
+    "row": 93,
     "date": "2026-12-18",
     "sum": 44993.71,
     "currency": "USD",
@@ -3933,7 +3886,7 @@
     "color": "FFFFFFFF",
     "clientName": "Смарт Агент (Молодёжь)",
     "costFormula": "44 993,71 / 0,9950 + 50,00 / 0,9950 = 45 270,06",
-    "extra": null,
+    "extra": "📩 📨 Молодежь · t16955",
     "rubles_received": null,
     "statementRef": null,
     "sent_rubles_vdx": "3784785.40 / 65183.59",
@@ -3941,7 +3894,7 @@
     "vdx_rate": "83.4 / 83.4",
     "received_usdt": "45335.74 / 780.8",
     "sent_usdt": null,
-    "notes": "ПП на VDX №353 от 18.12.2026 (3 784 785,40 ₽ — номер из документа ПП) | ООО \"Смарт-Агент\" → VDX, 3 784 785,40 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🏦 18.12.2026 (📨 Молодежь · t16955, файл «AG TECH LIMITED.pdf»; сумма сделки 44 993,71 USD — справочно по подписи группы) — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 353 от 18.12.2026, проведено АО «ЮНИКРЕДИТ БАНК» Г МОСКВА (БИК 044525545, корр. счёт 30101810300000000545), электронно, 18.12.2026: ООО «Смарт-Агент» (ИНН 5074093111, КПП 507401001, счёт 40702810320010015552) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО «БАНК ПСБ» Г ЯРОСЛАВЛЬ, БИК 044525555, счёт 40807810500000015710), 3 784 785,40 ₽ {VO11100} «для (AG TECH LIMITED) за товар, по Cont.445-ЕХ19012026 от 19.01.2026 по PROF.INV. №AG26121401 dd 16.12.26, по аг.дог. № R3-68427 от 08.12.26. Без НДС». Прямой платёж Смарт-Агента на обменник VDX. Заявки/инвойса пока нет — 🔵, ждём документ. | r99: ПП на VDX №354 от 18.12.2026 (65 183,59 ₽ — номер из документа ПП) | ООО \"Смарт-Агент\" → VDX, 65 183,59 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🏦 18.12.2026 (📨 Молодежь · t16955 · смарт Агент — см. r103, файл «R3 Limited.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 354 от 18.12.2026, проведено АО «ЮНИКРЕДИТ БАНК» Г МОСКВА (БИК 044525545, корр. счёт 30101810300000000545), электронно, 18.12.2026: ООО «Смарт-Агент» (ИНН 5074093111, КПП 507401001, счёт 40702810320010015552) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО «БАНК ПСБ» Г ЯРОСЛАВЛЬ, БИК 044525555, счёт 40807810500000015710), 65 183,59 ₽ {VO21100} «оплата вознаграждения агента согласно заявке № 2 от 18.12.2026 на основании Агентского договора № R3-68427 от 08.12.2026. Без НДС». Агентское вознаграждение по той же заявке, что тело — ПП на VDX № 353 (см. r103 / mol-000499). Прямой платёж Смарт-Агента на обменник VDX. ⚠️ Заявки/инвойса пока нет — 🔵, ждём документ. | 🔗 2026-12-18 (Scream: «Scream: Смарт Агент ПП 353/354 — одна сделка (тело + агентское по заявке №2)») — строки 99 объединены с этой: sum = null null; rubles_received = null; sent_rubles_vdx = 3784785.40 / 65183.59; цвет = 🔵 (row 98 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000499-mol-000500_2026-12-18.json. | 📄 21.12.2026 (📨 Молодежь · t16955 · 44 993,71 USD Смарт Агент, файлы «PI.pdf», «Платежное поручение 163447.docx») — PROFORMA INVOICE № AG26121401 от 16.12.2026: AG TECH LIMITED (FLAT C, 23/F, Lucky Plaza, 315-321 Lockhart Road, Wan Chai, Hong Kong; PING AN BANK CO., LTD, SWIFT SZDBCNBS, счёт OSA11008685131401) → Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL): heat shrinkable tubing / mastic tape / roll spring (PO 0902, PO 1022); TOTAL 44 993,71 USD; P.TERMS 100% T/T In Advance. Payment order 163447: AMOUNT 44 993,71 USD; CURRENCY USD; BENEFICIARY AG TECH LIMITED; PAYMENT DETAILS: PAYMENT BY PROFORMA INVOICE NO. AG26121401 DD 16.12.2026 FOR HEAT SHRINKABLE TUBING & INSULATING TAPE & ROLL SPRING. Сумма строки 44 993,71 USD; компания Z SOURCE (buyer проформы); привязка к прямому платежу VDX ПП №353/354. | 📨 21.12.2026 (Заявки/расчеты JP Morgan; «Прошу оплатить из нашего баланса») — ORDER: Beneficiary AG TECH LIMITED (FLAT/RM C 23/F Lucky Plaza, 315-321 Lockhart Rd, Wan Chai, HK); PING AN BANK CO., LTD (7/F, Shenzhen Development Bank Building, No. 5047, Shennan East Road, Shenzhen, P.R.C., China), SWIFT SZDBCNBS, счёт OSA11008685131401; Remarks: PAYMENT BY PROFORMA INVOICE NO. AG26121401 DD 16.12.2026 FOR HEAT SHRINKABLE TUBING & INSULATING TAPE & ROLL SPRING; USD 44 993,71; Payer Z SOURCE LIMITED. Совпадает со строкой 97 (сумма/инвойс/бенефициар). | 🧮 21.12.2026 (Заявки/расчеты JP Morgan, Q8-143): Payer Z SOURCE LIMITED, 44 993,71 USD — 44 993,71 ÷ 0,9950 = 45 219,81; 50,00 ÷ 0,9950 = 50,25; итого 45 270,06 USDT. costFormula = 44 993,71 / 0,9950 + 50,00 / 0,9950 = 45 270,06. | 📨 21.12.2026 (Заявки/расчеты JP Morgan, ORDER No 143): Beneficiary AG TECH LIMITED; PING AN BANK CO., LTD, SWIFT SZDBCNBS, счёт OSA11008685131401; Remarks: PAYMENT BY PROFORMA INVOICE NO. AG26121401 DD 16.12.2026; USD 44 993,71; Payer Z SOURCE LIMITED. Номер ордера Q8-143. | 🧾 21.12.2026 (Заявки/расчеты JP Morgan): 85 603,00 − 45 270,06 = 40 332,94 — расчёт Q8-143 (45 270,06 USDT) списан с нашего баланса JP Morgan; остаток 40 332,94 USDT. | 📨 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, ORDER No — повтор): Beneficiary AG TECH LIMITED; FLAT/RM C 23/F LUCKY PLAZA 315-321 LOCKHART RD WANCHAI HK; PING AN BANK CO., LTD (7/F, Shenzhen Development Bank Building, No. 5047, Shennan East Road, Shenzhen), SWIFT SZDBCNBS, счёт OSA11008685131401; Remarks: PAYMENT BY PROFORMA INVOICE NO. AG26121401 DD 16.12.2026 FOR HEAT SHRINKABLE TUBING & INSULATING TAPE & ROLL SPRING; USD 44 993,71; Payer Z SOURCE LIMITED. Тот же ордер, что Q8-143 (JP Morgan) — строка 97.",
+    "notes": "ПП на VDX №353 от 18.12.2026 (3 784 785,40 ₽ — номер из документа ПП) | ООО \"Смарт-Агент\" → VDX, 3 784 785,40 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🏦 18.12.2026 (📨 Молодежь · t16955, файл «AG TECH LIMITED.pdf»; сумма сделки 44 993,71 USD — справочно по подписи группы) — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 353 от 18.12.2026, проведено АО «ЮНИКРЕДИТ БАНК» Г МОСКВА (БИК 044525545, корр. счёт 30101810300000000545), электронно, 18.12.2026: ООО «Смарт-Агент» (ИНН 5074093111, КПП 507401001, счёт 40702810320010015552) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО «БАНК ПСБ» Г ЯРОСЛАВЛЬ, БИК 044525555, счёт 40807810500000015710), 3 784 785,40 ₽ {VO11100} «для (AG TECH LIMITED) за товар, по Cont.445-ЕХ19012026 от 19.01.2026 по PROF.INV. №AG26121401 dd 16.12.26, по аг.дог. № R3-68427 от 08.12.26. Без НДС». Прямой платёж Смарт-Агента на обменник VDX. Заявки/инвойса пока нет — 🔵, ждём документ. | r99: ПП на VDX №354 от 18.12.2026 (65 183,59 ₽ — номер из документа ПП) | ООО \"Смарт-Агент\" → VDX, 65 183,59 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🏦 18.12.2026 (📨 Молодежь · t16955 · смарт Агент — см. r103, файл «R3 Limited.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 354 от 18.12.2026, проведено АО «ЮНИКРЕДИТ БАНК» Г МОСКВА (БИК 044525545, корр. счёт 30101810300000000545), электронно, 18.12.2026: ООО «Смарт-Агент» (ИНН 5074093111, КПП 507401001, счёт 40702810320010015552) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО «БАНК ПСБ» Г ЯРОСЛАВЛЬ, БИК 044525555, счёт 40807810500000015710), 65 183,59 ₽ {VO21100} «оплата вознаграждения агента согласно заявке № 2 от 18.12.2026 на основании Агентского договора № R3-68427 от 08.12.2026. Без НДС». Агентское вознаграждение по той же заявке, что тело — ПП на VDX № 353 (см. r103 / mol-000499). Прямой платёж Смарт-Агента на обменник VDX. ⚠️ Заявки/инвойса пока нет — 🔵, ждём документ. | 🔗 2026-12-18 (Scream: «Scream: Смарт Агент ПП 353/354 — одна сделка (тело + агентское по заявке №2)») — строки 99 объединены с этой: sum = null null; rubles_received = null; sent_rubles_vdx = 3784785.40 / 65183.59; цвет = 🔵 (row 98 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000499-mol-000500_2026-12-18.json. | 📄 21.12.2026 (📨 Молодежь · t16955 · 44 993,71 USD Смарт Агент, файлы «PI.pdf», «Платежное поручение 163447.docx») — PROFORMA INVOICE № AG26121401 от 16.12.2026: AG TECH LIMITED (FLAT C, 23/F, Lucky Plaza, 315-321 Lockhart Road, Wan Chai, Hong Kong; PING AN BANK CO., LTD, SWIFT SZDBCNBS, счёт OSA11008685131401) → Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL): heat shrinkable tubing / mastic tape / roll spring (PO 0902, PO 1022); TOTAL 44 993,71 USD; P.TERMS 100% T/T In Advance. Payment order 163447: AMOUNT 44 993,71 USD; CURRENCY USD; BENEFICIARY AG TECH LIMITED; PAYMENT DETAILS: PAYMENT BY PROFORMA INVOICE NO. AG26121401 DD 16.12.2026 FOR HEAT SHRINKABLE TUBING & INSULATING TAPE & ROLL SPRING. Сумма строки 44 993,71 USD; компания Z SOURCE (buyer проформы); привязка к прямому платежу VDX ПП №353/354. | 📨 21.12.2026 (Заявки/расчеты JP Morgan; «Прошу оплатить из нашего баланса») — ORDER: Beneficiary AG TECH LIMITED (FLAT/RM C 23/F Lucky Plaza, 315-321 Lockhart Rd, Wan Chai, HK); PING AN BANK CO., LTD (7/F, Shenzhen Development Bank Building, No. 5047, Shennan East Road, Shenzhen, P.R.C., China), SWIFT SZDBCNBS, счёт OSA11008685131401; Remarks: PAYMENT BY PROFORMA INVOICE NO. AG26121401 DD 16.12.2026 FOR HEAT SHRINKABLE TUBING & INSULATING TAPE & ROLL SPRING; USD 44 993,71; Payer Z SOURCE LIMITED. Совпадает со строкой 97 (сумма/инвойс/бенефициар). | 🧮 21.12.2026 (Заявки/расчеты JP Morgan, Q8-143): Payer Z SOURCE LIMITED, 44 993,71 USD — 44 993,71 ÷ 0,9950 = 45 219,81; 50,00 ÷ 0,9950 = 50,25; итого 45 270,06 USDT. costFormula = 44 993,71 / 0,9950 + 50,00 / 0,9950 = 45 270,06. | 📨 21.12.2026 (Заявки/расчеты JP Morgan, ORDER No 143): Beneficiary AG TECH LIMITED; PING AN BANK CO., LTD, SWIFT SZDBCNBS, счёт OSA11008685131401; Remarks: PAYMENT BY PROFORMA INVOICE NO. AG26121401 DD 16.12.2026; USD 44 993,71; Payer Z SOURCE LIMITED. Номер ордера Q8-143. | 🧾 21.12.2026 (Заявки/расчеты JP Morgan): 85 603,00 − 45 270,06 = 40 332,94 — расчёт Q8-143 (45 270,06 USDT) списан с нашего баланса JP Morgan; остаток 40 332,94 USDT. | 📨 21.12.2026 (📨 BAXS - Zsource PAYMENTS t5, ORDER No — повтор): Beneficiary AG TECH LIMITED; FLAT/RM C 23/F LUCKY PLAZA 315-321 LOCKHART RD WANCHAI HK; PING AN BANK CO., LTD (7/F, Shenzhen Development Bank Building, No. 5047, Shennan East Road, Shenzhen), SWIFT SZDBCNBS, счёт OSA11008685131401; Remarks: PAYMENT BY PROFORMA INVOICE NO. AG26121401 DD 16.12.2026 FOR HEAT SHRINKABLE TUBING & INSULATING TAPE & ROLL SPRING; USD 44 993,71; Payer Z SOURCE LIMITED. Тот же ордер, что Q8-143 (JP Morgan) — строка 97. | extra r102: 📩 📨 Молодежь · t16955 | 🔗 2026-12-24 (Scream: «Scream 24.12.2026: пустой каркас t16955 (mol-000507) — дубль сделки Смарт Агент ПП 353/354 (mol-000499, 44 993,71 USD, PI AG26121401, t16955)») — строки 102 объединены с этой: sum = 44993.71 USD; rubles_received = null; sent_rubles_vdx = 3784785.40 / 65183.59; цвет = ⬜ (row 95 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000507-mol-000499_2026-12-24.json.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3967,10 +3920,11 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 склейка r95 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
+    },
+    "topicKey": "молодежь:t16955"
   },
   {
-    "row": 96,
+    "row": 94,
     "date": "2026-12-18",
     "sum": 104000,
     "currency": "EUR",
@@ -4023,7 +3977,7 @@
     ]
   },
   {
-    "row": 97,
+    "row": 95,
     "date": "2026-12-18",
     "sum": 120706.06,
     "currency": "EUR",
@@ -4064,7 +4018,7 @@
     }
   },
   {
-    "row": 98,
+    "row": 96,
     "date": "2026-12-18",
     "sum": 92592.59,
     "currency": "EUR",
@@ -4100,7 +4054,7 @@
     "companyVerified": false
   },
   {
-    "row": 99,
+    "row": 97,
     "date": "2026-12-18",
     "sum": 89814.81,
     "currency": "EUR",
@@ -4153,7 +4107,7 @@
     ]
   },
   {
-    "row": 100,
+    "row": 98,
     "date": "2026-12-19",
     "sum": 12883,
     "currency": "USD",
@@ -4195,7 +4149,7 @@
     }
   },
   {
-    "row": 101,
+    "row": 99,
     "date": "2026-12-19",
     "sum": 11194.72,
     "currency": "EUR",
@@ -4249,36 +4203,7 @@
     ]
   },
   {
-    "row": 102,
-    "date": "2026-12-21",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": null,
-    "costFormula": null,
-    "extra": "📩 📨 Молодежь · t16955",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "invoice AG26121401",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000507",
-    "topicKey": "молодежь:t16955"
-  },
-  {
-    "row": 103,
+    "row": 100,
     "date": "2026-12-21",
     "sum": 19120,
     "currency": "USD",
@@ -4337,10 +4262,14 @@
         "amount": 19252,
         "rowId": "mol-000508"
       }
-    ]
+    ],
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r102 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 104,
+    "row": 101,
     "date": "2026-12-21",
     "sum": 3224,
     "currency": "USD",
@@ -4375,10 +4304,14 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "732"
+    "pp_on_exchanger": "732",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r103 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 105,
+    "row": 102,
     "date": "2026-12-21",
     "sum": 49881.01,
     "currency": "USD",
@@ -4411,10 +4344,14 @@
     "topicKey": "молодежь:t17100",
     "rowId": "mol-000512",
     "invoiceId": "INV202610002",
-    "invoiceFile": "input-Invoice_INV202610002_completed---c5d9e443-d766-429e-b600-d04264dfb5c3.pdf"
+    "invoiceFile": "input-Invoice_INV202610002_completed---c5d9e443-d766-429e-b600-d04264dfb5c3.pdf",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r104 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 106,
+    "row": 103,
     "date": "2026-12-21",
     "sum": 13037.45,
     "currency": "USD",
@@ -4455,10 +4392,14 @@
     "pp_on_exchanger": "853441",
     "directToExchanger": true,
     "invoiceId": "ST261221-01",
-    "invoiceFile": "input-INV_13_037_45_USD---0eb3c0c3-4da1-4f91-8348-d6e508dbc1c0.pdf"
+    "invoiceFile": "input-INV_13_037_45_USD---0eb3c0c3-4da1-4f91-8348-d6e508dbc1c0.pdf",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r105 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 107,
+    "row": 104,
     "date": "2026-12-22",
     "sum": 92592.59,
     "currency": "EUR",
@@ -4511,36 +4452,7 @@
     ]
   },
   {
-    "row": 108,
-    "date": "2026-12-22",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "ООО «Сенсис»",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 36268.57,
-    "exchange_to": "VDX",
-    "vdx_rate": 83,
-    "received_usdt": 436.53,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №807 от 22.12.2026 (36 268,57 ₽ — номер из документа ПП) | 💰 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72613, файл «807_22122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №807 от 22.12.2026 ИСПОЛНЕНО 22.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 36 268,57 ₽, {VO21100} «Опл аген вознагр по Поруч №11 от 22.12.2026 на сумму 36 268.57 руб., к Агентскому Договору №9414/BSPB от 20.08.26 г.», НДС не облагается. Агентское вознаграждение по Поручению №11 (42 324,45 USD, Сенсис). sent_rubles_vdx = 36 268,57 (VDX), заявки нет — 🔵.",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "ПП №807 от 22.12.2026 (Сенсис → VDX, агентское вознаграждение по Поручению №11)",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000517",
-    "pp_on_exchanger": "807"
-  },
-  {
-    "row": 109,
+    "row": 105,
     "date": "2026-12-22",
     "sum": 42324.45,
     "currency": "USD",
@@ -4551,12 +4463,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": 3499914.58,
+    "sent_rubles_vdx": "3499914.58 / 36268.57",
     "exchange_to": "VDX",
-    "vdx_rate": 83,
-    "received_usdt": 42125.48,
+    "vdx_rate": "83 / 83",
+    "received_usdt": "42125.48 / 436.53",
     "sent_usdt": null,
-    "notes": "ПП на VDX №806 от 22.12.2026 (3 499 914,58 ₽ — номер из документа ПП) | 💰 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72614, файл «806_22122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №806 от 22.12.2026 ИСПОЛНЕНО 22.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 3 499 914,58 ₽, {VO11100} «Оплата за товар по Поруч.№11 от 22.12.2026 к Агентскому Договору №9414/BSPB от 20.08.2026». Тело по Поручению №11 (42 324,45 USD, Сенсис). sent_rubles_vdx = 3 499 914,58 (VDX), заявки нет — 🔵. | 📄 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72638, файл «payment order 42 324,45 USD.docx») — PAYMENT ORDER от 22/12/2026: AMOUNT 42 324,45 USD; PAYMENT METHOD «Payment for invoice 202612220005 dd 22/12/2026»; BENEFICIARY QF ELECTRONICS LIMITED (Flat/Room 803B, 8/F, West Coast International Bldg, 290-296 Un Chau Street, Cheung Sha Wan, Kowloon, Hong Kong); BENEFICIARY BANK HSBC BANK (CHINA) GUANGZHOU BRANCH (Unit 01 GF, 27F&28F, Taikoohui Tower 2, No. 381, Tianhe Road, Tianhe District, Guangzhou); ACCOUNT NUMBER 009-264763-055; SWIFT HSBCCNSHGZH; PAYMENT PURPOSE GOODS. Тип 2 (DOCX-сопровождение) — реквизиты, цвет 🔵 не меняю. | 📄 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72639, файл «QF—PQ18 Invoice 42 324,45 $.pdf») — INVOICE № 202612220005 от 22.12.2026: SUPPLIER QF ELECTRONICS LIMITED (Flat/Room 803B, 8/F, West Coast International Bldg, 290-296 Un Chau Street, Cheung Sha Wan, Kowloon, HK; sales Zane Li, sales@ckdtv.com) → BILL TO PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK); 7 позиций ЖК-матриц (SS-170WDM-250 60×34,95; SS-190WDM-250 20×34,95; SS-215FDM-250 160×54,95; SS-238FDM-400 15×73,75; SS-320FDM-400 200×102,45; SS-430FDM-400 23×177,65; SS-430QDM-400 23×219,75), 501 шт; TOTAL $42 324,45; 100% prepayment, EXW/FCA/FAS. Банк HSBC BANK (CHINA) GUANGZHOU BRANCH, SWIFT HSBCCNSHGZH, счёт 009-264763-055. Инвойс + payment order → 🔵→🔴→⬜, компания PQ18 (invoice), расчёт 42 481,42 (42 324,45 + 0,3% + 30). | 📄 23.12.2026 (📨 Заявки и ПП PQ18 BAXS, [Payment Receipt] Order No PQ18-23122604, файл «QF ELECTRONICS LIMITED-42324.45USD.pdf») — TRANSFER RECEIPT: Payer IMPEX SOLUTIONS LIMITED → QF ELECTRONICS LIMITED (HSBC BANK (CHINA) GUANGZHOU BRANCH, счёт 009-264763-055, SWIFT HSBCCNSHGZH); 42 324,45 USD; Status Processing; 2026-12-23; Reference FO2612231015000002; Remarks «INVOICE 202612220005». Processing → ⬜→🟡, ждём Completed. | 📄 23.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, [Payment Receipt] Order No PQ18-23122604, файл «331_QF ELECTRONICS LIMITED-42324.45USD.pdf») — ПОВТОР той же квитанции (Processing, Ref FO2612231015000002, INVOICE 202612220005). Строка 109 🟡; без изменений.",
+    "notes": "ПП на VDX №806 от 22.12.2026 (3 499 914,58 ₽ — номер из документа ПП) | 💰 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72614, файл «806_22122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №806 от 22.12.2026 ИСПОЛНЕНО 22.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 3 499 914,58 ₽, {VO11100} «Оплата за товар по Поруч.№11 от 22.12.2026 к Агентскому Договору №9414/BSPB от 20.08.2026». Тело по Поручению №11 (42 324,45 USD, Сенсис). sent_rubles_vdx = 3 499 914,58 (VDX), заявки нет — 🔵. | 📄 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72638, файл «payment order 42 324,45 USD.docx») — PAYMENT ORDER от 22/12/2026: AMOUNT 42 324,45 USD; PAYMENT METHOD «Payment for invoice 202612220005 dd 22/12/2026»; BENEFICIARY QF ELECTRONICS LIMITED (Flat/Room 803B, 8/F, West Coast International Bldg, 290-296 Un Chau Street, Cheung Sha Wan, Kowloon, Hong Kong); BENEFICIARY BANK HSBC BANK (CHINA) GUANGZHOU BRANCH (Unit 01 GF, 27F&28F, Taikoohui Tower 2, No. 381, Tianhe Road, Tianhe District, Guangzhou); ACCOUNT NUMBER 009-264763-055; SWIFT HSBCCNSHGZH; PAYMENT PURPOSE GOODS. Тип 2 (DOCX-сопровождение) — реквизиты, цвет 🔵 не меняю. | 📄 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72639, файл «QF—PQ18 Invoice 42 324,45 $.pdf») — INVOICE № 202612220005 от 22.12.2026: SUPPLIER QF ELECTRONICS LIMITED (Flat/Room 803B, 8/F, West Coast International Bldg, 290-296 Un Chau Street, Cheung Sha Wan, Kowloon, HK; sales Zane Li, sales@ckdtv.com) → BILL TO PQ18 Limited (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK); 7 позиций ЖК-матриц (SS-170WDM-250 60×34,95; SS-190WDM-250 20×34,95; SS-215FDM-250 160×54,95; SS-238FDM-400 15×73,75; SS-320FDM-400 200×102,45; SS-430FDM-400 23×177,65; SS-430QDM-400 23×219,75), 501 шт; TOTAL $42 324,45; 100% prepayment, EXW/FCA/FAS. Банк HSBC BANK (CHINA) GUANGZHOU BRANCH, SWIFT HSBCCNSHGZH, счёт 009-264763-055. Инвойс + payment order → 🔵→🔴→⬜, компания PQ18 (invoice), расчёт 42 481,42 (42 324,45 + 0,3% + 30). | 📄 23.12.2026 (📨 Заявки и ПП PQ18 BAXS, [Payment Receipt] Order No PQ18-23122604, файл «QF ELECTRONICS LIMITED-42324.45USD.pdf») — TRANSFER RECEIPT: Payer IMPEX SOLUTIONS LIMITED → QF ELECTRONICS LIMITED (HSBC BANK (CHINA) GUANGZHOU BRANCH, счёт 009-264763-055, SWIFT HSBCCNSHGZH); 42 324,45 USD; Status Processing; 2026-12-23; Reference FO2612231015000002; Remarks «INVOICE 202612220005». Processing → ⬜→🟡, ждём Completed. | 📄 23.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, [Payment Receipt] Order No PQ18-23122604, файл «331_QF ELECTRONICS LIMITED-42324.45USD.pdf») — ПОВТОР той же квитанции (Processing, Ref FO2612231015000002, INVOICE 202612220005). Строка 109 🟡; без изменений. | r107: ПП на VDX №807 от 22.12.2026 (36 268,57 ₽ — номер из документа ПП) | 💰 22.12.2026 (📨 Молодежь · t17163 · 42 324,45 USD Сенсис, msg 72613, файл «807_22122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №807 от 22.12.2026 ИСПОЛНЕНО 22.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 36 268,57 ₽, {VO21100} «Опл аген вознагр по Поруч №11 от 22.12.2026 на сумму 36 268.57 руб., к Агентскому Договору №9414/BSPB от 20.08.26 г.», НДС не облагается. Агентское вознаграждение по Поручению №11 (42 324,45 USD, Сенсис). sent_rubles_vdx = 36 268,57 (VDX), заявки нет — 🔵. | 🔗 2026-12-24 (Scream: «Сенсис, поручение №11 (42 324,45 USD): ПП 806 (тело) и ПП 807 (агентское) — одна сделка, t17163») — строки 107 объединены с этой: sum = 42324.45 USD; rubles_received = null; sent_rubles_vdx = 3499914.58 / 36268.57; цвет = 🟡 (row 108 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000517-mol-000518_2026-12-24.json.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -4574,44 +4486,19 @@
     },
     "companyProvisional": true,
     "companyVerified": false,
-    "pp_on_exchanger": "806",
+    "pp_on_exchanger": "806 / 807",
     "costSource": "operator",
     "costSourceRef": {
       "ref": "settlement 42538 USDT — таблица оператора, 2026-12-23",
       "date": "2026-12-23"
+    },
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434#27759"
     }
   },
   {
-    "row": 110,
-    "date": "2026-12-22",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": null,
-    "costFormula": null,
-    "extra": "📩 📨 Молодежь · t17163",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "PAYMENT ORDER GOODS",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000519",
-    "topicKey": "молодежь:t17163"
-  },
-  {
-    "row": 111,
+    "row": 106,
     "date": "2026-12-22",
     "sum": 10155,
     "currency": "USD",
@@ -4647,36 +4534,7 @@
     "companyVerified": false
   },
   {
-    "row": 112,
-    "date": "2026-12-22",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": null,
-    "costFormula": null,
-    "extra": "📩 📨 Молодежь · t16967",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "invoice Issued",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000521",
-    "topicKey": "молодежь:t16967"
-  },
-  {
-    "row": 113,
+    "row": 107,
     "date": "2026-12-22",
     "sum": 5123.73,
     "currency": "USD",
@@ -4712,10 +4570,14 @@
     "companyVerified": false,
     "pp_on_exchanger": "46 / 47 / 44",
     "invoiceId": "20261690",
-    "invoiceFile": "VAL-SERV05INV_FINAL_INV_19---3dd01b77-5f3b-4ba8-9ed8-e7a8676dbde2.pdf"
+    "invoiceFile": "VAL-SERV05INV_FINAL_INV_19---3dd01b77-5f3b-4ba8-9ed8-e7a8676dbde2.pdf",
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r112 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 114,
+    "row": 108,
     "date": "2026-12-22",
     "sum": 36060,
     "currency": "USD",
@@ -4749,39 +4611,14 @@
       "file": "PI-YCL20261221PQ18 10 075 USD.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434 склейка r113 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
+    }
   },
   {
-    "row": 115,
-    "date": "2026-12-22",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": null,
-    "costFormula": null,
-    "extra": "📩 📨 Молодежь · t17168",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "PAYMENT ORDER GOODS",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000525",
-    "topicKey": "молодежь:t17168"
-  },
-  {
-    "row": 116,
+    "row": 109,
     "date": "2026-12-23",
     "sum": 37230,
     "currency": "USD",
@@ -4792,12 +4629,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": 3081244.15,
+    "sent_rubles_vdx": "3081244.15 / 45251.17",
     "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 23.12.2026 (📨 Молодежь · t17376 · 37 230 USD Мосты, файл «Поручение 6.pdf») — ПОРУЧЕНИЕ № 6 от 23.12.2026 (Transfer request No 6, Приложение № 1 к Агентскому договору № Р3-19/11/2026 от 19.11.2026): Принципал ООО «ТРЕЙДМАРКЕТ» → агент Limited Liability Company «R3 Limited»; платёж 37 230 USD по инвойсу № JKIP2601 от 15.12.2026; получатель JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5 Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu); Bank of Jiangsu Co., Ltd, SWIFT BOJSCNBN, счёт 20311488000028250; назначение — контракт D3_1/0713-24-1 от 15.01.2024; курс 82,7624 → 3 081 244,15 ₽; комиссия агента 45 251,17 ₽. Ждём рубли (тело + агентское). |  | ПП на VDX №604 от 23.12.2026 (3 081 244,15 ₽ — номер из документа ПП) | ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №604 от 23.12.2026 ИСПОЛНЕНО (АО «Альфа-Банк», ДО «Добрынинский»): ООО «ТРЕЙДМАРКЕТ» (ИНН 7727477092, счёт 40702810801300058956) → Р3 ЛИМИТЕД (ИНН 9909762500, ПАО «Банк ПСБ», счёт 40807810500000015710), 3 081 244,15 ₽, {VO11200} «Предопл Дог.№ 24010255/1481/1948/2/1_D3_1/0713-24-1 от 15.01.2024 по агентскому договору № Р3-19/11/2026 от 19.11.2026 для исполнения поручений № 6 от 23.12.2026. БЕЗ НДС», НДС не облагается. Клиент оплатил обменнику напрямую (directToExchanger), rubles_received не заполняется; sent_rubles_vdx = 3 081 244,15 (VDX) — тело по поручению №6, курс 82,7624; агентское 45 251,17 ₽ ждём отдельным ПП. |  | 📄 23.12.2026 (📨 Молодежь · t17425 · 37 230 USD Трейдмаркет, файл «payment order_37230USD.docx») — PAYMENT ORDER от 23/12/2026: AMOUNT 37 230 USD; BENEFICIARY JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5, Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu, China); Bank of Jiangsu Co., Ltd (No.26 Zhonghua Road, Nanjing, China), ACCOUNT 20311488000028250, SWIFT BOJSCNBN; PAYMENT PURPOSE «Inv JKIP2601 dd 15.12.26». Сумма/получатель совпадают со строкой 116 (поручение №6, 37 230 USD). |  | 📄 23.12.2026 (📨 Молодежь · t17425 · 37 230 USD Трейдмаркет, файл «Inv (2) (1).pdf») — PROFORMA INVOICE № JKIP2601 от 15.12.2026: продавец JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5, Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu; Bank of Jiangsu Co., Ltd, счёт 20311488000028250, SWIFT BOJSCNBN) → покупатель IMPEX SOLUTIONS LIMITED (DBS Bank (Hong Kong) Limited, SWIFT DHBKHKHH, счёт 79807119597); Tricycle (V8, X3, mini, Sodium-ion battery 72V), 255 pcs, Total FOB USD 124 100,00; условие: T/T, депозит 30% предоплата, остаток до отгрузки. Оплата 37 230 USD (поручение №6) — частичная по этому инвойсу. Сумма строки 116 (37 230 USD) не меняется.",
+    "notes": "📄 23.12.2026 (📨 Молодежь · t17376 · 37 230 USD Мосты, файл «Поручение 6.pdf») — ПОРУЧЕНИЕ № 6 от 23.12.2026 (Transfer request No 6, Приложение № 1 к Агентскому договору № Р3-19/11/2026 от 19.11.2026): Принципал ООО «ТРЕЙДМАРКЕТ» → агент Limited Liability Company «R3 Limited»; платёж 37 230 USD по инвойсу № JKIP2601 от 15.12.2026; получатель JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5 Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu); Bank of Jiangsu Co., Ltd, SWIFT BOJSCNBN, счёт 20311488000028250; назначение — контракт D3_1/0713-24-1 от 15.01.2024; курс 82,7624 → 3 081 244,15 ₽; комиссия агента 45 251,17 ₽. Ждём рубли (тело + агентское). |  | ПП на VDX №604 от 23.12.2026 (3 081 244,15 ₽ — номер из документа ПП) | ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №604 от 23.12.2026 ИСПОЛНЕНО (АО «Альфа-Банк», ДО «Добрынинский»): ООО «ТРЕЙДМАРКЕТ» (ИНН 7727477092, счёт 40702810801300058956) → Р3 ЛИМИТЕД (ИНН 9909762500, ПАО «Банк ПСБ», счёт 40807810500000015710), 3 081 244,15 ₽, {VO11200} «Предопл Дог.№ 24010255/1481/1948/2/1_D3_1/0713-24-1 от 15.01.2024 по агентскому договору № Р3-19/11/2026 от 19.11.2026 для исполнения поручений № 6 от 23.12.2026. БЕЗ НДС», НДС не облагается. Клиент оплатил обменнику напрямую (directToExchanger), rubles_received не заполняется; sent_rubles_vdx = 3 081 244,15 (VDX) — тело по поручению №6, курс 82,7624; агентское 45 251,17 ₽ ждём отдельным ПП. |  | 📄 23.12.2026 (📨 Молодежь · t17425 · 37 230 USD Трейдмаркет, файл «payment order_37230USD.docx») — PAYMENT ORDER от 23/12/2026: AMOUNT 37 230 USD; BENEFICIARY JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5, Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu, China); Bank of Jiangsu Co., Ltd (No.26 Zhonghua Road, Nanjing, China), ACCOUNT 20311488000028250, SWIFT BOJSCNBN; PAYMENT PURPOSE «Inv JKIP2601 dd 15.12.26». Сумма/получатель совпадают со строкой 116 (поручение №6, 37 230 USD). |  | 📄 23.12.2026 (📨 Молодежь · t17425 · 37 230 USD Трейдмаркет, файл «Inv (2) (1).pdf») — PROFORMA INVOICE № JKIP2601 от 15.12.2026: продавец JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5, Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu; Bank of Jiangsu Co., Ltd, счёт 20311488000028250, SWIFT BOJSCNBN) → покупатель IMPEX SOLUTIONS LIMITED (DBS Bank (Hong Kong) Limited, SWIFT DHBKHKHH, счёт 79807119597); Tricycle (V8, X3, mini, Sodium-ion battery 72V), 255 pcs, Total FOB USD 124 100,00; условие: T/T, депозит 30% предоплата, остаток до отгрузки. Оплата 37 230 USD (поручение №6) — частичная по этому инвойсу. Сумма строки 116 (37 230 USD) не меняется. | r116: ПП на VDX №605 от 23.12.2026 (45 251,17 ₽ — номер из документа ПП) | ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №605 от 23.12.2026 ИСПОЛНЕНО (АО «Альфа-Банк», ДО «Добрынинский»): ООО «ТРЕЙДМАРКЕТ» (ИНН 7727477092, счёт 40702810801300058956) → Р3 ЛИМИТЕД (ИНН 9909762500, ПАО «Банк ПСБ», счёт 40807810500000015710), 45 251,17 ₽, {VO21100} «Оплата вознаграждения по агентскому договору № Р3-19/11/2026 от 19.11.2026. Без НДС». Агентское вознаграждение по Поручению №6 (37 230 USD, ТРЕЙДМАРКЕТ; тело 3 081 244,15 ₽ — строка 116). sent_rubles_vdx = 45 251,17 (VDX), заявки нет — 🔵. | 🔗 2026-12-24 (Scream: «ТРЕЙДМАРКЕТ, поручение №6 (37 230 USD): ПП 604 (тело) и ПП 605 (агентское) — одна сделка, t17425») — строки 116 объединены с этой: sum = 37230 USD; rubles_received = null; sent_rubles_vdx = 3081244.15 / 45251.17; цвет = 🔴 (row 111 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000533-mol-000527_2026-12-24.json.",
     "calc": null,
     "sumSource": {
       "source": "pp",
@@ -4807,33 +4644,10 @@
       "messageId": null
     },
     "rowId": "mol-000527",
-    "pp_on_exchanger": "604"
+    "pp_on_exchanger": "604 / 605"
   },
   {
-    "row": 117,
-    "date": "2026-12-23",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "ООО «Сенсис»",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 19234.28,
-    "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №812 от 23.12.2026 (19 234,28 ₽ — номер из документа ПП) | 💰 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «812_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №812 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 19 234,28 ₽, {VO21100} «Опл аген вознагр по Поруч №13 от 23.12.2026 на сумму 19 234.28 руб., к Агентскому Договору №9414/BSPB от 20.08.26 г.», НДС не облагается. Агентское вознаграждение по Поручению №13 (14 823,00 USD, Сенсис). sent_rubles_vdx = 19 234,28 (VDX), заявки нет — 🔵.",
-    "calc": null,
-    "sumSource": null,
-    "rowId": "mol-000528",
-    "pp_on_exchanger": "812"
-  },
-  {
-    "row": 118,
+    "row": 110,
     "date": "2026-12-23",
     "sum": 14823,
     "currency": "USD",
@@ -4844,12 +4658,12 @@
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": 1221513.03,
+    "sent_rubles_vdx": "1221513.03 / 19234.28",
     "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №811 от 23.12.2026 (1 221 513,03 ₽ — номер из документа ПП) | 💰 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «811_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №811 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 1 221 513,03 ₽, {VO11100} «Оплата за товар по Пор №13 от 23.12.26 к Аг Дог №9414/BSPB от 20.08.2026 г., Contract №SGTT-SS/2023/CNY/BSP от 14.08.23 Invoice №C2026122303 от 23.12.26», НДС не облагается. Тело по Поручению №13 (14 823,00 USD, Сенсис). sent_rubles_vdx = 1 221 513,03 (VDX), заявки нет — 🔵. | 📄 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «13 поручение_14 823 usd-signed.pdf») — ПОРУЧЕНИЕ АГЕНТУ VDX SERVICES - FZCO № 13 от 23.12.2026 (к Агентскому договору № 9414/BSPB от 20.08.2026): Принципал ООО «Сенсис»; 14 823,00 USD; получатель ShenZhen GreenTouch Technology Co., Ltd (3/F, Building A2, Shenzhen Low-Carbon Science and Technology Industrial Park, Silicon Valley Power, Guiyue Road, Zhangge Market, Guanlan Town, Longhua District, Shenzhen 518110, China); CHINA MERCHANTS BANK H.O. SHENZHEN, счёт 7559 6458 0532 802, SWIFT CMBCCNBS; назначение — оплата по контракту № SGTT-SS/2023/CNY/BSP от 14.08.23, Invoice C2026122303 от 23.12.2026; курс 82,4066 → 1 221 513,03 ₽; вознаграждение агента 19 234,28 ₽. Сумма 14 823,00 USD (строка 118); цвет 🔵 → 🔴.",
+    "notes": "ПП на VDX №811 от 23.12.2026 (1 221 513,03 ₽ — номер из документа ПП) | 💰 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «811_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №811 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 1 221 513,03 ₽, {VO11100} «Оплата за товар по Пор №13 от 23.12.26 к Аг Дог №9414/BSPB от 20.08.2026 г., Contract №SGTT-SS/2023/CNY/BSP от 14.08.23 Invoice №C2026122303 от 23.12.26», НДС не облагается. Тело по Поручению №13 (14 823,00 USD, Сенсис). sent_rubles_vdx = 1 221 513,03 (VDX), заявки нет — 🔵. | 📄 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «13 поручение_14 823 usd-signed.pdf») — ПОРУЧЕНИЕ АГЕНТУ VDX SERVICES - FZCO № 13 от 23.12.2026 (к Агентскому договору № 9414/BSPB от 20.08.2026): Принципал ООО «Сенсис»; 14 823,00 USD; получатель ShenZhen GreenTouch Technology Co., Ltd (3/F, Building A2, Shenzhen Low-Carbon Science and Technology Industrial Park, Silicon Valley Power, Guiyue Road, Zhangge Market, Guanlan Town, Longhua District, Shenzhen 518110, China); CHINA MERCHANTS BANK H.O. SHENZHEN, счёт 7559 6458 0532 802, SWIFT CMBCCNBS; назначение — оплата по контракту № SGTT-SS/2023/CNY/BSP от 14.08.23, Invoice C2026122303 от 23.12.2026; курс 82,4066 → 1 221 513,03 ₽; вознаграждение агента 19 234,28 ₽. Сумма 14 823,00 USD (строка 118); цвет 🔵 → 🔴. | r112: ПП на VDX №812 от 23.12.2026 (19 234,28 ₽ — номер из документа ПП) | 💰 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «812_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №812 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 19 234,28 ₽, {VO21100} «Опл аген вознагр по Поруч №13 от 23.12.2026 на сумму 19 234.28 руб., к Агентскому Договору №9414/BSPB от 20.08.26 г.», НДС не облагается. Агентское вознаграждение по Поручению №13 (14 823,00 USD, Сенсис). sent_rubles_vdx = 19 234,28 (VDX), заявки нет — 🔵. | 🔗 2026-12-24 (Scream: «Сенсис, поручение №13 (14 823 USD): ПП 811 (тело) и ПП 812 (агентское) — одна сделка, t17368») — строки 112 объединены с этой: sum = 14823 USD; rubles_received = null; sent_rubles_vdx = 1221513.03 / 19234.28; цвет = 🔴 (row 113 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000528-mol-000529_2026-12-24.json.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4859,10 +4673,10 @@
       "messageId": null
     },
     "rowId": "mol-000529",
-    "pp_on_exchanger": "811"
+    "pp_on_exchanger": "811 / 812"
   },
   {
-    "row": 119,
+    "row": 111,
     "date": "2026-12-23",
     "sum": 20000,
     "currency": "USD",
@@ -4904,7 +4718,7 @@
     "companyVerified": false
   },
   {
-    "row": 120,
+    "row": 112,
     "date": "2026-12-23",
     "sum": 21030,
     "currency": "USD",
@@ -4941,67 +4755,7 @@
     "pp_on_exchanger": "733"
   },
   {
-    "row": 121,
-    "date": "2026-12-23",
-    "sum": 109555,
-    "currency": "USD",
-    "company": "Lok KEE",
-    "color": "FFFFFFFF",
-    "clientName": "Имэксипрофи",
-    "costFormula": null,
-    "extra": "📩 📨 Молодежь · t15913",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 23.12.2026 (📨 Молодежь · t15913 · 109 555,00 USD Имэкспрофи/Транзит) — PAYMENT ORDER от 23.12.2026: 109 555,00 USD, получатель Galileo Digital LLC (206 Stone Brook Way, South Lebanon, OH 45065-8705); JP Morgan Chase, 270 Park Avenue, NY, счёт 122 172 361, SWIFT CHASUS33; назначение «Payment for invoice 1289 dated 09/30/2026». | 📄 23.12.2026 (файл «INVOICE_1289_from_Galileo Digital LLC-2-for payment.xlsx») — INVOICE № 1289 от 30.09.2026: Galileo Digital LLC → BILL TO / SHIP TO LOK KEE TRADING LIMITED (3F, Workington Tower, 78 Bonham Strand, Sheung Wan, Hong Kong); ScanStation Modular SSM100 54 301,00; 35mm Gate SSM102 22 733,00; 16/S16mm Gate SSM108 22 733,00; Optical Sound/KeyKode Reader SS126 11 366,00; Internal RAID-6 16TB LG112 2 556,00; 10Gb NIC LG124 866,00; Discount −5 000,00; Total  555,00; Terms 30% Deposit, 70% due 10 days prior to shipment, due 10/10/2026. Компания Lok KEE (BILL TO); цвет 🔵 → 🔴 → ⬜. | ⚠️ Уточнение к записи выше (INVOICE 1289): Total USD 109 555,00.",
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "PAYMENT ORDER 23.12.2026; INVOICE 1289 от 30.09.2026",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000532",
-    "topicKey": "молодежь:t15913",
-    "companySource": {
-      "source": "invoice",
-      "date": "2026-09-30",
-      "ref": "INVOICE 1289 из Galileo Digital LLC от 30.09.2026",
-      "file": "INVOICE_1289_from_Galileo Digital LLC-2-for payment.xlsx"
-    },
-    "companyProvisional": true,
-    "companyVerified": false
-  },
-  {
-    "row": 122,
-    "date": "2026-12-23",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "ТРЕЙДМАРКЕТ",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 45251.17,
-    "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №605 от 23.12.2026 (45 251,17 ₽ — номер из документа ПП) | ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №605 от 23.12.2026 ИСПОЛНЕНО (АО «Альфа-Банк», ДО «Добрынинский»): ООО «ТРЕЙДМАРКЕТ» (ИНН 7727477092, счёт 40702810801300058956) → Р3 ЛИМИТЕД (ИНН 9909762500, ПАО «Банк ПСБ», счёт 40807810500000015710), 45 251,17 ₽, {VO21100} «Оплата вознаграждения по агентскому договору № Р3-19/11/2026 от 19.11.2026. Без НДС». Агентское вознаграждение по Поручению №6 (37 230 USD, ТРЕЙДМАРКЕТ; тело 3 081 244,15 ₽ — строка 116). sent_rubles_vdx = 45 251,17 (VDX), заявки нет — 🔵.",
-    "calc": null,
-    "sumSource": null,
-    "rowId": "mol-000533",
-    "pp_on_exchanger": "605"
-  },
-  {
-    "row": 123,
+    "row": 113,
     "date": "2026-12-23",
     "sum": null,
     "currency": null,
@@ -5035,36 +4789,7 @@
     "rowId": "mol-000534"
   },
   {
-    "row": 124,
-    "date": "2026-12-23",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": null,
-    "costFormula": null,
-    "extra": "📩 📨 Молодежь · t17425",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "PAYMENT ORDER Inv JKIP2601 dd 15.12.26",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000535",
-    "topicKey": "молодежь:t17425"
-  },
-  {
-    "row": 125,
+    "row": 114,
     "date": "2026-12-23",
     "sum": null,
     "currency": null,
