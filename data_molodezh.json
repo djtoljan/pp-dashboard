@@ -2738,96 +2738,6 @@
   {
     "row": 67,
     "date": "2026-12-16",
-    "sum": 6813,
-    "currency": "USD",
-    "company": "Z SOURCE",
-    "color": "FFFFFFFF",
-    "clientName": "Вилог",
-    "costFormula": "6 813,00 + 0,3% + 30 = 6 863,44",
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 584100.29,
-    "exchange_to": "VDX",
-    "vdx_rate": 83.65,
-    "received_usdt": 6975.69,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №722 от 16.12.2026 (584 100,29 ₽ — номер из документа ПП) | ООО \"ВИЛОГ\" Сч. N 40702810717350002199 → VDX, 584 100,29 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🔗 2026-12-16 (Scream: «клиент Вилог ведётся в Молодёжи; direct-create завёл строку в Main») — строка перенесена из таблицы Main (была row 73, rowId main-000752) в Molodezh (rowId mol-000470). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «rpp_722.pdf») — ПП №722 от 16.12.2026: ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 584 100,29 ₽ {VO11100} Частичная оплата за товар по инвойсу ENT-104-SHR-C2C20261215008M-1 от 16.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 85,7332). НДС не облагается. Прямой платёж Вилога на обменник. ⚠️ Ждёт распределения по заявке (тема 6 913 USD). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf») — PROFORMA INVOICE SHR-C2C20261215008M от 15.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing), Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); AC6508 Controller 2 × 712 = 1424; L-ACSSAP-128AP License 2 × 1742 = 3484; L-ACSSAP-32AP License 1 × 515 = 515; L-ACSSAP-8AP License 2 × 179 = 358; S5735-L24T4X-A1 Switch 4 × 283 = 1132; TOTAL $6,913. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. | 📄 16.12.2026 (файл «PO 6913 USD Beijing Sihuaer Technology Co., Ltd..docx») — PO: Beneficiary Beijing Sihuaer Technology Co., Ltd.; JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171; Amount 6 913 USD. Сумма строки 6 813 USD = ПП №722 (584 100,29 ₽ ÷ 85,7332) — товар по счёту …M-1; часть инвойса SHR-C2C20261215008M (6 913 USD = 6 813 товар + 100 лицензия). Компания Z SOURCE (Buyer инвойса).",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "ПП №722 от 16.12.2026 — 584100,29 / 85,7332 = 6813 USD; инвойс SHR-C2C20261215008M",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "directToExchanger": true,
-    "pp_on_exchanger": "722",
-    "directPpKey": "722|2026-12-16|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710",
-    "directPayer": "ООО \"ВИЛОГ\" Сч. N 40702810717350002199",
-    "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000470",
-    "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "SHR-C2C20261215008M",
-      "file": "6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
-    },
-    "companyProvisional": true,
-    "companyVerified": false,
-    "vdxRateSource": {
-      "kind": "scream-order",
-      "ref": "telegram:7206154434 склейка r70 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
-  },
-  {
-    "row": 68,
-    "date": "2026-12-16",
-    "sum": 100,
-    "currency": "USD",
-    "company": "Z SOURCE",
-    "color": "FFFFFFFF",
-    "clientName": "Вилог",
-    "costFormula": "100,00 + 0,3% + 30 = 130,30",
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": 8573.32,
-    "exchange_to": "VDX",
-    "vdx_rate": 83.65,
-    "received_usdt": 102.39,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №721 от 16.12.2026 (8 573,32 ₽ — номер из документа ПП) | ООО \"ВИЛОГ\" Сч. N 40702810717350002199 → VDX, 8 573,32 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🔗 2026-12-16 (Scream: «клиент Вилог ведётся в Молодёжи; direct-create ошибочно завёл строку в Main») — строка перенесена из таблицы Main (была row 73, rowId main-000751) в Molodezh (rowId mol-000469). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «rpp_721.pdf») — ПП №721 от 16.12.2026: ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 8 573,32 ₽ {VO21100} Оплата за лицензию по инвойсу ENT-104-SHR-C2C20261215008M-2 от 16.12.2026, по курсу 85,7332, договор NZDLWL120525-A-USD от 12.05.2025, НДС не облагается. Прямой платёж Вилога на обменник. ⚠️ Ждёт распределения по заявке (тема 6 913 USD). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf») — PROFORMA INVOICE SHR-C2C20261215008M от 15.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing), Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); TOTAL $6,913. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. | 📄 16.12.2026 (файл «PO 6913 USD Beijing Sihuaer Technology Co., Ltd..docx») — PO: Amount 6 913 USD, Beneficiary Beijing Sihuaer Technology Co., Ltd., JPMorgan Chase Bank N.A., Hong Kong Branch, счёт 200000001138171. Сумма строки 100 USD = ПП №721 (8 573,32 ₽ ÷ 85,7332) — лицензия по счёту …M-2; часть инвойса SHR-C2C20261215008M (6 913 USD = 6 813 товар + 100 лицензия). Компания Z SOURCE (Buyer инвойса).",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "ПП №721 от 16.12.2026 — 8573,32 / 85,7332 = 100 USD; инвойс SHR-C2C20261215008M",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "directToExchanger": true,
-    "pp_on_exchanger": "721",
-    "directPpKey": "721|2026-12-16|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710",
-    "directPayer": "ООО \"ВИЛОГ\" Сч. N 40702810717350002199",
-    "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000469",
-    "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "SHR-C2C20261215008M",
-      "file": "6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf"
-    },
-    "companyProvisional": true,
-    "companyVerified": false,
-    "vdxRateSource": {
-      "kind": "scream-order",
-      "ref": "telegram:7206154434 склейка r71 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
-  },
-  {
-    "row": 69,
-    "date": "2026-12-16",
     "sum": 10452.56,
     "currency": "USD",
     "company": "Z SOURCE",
@@ -2862,7 +2772,7 @@
     "companyVerified": false
   },
   {
-    "row": 70,
+    "row": 68,
     "date": "2026-12-16",
     "sum": 23052.07,
     "currency": "USD",
@@ -2909,7 +2819,7 @@
     }
   },
   {
-    "row": 71,
+    "row": 69,
     "date": "2026-12-16",
     "sum": 95233.85,
     "currency": "USD",
@@ -2950,7 +2860,7 @@
     }
   },
   {
-    "row": 72,
+    "row": 70,
     "date": "2026-12-16",
     "sum": 12000,
     "currency": "USD",
@@ -2991,7 +2901,7 @@
     }
   },
   {
-    "row": 73,
+    "row": 71,
     "date": "2026-12-16",
     "sum": 3163.3,
     "currency": "USD",
@@ -3041,7 +2951,7 @@
     }
   },
   {
-    "row": 74,
+    "row": 72,
     "date": "2026-12-16",
     "sum": 26500,
     "currency": "USD",
@@ -3083,7 +2993,7 @@
     "companyVerified": false
   },
   {
-    "row": 75,
+    "row": 73,
     "date": "2026-12-16",
     "sum": 222862,
     "currency": "CNY",
@@ -3128,44 +3038,7 @@
     }
   },
   {
-    "row": 76,
-    "date": "2026-12-17",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": "АБИПА КАСТОМС (Молодёжь)",
-    "costFormula": null,
-    "extra": null,
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": "1007459.87 / 49496.81",
-    "exchange_to": "VDX",
-    "vdx_rate": "83.65 / 83.65",
-    "received_usdt": "12031.71 / 591.12",
-    "sent_usdt": null,
-    "notes": "ПП на VDX №205 от 17.12.2026 (49 496,81 ₽ — номер из документа ПП) | ООО \"АБИПА КАСТОМС\" → VDX, 49 496,81 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | r79: ПП на VDX №204 от 17.12.2026 (1 007 459,87 ₽ — номер из документа ПП) | ООО \"АБИПА КАСТОМС\" → VDX, 1 007 459,87 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🔗 2026-12-18 (Scream: «Scream: АБИПА КАСТОМС ПП 204/205 — одна сделка») — строки 79 объединены с этой: sum = null null; rubles_received = null; sent_rubles_vdx = 1007459.87 / 49496.81; цвет = 🔵 (row 78 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000473-mol-000474_2026-12-18.json.",
-    "calc": null,
-    "sumSource": {
-      "source": "pp",
-      "ref": "205",
-      "file": "input-ПП_комиссия---ab669e1b-5d48-4cf6-a8a8-221204c0279b.pdf",
-      "date": "2026-12-17",
-      "messageId": null
-    },
-    "directToExchanger": true,
-    "pp_on_exchanger": "204 / 205",
-    "directPpKey": "205|2026-12-17|ооо \"абипа кастомс\"|40807810500000015710",
-    "directPayer": "ООО \"АБИПА КАСТОМС\"",
-    "directPayeeAccount": "40807810500000015710",
-    "rowId": "mol-000473",
-    "vdxRateSource": {
-      "kind": "scream-order",
-      "ref": "telegram:7206154434#26513"
-    }
-  },
-  {
-    "row": 77,
+    "row": 74,
     "date": "2026-12-17",
     "sum": 40757.5,
     "currency": "USD",
@@ -3212,7 +3085,7 @@
     }
   },
   {
-    "row": 78,
+    "row": 75,
     "date": "2026-12-17",
     "sum": 40965,
     "currency": "USD",
@@ -3259,7 +3132,7 @@
     }
   },
   {
-    "row": 79,
+    "row": 76,
     "date": "2026-12-17",
     "sum": 259572,
     "currency": "CNY",
@@ -3300,7 +3173,7 @@
     }
   },
   {
-    "row": 80,
+    "row": 77,
     "date": "2026-12-17",
     "sum": 32471.08,
     "currency": "USD",
@@ -3347,7 +3220,7 @@
     }
   },
   {
-    "row": 81,
+    "row": 78,
     "date": "2026-12-17",
     "sum": 25923.62,
     "currency": "USD",
@@ -3406,7 +3279,7 @@
     "topicKey": "молодежь:t16828"
   },
   {
-    "row": 82,
+    "row": 79,
     "date": "2026-12-17",
     "sum": null,
     "currency": null,
@@ -3434,7 +3307,7 @@
     }
   },
   {
-    "row": 83,
+    "row": 80,
     "date": "2026-12-17",
     "sum": 6900,
     "currency": "USD",
@@ -3479,23 +3352,23 @@
     }
   },
   {
-    "row": 84,
+    "row": 81,
     "date": "2026-12-17",
     "sum": 9617,
     "currency": "USD",
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "9 617,00 + 0,3% + 30 = 9 675,85",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
+    "sent_rubles_vdx": "584100.29 / 8573.32",
+    "exchange_to": "VDX",
+    "vdx_rate": "83.65 / 83.65",
+    "received_usdt": "6975.69 / 102.39",
     "sent_usdt": null,
-    "notes": "📄 17.12.2026 (📨 Молодежь · t16834 · 9 617,00 USD Вилог, файл «PO 9617 USD HyperStor Tech Limited (1).docx») — PO (платёжные реквизиты): 9 617,00 USD; Beneficiary HyperStor Tech Limited (Rm18, 27/F Ho King CommCtr 2-16 Fayuen St Mongkok Kln, HK); The Bank of East Asia, Limited, SWIFT BEASHKHH, счёт 015-273-68034112. | 📄 17.12.2026 (файл «9617 USD INVOICE HyperStor Tech Limited (2) (1).pdf») — PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026: Seller HyperStor Tech Limited → Buyer IMEXS INTERLOGISTICS LIMITED; Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт.; Total $9 617,00. Покупатель IMEXS INTERLOGISTICS LIMITED в справочнике компаний отсутствует — компания не ставится, 🔴; вопрос Scream отправлен. | 📄 22.12.2026 (📨 Молодежь · t16834 · 9 617,00 USD Вилог, msg 72644, файл «9617 USD INVOICE HyperStor Tech Limited (3).pdf») — новая версия PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026: HyperStor Tech Limited → Buyer Z SOURCE LIMITED (ранее в версии (2) Buyer IMEXS INTERLOGISTICS LIMITED); Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт × $163,00 = $9 617,00. Компания строки изменена на Z SOURCE (companySource=invoice, версия 3). | 📄 23.12.2026 (📨 BAXS - Zsource PAYMENTS · t5): ORDER — Payer Z SOURCE LIMITED → Beneficiary HyperStor Tech Limited, 9 617,00 USD, Remarks «PAYMENT FOR INVOICE YX04J261216-180»; The Bank of East Asia, Limited (HK), SWIFT BEASHKHH, счёт 015-273-68034112. Совпадает с PI YX04J261216-180. | 📄 23.12.2026 (📨 BAXS - Zsource PAYMENTS · t5, файл «Invoice YX04J261216-180 HyperStor 9617.00 USD.pdf») — PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026 с печатью/подписью Jasmine Wong: HyperStor Tech Limited → Buyer Z SOURCE LIMITED, Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт × 163,00 USD = 9 617,00 USD. Содержимое совпадает с версией (3).",
+    "notes": "📄 17.12.2026 (📨 Молодежь · t16834 · 9 617,00 USD Вилог, файл «PO 9617 USD HyperStor Tech Limited (1).docx») — PO (платёжные реквизиты): 9 617,00 USD; Beneficiary HyperStor Tech Limited (Rm18, 27/F Ho King CommCtr 2-16 Fayuen St Mongkok Kln, HK); The Bank of East Asia, Limited, SWIFT BEASHKHH, счёт 015-273-68034112. | 📄 17.12.2026 (файл «9617 USD INVOICE HyperStor Tech Limited (2) (1).pdf») — PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026: Seller HyperStor Tech Limited → Buyer IMEXS INTERLOGISTICS LIMITED; Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт.; Total $9 617,00. Покупатель IMEXS INTERLOGISTICS LIMITED в справочнике компаний отсутствует — компания не ставится, 🔴; вопрос Scream отправлен. | 📄 22.12.2026 (📨 Молодежь · t16834 · 9 617,00 USD Вилог, msg 72644, файл «9617 USD INVOICE HyperStor Tech Limited (3).pdf») — новая версия PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026: HyperStor Tech Limited → Buyer Z SOURCE LIMITED (ранее в версии (2) Buyer IMEXS INTERLOGISTICS LIMITED); Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт × $163,00 = $9 617,00. Компания строки изменена на Z SOURCE (companySource=invoice, версия 3). | 📄 23.12.2026 (📨 BAXS - Zsource PAYMENTS · t5): ORDER — Payer Z SOURCE LIMITED → Beneficiary HyperStor Tech Limited, 9 617,00 USD, Remarks «PAYMENT FOR INVOICE YX04J261216-180»; The Bank of East Asia, Limited (HK), SWIFT BEASHKHH, счёт 015-273-68034112. Совпадает с PI YX04J261216-180. | 📄 23.12.2026 (📨 BAXS - Zsource PAYMENTS · t5, файл «Invoice YX04J261216-180 HyperStor 9617.00 USD.pdf») — PROFORMA INVOICE PI YX04J261216-180 от 16.12.2026 с печатью/подписью Jasmine Wong: HyperStor Tech Limited → Buyer Z SOURCE LIMITED, Dell 32GB PC4-21300 DDR4-2666MHz 2Rx4 ECC Memory 370-ADNF, 59 шт × 163,00 USD = 9 617,00 USD. Содержимое совпадает с версией (3). | r68: ПП на VDX №721 от 16.12.2026 (8 573,32 ₽ — номер из документа ПП) | ООО \"ВИЛОГ\" Сч. N 40702810717350002199 → VDX, 8 573,32 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🔗 2026-12-16 (Scream: «клиент Вилог ведётся в Молодёжи; direct-create ошибочно завёл строку в Main») — строка перенесена из таблицы Main (была row 73, rowId main-000751) в Molodezh (rowId mol-000469). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «rpp_721.pdf») — ПП №721 от 16.12.2026: ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 8 573,32 ₽ {VO21100} Оплата за лицензию по инвойсу ENT-104-SHR-C2C20261215008M-2 от 16.12.2026, по курсу 85,7332, договор NZDLWL120525-A-USD от 12.05.2025, НДС не облагается. Прямой платёж Вилога на обменник. ⚠️ Ждёт распределения по заявке (тема 6 913 USD). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf») — PROFORMA INVOICE SHR-C2C20261215008M от 15.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing), Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); TOTAL $6,913. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. | 📄 16.12.2026 (файл «PO 6913 USD Beijing Sihuaer Technology Co., Ltd..docx») — PO: Amount 6 913 USD, Beneficiary Beijing Sihuaer Technology Co., Ltd., JPMorgan Chase Bank N.A., Hong Kong Branch, счёт 200000001138171. Сумма строки 100 USD = ПП №721 (8 573,32 ₽ ÷ 85,7332) — лицензия по счёту …M-2; часть инвойса SHR-C2C20261215008M (6 913 USD = 6 813 товар + 100 лицензия). Компания Z SOURCE (Buyer инвойса). | r67: ПП на VDX №722 от 16.12.2026 (584 100,29 ₽ — номер из документа ПП) | ООО \"ВИЛОГ\" Сч. N 40702810717350002199 → VDX, 584 100,29 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🔗 2026-12-16 (Scream: «клиент Вилог ведётся в Молодёжи; direct-create завёл строку в Main») — строка перенесена из таблицы Main (была row 73, rowId main-000752) в Molodezh (rowId mol-000470). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «rpp_722.pdf») — ПП №722 от 16.12.2026: ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 584 100,29 ₽ {VO11100} Частичная оплата за товар по инвойсу ENT-104-SHR-C2C20261215008M-1 от 16.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 85,7332). НДС не облагается. Прямой платёж Вилога на обменник. ⚠️ Ждёт распределения по заявке (тема 6 913 USD). | | 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «6913 USD INVOICE Beijing Sihuaer Technology Co., Ltd. (1).pdf») — PROFORMA INVOICE SHR-C2C20261215008M от 15.12.2026: Seller Beijing Sihuaer Technology Co., Ltd. (Room 805, Unit 2, 8th Floor, Building #8, Courtyard 1, Beiqing Road, Changping District, Beijing), Buyer Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui, KL); AC6508 Controller 2 × 712 = 1424; L-ACSSAP-128AP License 2 × 1742 = 3484; L-ACSSAP-32AP License 1 × 515 = 515; L-ACSSAP-8AP License 2 × 179 = 358; S5735-L24T4X-A1 Switch 4 × 283 = 1132; TOTAL $6,913. Банк: JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171. | 📄 16.12.2026 (файл «PO 6913 USD Beijing Sihuaer Technology Co., Ltd..docx») — PO: Beneficiary Beijing Sihuaer Technology Co., Ltd.; JPMorgan Chase Bank N.A., Hong Kong Branch, SWIFT CHASHKHH, счёт 200000001138171; Amount 6 913 USD. Сумма строки 6 813 USD = ПП №722 (584 100,29 ₽ ÷ 85,7332) — товар по счёту …M-1; часть инвойса SHR-C2C20261215008M (6 913 USD = 6 813 товар + 100 лицензия). Компания Z SOURCE (Buyer инвойса). | 🔗 2026-12-24 (Scream: «Вилог: одна сделка 9617 USD (PI YX04J261216-180 HyperStor) - рубли по ПП 721 (100 USD) и ПП 722 (6813 USD)») — строки 68, 67 объединены с этой: sum = 9617 USD; rubles_received = null; sent_rubles_vdx = 584100.29 / 8573.32; цвет = ⬜ (row 68 (удаляемая), понижение запрещено). Доказательства прежних строк: r68 (⬜): 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «rpp_721.pdf») — ПП №721 от 16.12.2026: ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 8 573,32 ₽ {VO21100} Оплата за лицензию по инвойсу ENT-104-SHR-C2C20261215 | r67 (⬜): 📄 16.12.2026 (📨 Молодежь · t16691 · 6 913 USD welog, файл «rpp_722.pdf») — ПП №722 от 16.12.2026: ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 584 100,29 ₽ {VO11100} Частичная оплата за товар по инвойсу ENT-104-SHR-C2. Полные notes прежних строк — в Molodezh.removed-rows_mol-000469-mol-000470-mol-000487_2026-12-24.json.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -3512,10 +3385,16 @@
       "file": "9617 USD INVOICE HyperStor Tech Limited (3).pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434#27790"
+    },
+    "directToExchanger": true,
+    "pp_on_exchanger": "722 / 721"
   },
   {
-    "row": 85,
+    "row": 82,
     "date": "2026-12-17",
     "sum": 6523.4,
     "currency": "USD",
@@ -3556,7 +3435,7 @@
     }
   },
   {
-    "row": 86,
+    "row": 83,
     "date": "2026-12-17",
     "sum": 11833,
     "currency": "USD",
@@ -3597,7 +3476,7 @@
     }
   },
   {
-    "row": 87,
+    "row": 84,
     "date": "2026-12-17",
     "sum": 5130,
     "currency": "USD",
@@ -3638,7 +3517,7 @@
     }
   },
   {
-    "row": 88,
+    "row": 85,
     "date": "2026-12-17",
     "sum": 4928,
     "currency": "USD",
@@ -3685,7 +3564,7 @@
     }
   },
   {
-    "row": 89,
+    "row": 86,
     "date": "2026-12-18",
     "sum": 544000,
     "currency": "USD",
@@ -3718,7 +3597,7 @@
     }
   },
   {
-    "row": 90,
+    "row": 87,
     "date": "2026-12-18",
     "sum": 23792.31,
     "currency": "USD",
@@ -3777,7 +3656,7 @@
     ]
   },
   {
-    "row": 91,
+    "row": 88,
     "date": "2026-12-18",
     "sum": 13967,
     "currency": "USD",
@@ -3836,7 +3715,7 @@
     ]
   },
   {
-    "row": 92,
+    "row": 89,
     "date": "2026-12-18",
     "sum": 29425,
     "currency": "USD",
@@ -3878,7 +3757,7 @@
     "companyVerified": false
   },
   {
-    "row": 93,
+    "row": 90,
     "date": "2026-12-18",
     "sum": 44993.71,
     "currency": "USD",
@@ -3924,7 +3803,7 @@
     "topicKey": "молодежь:t16955"
   },
   {
-    "row": 94,
+    "row": 91,
     "date": "2026-12-18",
     "sum": 104000,
     "currency": "EUR",
@@ -3977,7 +3856,7 @@
     ]
   },
   {
-    "row": 95,
+    "row": 92,
     "date": "2026-12-18",
     "sum": 120706.06,
     "currency": "EUR",
@@ -4018,7 +3897,7 @@
     }
   },
   {
-    "row": 96,
+    "row": 93,
     "date": "2026-12-18",
     "sum": 92592.59,
     "currency": "EUR",
@@ -4054,7 +3933,7 @@
     "companyVerified": false
   },
   {
-    "row": 97,
+    "row": 94,
     "date": "2026-12-18",
     "sum": 89814.81,
     "currency": "EUR",
@@ -4107,7 +3986,7 @@
     ]
   },
   {
-    "row": 98,
+    "row": 95,
     "date": "2026-12-19",
     "sum": 12883,
     "currency": "USD",
@@ -4149,7 +4028,7 @@
     }
   },
   {
-    "row": 99,
+    "row": 96,
     "date": "2026-12-19",
     "sum": 11194.72,
     "currency": "EUR",
@@ -4160,12 +4039,12 @@
     "extra": "📩 📨 Молодежь · t16740",
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
+    "sent_rubles_vdx": "1007459.87 / 49496.81",
+    "exchange_to": "VDX",
+    "vdx_rate": "83.65 / 83.65",
+    "received_usdt": "12031.71 / 591.12",
     "sent_usdt": 12203,
-    "notes": "📄 19.12.2026 (📨 Молодежь · t16740 · 11 194,72 EUR Абипа, файлы «R9048,26 proforma 17,12,2026.pdf» + «payment order 3.docx») — PROFORMA INVOICE No R9048/26 от 17.12.2026: SELLER DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI. (YESILBAYIR MAH. YAPI CAD. NO:20 IC KAPI NO:1 ARNAVUTKOY, ISTANBUL, TÜRKIYE; IS BANKASI A.S., SWIFT ISBKTRISXXX, IBAN TR17 0006 4000 0021 2240 4299 41) → THE BUYER: Z SOURCE LIMITED (RM 509 5/F THE CLOUD 111 TUNG CHAU STREET TAI KOK TSUI KL HONG KONG). Предоплата за товар (spare parts) по Спецификации №2 от 16.12.2026 к контракту № AC-10-2026-160 от 26.10.2026. Итого 11 194,72 EUR, 100% prepayment, EXW Albollote, Spain. PAYMENT ORDER от 17.12.2026: Amount 11 194,72 EUR, beneficiary DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI., PAYMENT PURPOSE «For goods, PI No R9048/26 dd 17.12.2026, Contract № AC-10-2026-160 dd 26.10.2026». Тип 4 (Заявка: проформа + ордер) → ⬜, компания Z SOURCE (buyer из инвойса). | 💸 14.11.2026 (payout-link): факт выплаты — txid 7110dda5dbba024183489eb0f228144441683a07a0ff5ed0b37492d7f581c7bb = 12203.00 USDT (costSource = payout); расчёт себестоимости не изменялся. |  | 💳 21.12.2026 (📨 Молодежь · t16740 · 11 194,72 EUR Абипа, файл «91_11,194_72EUR_DIGISAT_TEKNOLOJILERI_PAZARLAMA_IHRACAT_ITHALAT_.pdf») — Transfer Receipt: Payer Z SOURCE LIMITED → DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI. (IS BANKASI A.S., Turkey, счёт TR17 0006 4000 0021 2240 4299 41, SWIFT ISBKTRISXXX); Transaction Amount 11 194,72 EUR; Reference FO2612210955000002; Status Processing; Transaction Date 2026-12-21; Remarks «For goods, PI No R9048/26 dd 17.12.2026, Contract No AC-10-2026-160 dd 26.10.2026». Статус Processing — не исполнение → ⬜→🟡, ждём EXECUTED. | 🏦 22.12.2026 (📨 BAXS - Zsource PAYMENTS t7, [Payment Receipt] Order No Z SOURCE-21122601, файл «DIGISAT_TEKNOLOJILERI_PAZARLAMA_IHRACAT_ITHALAT_LTD_STI_11194.pdf») — Transfer Receipt: Payer Z SOURCE LIMITED → DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI. (IS BANKASI A.S., Турция, счёт TR17 0006 4000 0021 2240 4299 41, SWIFT ISBKTRISXXX); 11 194,72 EUR; Ref FO2612210955000002; Status Processing; 2026-12-21; Remarks «For goods, PI No R9048/26 dd 17.12.2026, Contract No AC-10-2026-160 dd 26.10.2026». Статус Processing — цвет 🟡 не меняю. | 🏦 22.12.2026 (📨 BAXS - Zsource PAYMENTS t7, [Receipt Update] Order No Z SOURCE-21122601) — обновлённый Transfer Receipt FO2612210955000002: Transaction Status Completed (ранее Processing), 11 194,72 EUR, 2026-12-21, Remarks «For goods, PI No R9048/26 dd 17.12.2026, Contract No AC-10-2026-160 dd 26.10.2026». Executed → 🟡→🟢.",
+    "notes": "📄 19.12.2026 (📨 Молодежь · t16740 · 11 194,72 EUR Абипа, файлы «R9048,26 proforma 17,12,2026.pdf» + «payment order 3.docx») — PROFORMA INVOICE No R9048/26 от 17.12.2026: SELLER DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI. (YESILBAYIR MAH. YAPI CAD. NO:20 IC KAPI NO:1 ARNAVUTKOY, ISTANBUL, TÜRKIYE; IS BANKASI A.S., SWIFT ISBKTRISXXX, IBAN TR17 0006 4000 0021 2240 4299 41) → THE BUYER: Z SOURCE LIMITED (RM 509 5/F THE CLOUD 111 TUNG CHAU STREET TAI KOK TSUI KL HONG KONG). Предоплата за товар (spare parts) по Спецификации №2 от 16.12.2026 к контракту № AC-10-2026-160 от 26.10.2026. Итого 11 194,72 EUR, 100% prepayment, EXW Albollote, Spain. PAYMENT ORDER от 17.12.2026: Amount 11 194,72 EUR, beneficiary DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI., PAYMENT PURPOSE «For goods, PI No R9048/26 dd 17.12.2026, Contract № AC-10-2026-160 dd 26.10.2026». Тип 4 (Заявка: проформа + ордер) → ⬜, компания Z SOURCE (buyer из инвойса). | 💸 14.11.2026 (payout-link): факт выплаты — txid 7110dda5dbba024183489eb0f228144441683a07a0ff5ed0b37492d7f581c7bb = 12203.00 USDT (costSource = payout); расчёт себестоимости не изменялся. |  | 💳 21.12.2026 (📨 Молодежь · t16740 · 11 194,72 EUR Абипа, файл «91_11,194_72EUR_DIGISAT_TEKNOLOJILERI_PAZARLAMA_IHRACAT_ITHALAT_.pdf») — Transfer Receipt: Payer Z SOURCE LIMITED → DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI. (IS BANKASI A.S., Turkey, счёт TR17 0006 4000 0021 2240 4299 41, SWIFT ISBKTRISXXX); Transaction Amount 11 194,72 EUR; Reference FO2612210955000002; Status Processing; Transaction Date 2026-12-21; Remarks «For goods, PI No R9048/26 dd 17.12.2026, Contract No AC-10-2026-160 dd 26.10.2026». Статус Processing — не исполнение → ⬜→🟡, ждём EXECUTED. | 🏦 22.12.2026 (📨 BAXS - Zsource PAYMENTS t7, [Payment Receipt] Order No Z SOURCE-21122601, файл «DIGISAT_TEKNOLOJILERI_PAZARLAMA_IHRACAT_ITHALAT_LTD_STI_11194.pdf») — Transfer Receipt: Payer Z SOURCE LIMITED → DIGISAT TEKNOLOJILERI PAZARLAMA IHRACAT ITHALAT LTD. STI. (IS BANKASI A.S., Турция, счёт TR17 0006 4000 0021 2240 4299 41, SWIFT ISBKTRISXXX); 11 194,72 EUR; Ref FO2612210955000002; Status Processing; 2026-12-21; Remarks «For goods, PI No R9048/26 dd 17.12.2026, Contract No AC-10-2026-160 dd 26.10.2026». Статус Processing — цвет 🟡 не меняю. | 🏦 22.12.2026 (📨 BAXS - Zsource PAYMENTS t7, [Receipt Update] Order No Z SOURCE-21122601) — обновлённый Transfer Receipt FO2612210955000002: Transaction Status Completed (ранее Processing), 11 194,72 EUR, 2026-12-21, Remarks «For goods, PI No R9048/26 dd 17.12.2026, Contract No AC-10-2026-160 dd 26.10.2026». Executed → 🟡→🟢. | r76: ПП на VDX №205 от 17.12.2026 (49 496,81 ₽ — номер из документа ПП) | ООО \"АБИПА КАСТОМС\" → VDX, 49 496,81 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | r79: ПП на VDX №204 от 17.12.2026 (1 007 459,87 ₽ — номер из документа ПП) | ООО \"АБИПА КАСТОМС\" → VDX, 1 007 459,87 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 🔗 2026-12-18 (Scream: «Scream: АБИПА КАСТОМС ПП 204/205 — одна сделка») — строки 79 объединены с этой: sum = null null; rubles_received = null; sent_rubles_vdx = 1007459.87 / 49496.81; цвет = 🔵 (row 78 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000473-mol-000474_2026-12-18.json. | 🔗 2026-12-24 (Scream: «АБИПА КАСТОМС: одна сделка - ПП 204/205 (тело+агентское) + 11194,72 EUR (PI R9048/26, DIGISAT, Z SOURCE) + приходы USDT + расчёт BAXS + выплата 12203 USDT») — строки 76 объединены с этой: sum = 11194.72 EUR; rubles_received = null; sent_rubles_vdx = 1007459.87 / 49496.81; цвет = 🟢 (row 99 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000473-mol-000506_2026-12-24.json.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4200,10 +4079,20 @@
         "amount": 12203,
         "rowId": "mol-000506"
       }
-    ]
+    ],
+    "vdxRateSource": {
+      "kind": "scream-order",
+      "ref": "telegram:7206154434#27790"
+    },
+    "directToExchanger": true,
+    "pp_on_exchanger": "204 / 205",
+    "received_usdtSource": {
+      "source": "merge",
+      "ref": "приход USDT перенесён из r76 при склейке (Scream)"
+    }
   },
   {
-    "row": 100,
+    "row": 97,
     "date": "2026-12-21",
     "sum": 19120,
     "currency": "USD",
@@ -4269,7 +4158,7 @@
     }
   },
   {
-    "row": 101,
+    "row": 98,
     "date": "2026-12-21",
     "sum": 3224,
     "currency": "USD",
@@ -4311,7 +4200,7 @@
     }
   },
   {
-    "row": 102,
+    "row": 99,
     "date": "2026-12-21",
     "sum": 49881.01,
     "currency": "USD",
@@ -4351,7 +4240,7 @@
     }
   },
   {
-    "row": 103,
+    "row": 100,
     "date": "2026-12-21",
     "sum": 13037.45,
     "currency": "USD",
@@ -4399,7 +4288,7 @@
     }
   },
   {
-    "row": 104,
+    "row": 101,
     "date": "2026-12-22",
     "sum": 92592.59,
     "currency": "EUR",
@@ -4452,7 +4341,7 @@
     ]
   },
   {
-    "row": 105,
+    "row": 102,
     "date": "2026-12-22",
     "sum": 42324.45,
     "currency": "USD",
@@ -4498,7 +4387,7 @@
     }
   },
   {
-    "row": 106,
+    "row": 103,
     "date": "2026-12-22",
     "sum": 10155,
     "currency": "USD",
@@ -4534,7 +4423,7 @@
     "companyVerified": false
   },
   {
-    "row": 107,
+    "row": 104,
     "date": "2026-12-22",
     "sum": 5123.73,
     "currency": "USD",
@@ -4577,7 +4466,7 @@
     }
   },
   {
-    "row": 108,
+    "row": 105,
     "date": "2026-12-22",
     "sum": 36060,
     "currency": "USD",
@@ -4618,7 +4507,7 @@
     }
   },
   {
-    "row": 109,
+    "row": 106,
     "date": "2026-12-23",
     "sum": 37230,
     "currency": "USD",
@@ -4647,7 +4536,7 @@
     "pp_on_exchanger": "604 / 605"
   },
   {
-    "row": 110,
+    "row": 107,
     "date": "2026-12-23",
     "sum": 14823,
     "currency": "USD",
@@ -4676,7 +4565,7 @@
     "pp_on_exchanger": "811 / 812"
   },
   {
-    "row": 111,
+    "row": 108,
     "date": "2026-12-23",
     "sum": 20000,
     "currency": "USD",
@@ -4718,7 +4607,7 @@
     "companyVerified": false
   },
   {
-    "row": 112,
+    "row": 109,
     "date": "2026-12-23",
     "sum": 21030,
     "currency": "USD",
@@ -4755,7 +4644,7 @@
     "pp_on_exchanger": "733"
   },
   {
-    "row": 113,
+    "row": 110,
     "date": "2026-12-23",
     "sum": null,
     "currency": null,
@@ -4789,7 +4678,7 @@
     "rowId": "mol-000534"
   },
   {
-    "row": 114,
+    "row": 111,
     "date": "2026-12-23",
     "sum": null,
     "currency": null,
