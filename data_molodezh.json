@@ -4551,8 +4551,8 @@
     "statementRef": null,
     "sent_rubles_vdx": "3081244.15 / 45251.17",
     "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
+    "vdx_rate": "82.45 / 82.45",
+    "received_usdt": "37333.69 / 548.28",
     "sent_usdt": null,
     "notes": "📄 23.12.2026 (📨 Молодежь · t17376 · 37 230 USD Мосты, файл «Поручение 6.pdf») — ПОРУЧЕНИЕ № 6 от 23.12.2026 (Transfer request No 6, Приложение № 1 к Агентскому договору № Р3-19/11/2026 от 19.11.2026): Принципал ООО «ТРЕЙДМАРКЕТ» → агент Limited Liability Company «R3 Limited»; платёж 37 230 USD по инвойсу № JKIP2601 от 15.12.2026; получатель JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5 Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu); Bank of Jiangsu Co., Ltd, SWIFT BOJSCNBN, счёт 20311488000028250; назначение — контракт D3_1/0713-24-1 от 15.01.2024; курс 82,7624 → 3 081 244,15 ₽; комиссия агента 45 251,17 ₽. Ждём рубли (тело + агентское). |  | ПП на VDX №604 от 23.12.2026 (3 081 244,15 ₽ — номер из документа ПП) | ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №604 от 23.12.2026 ИСПОЛНЕНО (АО «Альфа-Банк», ДО «Добрынинский»): ООО «ТРЕЙДМАРКЕТ» (ИНН 7727477092, счёт 40702810801300058956) → Р3 ЛИМИТЕД (ИНН 9909762500, ПАО «Банк ПСБ», счёт 40807810500000015710), 3 081 244,15 ₽, {VO11200} «Предопл Дог.№ 24010255/1481/1948/2/1_D3_1/0713-24-1 от 15.01.2024 по агентскому договору № Р3-19/11/2026 от 19.11.2026 для исполнения поручений № 6 от 23.12.2026. БЕЗ НДС», НДС не облагается. Клиент оплатил обменнику напрямую (directToExchanger), rubles_received не заполняется; sent_rubles_vdx = 3 081 244,15 (VDX) — тело по поручению №6, курс 82,7624; агентское 45 251,17 ₽ ждём отдельным ПП. |  | 📄 23.12.2026 (📨 Молодежь · t17425 · 37 230 USD Трейдмаркет, файл «payment order_37230USD.docx») — PAYMENT ORDER от 23/12/2026: AMOUNT 37 230 USD; BENEFICIARY JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5, Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu, China); Bank of Jiangsu Co., Ltd (No.26 Zhonghua Road, Nanjing, China), ACCOUNT 20311488000028250, SWIFT BOJSCNBN; PAYMENT PURPOSE «Inv JKIP2601 dd 15.12.26». Сумма/получатель совпадают со строкой 116 (поручение №6, 37 230 USD). |  | 📄 23.12.2026 (📨 Молодежь · t17425 · 37 230 USD Трейдмаркет, файл «Inv (2) (1).pdf») — PROFORMA INVOICE № JKIP2601 от 15.12.2026: продавец JIANGSU JUNKE VEHICLE TECHNOLOGY CO., LTD (No.5, Houshan Avenue, New Century Industrial Park, Chaqiao, Anzhen Street, Xishan District, Wuxi City, Jiangsu; Bank of Jiangsu Co., Ltd, счёт 20311488000028250, SWIFT BOJSCNBN) → покупатель IMPEX SOLUTIONS LIMITED (DBS Bank (Hong Kong) Limited, SWIFT DHBKHKHH, счёт 79807119597); Tricycle (V8, X3, mini, Sodium-ion battery 72V), 255 pcs, Total FOB USD 124 100,00; условие: T/T, депозит 30% предоплата, остаток до отгрузки. Оплата 37 230 USD (поручение №6) — частичная по этому инвойсу. Сумма строки 116 (37 230 USD) не меняется. | r116: ПП на VDX №605 от 23.12.2026 (45 251,17 ₽ — номер из документа ПП) | ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №605 от 23.12.2026 ИСПОЛНЕНО (АО «Альфа-Банк», ДО «Добрынинский»): ООО «ТРЕЙДМАРКЕТ» (ИНН 7727477092, счёт 40702810801300058956) → Р3 ЛИМИТЕД (ИНН 9909762500, ПАО «Банк ПСБ», счёт 40807810500000015710), 45 251,17 ₽, {VO21100} «Оплата вознаграждения по агентскому договору № Р3-19/11/2026 от 19.11.2026. Без НДС». Агентское вознаграждение по Поручению №6 (37 230 USD, ТРЕЙДМАРКЕТ; тело 3 081 244,15 ₽ — строка 116). sent_rubles_vdx = 45 251,17 (VDX), заявки нет — 🔵. | 🔗 2026-12-24 (Scream: «ТРЕЙДМАРКЕТ, поручение №6 (37 230 USD): ПП 604 (тело) и ПП 605 (агентское) — одна сделка, t17425») — строки 116 объединены с этой: sum = 37230 USD; rubles_received = null; sent_rubles_vdx = 3081244.15 / 45251.17; цвет = 🔴 (row 111 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000533-mol-000527_2026-12-24.json.",
     "calc": null,
@@ -4564,7 +4564,11 @@
       "messageId": null
     },
     "rowId": "mol-000527",
-    "pp_on_exchanger": "604 / 605"
+    "pp_on_exchanger": "604 / 605",
+    "vdxRateSource": {
+      "kind": "vdx-table",
+      "ref": "kursy-vdx (69).xlsx 24.12.2026"
+    }
   },
   {
     "row": 107,
@@ -4580,8 +4584,8 @@
     "statementRef": null,
     "sent_rubles_vdx": "1221513.03 / 19234.28",
     "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
+    "vdx_rate": "82.45 / 82.45",
+    "received_usdt": "14800.38 / 233.05",
     "sent_usdt": null,
     "notes": "ПП на VDX №811 от 23.12.2026 (1 221 513,03 ₽ — номер из документа ПП) | 💰 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «811_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №811 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 1 221 513,03 ₽, {VO11100} «Оплата за товар по Пор №13 от 23.12.26 к Аг Дог №9414/BSPB от 20.08.2026 г., Contract №SGTT-SS/2023/CNY/BSP от 14.08.23 Invoice №C2026122303 от 23.12.26», НДС не облагается. Тело по Поручению №13 (14 823,00 USD, Сенсис). sent_rubles_vdx = 1 221 513,03 (VDX), заявки нет — 🔵. | 📄 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «13 поручение_14 823 usd-signed.pdf») — ПОРУЧЕНИЕ АГЕНТУ VDX SERVICES - FZCO № 13 от 23.12.2026 (к Агентскому договору № 9414/BSPB от 20.08.2026): Принципал ООО «Сенсис»; 14 823,00 USD; получатель ShenZhen GreenTouch Technology Co., Ltd (3/F, Building A2, Shenzhen Low-Carbon Science and Technology Industrial Park, Silicon Valley Power, Guiyue Road, Zhangge Market, Guanlan Town, Longhua District, Shenzhen 518110, China); CHINA MERCHANTS BANK H.O. SHENZHEN, счёт 7559 6458 0532 802, SWIFT CMBCCNBS; назначение — оплата по контракту № SGTT-SS/2023/CNY/BSP от 14.08.23, Invoice C2026122303 от 23.12.2026; курс 82,4066 → 1 221 513,03 ₽; вознаграждение агента 19 234,28 ₽. Сумма 14 823,00 USD (строка 118); цвет 🔵 → 🔴. | r112: ПП на VDX №812 от 23.12.2026 (19 234,28 ₽ — номер из документа ПП) | 💰 23.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «812_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №812 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 (Ф-Л ПАО «БАНК «САНКТ-ПЕТЕРБУРГ» В Г. МОСКВЕ, БИК 044525142, ЭП Гаджиев Б.К.): ООО «Сенсис» (ИНН 7728599015, КПП 772701001, счёт 40702810377000006220) → VDX SERVICES-FZCO (ИНН 9909710068, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810000000015414), 19 234,28 ₽, {VO21100} «Опл аген вознагр по Поруч №13 от 23.12.2026 на сумму 19 234.28 руб., к Агентскому Договору №9414/BSPB от 20.08.26 г.», НДС не облагается. Агентское вознаграждение по Поручению №13 (14 823,00 USD, Сенсис). sent_rubles_vdx = 19 234,28 (VDX), заявки нет — 🔵. | 🔗 2026-12-24 (Scream: «Сенсис, поручение №13 (14 823 USD): ПП 811 (тело) и ПП 812 (агентское) — одна сделка, t17368») — строки 112 объединены с этой: sum = 14823 USD; rubles_received = null; sent_rubles_vdx = 1221513.03 / 19234.28; цвет = 🔴 (row 113 (выжившая), понижение запрещено). Полные notes прежних строк — в Molodezh.removed-rows_mol-000528-mol-000529_2026-12-24.json. | | 📄 24.12.2026 (📨 Молодежь · t17368 · 14 823,00 USD Сенсис, файл «PI IMPEX-2026122304 for 15 17 21.5inch Touch Monitor.pdf») — INVOICE № 2026122304 от 23.12.2026: Shenzhen GreenTouch Technology Co., Ltd (3/F, Building A2, Shenzhen Low-Carbon Science and Technology Industrial Park, Guiyue Road, Zhangge Market, Guanlan Town, Longhua District, Shenzhen 518110, China) → Invoice To: IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong). Touch Monitor: SZS-15i-02 15\" 5 шт × $164,00 = $820,00; GT-TM-1702C 17\" 55 шт × $153,00 = $8 415,00; GT-TM-2152C 21,5\" 30 шт × $185,00 = $5 550,00; Transfer fee $38,00; ИТОГО 90 шт, US$14 823,00. TT 100%, EXW/FCA/FAS. Банк: CHINA MERCHANTS BANK H.O. SHENZHEN, счёт 7559 6458 0532 802, SWIFT CMBCCNBS. Сумма совпадает со строкой 107.",
     "calc": null,
@@ -4593,7 +4597,11 @@
       "messageId": null
     },
     "rowId": "mol-000529",
-    "pp_on_exchanger": "811 / 812"
+    "pp_on_exchanger": "811 / 812",
+    "vdxRateSource": {
+      "kind": "vdx-table",
+      "ref": "kursy-vdx (69).xlsx 24.12.2026"
+    }
   },
   {
     "row": 108,
@@ -4609,8 +4617,8 @@
     "statementRef": null,
     "sent_rubles_vdx": 1710104,
     "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
+    "vdx_rate": 82.45,
+    "received_usdt": 20720.36,
     "sent_usdt": null,
     "notes": "ПП на VDX №86 от 23.12.2026 (1 710 104,00 ₽ — номер из документа ПП) | ООО \"ИНВЕНТРОНИКА\" → VDX, 1 710 104,00 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📄 23.12.2026 (📨 Молодежь · t17407 · 20 000,00 USD Инвентроника, файл «report пп 86 от 23.12..pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 86 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 14:12:11 (ПАО «МТС-Банк» г. Москва, БИК 044525232, ЭП КриптоПро): ООО «ИНВЕНТРОНИКА» (ИНН 7807122666, КПП 780701001, счёт 40702810600002025543) → Р3 ЛИМИТЕД (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 1 710 104,00 ₽, {VO11200} «Оплата за товар по договору № 2018/3/KG от 16.04.2018, проформа инвойс 808, по Дополнительному соглашению №20 от 22.12.2026», НДС не облагается. Повтор ПП №86 (строка 119, 🔵); заявка на 20 000,00 USD ожидается. | 📄 23.12.2026 (📨 Молодежь · t17411 · 20 000 USD Welog Инвентроника, файл «PO 20000 USD KONKUR GmbH.docx») — PAYMENT DETAILS (PO): Beneficiary KONKUR GmbH (Benzstr. 9, 61352 Bad Homburg v.d. Höhe); банк Nassauische Sparkasse (Rheinstraße 42–46, 65185 Wiesbaden), SWIFT NASSDE55XXX, IBAN DE13 5105 0015 0645 0725 39; Amount 20 000 USD. По ПП №86 (проформа инвойс 808, допсоглашение №20 от 22.12.2026). Сумма строки 119 заполнена (20 000,00 USD); компания/инвойс (BILL TO) ждём — 🔵. | 📄 23.12.2026 (📨 Молодежь · t17411 · 20 000 USD Welog Инвентроника, файл «20000 USD INVOICE KONKUR GmbH.pdf») — INVOICE #808 от 16.11.2026: Konkur GmbH (Benzstraße 9, 61352 Bad Homburg v.d. Höhe; VAT DE 271 607 949) → BILL TO LOK KEE TRADING LIMITED (3F, Workington Tower, 78 Bonham Strand, Sheung Wan, Hong Kong); FTP-62GMCL463#11 2 inch printer mechanism (CO JAPAN), 200 шт × 100 = 20 000,00 USD; TOTAL DUE 20 000 USD; EXW Bad Homburg, 30 days; банк Nassauische Sparkasse, IBAN DE13 5105 0015 0645 0725 39, SWIFT NASSDE55XXX. Компания Lok KEE подтверждена (BILL TO); строка 119 🔵 → 🔴 → ⬜.",
     "calc": null,
@@ -4651,8 +4659,8 @@
     "statementRef": null,
     "sent_rubles_vdx": 1768997.33,
     "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
+    "vdx_rate": 82.45,
+    "received_usdt": 21433.94,
     "sent_usdt": null,
     "notes": "ПП на VDX №733 от 23.12.2026 (1 768 997,33 ₽ — номер из документа ПП) | 💰 23.12.2026 (📨 Молодежь · t17442 · 21 030 USD Welog, файл «rpp_733.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №733 от 23.12.2026 ИСПОЛНЕНО 23.12.2026 в 15:12:04 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, Евстратов Н.А.): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 1 768 997,33 ₽, {VO21100} «Оплата по инвойсу №SZHSE26100622B от 24.11.2026 г. за фрахт по договору №SWILWL010126 от 01.01.2026 г. (по курсу 84,1178)», НДС не облагается. Прямой платёж Вилога на обменник; 1 768 997,33 ÷ 84,1178 = 21 030,00 USD (сумма сделки из подписи группы). Заявки нет — 🔵 отправка на VDX без заявки; sent_rubles_vdx = 1 768 997,33, exchange_to = VDX, vdx_rate не заполняю (курс из ПП справочный). | 📄 23.12.2026 (📨 Молодежь · t17442 · 21 030 USD Welog, файл «21030 USD INVOICE HESION (HK) GLOBALLOGISTICS CO., LTD.pdf») — INVOICE NO SZHSE26100622B от 24.11.2026: HESION (HK) GLOBALLOGISTICS LIMITED (Room 1, 4/F, Block 2 Golden Dragon Industrial Centre, 162-170 Tai Lin Pai Road, Kwai Chung, N.T., Hong Kong) → Payer Z SOURCE LIMITED; OCEAN FREIGHT 7 030 + 7 000 + 7 000 = 21 030,00 USD. Банк: CHINA CITIC BANK INTERNATIONAL LIMITED, USD-счёт 746207349801, SWIFT KWHKHKHH. Компания Z SOURCE подтверждена (Payer инвойса); строка 120 🔵 → 🔴 → ⬜. | 📄 23.12.2026 (📨 Молодежь · t17442 · 21 030 USD Welog, файл «PO 21030 USD HESION (HK) GLOBALLOGISTICS LIMITED.docx») — PAYMENT DETAILS (PO): Beneficiary HESION (HK) GLOBALLOGISTICS LIMITED (Room 1, 4/F, Block 2 Golden Dragon Industrial Centre, 162-170 Tai Lin Pai Road, Kwai Chung, N.T., Hong Kong); CHINA CITIC BANK INTERNATIONAL LIMITED, SWIFT KWHKHKHH, счёт 746207349801; Amount 21 030 USD. Совпадает с INVOICE SZHSE26100622B; реквизиты без изменений.",
     "calc": null,
@@ -4688,8 +4696,8 @@
     "statementRef": null,
     "sent_rubles_vdx": 3983050.47,
     "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
+    "vdx_rate": 82.45,
+    "received_usdt": 48260.37,
     "sent_usdt": null,
     "notes": "ПП на VDX №5767 от 23.12.2026 (3 983 050,47 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 3 983 050,47 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
     "calc": null,
@@ -4722,8 +4730,8 @@
     "statementRef": null,
     "sent_rubles_vdx": "3354898.09 / 58682.50",
     "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
+    "vdx_rate": "82.45 / 82.45",
+    "received_usdt": "40649.40 / 711.02",
     "sent_usdt": null,
     "notes": "ПП на VDX №366 от 23.12.2026 (3 354 898,09 ₽ — тело; контракт 18122026 / PROF.INV. №HZH2026E60680 от 21.09.2026 / аг.дог. № R3-68427 от 08.12.2026, получатель ZHEJIANG HAOZHONGHAO HEALTH PRODUCT CO. LTD) | ПП на VDX №367 от 23.12.2026 (58 682,50 ₽ — агентское вознаграждение по заявке №3 от 23.12.2026 / агентский договор № R3-68427 от 08.12.2026) | 📄 23.12.2026 выписка ПСБ (счёт 40807810500000015710, Р3 ЛИМИТЕД): ООО «Смарт-Агент» (ИНН 5074093111) → Р3 ЛИМИТЕД. ⚠️ Ждёт распределения по заявкам — сумма/валюта сделки не определены. | | 📄 24.12.2026 (📨 Молодежь · t17555 · 267 540,00 CNY Смарт-Агент, файл «n_PIA668SR_5_F900_HZH2026E60680_2026_9_21_SMART_EXPERT_LLC_fin_27.pdf») — PROFORMA INVOICE № HZH2026E60680 от 21.09.2026: ZHEJIANG HAOZHONGHAO HEALTH PRODUCT CO., LTD (No.18 Xinglong Road, Furniture Garden, Wanquan Industry Base, Pingyang, Wenzhou, Zhejiang; ICBC Zhejiang, счёт 1203283209045761119, SWIFT ICBKCNBJZJP; FOB Ningbo) → PT TOMO TRADING GROUP (Jalan Batu Bidak No.88B, Kerobokan Kaja, Kuta Utara, Badung, Bali 80361). Товар: массажные кресла F900/A668SR-5 — 27 шт (Grey 7, Beige 13, Brown 7) × ¥9 555 = ¥257 985 + доставка ¥9 555; ИТОГО 267 540,00 CNY; оплата T/T 267 540 RMB до отгрузки. Сумма/валюта/компания строки не менялись — уточняется у Scream (TOMO?). | | 📄 24.12.2026 (📨 Молодежь · t17555 · 267 540,00 CNY Смарт-Агент, файл «Платежное поручение 163688.docx») — платёжные реквизиты по PROFORMA INVOICE HZH2026E60680 от 21.09.2026: AMOUNT 267 540,00 CNY; BENEFICIARY ZHEJIANG HAOZHONGHAO HEALTH PRODUCT CO., LTD (No.18 Xinglong Road, Furniture Garden, Wanquan Industry Base, Pingyang, Wenzhou, Zhejiang), INDUSTRIAL AND COMMERCIAL BANK OF CHINA, ZHEJIANG PROVINCIAL BRANCH, SWIFT ICBKCNBJZJP, счёт 1203283209045761119; PAYMENT DETAILS: PAYMENT BY PROFORMA INVOICE NO. HZH2026E60680 DD 21.09.2026 FOR MASSAGE CHAIRS. Сумма совпадает (267 540,00 CNY).",
     "calc": null,
@@ -4743,7 +4751,11 @@
       "messageId": "27853"
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "vdxRateSource": {
+      "kind": "vdx-table",
+      "ref": "kursy-vdx (69).xlsx 24.12.2026"
+    }
   },
   {
     "row": 112,
@@ -4795,8 +4807,8 @@
     "statementRef": null,
     "sent_rubles_vdx": 6145440.05,
     "exchange_to": "VDX",
-    "vdx_rate": null,
-    "received_usdt": null,
+    "vdx_rate": 82.45,
+    "received_usdt": 74460.82,
     "sent_usdt": null,
     "notes": "📄 24.12.2026 (📨 Молодежь · t17526 · 72 700,00 USD Авлог, файл «72700_USD_INVOICE_Foshan_Xubao_Import_And_Export_CO_,LTD_1.pdf») — PROFORMA INVOICE EXP M10-2026-029 от 21.12.2026: Foshan Xubao Import And Export CO., LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA; AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH, счёт 44423301040014020, SWIFT ABOCCNBJ190, CNAPS 103588042208) → IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK). Товар: 5 позиций (ручки/профили), 14 540 шт, ИТОГО 72 700,00 USD — совпадает с PO 72 700 USD. | ПП на VDX №746 от 23.12.2026 (6 145 440,05 ₽ — номер из документа ПП) | ПП №746 от 23.12.2026 (поступ. 23.12, списано 24.12.2026 00:54:27, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411): ООО «АВЛОГ» (ИНН 7805808900, счёт 40702810326710001396) → R3 Limited (ИНН 9909762500, ПАО «Банк ПСБ» Ярославль, БИК 044525555, счёт 40807810500000015710), 6 145 440,05 ₽. {VO11100} Предоплата по контракту №AL26-001 от 29.09.2026 за профиль алюминиевый, НДС не облагается. Отправка на VDX, 6 145 440,05 ₽.",
     "calc": null,
