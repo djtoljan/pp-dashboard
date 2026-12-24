@@ -3525,5 +3525,41 @@
       "messageId": null
     },
     "rowId": "main-000787"
+  },
+  {
+    "row": 90,
+    "date": "2026-12-24",
+    "sum": 301665,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Евгений UK",
+    "costFormula": null,
+    "extra": "📄 24.12.2026 (📨 BAXS - Zsource PAYMENTS t5, файлы «Invoice ATP20261125001ZLT-2 TREEPEAK Z-SOURCE 301665 USD.pdf» и текстовый ордер ORDER) — PROFORMA INVOICE PI # ATP20261125001ZLT-2 от 21.12.2026, PO # 20261125001: TREE PEAK PRIVATE LIMITED (Unit 135, 1/F, 143 Wai Yip Street, Kwun Tong, Hong Kong; China Construction Bank (Asia) Co., Ltd, счёт 846210243173, SWIFT CCBQHKAX, HK) → Z SOURCE LIMITED (RM 509 5/F The Cloud, 111 Tung Chau Street, Tai Kok Tsui KL); товар: Renesas ISL55210IRTZ 15 470 шт × ,50 =  665,00; условия PO#20261125001 (300K USD net 15 days since shipping). Ордер BAXS - Zsource PAYMENTS (t5): Payer Z SOURCE LIMITED → TREE PEAK PRIVATE LIMITED, 301 665,00 USD, PAYMENT FOR INVOICE ATP20261125001ZLT-2. Клиент — Евгений UK (как по PI ZLT-1, строка 84). Заявка получена → ⬜.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PI ATP20261125001ZLT-2 от 21.12.2026",
+      "file": "Invoice ATP20261125001ZLT-2 TREEPEAK Z-SOURCE 301665 USD.pdf",
+      "date": "2026-12-21",
+      "messageId": null
+    },
+    "rowId": "main-000789",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-21",
+      "ref": "PI ATP20261125001ZLT-2",
+      "file": "Invoice ATP20261125001ZLT-2 TREEPEAK Z-SOURCE 301665 USD.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
