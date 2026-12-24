@@ -1274,8 +1274,8 @@
     "date": "2026-12-22",
     "sum": 26840,
     "currency": "USD",
-    "company": null,
-    "color": "FFFFFFFF",
+    "company": "PQ18",
+    "color": "FFFFFF00",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": "26 999,00",
     "extra": null,
@@ -1312,7 +1312,16 @@
     "costSourceRef": {
       "ref": "settlement 26999 USDT — таблица оператора, 2026-12-24",
       "date": "2026-12-24"
-    }
+    },
+    "companySource": {
+      "source": "foreign_pp",
+      "date": null,
+      "ref": "371_Shenzhen_T-star_Logistics_Co._Ltd.-26840USD---f60bfc58-968d-4135-9318-5743bebd2bfd.pdf",
+      "file": "/Users/mac/.openclaw/media/inbound/371_Shenzhen_T-star_Logistics_Co._Ltd.-26840USD---f60bfc58-968d-4135-9318-5743bebd2bfd.pdf",
+      "payerName": "PQ18"
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 28,
