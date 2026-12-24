@@ -4917,12 +4917,12 @@
   {
     "row": 117,
     "date": "2026-12-24",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": null,
-    "costFormula": null,
+    "sum": 45812,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFF0000",
+    "clientName": "Мосты",
+    "costFormula": "45 812,00 + 0,3% + 30 = 45 979,44 USDT",
     "extra": "📩 📨 Молодежь · t17618",
     "rubles_received": null,
     "statementRef": null,
@@ -4931,16 +4931,24 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 24.12.2026 (📨 Молодежь · t17618 · «48 812 USD Мосты» — в подписи расхождение; в документах 45 812,00 USD) — файлы «payment order (1).docx» + «Invoice .pdf»: PAYMENT ORDER от 24/12/2026: 45 812,00 USD, BENEFICIARY Hubei Neoflam Lighter Manufacturing Co.,Ltd (Jinshan Village, Huji Town, Zhongxiang City, Hubei, China), China Construction Bank Hubei Branch, IBAN 42050166723600000086, SWIFT PCBCCNBJHPX, назначение FOR LIGHTERS; INVOICE № Hub001/569 dd 26.12.15 LIGHTERS USD 45 812,00, Account Name IMPEX SOLUTIONS LIMITED (PQ18), DBS Bank (Hong Kong) Limited, SWIFT DHBKHKHH. Компания PQ18 — по инвойсу (Account Name IMPEX SOLUTIONS LIMITED).",
     "calc": null,
     "sumSource": {
       "source": "order",
-      "ref": "PAYMENT ORDER FOR LIGHTERS",
+      "ref": "payment order (1).docx: PAYMENT ORDER 24/12/2026, 45 812 USD, Hubei Neoflam Lighter Manufacturing; Invoice Hub001/569",
       "file": null,
       "date": null,
       "messageId": null
     },
     "rowId": "mol-000545",
-    "topicKey": "молодежь:t17618"
+    "topicKey": "молодежь:t17618",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "Hub001/569",
+      "file": "Invoice.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
