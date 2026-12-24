@@ -4262,10 +4262,10 @@
     },
     "companySource": {
       "source": "foreign_pp",
+      "date": null,
+      "ref": "FO2612240608000001",
       "file": "369_GOBEST_SUPPLY_CHAIN_MANAGEMENT_LIMITED-49881.01USD---ff79a267-4a37-481d-a566-4c00b990348e.pdf",
-      "txid": null,
-      "ref": null,
-      "date": null
+      "payerName": "IMPEX SOLUTIONS LIMITED"
     },
     "companyProvisional": false,
     "companyVerified": true
