@@ -4737,8 +4737,8 @@
     "exchange_to": null,
     "vdx_rate": null,
     "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
+    "sent_usdt": 6963.74,
+    "notes": "🏦 17.12.2026 (📨 ПП компании Q8/Z-source, файл «6913.00.pdf») — Payment Certificate (XFEE Pay): Transaction ID O2133491016286732288904, Payment Time 2026-12-17 17:14:31; Payer Z SOURCE LIMITED → Payee Beijing Sihuaer Technology Co., Ltd. (JPMORGAN CHASE BANK, N.A., счёт 200000001138171); USD 6 913,00; Invoice SHRC2C20261215008MDD15122026ForElParts = SHR-C2C20261215008M от 15.12.2026. Оплата исполнена → 🟢 (type=7, txid=O2133491016286732288904).",
     "calc": null,
     "sumSource": {
       "source": "invoice",
