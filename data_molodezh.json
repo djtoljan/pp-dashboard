@@ -4720,5 +4720,41 @@
     },
     "rowId": "mol-000536",
     "pp_on_exchanger": "366 / 367"
+  },
+  {
+    "row": 112,
+    "date": "2026-12-17",
+    "sum": 6913,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FF92D050",
+    "clientName": "Вилог",
+    "costFormula": "6 913,00 + 0,3% + 30 = 6 963,74",
+    "extra": "BONBILL Payment Certificate 17.12.2026 17:14:31, txid O2133491016286732288904: Z SOURCE LIMITED - Beijing Sihuaer Technology Co., Ltd. (JPMORGAN CHASE BANK N.A., счёт 200000001138171), USD 6 913,00; Invoice SHR-C2C20261215008M от 15.12.2026",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "BONBILL Payment Certificate 6913.00 txid O2133491016286732288904",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000539",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "SHR-C2C20261215008M dd 15.12.2026; BONBILL O2133491016286732288904",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
