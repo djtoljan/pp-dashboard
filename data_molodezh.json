@@ -4769,12 +4769,12 @@
     "extra": "📄 24.12.2026 (📨 Молодежь · t17526 · 72 700,00 USD Авлог, файл «PO_72700_USD_Foshan_Xubao_Import_And_Export_CO_,LTD_1.docx») — PO/заявка на оплату 72 700,00 USD: получатель Foshan Xubao Import And Export CO., LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA), AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH (NO.3-4 BLDG NO.2 TONGXING ROAD CHANCHENG FOSHAN CITY, GUANGDONG PROVINCE, CHINA), SWIFT ABOCCNBJ190, счёт 44423301040014020. Клиент — ООО «АВЛОГ» (Молодёжь). Компания-плательщик не названа — 🔴. Связано с ПП №746 от 23.12.2026 (ООО «АВЛОГ» → R3 Limited, 6 145 440,05 ₽, контракт AL26-001), ПП на сверке.",
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": 6145440.05,
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 24.12.2026 (📨 Молодежь · t17526 · 72 700,00 USD Авлог, файл «72700_USD_INVOICE_Foshan_Xubao_Import_And_Export_CO_,LTD_1.pdf») — PROFORMA INVOICE EXP M10-2026-029 от 21.12.2026: Foshan Xubao Import And Export CO., LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA; AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH, счёт 44423301040014020, SWIFT ABOCCNBJ190, CNAPS 103588042208) → IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, HK). Товар: 5 позиций (ручки/профили), 14 540 шт, ИТОГО 72 700,00 USD — совпадает с PO 72 700 USD. | ПП на VDX №746 от 23.12.2026 (6 145 440,05 ₽ — номер из документа ПП) | ПП №746 от 23.12.2026 (поступ. 23.12, списано 24.12.2026 00:54:27, Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411): ООО «АВЛОГ» (ИНН 7805808900, счёт 40702810326710001396) → R3 Limited (ИНН 9909762500, ПАО «Банк ПСБ» Ярославль, БИК 044525555, счёт 40807810500000015710), 6 145 440,05 ₽. {VO11100} Предоплата по контракту №AL26-001 от 29.09.2026 за профиль алюминиевый, НДС не облагается. Отправка на VDX, 6 145 440,05 ₽.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -4783,6 +4783,7 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000540"
+    "rowId": "mol-000540",
+    "sendKind": "exchanger"
   }
 ]
