@@ -4603,12 +4603,12 @@
       "ref": "kursy-vdx (69).xlsx 24.12.2026"
     },
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": "INVOICE 2026122304 от 23.12.2026",
-      "file": "Invoice 2026122304 Shenzhen GreenTouch 14823.00 USD.pdf"
+      "ref": "ORDER msg 73562",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false
   },
   {
