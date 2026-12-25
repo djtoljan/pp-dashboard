@@ -666,12 +666,12 @@
     },
     "rowId": "kon-000175",
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": "INVOICE 1111",
-      "file": "Инв 形式发票 (1).pdf"
+      "ref": "ORDER msg 73571 — PAYMENT FOR INVOICE 1111 cosmetic goods",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false
   }
 ]

@@ -2042,12 +2042,12 @@
     },
     "rowId": "mol-000435",
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": "PINV-261210-PQ18",
-      "file": "PINV_261210_PQ18PRE_PURCHASE_INVOICE.pdf"
+      "ref": "ORDER msg 73575 — payment PINV-261210-PQ18 dd 10/12/2026",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false
   },
   {
@@ -4902,12 +4902,12 @@
     ],
     "pp_on_exchanger": "50 / 51 / 49",
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": "INVOICE 2026/12 от 24.12.2026",
-      "file": "Invoice 2026-12 White Crane 13939.51 USD.pdf"
+      "ref": "ORDER msg 73569 — PAYMENT FOR INVOICE 2026/12 DD 24/12/2026",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false
   },
   {
@@ -4915,8 +4915,8 @@
     "date": "2026-12-24",
     "sum": 311974,
     "currency": "CNY",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": null,
     "extra": "📄 24.12.2026 (📨 Молодежь · t17478 · 311 974,00 CNY Фри Лайнс, файлы «Consol invoice.#100.pdf», «PAYMENT_ORDER_Invoice_100.docx») — PAYMENT ORDER от 24/12/26: AMOUNT 311 974,00 CNY, 100% afterpayment; BENEFICIARY C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; PAYMENT PURPOSE «Payment under Invoice #100 dated 08/12/2026». Invoice No. #100 от 08.12.2026: сторона инвойса IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau St., Tai Kok Tsui, Kowloon, HK); Road Service China (Debit Note #1275 122 356, #1276 121 004, #1278 129 792, #1279 129 792, #1280 121 004 CNY; контейнеры М038ХУ67/КЕ434750, М215ХС67/КЕ688050, Н912НХ67/КЕ421850, М051ХС67/АК864167, О416УХ790/КЕ683650); Total 623 948,00 CNY, к оплате по заявлению 311 974,00 CNY (50%). Клиент — Фри Лайнс Компани (Молодёжь). Компания-плательщик не названа — 🔴.",
@@ -4936,7 +4936,15 @@
       "date": null,
       "messageId": null
     },
-    "rowId": "mol-000544"
+    "rowId": "mol-000544",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE #100 от 08.12.2026 — BUYER IMPEX SOLUTIONS LIMITED",
+      "file": "Invoice 100 C AND H CHINA 623948.00 CNY.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 117,
