@@ -3582,6 +3582,42 @@
   },
   {
     "row": 86,
+    "date": "2026-12-17",
+    "sum": 6913,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FF92D050",
+    "clientName": "Вилог",
+    "costFormula": "6 913,00 + 0,3% + 30 = 6 963,74",
+    "extra": "BONBILL Payment Certificate 17.12.2026 17:14:31, txid O2133491016286732288904: Z SOURCE LIMITED - Beijing Sihuaer Technology Co., Ltd. (JPMORGAN CHASE BANK N.A., счёт 200000001138171), USD 6 913,00; Invoice SHR-C2C20261215008M от 15.12.2026",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": 6963.74,
+    "notes": "🏦 17.12.2026 (📨 ПП компании Q8/Z-source, файл «6913.00.pdf») — Payment Certificate (XFEE Pay): Transaction ID O2133491016286732288904, Payment Time 2026-12-17 17:14:31; Payer Z SOURCE LIMITED → Payee Beijing Sihuaer Technology Co., Ltd. (JPMORGAN CHASE BANK, N.A., счёт 200000001138171); USD 6 913,00; Invoice SHRC2C20261215008MDD15122026ForElParts = SHR-C2C20261215008M от 15.12.2026. Оплата исполнена → 🟢 (type=7, txid=O2133491016286732288904).",
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "BONBILL Payment Certificate 6913.00 txid O2133491016286732288904",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000539",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "SHR-C2C20261215008M dd 15.12.2026; BONBILL O2133491016286732288904",
+      "file": null
+    },
+    "companyProvisional": true,
+    "companyVerified": false
+  },
+  {
+    "row": 87,
     "date": "2026-12-18",
     "sum": 544000,
     "currency": "USD",
@@ -3614,7 +3650,7 @@
     }
   },
   {
-    "row": 87,
+    "row": 88,
     "date": "2026-12-18",
     "sum": 23792.31,
     "currency": "USD",
@@ -3673,7 +3709,7 @@
     ]
   },
   {
-    "row": 88,
+    "row": 89,
     "date": "2026-12-18",
     "sum": 13967,
     "currency": "USD",
@@ -3732,7 +3768,7 @@
     ]
   },
   {
-    "row": 89,
+    "row": 90,
     "date": "2026-12-18",
     "sum": 29425,
     "currency": "USD",
@@ -3774,7 +3810,7 @@
     "companyVerified": false
   },
   {
-    "row": 90,
+    "row": 91,
     "date": "2026-12-18",
     "sum": 44993.71,
     "currency": "USD",
@@ -3820,7 +3856,7 @@
     "topicKey": "молодежь:t16955"
   },
   {
-    "row": 91,
+    "row": 92,
     "date": "2026-12-18",
     "sum": 104000,
     "currency": "EUR",
@@ -3873,7 +3909,7 @@
     ]
   },
   {
-    "row": 92,
+    "row": 93,
     "date": "2026-12-18",
     "sum": 120706.06,
     "currency": "EUR",
@@ -3914,7 +3950,7 @@
     }
   },
   {
-    "row": 93,
+    "row": 94,
     "date": "2026-12-18",
     "sum": 92592.59,
     "currency": "EUR",
@@ -3950,7 +3986,7 @@
     "companyVerified": false
   },
   {
-    "row": 94,
+    "row": 95,
     "date": "2026-12-18",
     "sum": 89814.81,
     "currency": "EUR",
@@ -4003,7 +4039,7 @@
     ]
   },
   {
-    "row": 95,
+    "row": 96,
     "date": "2026-12-19",
     "sum": 12883,
     "currency": "USD",
@@ -4045,7 +4081,7 @@
     }
   },
   {
-    "row": 96,
+    "row": 97,
     "date": "2026-12-19",
     "sum": 11194.72,
     "currency": "EUR",
@@ -4109,7 +4145,7 @@
     }
   },
   {
-    "row": 97,
+    "row": 98,
     "date": "2026-12-21",
     "sum": 19120,
     "currency": "USD",
@@ -4175,7 +4211,7 @@
     }
   },
   {
-    "row": 98,
+    "row": 99,
     "date": "2026-12-21",
     "sum": 3224,
     "currency": "USD",
@@ -4222,7 +4258,7 @@
     }
   },
   {
-    "row": 99,
+    "row": 100,
     "date": "2026-12-21",
     "sum": 49881.01,
     "currency": "USD",
@@ -4276,7 +4312,7 @@
     "companyVerified": true
   },
   {
-    "row": 100,
+    "row": 101,
     "date": "2026-12-21",
     "sum": 13037.45,
     "currency": "USD",
@@ -4324,7 +4360,7 @@
     }
   },
   {
-    "row": 101,
+    "row": 102,
     "date": "2026-12-22",
     "sum": 92592.59,
     "currency": "EUR",
@@ -4377,7 +4413,7 @@
     ]
   },
   {
-    "row": 102,
+    "row": 103,
     "date": "2026-12-22",
     "sum": 42324.45,
     "currency": "USD",
@@ -4423,7 +4459,7 @@
     }
   },
   {
-    "row": 103,
+    "row": 104,
     "date": "2026-12-22",
     "sum": 10155,
     "currency": "USD",
@@ -4459,7 +4495,7 @@
     "companyVerified": false
   },
   {
-    "row": 104,
+    "row": 105,
     "date": "2026-12-22",
     "sum": 5123.73,
     "currency": "USD",
@@ -4502,7 +4538,7 @@
     }
   },
   {
-    "row": 105,
+    "row": 106,
     "date": "2026-12-22",
     "sum": 36060,
     "currency": "USD",
@@ -4543,7 +4579,7 @@
     }
   },
   {
-    "row": 106,
+    "row": 107,
     "date": "2026-12-23",
     "sum": 37230,
     "currency": "USD",
@@ -4581,7 +4617,7 @@
     }
   },
   {
-    "row": 107,
+    "row": 108,
     "date": "2026-12-23",
     "sum": 14823,
     "currency": "USD",
@@ -4627,7 +4663,7 @@
     }
   },
   {
-    "row": 108,
+    "row": 109,
     "date": "2026-12-23",
     "sum": 20000,
     "currency": "USD",
@@ -4669,7 +4705,7 @@
     "companyVerified": false
   },
   {
-    "row": 109,
+    "row": 110,
     "date": "2026-12-23",
     "sum": 21030,
     "currency": "USD",
@@ -4711,7 +4747,7 @@
     }
   },
   {
-    "row": 110,
+    "row": 111,
     "date": "2026-12-23",
     "sum": null,
     "currency": null,
@@ -4745,7 +4781,7 @@
     "rowId": "mol-000534"
   },
   {
-    "row": 111,
+    "row": 112,
     "date": "2026-12-23",
     "sum": 267540,
     "currency": "CNY",
@@ -4784,42 +4820,6 @@
       "kind": "vdx-table",
       "ref": "kursy-vdx (69).xlsx 24.12.2026"
     }
-  },
-  {
-    "row": 112,
-    "date": "2026-12-17",
-    "sum": 6913,
-    "currency": "USD",
-    "company": "Z SOURCE",
-    "color": "FF92D050",
-    "clientName": "Вилог",
-    "costFormula": "6 913,00 + 0,3% + 30 = 6 963,74",
-    "extra": "BONBILL Payment Certificate 17.12.2026 17:14:31, txid O2133491016286732288904: Z SOURCE LIMITED - Beijing Sihuaer Technology Co., Ltd. (JPMORGAN CHASE BANK N.A., счёт 200000001138171), USD 6 913,00; Invoice SHR-C2C20261215008M от 15.12.2026",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": 6963.74,
-    "notes": "🏦 17.12.2026 (📨 ПП компании Q8/Z-source, файл «6913.00.pdf») — Payment Certificate (XFEE Pay): Transaction ID O2133491016286732288904, Payment Time 2026-12-17 17:14:31; Payer Z SOURCE LIMITED → Payee Beijing Sihuaer Technology Co., Ltd. (JPMORGAN CHASE BANK, N.A., счёт 200000001138171); USD 6 913,00; Invoice SHRC2C20261215008MDD15122026ForElParts = SHR-C2C20261215008M от 15.12.2026. Оплата исполнена → 🟢 (type=7, txid=O2133491016286732288904).",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "BONBILL Payment Certificate 6913.00 txid O2133491016286732288904",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000539",
-    "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "SHR-C2C20261215008M dd 15.12.2026; BONBILL O2133491016286732288904",
-      "file": null
-    },
-    "companyProvisional": true,
-    "companyVerified": false
   },
   {
     "row": 113,
@@ -4976,7 +4976,8 @@
       "date": "2026-12-25"
     },
     "pp_on_exchanger": "5803",
-    "directToExchanger": true
+    "directToExchanger": true,
+    "topicKey": "молодежь:t17722"
   },
   {
     "row": 117,
@@ -5206,35 +5207,6 @@
   },
   {
     "row": 123,
-    "date": "2026-12-25",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": null,
-    "costFormula": null,
-    "extra": "📩 📨 Молодежь · t17722",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "order",
-      "ref": "PAYMENT ORDER Payment under Invoice #100 dated 08/12/2026",
-      "file": null,
-      "date": null,
-      "messageId": null
-    },
-    "rowId": "mol-000552",
-    "topicKey": "молодежь:t17722"
-  },
-  {
-    "row": 124,
     "date": "2026-12-25",
     "sum": 6906,
     "currency": "USD",
