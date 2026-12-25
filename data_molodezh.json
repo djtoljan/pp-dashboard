@@ -5090,5 +5090,34 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 120,
+    "date": "2026-12-25",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t17651",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "invoice BB2621",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000548",
+    "topicKey": "молодежь:t17651"
   }
 ]
