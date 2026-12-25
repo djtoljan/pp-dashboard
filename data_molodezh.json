@@ -5237,5 +5237,34 @@
       "738|2026-12-25|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710"
     ],
     "pp_on_exchanger": "738"
+  },
+  {
+    "row": 124,
+    "date": "2026-12-25",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "scream",
+      "ref": "подпись группы t17730: 41 337 USD Welog",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000554",
+    "topicKey": "молодежь:t17730"
   }
 ]
