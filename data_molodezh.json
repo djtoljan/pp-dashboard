@@ -5094,30 +5094,43 @@
   {
     "row": 120,
     "date": "2026-12-25",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
-    "clientName": null,
-    "costFormula": null,
+    "sum": 97916,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFF0000",
+    "clientName": "Смарт Агент (Молодёжь)",
+    "costFormula": "97 916,00 + 0,3% + 30 = 98 239,75 USDT",
     "extra": "📩 📨 Молодежь · t17651",
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": "8142195.19 / 113990.73",
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №371 от 24.12.2026 (113 990,73 ₽ — номер из документа ПП) | ПП на VDX №370 от 24.12.2026 (8 142 195,19 ₽ — номер из документа ПП) | ",
     "calc": null,
     "sumSource": {
       "source": "invoice",
-      "ref": "invoice BB2621",
+      "ref": "PROF.INV. BB2621 от 18.12.2026",
       "file": null,
       "date": null,
       "messageId": null
     },
     "rowId": "mol-000548",
-    "topicKey": "молодежь:t17651"
+    "topicKey": "молодежь:t17651",
+    "docKeys": [
+      "370|2026-12-24|ооо \"смарт-агент\"|40807810500000015710",
+      "371|2026-12-24|ооо \"смарт-агент\"|40807810500000015710"
+    ],
+    "pp_on_exchanger": "370 / 371",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PROFORMA INVOICE BB2621 от 18.12.2026 — PO Issued by IMPEX SOLUTIONS LIMITED",
+      "file": "BB2621_PI_Concealer_RU_(18-12-26).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
