@@ -3787,5 +3787,33 @@
       "ref": "settlement 24968 USDT — таблица оператора (скрин, msg 73534), 2026-12-25",
       "date": "2026-12-25"
     }
+  },
+  {
+    "row": 95,
+    "date": "2026-12-25",
+    "sum": 627616,
+    "currency": "RUB",
+    "company": null,
+    "color": null,
+    "clientName": "А-РГО",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "возврат по поручению №4 от 03.09.2026 (📨 Отправки рублей ПП., 25.12.2026)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000794"
   }
 ]
