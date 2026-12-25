@@ -5142,5 +5142,34 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 121,
+    "date": "2026-12-25",
+    "sum": 7671.21,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Бестакватикс (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PT Jupiter Indonesia №034.12.26.LSVO от 21.12.2026 (1 200,00 USD) + Multi Fish Lanka №MF-SERV/26/25/12 от 25.12.2026 (6 471,21 USD)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000549",
+    "topicKey": "молодежь:t17668"
   }
 ]
