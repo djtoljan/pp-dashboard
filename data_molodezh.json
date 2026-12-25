@@ -4967,16 +4967,16 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "21 600,00 + 0,3% + 30 = 21 694,80",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": "1807375.68",
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №735 от 24.12.2026 (1 807 375,68 ₽ — номер из документа ПП) |  | 🧮 2026-12-25 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -4994,6 +4994,10 @@
       "file": "21600 USD INVOICE HK Fanbo Trade Limited (1) 2.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "docKeys": [
+      "735|2026-12-24|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710"
+    ],
+    "pp_on_exchanger": "735"
   }
 ]
