@@ -5203,5 +5203,34 @@
     "rowId": "mol-000551",
     "invoiceId": "MF-SERV/26/25/13",
     "invoiceFile": "input-Bestaquatics_SERV_No.13---46490253-cbed-40f4-b36e-df30fb380a0c.pdf"
+  },
+  {
+    "row": 123,
+    "date": "2026-12-25",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t17722",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PAYMENT ORDER Payment under Invoice #100 dated 08/12/2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000552",
+    "topicKey": "молодежь:t17722"
   }
 ]
