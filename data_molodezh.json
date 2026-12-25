@@ -4938,12 +4938,12 @@
     },
     "rowId": "mol-000544",
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": "INVOICE #100 от 08.12.2026 — BUYER IMPEX SOLUTIONS LIMITED",
-      "file": "Invoice 100 C AND H CHINA 623948.00 CNY.pdf"
+      "ref": "ORDER msg 73579 — Payment under Invoice #100 dated 08/12/2026 (50%",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false
   },
   {
