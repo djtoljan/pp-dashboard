@@ -5232,5 +5232,34 @@
     },
     "rowId": "mol-000552",
     "topicKey": "молодежь:t17722"
+  },
+  {
+    "row": 124,
+    "date": "2026-12-25",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "ALE20261224",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000553",
+    "topicKey": "молодежь:t17729"
   }
 ]
