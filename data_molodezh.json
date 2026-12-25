@@ -5056,17 +5056,17 @@
     "currency": null,
     "company": null,
     "color": "FF4FC3F7",
-    "clientName": null,
+    "clientName": "Смарт Агент (Молодёжь)",
     "costFormula": null,
     "extra": "📩 📨 Молодежь · t17646",
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": "30466.71 / 1476747.87",
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №368 от 24.12.2026 (1 476 747,87 ₽ — номер из документа ПП) | ПП на VDX №369 от 24.12.2026 (30 466,71 ₽ — номер из документа ПП) | ",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -5076,6 +5076,11 @@
       "messageId": null
     },
     "rowId": "mol-000547",
-    "topicKey": "молодежь:t17646"
+    "topicKey": "молодежь:t17646",
+    "docKeys": [
+      "369|2026-12-24|ооо \"смарт-агент\"|40807810500000015710",
+      "368|2026-12-24|ооо \"смарт-агент\"|40807810500000015710"
+    ],
+    "pp_on_exchanger": "369 / 368"
   }
 ]
