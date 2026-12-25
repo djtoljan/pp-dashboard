@@ -655,7 +655,7 @@
     "vdx_rate": null,
     "received_usdt": 76484,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "💳 25.12.2026 (📨 Заявки и ПП PQ18 BAXS · Payment Receipt, Order No PQ18-25122605, файл «YIWU_XINTU..._76000USD.pdf») — Transfer Receipt: Payer IMPEX SOLUTIONS LIMITED → Beneficiary YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD (ZHEJIANG RURAL COMMERCIAL UNITED BANK CO.,LTD, Китай, счёт 201000363212280, SWIFT ZJRCCN2N); Transaction Amount 76 000 USD; Transaction Reference FO2612250952000001; Transaction Status Processing; Transaction Date 2026-12-25; Remarks «INV 1111, cosmetic goods». Статус Processing — не исполнение → строка ⬜→🟡, ждём EXECUTED.",
     "calc": null,
     "sumSource": {
       "source": "order",
