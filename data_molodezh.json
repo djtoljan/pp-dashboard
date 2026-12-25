@@ -4808,7 +4808,7 @@
     "company": "TOMO",
     "color": "FFFFFFFF",
     "clientName": "Смарт Агент (Молодёжь)",
-    "costFormula": "(267 540,00 + 700) / 6,684 × 1,007 = 40 420,00",
+    "costFormula": "40 420,00",
     "extra": "ПП на VDX №366 от 23.12.2026 (3 354 898,09 ₽) | ПП на VDX №367 от 23.12.2026 (58 682,50 ₽ — агентское вознаграждение, заявка №3, агентский договор R3-68427)",
     "rubles_received": null,
     "statementRef": null,
@@ -4840,7 +4840,12 @@
       "kind": "vdx-table",
       "ref": "kursy-vdx (69).xlsx 24.12.2026"
     },
-    "topicKey": "молодежь:t17555"
+    "topicKey": "молодежь:t17555",
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Заказ на выплату USDT (Ордера и Расчеты, 25.12.2026, msg 73591): операторский итог 40 420 USDT; (267 540,00 CNY + 700) / 6,684 x 1,007; фактическая выплата 40 420",
+      "date": "2026-12-25"
+    }
   },
   {
     "row": 113,
@@ -4939,7 +4944,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": "",
+    "costFormula": null,
     "extra": "📄 24.12.2026 (📨 Молодежь · t17478 · 311 974,00 CNY Фри Лайнс, файлы «Consol invoice.#100.pdf», «PAYMENT_ORDER_Invoice_100.docx») — PAYMENT ORDER от 24/12/26: AMOUNT 311 974,00 CNY, 100% afterpayment; BENEFICIARY C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; PAYMENT PURPOSE «Payment under Invoice #100 dated 08/12/2026». Invoice No. #100 от 08.12.2026: сторона инвойса IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau St., Tai Kok Tsui, Kowloon, HK); Road Service China (Debit Note #1275 122 356, #1276 121 004, #1278 129 792, #1279 129 792, #1280 121 004 CNY; контейнеры М038ХУ67/КЕ434750, М215ХС67/КЕ688050, Н912НХ67/КЕ421850, М051ХС67/АК864167, О416УХ790/КЕ683650); Total 623 948,00 CNY, к оплате по заявлению 311 974,00 CNY (50%). Клиент — Фри Лайнс Компани (Молодёжь). Компания-плательщик не названа — 🔴.",
     "rubles_received": null,
     "statementRef": null,
@@ -4966,8 +4971,8 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "costSource": "operator",
-    "costSourceRef": {},
+    "costSource": null,
+    "costSourceRef": null,
     "pp_on_exchanger": "5803",
     "directToExchanger": true,
     "topicKey": "молодежь:t17722"
