@@ -5171,5 +5171,33 @@
     },
     "rowId": "mol-000549",
     "topicKey": "молодежь:t17668"
+  },
+  {
+    "row": 122,
+    "date": "2026-12-25",
+    "sum": 34680.37,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Бестакватикс (Молодёжь)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "pp",
+      "ref": "Поручение №22 от 25.12.2026 (MF-SERV/26/25/13)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000551"
   }
 ]
