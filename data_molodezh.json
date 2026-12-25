@@ -4550,7 +4550,7 @@
     "company": null,
     "color": "FFFF0000",
     "clientName": "ТРЕЙДМАРКЕТ",
-    "costFormula": null,
+    "costFormula": "37 426,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4573,6 +4573,11 @@
     "vdxRateSource": {
       "kind": "vdx-table",
       "ref": "kursy-vdx (69).xlsx 24.12.2026"
+    },
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Settlement Update, msg 73660 (скрин): IMEXS-28122602 JIANGSU JUNKE 37 426 USDT",
+      "date": "2026-12-25"
     }
   },
   {
@@ -4979,7 +4984,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Мосты",
-    "costFormula": "45 812,00 + 0,3% + 30 = 45 979,44 USDT",
+    "costFormula": "46 038,00",
     "extra": "📩 📨 Молодежь · t17618",
     "rubles_received": null,
     "statementRef": null,
@@ -5006,7 +5011,12 @@
       "file": "Invoice.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Settlement Update, msg 73660 (скрин): IMEXS-28122601 Hubei Neoflam 46 038 USDT",
+      "date": "2026-12-25"
+    }
   },
   {
     "row": 118,
