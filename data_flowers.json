@@ -828,5 +828,41 @@
       "kind": "scream-order",
       "ref": "telegram:7206154434 msg 73493 @ 2026-12-24T14:16:42"
     }
+  },
+  {
+    "row": 23,
+    "date": "2026-12-25",
+    "sum": 49309,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Q8 Group Limited",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INV-25122026-01 dd 25.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "flw-000277",
+    "companySource": {
+      "source": "owner_instruction",
+      "date": null,
+      "ref": "telegram:7206154434#26340 (Scream 18.12.2026: EBF CARGO — компания PQ18)",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
