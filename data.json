@@ -3709,7 +3709,7 @@
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 47322,
     "sent_usdt": null,
     "notes": null,
     "calc": null,
@@ -3733,7 +3733,19 @@
     "costSourceRef": {
       "ref": "settlement 39306 USDT — таблица оператора (скрин, msg 73534), 2026-12-25",
       "date": "2026-12-25"
-    }
+    },
+    "payment_facts": [
+      {
+        "entryId": "IN_47322_25.12.2026_1798182532779",
+        "ref": "b41985d26fd0888f65a65952346d4183bfc5bfc5956380133e805a011b24f826",
+        "txid": "b41985d26fd0888f65a65952346d4183bfc5bfc5956380133e805a011b24f826",
+        "bobrAlertId": null,
+        "date": "25.12.2026",
+        "direction": "IN",
+        "amount": 47322,
+        "rowId": "main-000792"
+      }
+    ]
   },
   {
     "row": 94,
