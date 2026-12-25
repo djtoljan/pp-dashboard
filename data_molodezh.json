@@ -4227,7 +4227,7 @@
     "sum": 49881.01,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": "50 121,00",
     "extra": null,
@@ -4671,7 +4671,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": "21 030,00 + 0,3% + 30 = 21 123,09",
+    "costFormula": "21 169,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4698,7 +4698,12 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "pp_on_exchanger": "733"
+    "pp_on_exchanger": "733",
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Settlement Update, msg 73594 (скрин): Z SOURCE-25122601 HESION (HK) GLOBALLOGISTICS 21 169 USDT, =(21030+65)/0,9965",
+      "date": "2026-12-25"
+    }
   },
   {
     "row": 110,
