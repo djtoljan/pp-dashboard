@@ -4757,12 +4757,12 @@
   {
     "row": 111,
     "date": "2026-12-23",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 311974,
+    "currency": "CNY",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "47 150,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4774,10 +4774,10 @@
     "notes": "ПП на VDX №5767 от 23.12.2026 (3 983 050,47 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 3 983 050,47 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
     "calc": null,
     "sumSource": {
-      "source": "pp",
-      "ref": "5767",
-      "file": "3.983.050_47---82ccf0db-84a8-4b00-9198-f45e0228c463.pdf",
-      "date": "2026-12-23",
+      "source": "order",
+      "ref": "Invoice #100 311974 CNY",
+      "file": null,
+      "date": null,
       "messageId": null
     },
     "directToExchanger": true,
@@ -4790,7 +4790,15 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 склейка r111 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
+    },
+    "companySource": {
+      "source": "owner_instruction",
+      "date": null,
+      "ref": null,
+      "messageId": "28366"
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 112,
@@ -4959,7 +4967,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": "47 150,00",
+    "costFormula": "",
     "extra": "📄 24.12.2026 (📨 Молодежь · t17478 · 311 974,00 CNY Фри Лайнс, файлы «Consol invoice.#100.pdf», «PAYMENT_ORDER_Invoice_100.docx») — PAYMENT ORDER от 24/12/26: AMOUNT 311 974,00 CNY, 100% afterpayment; BENEFICIARY C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; PAYMENT PURPOSE «Payment under Invoice #100 dated 08/12/2026». Invoice No. #100 от 08.12.2026: сторона инвойса IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau St., Tai Kok Tsui, Kowloon, HK); Road Service China (Debit Note #1275 122 356, #1276 121 004, #1278 129 792, #1279 129 792, #1280 121 004 CNY; контейнеры М038ХУ67/КЕ434750, М215ХС67/КЕ688050, Н912НХ67/КЕ421850, М051ХС67/АК864167, О416УХ790/КЕ683650); Total 623 948,00 CNY, к оплате по заявлению 311 974,00 CNY (50%). Клиент — Фри Лайнс Компани (Молодёжь). Компания-плательщик не названа — 🔴.",
     "rubles_received": null,
     "statementRef": null,
@@ -4987,10 +4995,7 @@
     "companyProvisional": false,
     "companyVerified": false,
     "costSource": "operator",
-    "costSourceRef": {
-      "ref": "Settlement Update, msg 73591 (скрин): PQ18-25122608 C AND H CHINA 47 150 USDT",
-      "date": "2026-12-25"
-    },
+    "costSourceRef": {},
     "pp_on_exchanger": "5803",
     "directToExchanger": true,
     "topicKey": "молодежь:t17722"
