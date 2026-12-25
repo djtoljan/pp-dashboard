@@ -5048,5 +5048,34 @@
       "735|2026-12-24|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710"
     ],
     "pp_on_exchanger": "735"
+  },
+  {
+    "row": 119,
+    "date": "2026-12-25",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t17646",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "invoice BB2602",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000547",
+    "topicKey": "молодежь:t17646"
   }
 ]
