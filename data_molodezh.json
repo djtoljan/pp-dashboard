@@ -2022,7 +2022,7 @@
     "company": "PQ18",
     "color": "FF92D050",
     "clientName": "Евразия Логистика",
-    "costFormula": "50 636,00 + 0,3% + 30 = 50 817,91 USDT",
+    "costFormula": "50 879,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -2048,7 +2048,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Settlement Update, msg 73591 (скрин): PQ18-25122606 SJ GLOBAL TRADE 50 879 USDT",
+      "date": "2026-12-25"
+    }
   },
   {
     "row": 52,
@@ -4578,7 +4583,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "ООО «Сенсис»",
-    "costFormula": "14 823,00 + 0,3% + 30 = 14 897,47 USDT",
+    "costFormula": "14 940,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4609,7 +4614,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Settlement Update, msg 73591 (скрин): PQ18-25122603 ShenZhen GreenTouch 14 940 USDT",
+      "date": "2026-12-25"
+    }
   },
   {
     "row": 108,
@@ -4876,7 +4886,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "ИП Крылов (Молодёжь)",
-    "costFormula": "13 939,51 + 0,3% + 30 = 14 011,33 USDT",
+    "costFormula": "14 054,00",
     "extra": "📄 24.12.2026 (📨 Молодежь · t17562 · 13 939,51 USD ИП Крылов, файл «20261224_111634.PDF», скан) — ПОРУЧЕНИЕ № 4 от 24.12.2026 (Transfer request No. 4) к Агентскому договору № 041126-001 от 04.11.2026: принципал Индивидуальный предприниматель Крылов Никита Сергеевич → Limited Liability Company «R3 Limited» на осуществление платежа в иностранной валюте по инвойсам №165/11/2026 от 16.11.2026 (товар), 171/11/2026 от 29.11.2026 (товар), 179/12/2026 от 14.12.2026 (товар), INVOICE-SERV № 2026/12 от 24.12.2026 (услуги). Сумма платежа 13 939,51 USD. Получатель WHITE CRANE CO., LTD. (11/7 Moo 21 Suwintawong Rd., Saladan, Bangnamphriew; BANGKOK BANK, Bangkok 10500 333 Silom Road Bangruk, счёт 386-8-11335-2, SWIFT BKKBTHBK). Назначение: Payment for goods and services provided. Курс конвертации 82,34; сумма в рублях 1 147 779,25 ₽; комиссия агента 22 007,35 ₽. Компания-плательщик не названа — 🔴.",
     "rubles_received": null,
     "statementRef": null,
@@ -4908,7 +4918,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Settlement Update, msg 73591 (скрин): PQ18-25122607 WHITE CRANE 14 054 USDT",
+      "date": "2026-12-25"
+    }
   },
   {
     "row": 116,
@@ -4918,7 +4933,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "47 150,00",
     "extra": "📄 24.12.2026 (📨 Молодежь · t17478 · 311 974,00 CNY Фри Лайнс, файлы «Consol invoice.#100.pdf», «PAYMENT_ORDER_Invoice_100.docx») — PAYMENT ORDER от 24/12/26: AMOUNT 311 974,00 CNY, 100% afterpayment; BENEFICIARY C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; PAYMENT PURPOSE «Payment under Invoice #100 dated 08/12/2026». Invoice No. #100 от 08.12.2026: сторона инвойса IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau St., Tai Kok Tsui, Kowloon, HK); Road Service China (Debit Note #1275 122 356, #1276 121 004, #1278 129 792, #1279 129 792, #1280 121 004 CNY; контейнеры М038ХУ67/КЕ434750, М215ХС67/КЕ688050, Н912НХ67/КЕ421850, М051ХС67/АК864167, О416УХ790/КЕ683650); Total 623 948,00 CNY, к оплате по заявлению 311 974,00 CNY (50%). Клиент — Фри Лайнс Компани (Молодёжь). Компания-плательщик не названа — 🔴.",
     "rubles_received": null,
     "statementRef": null,
@@ -4944,7 +4959,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Settlement Update, msg 73591 (скрин): PQ18-25122608 C AND H CHINA 47 150 USDT",
+      "date": "2026-12-25"
+    }
   },
   {
     "row": 117,

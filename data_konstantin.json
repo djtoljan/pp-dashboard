@@ -646,14 +646,14 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Константин (Просто группа)",
-    "costFormula": null,
+    "costFormula": "76 332,00",
     "extra": "📄 24.12.2026 (📨 Константин Просто Группа, «Платит PQ18», файлы «Инв 形式发票 (1).pdf», «76 000 USD (24.12.2026).xlsx») — INVOICE № 1111 (Bill Number 1126): YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD (счёт 201000363212280, ZHEJIANG RURAL COMMERCIAL UNITED BANK, SWIFT ZJRCCN2N) → PQ18 Limited; cosmetic goods, 81 000,00 USD. ЗАЯВКА клиента на 76 000,00 USD (бенефициар тот же, назначение cosmetic goods, Invoice 1111) — частичная оплата; сумма строки = заявка 76 000,00 USD. Компания PQ18 (платит PQ18). Ждём ордер/оплату. ⬜.",
     "rubles_received": null,
     "statementRef": null,
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": null,
+    "received_usdt": 76484,
     "sent_usdt": null,
     "notes": null,
     "calc": null,
@@ -672,6 +672,23 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Settlement Update, msg 73591 (скрин): PQ18-25122605 YIWU XINTU 76 332 USDT",
+      "date": "2026-12-25"
+    },
+    "payment_facts": [
+      {
+        "entryId": "IN_76484_25.12.2026_1798185583186",
+        "ref": "d2f1deafca98960c8839d2a7aa3d8501d90d0aed85950c472ff43c9edc2cdb3d",
+        "txid": "d2f1deafca98960c8839d2a7aa3d8501d90d0aed85950c472ff43c9edc2cdb3d",
+        "bobrAlertId": null,
+        "date": "25.12.2026",
+        "direction": "IN",
+        "amount": 76484,
+        "rowId": "kon-000175"
+      }
+    ]
   }
 ]
