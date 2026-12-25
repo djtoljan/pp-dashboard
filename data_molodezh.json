@@ -4548,7 +4548,7 @@
     "sum": 37230,
     "currency": "USD",
     "company": null,
-    "color": "FFFF0000",
+    "color": "FFFFFFFF",
     "clientName": "ТРЕЙДМАРКЕТ",
     "costFormula": "37 426,00",
     "extra": null,
