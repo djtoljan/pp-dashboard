@@ -4958,5 +4958,42 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 118,
+    "date": "2026-12-24",
+    "sum": 21600,
+    "currency": "USD",
+    "company": "Z SOURCE",
+    "color": "FFFFFFFF",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "PROFORMA INVOICE RTC-75 от 24.12.2026",
+      "file": "21600 USD INVOICE HK Fanbo Trade Limited (1) 2.pdf",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000546",
+    "topicKey": "молодежь:t17626",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "PROFORMA INVOICE RTC-75 от 24.12.2026",
+      "file": "21600 USD INVOICE HK Fanbo Trade Limited (1) 2.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
