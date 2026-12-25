@@ -5235,10 +5235,10 @@
     "date": "2026-12-25",
     "sum": 41337,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "41 337,00 + 0,3% + 30 = 41 491,01 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5258,7 +5258,15 @@
     },
     "rowId": "mol-000554",
     "topicKey": "молодежь:t17730",
-    "pp_on_exchanger": "737"
+    "pp_on_exchanger": "737",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": null,
+      "file": "41337_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_2.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 124,
