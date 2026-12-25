@@ -5052,12 +5052,12 @@
   {
     "row": 119,
     "date": "2026-12-25",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 17759,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFF0000",
     "clientName": "Смарт Агент (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "17 759,00 + 0,3% + 30 = 17 842,28 USDT",
     "extra": "📩 📨 Молодежь · t17646",
     "rubles_received": null,
     "statementRef": null,
@@ -5070,7 +5070,7 @@
     "calc": null,
     "sumSource": {
       "source": "invoice",
-      "ref": "invoice BB2602",
+      "ref": "INVOICE BB2602 от 19.12.2026",
       "file": null,
       "date": null,
       "messageId": null
@@ -5081,6 +5081,14 @@
       "369|2026-12-24|ооо \"смарт-агент\"|40807810500000015710",
       "368|2026-12-24|ооо \"смарт-агент\"|40807810500000015710"
     ],
-    "pp_on_exchanger": "369 / 368"
+    "pp_on_exchanger": "369 / 368",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE BB2602 от 19.12.2026 — PO issued by IMPEX SOLUTIONS LIMITED",
+      "file": "revised_invoice_with_signature.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
