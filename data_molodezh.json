@@ -5236,21 +5236,21 @@
   {
     "row": 124,
     "date": "2026-12-25",
-    "sum": null,
-    "currency": null,
+    "sum": 6906,
+    "currency": "USD",
     "company": null,
-    "color": "FF4FC3F7",
+    "color": "FFFF0000",
     "clientName": "Вилог",
     "costFormula": null,
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": 582745.55,
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №738 от 25.12.2026 (582 745,55 ₽ — номер из документа ПП) | 🏦 25.12.2026 (📨 Молодежь · t17729 · 6 906 USD Welog, файл «rpp_738.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №738 от 25.12.2026, ИСПОЛНЕНО 25.12.2026 в 16:28:30 (Филиал «Центральный» Банка ВТБ (ПАО), БИК 044525411, ДБО, подписант Евстратов Никита Анатольевич): ООО «ВИЛОГ» (ИНН 7842215200, КПП 781001001, счёт 40702810717350002199) → Р3 Лимитед (ИНН 9909762500, КПП 772887001, ПАО «Банк ПСБ» г. Ярославль, счёт 40807810500000015710), 582 745,55 ₽ {VO11100} «Частичная оплата за товар по инвойсу ENT-112-ALE20261224 от 25.12.2026, договор №NZDLWL120525-A-USD от 12.05.25 (HS code 8206000000) (по курсу 84,3825). НДС не облагается». Прямой платёж Вилога на обменник; 582 745,55 ÷ 84,3825 = 6 906,00 USD (сумма сделки из подписи группы). Заявки нет — 🔵 отправка на VDX без заявки; sent_rubles_vdx = 582 745,55, exchange_to = VDX, vdx_rate не заполняю (курс из ПП справочный). | 📄 25.12.2026 (📨 Молодежь · t17729 · 6 906 USD Welog, файл «6906_USD_INVOICE_MAPLELEAF_INFORMATION_TECHNOLOGY_LIMITED_2.pdf») — PROFORMA INVOICE ALE20261224 от 24.12.2026: MAPLELEAF INFORMATION TECHNOLOGY LIMITED (Room A11, 8/F, Ka Times Factory Building, 25–27 Luk Hop Street, San Po Kong, Kowloon, Hong Kong; China Construction Bank (Asia) Co., Ltd., SWIFT CCBQHKAX, счёт 846210561199) → Buyer Tradecom logistics limited; Mellanox MSN2700-CS2FC P2C airflow — 2 × 3149 = 6298 + MTEF-FANF-A 113 + MTEF-PSF-AC-I 495 = 6 906,00 USD. | 📄 25.12.2026 (файл «PO 6906 USD MAPLELEAF INFORMATION TECHNOLOGY LIMITED.docx») — PAYMENT ORDER: Beneficiary MAPLELEAF INFORMATION TECHNOLOGY LIMITED, China Construction Bank (Asia) Co., Ltd., SWIFT CCBQHKAX, счёт 846210561199, сумма 6906 USD. Реквизиты совпадают с инвойсом.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -5260,6 +5260,10 @@
       "messageId": null
     },
     "rowId": "mol-000553",
-    "topicKey": "молодежь:t17729"
+    "topicKey": "молодежь:t17729",
+    "docKeys": [
+      "738|2026-12-25|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710"
+    ],
+    "pp_on_exchanger": "738"
   }
 ]
