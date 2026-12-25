@@ -837,7 +837,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Q8 Group Limited",
-    "costFormula": null,
+    "costFormula": "49 309,00 + 0,3% + 30 = 49 486,93",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -846,7 +846,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 25.12.2026 (📨 Цветы · файл «EBF_Invoice_49309_00_USD_25-12-2026.pdf») — COMMERCIAL INVOICE INV-25122026-01 от 25.12.2026: Seller EBF CARGO CIA LTDA (Av. Simon Bolivar s/n y via Nayon, Centro Corporativo Ekopark, Torre 1, Quito, Ecuador; www.ebfcargo.com) → Buyer Q8 Group Limited (Room A22, 10/F, No. 52, Hung To Road, Kwun Tong, Hong Kong; company 80242882); TRANSPORTATION SERVICES (AIR-LOG) 1 × 49 309,00 = 49 309,00 USD; TOTAL USD 49 309,00; beneficiary bank PRODUBANCO (AV. AMAZONAS 4545 Y PEREIRA), SWIFT PRODECEQ, счёт 02005153421; payment details: Transportation services. Компания PQ18 — по указанию Scream 18.12.2026 (тот же поставщик EBF CARGO). Q8-расчёт: 49 309,00 + 0,3% + 30 = 49 486,93 USDT.  | 🧮 2026-12-25 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
