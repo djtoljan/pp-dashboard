@@ -4575,10 +4575,10 @@
     "date": "2026-12-23",
     "sum": 14823,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "ООО «Сенсис»",
-    "costFormula": null,
+    "costFormula": "14 823,00 + 0,3% + 30 = 14 897,47 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -4601,7 +4601,15 @@
     "vdxRateSource": {
       "kind": "vdx-table",
       "ref": "kursy-vdx (69).xlsx 24.12.2026"
-    }
+    },
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": "INVOICE 2026122304 от 23.12.2026",
+      "file": "Invoice 2026122304 Shenzhen GreenTouch 14823.00 USD.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   },
   {
     "row": 108,
