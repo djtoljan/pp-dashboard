@@ -4798,10 +4798,10 @@
     "date": "2026-12-24",
     "sum": 72700,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "АВЛОГ (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "72 700,00 + 0,3% + 30 = 72 948,10 USDT",
     "extra": "📄 24.12.2026 (📨 Молодежь · t17526 · 72 700,00 USD Авлог, файл «PO_72700_USD_Foshan_Xubao_Import_And_Export_CO_,LTD_1.docx») — PO/заявка на оплату 72 700,00 USD: получатель Foshan Xubao Import And Export CO., LTD (ROOM 501-2, NO.23 OF JI HUA 5TH RD, CHANCHENG, FOSHAN, CHINA), AGRICULTURAL BANK OF CHINA FOSHAN HUADA SUB BRANCH (NO.3-4 BLDG NO.2 TONGXING ROAD CHANCHENG FOSHAN CITY, GUANGDONG PROVINCE, CHINA), SWIFT ABOCCNBJ190, счёт 44423301040014020. Клиент — ООО «АВЛОГ» (Молодёжь). Компания-плательщик не названа — 🔴. Связано с ПП №746 от 23.12.2026 (ООО «АВЛОГ» → R3 Limited, 6 145 440,05 ₽, контракт AL26-001), ПП на сверке.",
     "rubles_received": null,
     "statementRef": null,
@@ -4821,7 +4821,15 @@
     },
     "rowId": "mol-000540",
     "sendKind": "exchanger",
-    "pp_on_exchanger": "746"
+    "pp_on_exchanger": "746",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER msg 73536",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 114,
