@@ -5263,10 +5263,10 @@
   {
     "row": 124,
     "date": "2026-12-25",
-    "sum": null,
-    "currency": null,
-    "company": null,
-    "color": "FF4FC3F7",
+    "sum": 210750,
+    "currency": "CNY",
+    "company": "TOMO",
+    "color": "FFFF0000",
     "clientName": "Смарт Агент (Молодёжь)",
     "costFormula": null,
     "extra": "📩 📨 Молодежь · t17741",
@@ -5277,11 +5277,11 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №371 от 25.12.2026 (2 637 283,35 ₽ — номер из документа ПП) | ПП на VDX №372 от 25.12.2026 (47 845,89 ₽ — номер из документа ПП) | ",
+    "notes": "ПП на VDX №371 от 25.12.2026 (2 637 283,35 ₽ — номер из документа ПП) | ПП на VDX №372 от 25.12.2026 (47 845,89 ₽ — номер из документа ПП) | | 📄 25.12.2026 (📨 Молодежь · t17741 · 210 750,00 CNY Смарт Агент, файл «PI(A553+A396) HZH2026E60708 2026.10.15 SMART AGENT LLC new.pdf») — PROFORMA INVOICE № HZH2026E60681 от 15.10.2026: ZHEJIANG HAOZHONGHAO HEALTH PRODUCT CO., LTD (ICBC Zhejiang Provincial Branch, счёт 1203283209045761119, SWIFT ICBKCNBJZJP; FOB Ningbo) → PT TOMO TRADING GROUP. Товар: массажные кресла F600/A553S-2 — 33 шт (Brown 11, Beige 14+8) × ¥6 350 + доставка ¥1 200 = 210 750,00 CNY. Оплата T/T 210 750 RMB; отгрузка ~10.01.2027. | 📄 25.12.2026 (📨 Молодежь · t17741 · 210 750,00 CNY Смарт Агент, файл «Платежное поручение 163818.docx») — платёжные реквизиты по PROFORMA INVOICE HZH2026E60681 от 15.10.2026: AMOUNT 210 750,00 CNY; BENEFICIARY ZHEJIANG HAOZHONGHAO HEALTH PRODUCT CO., LTD; ICBC Zhejiang Provincial Branch, SWIFT ICBKCNBJZJP, счёт 1203283209045761119; PAYMENT DETAILS: PAYMENT BY PROFORMA INVOICE NO. HZH2026E60681 DD 15.10.2026 FOR MASSAGE CHAIRS. | ПП на VDX №371 от 25.12.2026 (2 637 283,35 ₽ — тело; получатель R3 Limited, {VO11100} для ZHEJIANG HAOZHONGHAO за товар по Cont.18122026 от 18.12.2026 / PROF.INV. HZH2026E60681, аг.дог. № R3-68427 от 08.12.2026) | ПП на VDX №372 от 25.12.2026 (47 845,89 ₽ — агентское вознаграждение по заявке №4 от 25.12.2026 / аг.дог. № R3-68427 от 08.12.2026)",
     "calc": null,
     "sumSource": {
       "source": "invoice",
-      "ref": "invoice HZH2026E60681",
+      "ref": "HZH2026E60681",
       "file": null,
       "date": null,
       "messageId": null
@@ -5292,6 +5292,56 @@
       "372|2026-12-25|ооо \"смарт-агент\"|40807810500000015710",
       "371|2026-12-25|ооо \"смарт-агент\"|40807810500000015710"
     ],
-    "pp_on_exchanger": "372 / 371"
+    "pp_on_exchanger": "372 / 371",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": null,
+      "file": "PI(A553+A396) HZH2026E60708 2026.10.15 SMART AGENT LLC new.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
+  },
+  {
+    "row": 125,
+    "date": "2026-12-25",
+    "sum": 21384,
+    "currency": "CNY",
+    "company": "TOMO",
+    "color": "FF4FC3F7",
+    "clientName": "Смарт Агент (Молодёжь)",
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t17740",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": "267595.10 / 21925.18",
+    "exchange_to": "VDX",
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "ПП на VDX №374 от 25.12.2026 (21 925,18 ₽ — номер из документа ПП) | ПП на VDX №373 от 25.12.2026 (267 595,10 ₽ — номер из документа ПП) | | 📄 25.12.2026 (📨 Молодежь · t17740 · 21 384,00 CNY Смарт Агент, файл «PIA3580A_11_F200_HZH2026E60968_2026_12_24_SMART_AGENT_LLC_correct.pdf») — PROFORMA INVOICE № HZH2026E60968 от 24.12.2026: ZHEJIANG HAOZHONGHAO HEALTH PRODUCT CO., LTD (ICBC Zhejiang Provincial Branch, счёт 1203283209045761119, SWIFT ICBKCNBJZJP; FOB Ningbo) → PT TOMO TRADING GROUP. Товар: массажные кресла F200/A3580A-11 — 66 шт (Grey 15, Brown 25, Beige 26) × ¥3 240 = 213 840,00 CNY. Оплата частями: 21 384 RMB first deposit / 42 768 RMB second deposit / 149 688 RMB before shipment; отгрузка ~25.01.2027. В строке — первый взнос 21 384,00 CNY. | 📄 25.12.2026 (📨 Молодежь · t17740 · 21 384,00 CNY Смарт Агент, файл «Платежное поручение 163856.docx») — платёжные реквизиты по PROFORMA INVOICE HZH2026E60968 от 24.12.2026: AMOUNT 21 384,00 CNY; BENEFICIARY ZHEJIANG HAOZHONGHAO HEALTH PRODUCT CO., LTD; ICBC Zhejiang Provincial Branch, SWIFT ICBKCNBJZJP, счёт 1203283209045761119; PAYMENT DETAILS: PAYMENT BY PROFORMA INVOICE NO. HZH2026E60968 DD 24.12.2026 FOR MASSAGE CHAIRS. | ПП на VDX №373 от 25.12.2026 (267 595,10 ₽ — тело; получатель R3 Limited, {VO11100} для ZHEJIANG HAOZHONGHAO за товар по Cont.18122026 от 18.12.2026 / PROF.INV. HZH2026E60968, аг.дог. № R3-68427 от 08.12.2026) | ПП на VDX №374 от 25.12.2026 (21 925,18 ₽ — агентское вознаграждение по заявке №5 от 25.12.2026 / аг.дог. № R3-68427 от 08.12.2026)",
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "HZH2026E60968",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000556",
+    "topicKey": "молодежь:t17740",
+    "docKeys": [
+      "373|2026-12-25|ооо \"смарт-агент\"|40807810500000015710",
+      "374|2026-12-25|ооо \"смарт-агент\"|40807810500000015710"
+    ],
+    "pp_on_exchanger": "373 / 374",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": null,
+      "file": "PIA3580A_11_F200_HZH2026E60968_2026_12_24_SMART_AGENT_LLC_correct.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
