@@ -5343,5 +5343,42 @@
     },
     "companyProvisional": true,
     "companyVerified": false
+  },
+  {
+    "row": 126,
+    "date": "2026-12-25",
+    "sum": 11000,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Вилог",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "TPL20261225001",
+      "file": "11000_USD_INVOICE_Beijing_Zhonglian_Yuanyang_Technology_Co_",
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000557",
+    "topicKey": "молодежь:t17728",
+    "companySource": {
+      "source": "invoice",
+      "date": null,
+      "ref": null,
+      "file": "11000_USD_INVOICE_Beijing_Zhonglian_Yuanyang_Technology_Co_"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
