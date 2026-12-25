@@ -3702,7 +3702,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": null,
-    "costFormula": null,
+    "costFormula": "39 306,00",
     "extra": "📄 24.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «1 (4).pdf») — INVOICE № INV X26298 от 25.11.2026: JIANGSU GOOSTARS HOMETEXTILES CO., LTD (CHANGSHU RURAL COMMERCIAL BANK, счёт 0145797441120100089038, SWIFT CSCBCNSHXXX) → PQ18 Limited (DBS Bank (Hong Kong) Limited, счёт 79807119597, SWIFT DHBKHKHH). Товар: FABRIC A 75gsm polyster 29 608 M; TTL AMOUNT RMB 260 000,00; FROM SHANGHAI, CHINA. Компания PQ18 — ⬜. Клиент не назван — уточняется.",
     "rubles_received": null,
     "statementRef": null,
@@ -3728,7 +3728,12 @@
       "file": "1 (4).pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 39306 USDT — таблица оператора (скрин, msg 73534), 2026-12-25",
+      "date": "2026-12-25"
+    }
   },
   {
     "row": 94,
@@ -3738,7 +3743,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": null,
-    "costFormula": null,
+    "costFormula": "24 968,00",
     "extra": "📄 24.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «2 (5).pdf») — COMMERCIAL INVOICE No. CH1012 от 10/12/2026: CHANGXING AIFUTE TEXTILE CO., LTD (1102A, 11th floor, Block A, Senfu Building, No.2787-1, Zhong Yang Avenue, Taihu Street, Changxing County, Huzhou City, Zhejiang, China; ZHEJIANG RURAL COMMERCIAL UNITED BANK CO., LTD, счёт 201000269703648, SWIFT ZJRCCN2N) → PQ18 Limited (DBS Bank (Hong Kong) Limited, счёт 79807119597, SWIFT DHBKHKHH). Товар: 100% polyester microfiber pigment printing 55 gsm × 220 cm, 107 828 M; TOTAL 107 828 M, RMB 165 000,00. Компания PQ18 — ⬜. Клиент не назван — уточняется.",
     "rubles_received": null,
     "statementRef": null,
@@ -3764,6 +3769,11 @@
       "file": "2 (5).pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 24968 USDT — таблица оператора (скрин, msg 73534), 2026-12-25",
+      "date": "2026-12-25"
+    }
   }
 ]
