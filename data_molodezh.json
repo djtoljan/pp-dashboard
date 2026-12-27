@@ -5048,12 +5048,12 @@
     "rowId": "mol-000546",
     "topicKey": "молодежь:t17626",
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": "PROFORMA INVOICE RTC-75 от 24.12.2026",
-      "file": "21600 USD INVOICE HK Fanbo Trade Limited (1) 2.pdf"
+      "ref": "ORDER msg 73824",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false,
     "docKeys": [
       "735|2026-12-24|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710"
@@ -5187,10 +5187,10 @@
     "date": "2026-12-25",
     "sum": 6906,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "Q8 Group Limited",
+    "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": null,
+    "costFormula": "6 906,00 + 0,3% + 30 = 6 956,72 USDT",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5213,7 +5213,15 @@
     "docKeys": [
       "738|2026-12-25|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710"
     ],
-    "pp_on_exchanger": "738"
+    "pp_on_exchanger": "738",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER msg 73836",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 122,
@@ -5245,12 +5253,12 @@
     "topicKey": "молодежь:t17730",
     "pp_on_exchanger": "737",
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": null,
-      "file": "41337_USD_INVOICE_SHEN_ZHEN_SHI_NI_ZHOU_KE_JI_YOU_XIAN_GONG_SI_2.pdf"
+      "ref": "ORDER msg 73830",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false
   },
   {
@@ -5366,12 +5374,12 @@
     "rowId": "mol-000557",
     "topicKey": "молодежь:t17728",
     "companySource": {
-      "source": "invoice",
+      "source": "order",
       "date": null,
-      "ref": null,
-      "file": "11000_USD_INVOICE_Beijing_Zhonglian_Yuanyang_Technology_Co_"
+      "ref": "ORDER msg 73832",
+      "messageId": null
     },
-    "companyProvisional": true,
+    "companyProvisional": false,
     "companyVerified": false
   }
 ]
