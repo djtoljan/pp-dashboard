@@ -5149,10 +5149,10 @@
     "date": "2026-12-25",
     "sum": 42351.58,
     "currency": "USD",
-    "company": null,
-    "color": "FFFF0000",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
     "clientName": "Бестакватикс (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "42 351,58 + 0,3% + 30 = 42 508,63 USDT",
     "extra": null,
     "rubles_received": "3474947.14 / 49904.36",
     "statementRef": null,
@@ -5172,7 +5172,15 @@
     },
     "rowId": "mol-000549",
     "topicKey": "молодежь:t17668",
-    "pp_on_exchanger": "816"
+    "pp_on_exchanger": "816",
+    "companySource": {
+      "source": "order",
+      "date": null,
+      "ref": "ORDER msg 73819",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 121,
