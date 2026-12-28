@@ -5202,7 +5202,7 @@
     "date": "2026-12-25",
     "sum": 6906,
     "currency": "USD",
-    "company": "Q8 Group Limited",
+    "company": "Q8",
     "color": "FFFFFF00",
     "clientName": "Вилог",
     "costFormula": "6 995,00",
@@ -5230,13 +5230,14 @@
     ],
     "pp_on_exchanger": "738",
     "companySource": {
-      "source": "order",
-      "date": null,
-      "ref": "ORDER msg 73836",
-      "messageId": null
+      "source": "foreign_pp",
+      "file": "MAPLELEAF_INFORMATION_TECHNOLOGY_LIMITED-6906USD---c702dd06-e097-485d-8143-d7093156ceb1.pdf",
+      "txid": null,
+      "ref": null,
+      "date": null
     },
     "companyProvisional": false,
-    "companyVerified": false,
+    "companyVerified": true,
     "costSource": "operator",
     "costSourceRef": {
       "ref": "settlement 6995 USDT — таблица оператора (скрин, msg 73841), 2026-12-28",
