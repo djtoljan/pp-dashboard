@@ -5457,5 +5457,34 @@
       "5832|2026-12-28|ао \"фри лайнс компани\"|40807810500000015710"
     ],
     "pp_on_exchanger": "5832"
+  },
+  {
+    "row": 127,
+    "date": "2026-12-28",
+    "sum": 7424655.19,
+    "currency": "RUB",
+    "company": null,
+    "color": "FFFFFFFF",
+    "clientName": "ОЕМ Экспорт (Молодёжь)",
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t1705 · ОЕМ, экспорт",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "СЧЁТ 281226-1 от 28.12.2026 / Заявка №11 от 28.12.2026 (аг. договор 260226-3)",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000559",
+    "topicKey": "молодежь:t1705"
   }
 ]
