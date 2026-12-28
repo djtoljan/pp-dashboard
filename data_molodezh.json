@@ -4668,7 +4668,7 @@
     "sum": 20000,
     "currency": "USD",
     "company": "Lok KEE",
-    "color": "FFFFFFFF",
+    "color": "FF92D050",
     "clientName": "Инвентроника",
     "costFormula": "(20 000,00 + 65) / 0,9965 = 20 135",
     "extra": null,
@@ -5390,7 +5390,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "📄 25.12.2026 (📨 Молодежь · t17728 · 11 000 USD Welog, файл «11000_USD_INVOICE_Beijing_Zhonglian_Yuanyang_Technology_Co_,_Ltd.pdf») — PROFORMA INVOICE TPL20261225001 от 25.12.2026: Beijing Zhonglian Yuanyang Technology Co., Ltd (20/F Tower One, Times Square, 1 Matheson Street, Causeway Bay, Hong Kong) → Buyer IMPEX SOLUTIONS LIMITED; SSD SSDPE2KE032T807 — 10 шт × $1 100 = $11 000,00. Покупатель IMPEX SOLUTIONS LIMITED = PQ18 → компания PQ18 (invoice). | 📄 25.12.2026 (📨 Молодежь · t17728 · 11 000 USD Welog, файл «PO_11000_USD_Beijing_Zhonglian_Yuanyang_Technology_Co_,_Ltd_.docx») — PAYMENT ORDER: Beneficiary Beijing Zhonglian Yuanyang Technology Co., Ltd (20/F Tower One, Times Square, 1 Matheson Street, Causeway Bay, Hong Kong), Citibank N.A. Hong Kong Branch, SWIFT CITIHKHX/CITIHKHXXXX, счёт 3974000066307, сумма 11 000 USD. Реквизиты совпадают с проформой TPL20261225001.",
+    "notes": "📄 25.12.2026 (📨 Молодежь · t17728 · 11 000 USD Welog, файл «11000_USD_INVOICE_Beijing_Zhonglian_Yuanyang_Technology_Co_,_Ltd.pdf») — PROFORMA INVOICE TPL20261225001 от 25.12.2026: Beijing Zhonglian Yuanyang Technology Co., Ltd (20/F Tower One, Times Square, 1 Matheson Street, Causeway Bay, Hong Kong) → Buyer IMPEX SOLUTIONS LIMITED; SSD SSDPE2KE032T807 — 10 шт × $1 100 = $11 000,00. Покупатель IMPEX SOLUTIONS LIMITED = PQ18 → компания PQ18 (invoice). | 📄 25.12.2026 (📨 Молодежь · t17728 · 11 000 USD Welog, файл «PO_11000_USD_Beijing_Zhonglian_Yuanyang_Technology_Co_,_Ltd_.docx») — PAYMENT ORDER: Beneficiary Beijing Zhonglian Yuanyang Technology Co., Ltd (20/F Tower One, Times Square, 1 Matheson Street, Causeway Bay, Hong Kong), Citibank N.A. Hong Kong Branch, SWIFT CITIHKHX/CITIHKHXXXX, счёт 3974000066307, сумма 11 000 USD. Реквизиты совпадают с проформой TPL20261225001. | | | 📄 28.12.2026 (📨 Заявки и ПП PQ18 BAXS; [Payment Receipt]; Order No PQ18-28122605; файл «Beijing Zhonglian Yuanyang Technology Co., Ltd.-11000USD.pdf») — TRANSFER RECEIPT: Payer IMPEX SOLUTIONS LIMITED → Beneficiary Beijing Zhonglian Yuanyang Technology Co., Ltd. (CITIBANK N.A. HONG KONG BRANCH; счёт 3974000066307; SWIFT CITIHKHX; Hong Kong); 11 000 USD; Status Processing; Transaction Date 2026-12-28; Ref FO2612280654000001; Remarks PAYMENT FOR INVOICE TPL20261225001. Статус Processing; строка уже 🟡.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
