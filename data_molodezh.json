@@ -5430,19 +5430,19 @@
     "date": "2026-12-28",
     "sum": 19617,
     "currency": "EUR",
-    "company": null,
+    "company": "PQ18",
     "color": "FFFFFFFF",
-    "clientName": null,
+    "clientName": "Фри Лайнс Компани (Молодёжь)",
     "costFormula": null,
     "extra": "📩 📨 Молодежь · t17854",
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": "1799651.97",
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №5832 от 28.12.2026 (1 799 651,97 ₽ — номер из документа ПП) |  |  | 📄 28.12.2026 (📨 Молодежь · t17854 · 19 617 EUR Фрилайнс, файлы «FREE - КС! 2812!!.pdf» + «payment order 4.docx») — e-Arşiv Fatura CPA2026000000060 от 15.12.2026 (CPW TAŞIMACILIK VE TİCARET A.Ş., İstanbul, VKN 2150253785) → IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau St., Tai Kok Tsui, Kowloon, HK): LCL - OCEAN FREIGHT 1 шт × 19 617,00 EUR, KDV 0%, KUR 45,2384, заказ SAP-1030. PAYMENT ORDER от 28/12/2026: 19 617,00 EUR, beneficiary CPW TAŞIMACILIK VE TİCARET A.Ş., TÜRKİYE VAKIFLAR BANKASI T.A.O., IBAN TR910001500158048024155977, SWIFT ETVBATR2A, назначение «Payment for transport service under invoice CPA2026000000060 dd 15.12.2026»; оплата 100% afterpayment.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -5452,6 +5452,10 @@
       "messageId": null
     },
     "rowId": "mol-000558",
-    "topicKey": "молодежь:t17854"
+    "topicKey": "молодежь:t17854",
+    "docKeys": [
+      "5832|2026-12-28|ао \"фри лайнс компани\"|40807810500000015710"
+    ],
+    "pp_on_exchanger": "5832"
   }
 ]
