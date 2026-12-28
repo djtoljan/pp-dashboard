@@ -1226,7 +1226,7 @@
     "sum": 40050,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Балтик Лэнд (Движение 78)",
     "costFormula": "40 050,00 / 0,9950 + 50,00 / 0,9950 = 40 301,51",
     "extra": null,
