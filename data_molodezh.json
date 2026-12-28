@@ -4991,7 +4991,7 @@
     "date": "2026-12-24",
     "sum": 45812,
     "currency": "USD",
-    "company": "PQ18",
+    "company": "IMEXS INTERLOGISTICS LIMITED",
     "color": "FFFFFF00",
     "clientName": "Мосты",
     "costFormula": "46 038,00",
@@ -5015,13 +5015,14 @@
     "rowId": "mol-000545",
     "topicKey": "молодежь:t17618",
     "companySource": {
-      "source": "invoice",
-      "date": null,
-      "ref": "Hub001/569",
-      "file": "Invoice.pdf"
+      "source": "foreign_pp",
+      "file": "Hubei_Neoflam_Lighter_Manufacturing_Co._Ltd-45812USD---6802c993-4fa8-4dd7-a712-11d2c0a175e8.pdf",
+      "txid": null,
+      "ref": null,
+      "date": null
     },
-    "companyProvisional": true,
-    "companyVerified": false,
+    "companyProvisional": false,
+    "companyVerified": true,
     "costSource": "operator",
     "costSourceRef": {
       "ref": "Settlement Update, msg 73660 (скрин): IMEXS-28122601 Hubei Neoflam 46 038 USDT",
