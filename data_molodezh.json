@@ -5424,5 +5424,34 @@
       "ref": "settlement 11104 USDT — таблица оператора (скрин, msg 73839), 2026-12-28",
       "date": "2026-12-28"
     }
+  },
+  {
+    "row": 126,
+    "date": "2026-12-28",
+    "sum": 19617,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t17854",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "PAYMENT ORDER Payment for transport service under invoice CPA2026000000060 dd 15.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000558",
+    "topicKey": "молодежь:t17854"
   }
 ]
