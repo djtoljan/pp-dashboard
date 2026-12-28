@@ -3884,5 +3884,33 @@
     },
     "rowId": "main-000801",
     "sendKind": "internal_transfer"
+  },
+  {
+    "row": 98,
+    "date": "2026-12-28",
+    "sum": 50000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Tez iz",
+    "costFormula": null,
+    "extra": "📄 28.12.2026 (📨 Tez IZ, файл «PI 2026-12-14 50000_2.pdf») — INVOICE VTOP GROUP LTD (RM18, 27/F, Ho King Comm Ctr, 2-16 Fayuen St, Mong Kok, Hong Kong) № R261214-2 от 14.12.2026; PO# ES-002120; Bill To / Ship To не заполнены; Payment way TT; позиции: CBTL02043ABQ.115 1000 × 1.70 = 1700; SN65DSI84ZQER 2000 × 1.10 = 2200; TS3DV642A0RUAR 10100 × 1.00 = 10100; USB2514BI-AEZG-TR 5000 × 0.98 = 4900; K4A8G165WB-BIRC 1600 × 11.00 = 17600; BD71847AMWV-E2 5000 × 2.70 = 13500; Grand Total USD 50 000.00. Бенефициар VTOP GROUP LIMITED, счёт 015-256-68-13214-7, The Bank of East Asia Limited (10 Des Voeux Road, Central, Hong Kong), SWIFT BEASHKHH. Сообщение Tez IZ: «Сюда тоже нужно 170 тысяч долларов отправить. Тизер будет завтра. Отправите с Индонезии?» Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "VTOP INVOICE R261214-2 от 14.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000802"
   }
 ]
