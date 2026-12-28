@@ -5118,7 +5118,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "settlement 17887 USDT — таблица оператора (скрин, msg 73839), 2026-12-28",
+      "ref": "settlement 17887 USDT — таблица оператора, 2026-12-28",
       "date": "2026-12-28"
     }
   },
@@ -5165,7 +5165,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "settlement 98325 USDT — таблица оператора (скрин, msg 73839), 2026-12-28",
+      "ref": "settlement 98325 USDT — таблица оператора, 2026-12-28",
       "date": "2026-12-28"
     },
     "invoiceId": "INVOICE",
@@ -5295,7 +5295,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "settlement 41547 USDT — таблица оператора (скрин, msg 73839), 2026-12-28",
+      "ref": "settlement 41547 USDT — таблица оператора, 2026-12-28",
       "date": "2026-12-28"
     }
   },
@@ -5421,7 +5421,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "settlement 11104 USDT — таблица оператора (скрин, msg 73839), 2026-12-28",
+      "ref": "settlement 11104 USDT — таблица оператора, 2026-12-28",
       "date": "2026-12-28"
     }
   },
