@@ -5027,7 +5027,7 @@
     "company": "Z SOURCE",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": "21 600,00 + 0,3% + 30 = 21 694,80",
+    "costFormula": "21 741,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5058,7 +5058,12 @@
     "docKeys": [
       "735|2026-12-24|ооо \"вилог\" сч. n 40702810717350002199|40807810500000015710"
     ],
-    "pp_on_exchanger": "735"
+    "pp_on_exchanger": "735",
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 21741 USDT — таблица оператора (скрин, msg 73843), 2026-12-28",
+      "date": "2026-12-28"
+    }
   },
   {
     "row": 118,
@@ -5200,7 +5205,7 @@
     "company": "Q8 Group Limited",
     "color": "FFFFFFFF",
     "clientName": "Вилог",
-    "costFormula": "6 906,00 + 0,3% + 30 = 6 956,72 USDT",
+    "costFormula": "6 995,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -5231,7 +5236,12 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 6995 USDT — таблица оператора (скрин, msg 73841), 2026-12-28",
+      "date": "2026-12-28"
+    }
   },
   {
     "row": 122,
