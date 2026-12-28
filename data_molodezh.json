@@ -5129,7 +5129,7 @@
     "vdx_rate": "82.1 / 82.1",
     "received_usdt": "99074.95 / 1387.05",
     "sent_usdt": null,
-    "notes": "ПП на VDX №371 от 24.12.2026 (113 990,73 ₽ — номер из документа ПП) | ПП на VDX №370 от 24.12.2026 (8 142 195,19 ₽ — номер из документа ПП) | ",
+    "notes": "ПП на VDX №371 от 24.12.2026 (113 990,73 ₽ — номер из документа ПП) | ПП на VDX №370 от 24.12.2026 (8 142 195,19 ₽ — номер из документа ПП) | | | | 📄 28.12.2026 (📨 Заявки и ПП PQ18 BAXS; [Payment Receipt]; Order No PQ18-28122603; файл «CHOI YESEUL(KBP)-97916USD.pdf») — TRANSFER RECEIPT: Payer IMPEX SOLUTIONS LIMITED → Beneficiary CHOI YESEUL(KBP) (WOORI BANK; счёт 1081801031584; SWIFT HVBKKRSEXXX; Korea); 97 916 USD; Status Processing; Transaction Date 2026-12-28; Ref FO2612280650000001; Remarks PAYMENT BY PROFORMA INVOICE NO. BB2621 DD 18.12.2026 FOR CONCEALERS. Processing → ⬜→🟡; ждём Completed.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -5157,7 +5157,9 @@
     "costSourceRef": {
       "ref": "settlement 98325 USDT — таблица оператора (скрин, msg 73839), 2026-12-28",
       "date": "2026-12-28"
-    }
+    },
+    "invoiceId": "INVOICE",
+    "invoiceFile": "input-BB2621_PI_Concealer_RU_18-12-26---1f85e6d0-c2f5-4a20-b796-e5784509ab1e.pdf"
   },
   {
     "row": 120,
@@ -5250,7 +5252,7 @@
     "sum": 41337,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Вилог",
     "costFormula": "41 547,00",
     "extra": null,
