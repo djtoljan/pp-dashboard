@@ -837,7 +837,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Q8 Group Limited",
-    "costFormula": "49 309,00 + 0,3% + 30 = 49 486,93",
+    "costFormula": "49 547,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -863,6 +863,11 @@
       "messageId": null
     },
     "companyProvisional": false,
-    "companyVerified": false
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 49547 USDT — таблица оператора, 2026-12-28",
+      "date": "2026-12-28"
+    }
   }
 ]
