@@ -4583,8 +4583,8 @@
     "date": "2026-12-23",
     "sum": 37230,
     "currency": "USD",
-    "company": null,
-    "color": "FFFFFFFF",
+    "company": "IMEXS INTERLOGISTICS LIMITED",
+    "color": "FFFFFF00",
     "clientName": "ТРЕЙДМАРКЕТ",
     "costFormula": "37 426,00",
     "extra": null,
@@ -4614,7 +4614,16 @@
     "costSourceRef": {
       "ref": "Settlement Update, msg 73660 (скрин): IMEXS-28122602 JIANGSU JUNKE 37 426 USDT",
       "date": "2026-12-25"
-    }
+    },
+    "companySource": {
+      "source": "foreign_pp",
+      "date": null,
+      "ref": "FO2612251030000001",
+      "file": "/Users/mac/.openclaw/media/inbound/JIANGSU_JUNKE_VEHICLE_TECHNOLOGY_CO._LTD-37230USD---921255b9-35af-4073-b9fe-b925c36f99dd.pdf",
+      "payerName": "IMEXS INTERLOGISTICS LIMITED"
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   },
   {
     "row": 108,
