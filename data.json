@@ -3819,5 +3819,41 @@
     "dealType": "refund",
     "refundOf": "main-000011",
     "refundReason": "частичный возврат средств по поручению №4 от 03.09.2026 (Блэкшарк ЭТБ → А-РГО)"
+  },
+  {
+    "row": 96,
+    "date": "2026-12-28",
+    "sum": 52864,
+    "currency": "USD",
+    "company": "BAHARI",
+    "color": "FFFFFFFF",
+    "clientName": "Игорь от Василия",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "INV-GT-20261228-006",
+      "file": null,
+      "date": "28.12.2026",
+      "messageId": null
+    },
+    "rowId": "main-000799",
+    "companySource": {
+      "source": "order",
+      "date": "28.12.2026",
+      "ref": "INV-GT-20261228-006",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
