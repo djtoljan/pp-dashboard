@@ -5082,7 +5082,7 @@
     "vdx_rate": "82.1 / 82.1",
     "received_usdt": "370.72 / 17969.2",
     "sent_usdt": null,
-    "notes": "ПП на VDX №368 от 24.12.2026 (1 476 747,87 ₽ — номер из документа ПП) | ПП на VDX №369 от 24.12.2026 (30 466,71 ₽ — номер из документа ПП) | ",
+    "notes": "ПП на VDX №368 от 24.12.2026 (1 476 747,87 ₽ — номер из документа ПП) | ПП на VDX №369 от 24.12.2026 (30 466,71 ₽ — номер из документа ПП) | | | | 📄 28.12.2026 (📨 Заявки и ПП PQ18 BAXS; [Payment Receipt]; Order No PQ18-28122602; файл «CHOI YESEUL(KBP)-17759USD.pdf») — TRANSFER RECEIPT: Payer IMPEX SOLUTIONS LIMITED → Beneficiary CHOI YESEUL(KBP) (WOORI BANK; счёт 1081801031584; SWIFT HVBKKRSEXXX; Korea); 17 759 USD; Status Processing; Transaction Date 2026-12-28; Ref FO2612280648000001; Remarks PAYMENT BY PROFORMA INVOICE NO. BB2602 DD 19.12.2026 FOR COSMETICS. Processing → ⬜→🟡; ждём Completed.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -5118,7 +5118,7 @@
     "sum": 97916,
     "currency": "USD",
     "company": "PQ18",
-    "color": "FFFFFFFF",
+    "color": "FFFFFF00",
     "clientName": "Смарт Агент (Молодёжь)",
     "costFormula": "98 325,00",
     "extra": "📩 📨 Молодежь · t17651",
