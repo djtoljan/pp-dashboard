@@ -3921,5 +3921,33 @@
       "messageId": null
     },
     "rowId": "main-000802"
+  },
+  {
+    "row": 99,
+    "date": "2026-12-29",
+    "sum": 170000,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "Tez iz",
+    "costFormula": null,
+    "extra": "📄 29.12.2026 (📨 Tez IZ, файл «PI 2026-12-22 vtop170.pdf», исправленный инвойс) — INVOICE VTOP GROUP LTD (RM18, 27/F, Ho King Comm Ctr, 2-16 Fayuen St, Mong Kok, Hong Kong) № R26122203 от 22.12.2026; PO# ES-002961; Bill To / Ship To — PT NAZEEF JAYA PERKASA (Indonesia), но бенефициар USD VTOP GROUP LIMITED, счёт 015-256-68-13214-7, The Bank of East Asia Limited (10 Des Voeux Road, Central, Hong Kong), SWIFT BEASHKHH; Grand Total USD 170 000,00; Payment way TT. Компания-плательщик не названа — 🔴.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "VTOP INVOICE R26122203 от 22.12.2026",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "main-000803"
   }
 ]
