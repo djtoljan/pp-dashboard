@@ -5639,5 +5639,28 @@
       "86|2026-12-29|ооо \"профифейс\" //пр-кт московский, д.22, корп./ст.аб,|40807810500000015710"
     ],
     "pp_on_exchanger": "85 / 86"
+  },
+  {
+    "row": 131,
+    "date": "2026-12-29",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ИП Рябинина",
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t17982 · 133 230,00 CNY/Alipay ИП Рябинина",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": null,
+    "rowId": "mol-000562",
+    "topicKey": "молодежь:t17982"
   }
 ]
