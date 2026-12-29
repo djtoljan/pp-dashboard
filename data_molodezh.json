@@ -5652,15 +5652,20 @@
     "extra": "📩 📨 Молодежь · t17982 · 133 230,00 CNY/Alipay ИП Рябинина",
     "rubles_received": null,
     "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
+    "sent_rubles_vdx": "1671143.86 / 56818.89",
+    "exchange_to": "VDX",
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "ПП на VDX №59 от 29.12.2026 (56 818,89 ₽ — номер из документа ПП) | ПП на VDX №58 от 29.12.2026 (1 671 143,86 ₽ — номер из документа ПП) | ",
     "calc": null,
     "sumSource": null,
     "rowId": "mol-000562",
-    "topicKey": "молодежь:t17982"
+    "topicKey": "молодежь:t17982",
+    "docKeys": [
+      "58|2026-12-29|индивидуальный предприниматель рябинина наталья федоровна|40807810500000015710",
+      "59|2026-12-29|индивидуальный предприниматель рябинина наталья федоровна|40807810500000015710"
+    ],
+    "pp_on_exchanger": "58 / 59"
   }
 ]
