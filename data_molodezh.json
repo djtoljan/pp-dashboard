@@ -4953,7 +4953,7 @@
     "company": "PQ18",
     "color": "FFFFFFFF",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
-    "costFormula": null,
+    "costFormula": "47 136,00",
     "extra": "📄 24.12.2026 (📨 Молодежь · t17478 · 311 974,00 CNY Фри Лайнс, файлы «Consol invoice.#100.pdf», «PAYMENT_ORDER_Invoice_100.docx») — PAYMENT ORDER от 24/12/26: AMOUNT 311 974,00 CNY, 100% afterpayment; BENEFICIARY C AND H CHINA LIMITED (Flat/Rm 1205 12/F, Tai Sang Bank Building, 130-132 Des Voeux Road Central, Hong Kong), NANYANG COMMERCIAL BANK LTD, счёт 043494600006426, SWIFT NYCBHKHHXXX; PAYMENT PURPOSE «Payment under Invoice #100 dated 08/12/2026». Invoice No. #100 от 08.12.2026: сторона инвойса IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau St., Tai Kok Tsui, Kowloon, HK); Road Service China (Debit Note #1275 122 356, #1276 121 004, #1278 129 792, #1279 129 792, #1280 121 004 CNY; контейнеры М038ХУ67/КЕ434750, М215ХС67/КЕ688050, Н912НХ67/КЕ421850, М051ХС67/АК864167, О416УХ790/КЕ683650); Total 623 948,00 CNY, к оплате по заявлению 311 974,00 CNY (50%). Клиент — Фри Лайнс Компани (Молодёжь). Компания-плательщик не названа — 🔴.",
     "rubles_received": null,
     "statementRef": null,
@@ -4962,7 +4962,7 @@
     "vdx_rate": 82.4,
     "received_usdt": 48137.3,
     "sent_usdt": null,
-    "notes": "ПП на VDX №5803 от 25.12.2026 (3 970 484,01 ₽ — номер из документа ПП) | 🏦 25.12.2026 (📨 Молодежь · t17722 · 311 974,00 CNY Фри Лайнс, файл «3.970.484,01.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5803 от 25.12.2026, проведено 25.12.2026 (АО ЮНИКРЕДИТ БАНК г. Москва, БИК 044525545): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО «БАНК ПСБ» г. Ярославль, БИК 044525555, счёт 40807810500000015710), 3 970 484,01 ₽ {VO21200} «(ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services», НДС не облагается. Прямой платёж клиента на обменник VDX; сумма сделки 311 974,00 CNY; 3 970 484,01 / 311 974 = 12,7270 ₽/CNY. sent_rubles_vdx = 3 970 484,01, exchange_to = VDX. Цвет по рублям не меняется — ⬜.",
+    "notes": "ПП на VDX №5803 от 25.12.2026 (3 970 484,01 ₽ — номер из документа ПП) | 🏦 25.12.2026 (📨 Молодежь · t17722 · 311 974,00 CNY Фри Лайнс, файл «3.970.484,01.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5803 от 25.12.2026, проведено 25.12.2026 (АО ЮНИКРЕДИТ БАНК г. Москва, БИК 044525545): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО «БАНК ПСБ» г. Ярославль, БИК 044525555, счёт 40807810500000015710), 3 970 484,01 ₽ {VO21200} «(ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services», НДС не облагается. Прямой платёж клиента на обменник VDX; сумма сделки 311 974,00 CNY; 3 970 484,01 / 311 974 = 12,7270 ₽/CNY. sent_rubles_vdx = 3 970 484,01, exchange_to = VDX. Цвет по рублям не меняется — ⬜. | 💳 29.12.2026 (📨 Заявки и ПП PQ18 BAXS · скрин msg 74088): settlement-таблица BAXS — Order PQ18-29122601, C AND H CHINA LIMITED, CNH 311 974, settlement 47 136 USDT (формула =(H136/6.651+65)/0.9965). Расчёт оператора → costFormula 47 136,00, costSource=operator; sent_usdt не менялось (выплаты по строке нет).",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4980,8 +4980,11 @@
     },
     "companyProvisional": false,
     "companyVerified": false,
-    "costSource": null,
-    "costSourceRef": null,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "Settlement Update, msg 74088 (скрин): PQ18-29122601 C AND H CHINA LIMITED, CNH 311 974 — 47 136 USDT; формула =(H136/6.651+65)/0.9965",
+      "date": "2026-12-29"
+    },
     "pp_on_exchanger": "5803",
     "directToExchanger": true,
     "topicKey": "молодежь:t17722"
