@@ -3939,7 +3939,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": " | 📩 29.12.2026 (📨 Ордера и Расчеты, файл «INV 130 000,00 USD (2).pdf») — «Payment from BAHARI❗️»: Beneficiary VTOP GROUP LIMITED (RM18, 27/F, Ho King Comm Ctr, 2-16 Fayuen St, Mong Kok, Hong Kong); The Bank Of East Asia Limited Hong Kong (10 Des Voeux Road, Central, Hong Kong), SWIFT BEASHKHH, счёт 015-256-68-13214-7; Payment details: INV R26122203 dd 22.12.26; Amount 130 000,00 USD, OUR. Частичная оплата инвойса R26122203 (итог 170 000,00 USD) — sum строки приведён к сумме ордера 130 000,00 USD, компания BAHARI, ⬜. Расчёт себестоимости — по формуле оператора (BAHARI не Q8).",
     "calc": null,
     "sumSource": {
       "source": "order",
