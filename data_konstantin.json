@@ -636,7 +636,7 @@
     "company": "PQ18",
     "color": "FF92D050",
     "clientName": "Константин (Просто группа)",
-    "costFormula": "50340",
+    "costFormula": "50 241,00",
     "extra": null,
     "rubles_received": null,
     "statementRef": null,
@@ -681,7 +681,7 @@
     "vdx_rate": null,
     "received_usdt": 25052.8,
     "sent_usdt": null,
-    "notes": "🔗 2026-12-29 (Scream: «клиент определён: Константин (Просто группа) — main-000793 165000 CNY CH1012») — строка перенесена из таблицы Main (была row 93, rowId main-000793) в Konstantin (rowId kon-000177).",
+    "notes": "🔗 2026-12-29 (Scream: «клиент определён: Константин (Просто группа) — main-000793 165000 CNY CH1012») — строка перенесена из таблицы Main (была row 93, rowId main-000793) в Konstantin (rowId kon-000177).  | 🧮 2026-12-29 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -701,8 +701,8 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "settlement 24968 USDT — таблица оператора (скрин, msg 73534), 2026-12-25",
-      "date": "2026-12-25"
+      "ref": "Scream msg 34719, 29.12.2026",
+      "date": "2026-12-29"
     }
   },
   {
@@ -720,9 +720,9 @@
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": 50391.04,
+    "received_usdt": 39419.24,
     "sent_usdt": null,
-    "notes": "🔗 2026-12-29 (Scream: «клиент определён: Константин (Просто группа) — main-000792 260000 CNY X26298») — строка перенесена из таблицы Main (была row 93, rowId main-000792) в Konstantin (rowId kon-000176).  | 🧮 2026-12-29 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.  | 🧮 2026-12-29 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💰 29.12.2026 (Scream, msg 34692): приход 67 490,26 USDT от 17.12.2026 (IN_67490.26, отменённая сделка kon-000170) направлен на погашение последующих сделок Константина. Настоящая строка: получено 39 419,24 USDT (борт 25.12, IN_47322, txid b41985d2) + зачтено 10 971,80 USDT из прихода 17.12 → received_usdt = 50 391,04 USDT. Remainder 67 490,26 − 39 419,24 − 25 052,80 = 3 018,22 USDT — не распределён между последующими сделками (строки 13, 14, 16), уточняется у владельца. | Уточнение (29.12.2026): опечатка «борт» — верно 25.12; опечатка снята",
+    "notes": "🔗 2026-12-29 (Scream: «клиент определён: Константин (Просто группа) — main-000792 260000 CNY X26298») — строка перенесена из таблицы Main (была row 93, rowId main-000792) в Konstantin (rowId kon-000176).  | 🧮 2026-12-29 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.  | 🧮 2026-12-29 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT. | 💰 29.12.2026 (Scream, msg 34692): приход 67 490,26 USDT от 17.12.2026 (IN_67490.26, отменённая сделка kon-000170) направлен на погашение последующих сделок Константина. Настоящая строка: получено 39 419,24 USDT (борт 25.12, IN_47322, txid b41985d2) + зачтено 10 971,80 USDT из прихода 17.12 → received_usdt = 50 391,04 USDT. Remainder 67 490,26 − 39 419,24 − 25 052,80 = 3 018,22 USDT — не распределён между последующими сделками (строки 13, 14, 16), уточняется у владельца. | Уточнение (29.12.2026): опечатка «борт» — верно 25.12; опечатка снята  | 🧮 2026-12-29 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -742,7 +742,7 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "оператор (msg 73534), себестоимость не менялась — правка received_usdt по расчёту Scream msg 73549",
+      "ref": "Scream msg 34719",
       "date": "2026-12-29"
     },
     "payment_facts": [
@@ -773,9 +773,9 @@
     "sent_rubles_vdx": null,
     "exchange_to": null,
     "vdx_rate": null,
-    "received_usdt": 76484,
+    "received_usdt": 76483.36,
     "sent_usdt": null,
-    "notes": "💳 25.12.2026 (📨 Заявки и ПП PQ18 BAXS · Payment Receipt, Order No PQ18-25122605, файл «YIWU_XINTU..._76000USD.pdf») — Transfer Receipt: Payer IMPEX SOLUTIONS LIMITED → Beneficiary YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD (ZHEJIANG RURAL COMMERCIAL UNITED BANK CO.,LTD, Китай, счёт 201000363212280, SWIFT ZJRCCN2N); Transaction Amount 76 000 USD; Transaction Reference FO2612250952000001; Transaction Status Processing; Transaction Date 2026-12-25; Remarks «INV 1111, cosmetic goods». Статус Processing — не исполнение → строка ⬜→🟡, ждём EXECUTED.",
+    "notes": "💳 25.12.2026 (📨 Заявки и ПП PQ18 BAXS · Payment Receipt, Order No PQ18-25122605, файл «YIWU_XINTU..._76000USD.pdf») — Transfer Receipt: Payer IMPEX SOLUTIONS LIMITED → Beneficiary YIWU XINTU INTERNATIONAL FREIGHT FORWARDING CO., LTD (ZHEJIANG RURAL COMMERCIAL UNITED BANK CO.,LTD, Китай, счёт 201000363212280, SWIFT ZJRCCN2N); Transaction Amount 76 000 USD; Transaction Reference FO2612250952000001; Transaction Status Processing; Transaction Date 2026-12-25; Remarks «INV 1111, cosmetic goods». Статус Processing — не исполнение → строка ⬜→🟡, ждём EXECUTED.  | 🧮 2026-12-29 (Scream, чистка расчёта): убрано из колонки себестоимости — валюта: USDT.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -795,8 +795,8 @@
     "companyVerified": false,
     "costSource": "operator",
     "costSourceRef": {
-      "ref": "Settlement Update, msg 73591 (скрин): PQ18-25122605 YIWU XINTU 76 332 USDT",
-      "date": "2026-12-25"
+      "ref": "Scream msg 34719",
+      "date": "2026-12-29"
     },
     "payment_facts": [
       {

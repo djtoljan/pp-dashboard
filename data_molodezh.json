@@ -5603,9 +5603,9 @@
     "date": "2026-12-29",
     "sum": 5620.5,
     "currency": "USD",
-    "company": null,
+    "company": "PQ18",
     "color": "FFFFFFFF",
-    "clientName": null,
+    "clientName": "ПРОФИФЕЙС",
     "costFormula": null,
     "extra": "📩 📨 Молодежь · t17972",
     "rubles_received": null,
@@ -5615,7 +5615,7 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 29.12.2026 (📨 Молодежь · t17972 · 5 620,5 USD Профифэйс, msg 74176, файл «Signed_Invoice_261228_185447.pdf») — Commercial Invoice № BLPR005_261210 от 10.12.2026: Shipper/Exporter BIONIC LAB Co Ltd (Tera tower B-713, Songpadaero 167, Songpa-gu, Seoul, KOREA) → Buyer/Importer IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau St., Tai Kok Tsui, Kowloon, HK); EXW; косметика ORGAHUE, 817 шт; TOTAL 5 620,50 USD; Beneficiary BIONIC LAB CO.,LTD, SHINHAN BANK, счёт 180-042-474779, SWIFT SHBKKRSE. | 📄 29.12.2026 (📨 Молодежь · t17972 · 5 620,5 USD Профифэйс, файл «Платежное поручение 163985.docx») — PAYMENT ORDER: AMOUNT 5 620,50 USD; BENEFICIARY BIONIC LAB CO.LTD (TERA TOWER B-713, SONGPADAERO 167, SONGPA-GU SEOUL, KOREA); ACCOUNT 180042474779; SHINHAN BANK; SWIFT SHBKKRSE; PAYMENT DETAILS «PAYMENT BY PROFORMA INVOICE NO. BLPR005_261210 DD 10.12.2026 FOR COSMETICS».",
     "calc": null,
     "sumSource": {
       "source": "invoice",
@@ -5625,6 +5625,14 @@
       "messageId": null
     },
     "rowId": "mol-000561",
-    "topicKey": "молодежь:t17972"
+    "topicKey": "молодежь:t17972",
+    "companySource": {
+      "source": "invoice",
+      "date": "29.12.2026",
+      "ref": null,
+      "file": "Платежное_поручение_163985.docx"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
