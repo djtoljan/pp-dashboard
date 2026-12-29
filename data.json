@@ -1544,6 +1544,35 @@
   },
   {
     "row": 38,
+    "date": "2026-12-09",
+    "sum": 35700,
+    "currency": "EUR",
+    "company": null,
+    "color": "FFFF0000",
+    "clientName": "ИП Осипенко",
+    "costFormula": null,
+    "extra": "PROFORMA INVOICE 2413080 от 09.12.2026: продавец Emsland-Stärke GmbH (Германия) → LLC «Guel» (Бишкек, Кыргызстан); Emjel EP 820 C (ES25_1000 weiß), 21 000,00 KG × 1,70 EUR = 35 700,00 EUR; Order 10074; Delivery Date 04.01.2027; 840 мешков по 25 кг, 21 паллета; BTN 35051050; покупатель/принципал ИП Осипенко В.П. Компания-плательщик не названа — 🔴.",
+    "rubles_received": "3185868.00 / 46500.42",
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Proforma Invoice 0002413080.pdf») — PROFORMA INVOICE 2413080 от 09.12.2026 продавца Emsland-Stärke GmbH (Emslandstrasse 58, 49824 Emlichheim, Germany; VAT DE 117039665) на LLC «Guel» (83/48 Zhumabek str, 720011 Bishkek, Kyrgyzstan): Emjel EP 820 C (ES25_1000 weiß), 21 000,00 KG × 1 700,00 EUR = 35 700,00 EUR; Your Order 10074; Delivery Date 04.01.2027; 840 мешков по 25 кг, 21 паллета; BTN 35051050; zero-rated export. Банк поставщика: EUR — Nord-LB Hannover, IBAN DE22 2505 0000 0101 0573 05, SWIFT NOLADE2H; USD — IBAN DE89 2505 0000 1800 3581 65, SWIFT NOLADE2H. Новая проформа (не PI 2404401 — строка 34); компания-плательщик не названа — 🔴. | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Invoice 2413080.pdf») — INVOICE № 2413080 от 09.12.2026 (к контракту № GUEL-23/07 от 23.07.2026): Seller «GUEL» LLC (83/48 Zhumabek str, 720011 Bishkek, Kyrgyzstan), Buyer IP Osipenko V.P. (ИНН 391800053601, Glazunova str., 11, 34, Kaliningrad): Potato starch Emjel 820 (HS 1108130000) — 21 т × 151 708,00 ₽ = 3 185 868,00 ₽ = 35 700,00 EUR (data advance payment); страна происхождения Германия; FCA Pruszcz Gdański, Poland. Та же сделка 35 700 EUR (строка 87, PI 2413080); сумма и цвет не меняются. | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Поручение_22_Осипенко_23.12.2026_signed.pdf») — ПОРУЧЕНИЕ № 22 от 23.12.2026 (Transfer request No. 22, Приложение № 1 к Агентскому договору № 0503-26/1): Принципал ИП Осипенко Виталий Петрович → Агент ОсОО «Блэкшарк Трейд»; 35 700,00 EUR по инвойсу INVOICE № 2413080 от 09.12.2026 (контракт GUEL-23/07 от 23.07.2026); получатель «GUEL» LLC (720011, 83/48 Zhumabek str, Bishkek, Kyrgyzstan; CJCS KICB, р/с 1285330003796709, SWIFT KICBKG22, БИК 128001); курс 89,24 → 3 185 868,00 ₽; комиссия агента 1,2% + 100 USD = 38 230,42 + 8 270,00 = 46 500,42 ₽; срок 2–3 банк. дня. Сумма совпадает со строкой 87; цвет не меняется (🔴, ждём рубли и компанию). | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Поручение_22_Осипенко_23.12.2026_.pdf») — ИСПРАВЛЕННАЯ ВЕРСИЯ ПОРУЧЕНИЯ № 22 от 23.12.2026 (Приложение № 1 к Агентскому договору № 0503-26/1): Принципал ИП Осипенко Виталий Петрович → Агент ОсОО «Блэкшарк Трейд»; 35 700,00 EUR по INVOICE № 2413080 от 09.12.2026, контракт GUEL-23/07 от 23.07.2026; получатель изменён: EmslandStärke GmbH, Emslandstrasse 58, D-49824 Emlichheim, Germany; Beneficiary Bank NordLB Hannover, IBAN DE22 2505 0000 0101 0573 05 (EUR), SWIFT NOLADE2H (ранее в поручении был «GUEL» LLC, KICB); курс 89,24 → 3 185 868,00 ₽; комиссия 46 500,42 ₽. Сумма совпадает со строкой 87; реквизиты получателя — по этой версии; цвет 🔴 без изменений, ждём рубли. | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Поручение_22_Осипенко_23.12.2026_signed.pdf») — ПОДПИСАННАЯ ВЕРСИЯ ПОРУЧЕНИЯ № 22 от 23.12.2026: Принципал ИП Осипенко Виталий Петрович → Агент ОсОО «Блэкшарк Трейд»; 35 700,00 EUR по INVOICE № 2413080 от 09.12.2026 (контракт GUEL-23/07 от 23.07.2026); получатель «GUEL» LLC (720011, 83/48 Zhumabek str, Bishkek; CJCS KICB, р/с 1285330003796709, SWIFT KICBKG22, БИК 128001) — как в первой версии (не EmslandStärke из неподписанной правки); курс 89,24 → 3 185 868,00 ₽; комиссия 46 500,42 ₽. Сумма совпадает со строкой 87; цвет 🔴 без изменений, ждём рубли. | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «117_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 116 от 23.12.2026: ИП Осипенко Виталий Петрович (ИНН 391800053601, счёт 40802810475000002003, Ф-Л «ЕВРОПЕЙСКИЙ» ПАО «Банк «Санкт-Петербург», БИК 042748877) → ОсОО «Блэкшарк Трейд» (ИНН 9909705614, АО АКИБ «ПОЧТОБАНК», БИК 045773705, счёт 40807810100157518600), 3 185 868,00 ₽, {VO11100} «Оплата по контракту № GUEL-23/07 от 23.07.2026 г. за крахмал картофельный. В рамках агентского договора № 0503-26/1 от 05.03.2026 г.» — тело по Поручению №22. | ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 117 от 23.12.2026: тот же плательщик → тот же получатель, 46 500,42 ₽, {VO21100} «Оплата за услугу по агентскому договору № 0503-26/1 от 05.03.2026, агентское вознаграждение» — агентское по Поручению №22. rubles_received = 3 185 868,00 / 46 500,42; цвет 🔴 не меняется. | 🏦 23.12.2026 (выписка АО АКИБ «ПОЧТОБАНК» 23.12.2026, счёт 40807810100157518600, предварительная): Кт ПП №116 — 3 185 868,00 ₽ и Кт ПП №117 — 46 500,42 ₽ от ИП Осипенко В.П. — подтверждает rubles_received = 3 185 868,00 / 46 500,42. Дебет ПП №805 2 445 756,69 ₽ (Альмено, заявка 161), ПП №804 3 476 769,10 ₽ (Альмено, заявка 160), ПП №806 2 515 430,99 ₽ (перевод собственных средств в ЧК «Al Safi Bank») — ок. | 💸 23.12.2026 (📨 Отправки рублей ПП., «с Блэкшарк почто на Аль сафи, сумма 3 232 368,42 — перевод собственных средств», папка O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БлэкШарк\\ИП ОСИПЕНКО\\вход 23.12.26, ИП ОСИПЕНКО) — перевод собственных средств Блэкшарк Трейд (Почтабанк) → Al Safi Bank: 3 232 368,42 ₽ = rubles_received строки (тело + агентское). sendKind = internal_transfer; Al Safi — наш банк, не обменник, exchange_to не заполняется; sent_rubles_vdx фиксируется только в notes (прецедент main-000724).",
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "Proforma Invoice 2413080 от 09.12.2026",
+      "file": "Proforma Invoice 0002413080.pdf",
+      "date": "2026-12-09",
+      "messageId": null
+    },
+    "rowId": "main-000783",
+    "sendKind": "internal_transfer"
+  },
+  {
+    "row": 39,
     "date": "2026-12-10",
     "sum": 22800,
     "currency": "USD",
@@ -1597,7 +1626,7 @@
     }
   },
   {
-    "row": 39,
+    "row": 40,
     "date": "2026-12-10",
     "sum": 15500,
     "currency": "USD",
@@ -1651,7 +1680,7 @@
     }
   },
   {
-    "row": 40,
+    "row": 41,
     "date": "2026-12-10",
     "sum": 2148,
     "currency": "USD",
@@ -1692,7 +1721,7 @@
     "topicKey": "заявки/расчеты jp morgan:t23693"
   },
   {
-    "row": 41,
+    "row": 42,
     "date": "2026-12-10",
     "sum": null,
     "currency": null,
@@ -1715,7 +1744,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 42,
+    "row": 43,
     "date": "2026-12-10",
     "sum": 305800,
     "currency": "USD",
@@ -1751,7 +1780,7 @@
     "companyVerified": false
   },
   {
-    "row": 43,
+    "row": 44,
     "date": "2026-12-10",
     "sum": 16701.24,
     "currency": "EUR",
@@ -1779,7 +1808,7 @@
     "rowId": "main-000720"
   },
   {
-    "row": 44,
+    "row": 45,
     "date": "2026-12-11",
     "sum": 7591.2,
     "currency": "EUR",
@@ -1837,7 +1866,7 @@
     }
   },
   {
-    "row": 45,
+    "row": 46,
     "date": "2026-12-11",
     "sum": 26124.94,
     "currency": "RUB",
@@ -1865,7 +1894,7 @@
     "rowId": "main-000719"
   },
   {
-    "row": 46,
+    "row": 47,
     "date": "2026-12-11",
     "sum": 46747.53,
     "currency": "RUB",
@@ -1893,7 +1922,7 @@
     "rowId": "main-000721"
   },
   {
-    "row": 47,
+    "row": 48,
     "date": "2026-12-11",
     "sum": 69478.3,
     "currency": "EUR",
@@ -1933,7 +1962,7 @@
     }
   },
   {
-    "row": 48,
+    "row": 49,
     "date": "2026-12-11",
     "sum": 171545,
     "currency": "EUR",
@@ -1973,7 +2002,7 @@
     }
   },
   {
-    "row": 49,
+    "row": 50,
     "date": "2026-12-11",
     "sum": null,
     "currency": null,
@@ -2001,7 +2030,7 @@
     "rowId": "main-000724"
   },
   {
-    "row": 50,
+    "row": 51,
     "date": "2026-12-11",
     "sum": null,
     "currency": null,
@@ -2041,7 +2070,7 @@
     }
   },
   {
-    "row": 51,
+    "row": 52,
     "date": "2026-12-11",
     "sum": 200000,
     "currency": "USD",
@@ -2099,7 +2128,7 @@
     }
   },
   {
-    "row": 52,
+    "row": 53,
     "date": "2026-12-11",
     "sum": 33082.4,
     "currency": "USD",
@@ -2141,7 +2170,7 @@
     }
   },
   {
-    "row": 53,
+    "row": 54,
     "date": "2026-12-11",
     "sum": 12534.69,
     "currency": "USD",
@@ -2183,7 +2212,7 @@
     }
   },
   {
-    "row": 54,
+    "row": 55,
     "date": "2026-12-11",
     "sum": 10950,
     "currency": "USD",
@@ -2225,7 +2254,7 @@
     "companyVerified": true
   },
   {
-    "row": 55,
+    "row": 56,
     "date": "2026-12-14",
     "sum": 112868.35,
     "currency": "CNY",
@@ -2261,7 +2290,7 @@
     "companyVerified": false
   },
   {
-    "row": 56,
+    "row": 57,
     "date": "2026-12-14",
     "sum": null,
     "currency": null,
@@ -2283,7 +2312,7 @@
     "rowId": "main-000735"
   },
   {
-    "row": 57,
+    "row": 58,
     "date": "2026-12-14",
     "sum": null,
     "currency": null,
@@ -2305,7 +2334,7 @@
     "rowId": "main-000740"
   },
   {
-    "row": 58,
+    "row": 59,
     "date": "2026-12-15",
     "sum": 43391.08,
     "currency": "USD",
@@ -2346,7 +2375,7 @@
     ]
   },
   {
-    "row": 59,
+    "row": 60,
     "date": "2026-12-15",
     "sum": 24040,
     "currency": "EUR",
@@ -2401,7 +2430,7 @@
     }
   },
   {
-    "row": 60,
+    "row": 61,
     "date": "2026-12-15",
     "sum": 5600,
     "currency": "EUR",
@@ -2447,7 +2476,7 @@
     ]
   },
   {
-    "row": 61,
+    "row": 62,
     "date": "2026-12-15",
     "sum": 22800,
     "currency": "USD",
@@ -2500,7 +2529,7 @@
     ]
   },
   {
-    "row": 62,
+    "row": 63,
     "date": "2026-12-15",
     "sum": 28200,
     "currency": "USD",
@@ -2536,7 +2565,7 @@
     "companyVerified": false
   },
   {
-    "row": 63,
+    "row": 64,
     "date": "2026-12-15",
     "sum": 33600,
     "currency": "USD",
@@ -2589,7 +2618,7 @@
     ]
   },
   {
-    "row": 64,
+    "row": 65,
     "date": "2026-12-15",
     "sum": 22500,
     "currency": "USD",
@@ -2642,7 +2671,7 @@
     ]
   },
   {
-    "row": 65,
+    "row": 66,
     "date": "2026-12-15",
     "sum": 50243,
     "currency": "EUR",
@@ -2700,7 +2729,7 @@
     }
   },
   {
-    "row": 66,
+    "row": 67,
     "date": "2026-12-16",
     "sum": 55985.07,
     "currency": "USD",
@@ -2736,7 +2765,7 @@
     "companyVerified": false
   },
   {
-    "row": 67,
+    "row": 68,
     "date": "2026-12-16",
     "sum": 1125,
     "currency": "USD",
@@ -2785,7 +2814,7 @@
     ]
   },
   {
-    "row": 68,
+    "row": 69,
     "date": "2026-12-16",
     "sum": null,
     "currency": null,
@@ -2808,7 +2837,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 69,
+    "row": 70,
     "date": "2026-12-17",
     "sum": 9560,
     "currency": "EUR",
@@ -2850,7 +2879,7 @@
     "companyVerified": true
   },
   {
-    "row": 70,
+    "row": 71,
     "date": "2026-12-17",
     "sum": 2900,
     "currency": "EUR",
@@ -2896,7 +2925,7 @@
     }
   },
   {
-    "row": 71,
+    "row": 72,
     "date": "2026-12-17",
     "sum": 50000,
     "currency": "EUR",
@@ -2932,7 +2961,7 @@
     "companyVerified": false
   },
   {
-    "row": 72,
+    "row": 73,
     "date": "2026-12-18",
     "sum": 45000,
     "currency": "EUR",
@@ -2973,7 +3002,7 @@
     }
   },
   {
-    "row": 73,
+    "row": 74,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -3000,7 +3029,7 @@
     }
   },
   {
-    "row": 74,
+    "row": 75,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -3022,7 +3051,7 @@
     "rowId": "main-000766"
   },
   {
-    "row": 75,
+    "row": 76,
     "date": "2026-12-18",
     "sum": null,
     "currency": null,
@@ -3044,7 +3073,7 @@
     "rowId": "main-000767"
   },
   {
-    "row": 76,
+    "row": 77,
     "date": "2026-12-18",
     "sum": 110000,
     "currency": "CNY",
@@ -3102,7 +3131,7 @@
     }
   },
   {
-    "row": 77,
+    "row": 78,
     "date": "2026-12-18",
     "sum": 543036.13,
     "currency": "RUB",
@@ -3132,7 +3161,7 @@
     "payee": "ИП Фараджев В.И."
   },
   {
-    "row": 78,
+    "row": 79,
     "date": "2026-12-21",
     "sum": null,
     "currency": null,
@@ -3154,7 +3183,7 @@
     "rowId": "main-000769"
   },
   {
-    "row": 79,
+    "row": 80,
     "date": "2026-12-21",
     "sum": null,
     "currency": null,
@@ -3182,7 +3211,7 @@
     }
   },
   {
-    "row": 80,
+    "row": 81,
     "date": "2026-12-21",
     "sum": 520260,
     "currency": "USD",
@@ -3224,7 +3253,7 @@
     }
   },
   {
-    "row": 81,
+    "row": 82,
     "date": "2026-12-21",
     "sum": null,
     "currency": null,
@@ -3247,7 +3276,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 82,
+    "row": 83,
     "date": "2026-12-21",
     "sum": 84058.5,
     "currency": "EUR",
@@ -3296,7 +3325,7 @@
     }
   },
   {
-    "row": 83,
+    "row": 84,
     "date": "2026-12-21",
     "sum": 10861.1,
     "currency": "EUR",
@@ -3333,7 +3362,7 @@
     "companyVerified": false
   },
   {
-    "row": 84,
+    "row": 85,
     "date": "2026-12-21",
     "sum": 101400,
     "currency": "USD",
@@ -3406,7 +3435,7 @@
     }
   },
   {
-    "row": 85,
+    "row": 86,
     "date": "2026-12-22",
     "sum": 15000,
     "currency": "EUR",
@@ -3443,7 +3472,7 @@
     "companyVerified": false
   },
   {
-    "row": 86,
+    "row": 87,
     "date": "2026-12-22",
     "sum": null,
     "currency": null,
@@ -3463,35 +3492,6 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000782",
-    "sendKind": "internal_transfer"
-  },
-  {
-    "row": 87,
-    "date": "2026-12-09",
-    "sum": 35700,
-    "currency": "EUR",
-    "company": null,
-    "color": "FFFF0000",
-    "clientName": "ИП Осипенко",
-    "costFormula": null,
-    "extra": "PROFORMA INVOICE 2413080 от 09.12.2026: продавец Emsland-Stärke GmbH (Германия) → LLC «Guel» (Бишкек, Кыргызстан); Emjel EP 820 C (ES25_1000 weiß), 21 000,00 KG × 1,70 EUR = 35 700,00 EUR; Order 10074; Delivery Date 04.01.2027; 840 мешков по 25 кг, 21 паллета; BTN 35051050; покупатель/принципал ИП Осипенко В.П. Компания-плательщик не названа — 🔴.",
-    "rubles_received": "3185868.00 / 46500.42",
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": null,
-    "sent_usdt": null,
-    "notes": "📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Proforma Invoice 0002413080.pdf») — PROFORMA INVOICE 2413080 от 09.12.2026 продавца Emsland-Stärke GmbH (Emslandstrasse 58, 49824 Emlichheim, Germany; VAT DE 117039665) на LLC «Guel» (83/48 Zhumabek str, 720011 Bishkek, Kyrgyzstan): Emjel EP 820 C (ES25_1000 weiß), 21 000,00 KG × 1 700,00 EUR = 35 700,00 EUR; Your Order 10074; Delivery Date 04.01.2027; 840 мешков по 25 кг, 21 паллета; BTN 35051050; zero-rated export. Банк поставщика: EUR — Nord-LB Hannover, IBAN DE22 2505 0000 0101 0573 05, SWIFT NOLADE2H; USD — IBAN DE89 2505 0000 1800 3581 65, SWIFT NOLADE2H. Новая проформа (не PI 2404401 — строка 34); компания-плательщик не названа — 🔴. | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Invoice 2413080.pdf») — INVOICE № 2413080 от 09.12.2026 (к контракту № GUEL-23/07 от 23.07.2026): Seller «GUEL» LLC (83/48 Zhumabek str, 720011 Bishkek, Kyrgyzstan), Buyer IP Osipenko V.P. (ИНН 391800053601, Glazunova str., 11, 34, Kaliningrad): Potato starch Emjel 820 (HS 1108130000) — 21 т × 151 708,00 ₽ = 3 185 868,00 ₽ = 35 700,00 EUR (data advance payment); страна происхождения Германия; FCA Pruszcz Gdański, Poland. Та же сделка 35 700 EUR (строка 87, PI 2413080); сумма и цвет не меняются. | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Поручение_22_Осипенко_23.12.2026_signed.pdf») — ПОРУЧЕНИЕ № 22 от 23.12.2026 (Transfer request No. 22, Приложение № 1 к Агентскому договору № 0503-26/1): Принципал ИП Осипенко Виталий Петрович → Агент ОсОО «Блэкшарк Трейд»; 35 700,00 EUR по инвойсу INVOICE № 2413080 от 09.12.2026 (контракт GUEL-23/07 от 23.07.2026); получатель «GUEL» LLC (720011, 83/48 Zhumabek str, Bishkek, Kyrgyzstan; CJCS KICB, р/с 1285330003796709, SWIFT KICBKG22, БИК 128001); курс 89,24 → 3 185 868,00 ₽; комиссия агента 1,2% + 100 USD = 38 230,42 + 8 270,00 = 46 500,42 ₽; срок 2–3 банк. дня. Сумма совпадает со строкой 87; цвет не меняется (🔴, ждём рубли и компанию). | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Поручение_22_Осипенко_23.12.2026_.pdf») — ИСПРАВЛЕННАЯ ВЕРСИЯ ПОРУЧЕНИЯ № 22 от 23.12.2026 (Приложение № 1 к Агентскому договору № 0503-26/1): Принципал ИП Осипенко Виталий Петрович → Агент ОсОО «Блэкшарк Трейд»; 35 700,00 EUR по INVOICE № 2413080 от 09.12.2026, контракт GUEL-23/07 от 23.07.2026; получатель изменён: EmslandStärke GmbH, Emslandstrasse 58, D-49824 Emlichheim, Germany; Beneficiary Bank NordLB Hannover, IBAN DE22 2505 0000 0101 0573 05 (EUR), SWIFT NOLADE2H (ранее в поручении был «GUEL» LLC, KICB); курс 89,24 → 3 185 868,00 ₽; комиссия 46 500,42 ₽. Сумма совпадает со строкой 87; реквизиты получателя — по этой версии; цвет 🔴 без изменений, ждём рубли. | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «Поручение_22_Осипенко_23.12.2026_signed.pdf») — ПОДПИСАННАЯ ВЕРСИЯ ПОРУЧЕНИЯ № 22 от 23.12.2026: Принципал ИП Осипенко Виталий Петрович → Агент ОсОО «Блэкшарк Трейд»; 35 700,00 EUR по INVOICE № 2413080 от 09.12.2026 (контракт GUEL-23/07 от 23.07.2026); получатель «GUEL» LLC (720011, 83/48 Zhumabek str, Bishkek; CJCS KICB, р/с 1285330003796709, SWIFT KICBKG22, БИК 128001) — как в первой версии (не EmslandStärke из неподписанной правки); курс 89,24 → 3 185 868,00 ₽; комиссия 46 500,42 ₽. Сумма совпадает со строкой 87; цвет 🔴 без изменений, ждём рубли. | 📄 23.12.2026 (📨 Fininvest — ИП Осипенко В.П., файл «117_23122026.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 116 от 23.12.2026: ИП Осипенко Виталий Петрович (ИНН 391800053601, счёт 40802810475000002003, Ф-Л «ЕВРОПЕЙСКИЙ» ПАО «Банк «Санкт-Петербург», БИК 042748877) → ОсОО «Блэкшарк Трейд» (ИНН 9909705614, АО АКИБ «ПОЧТОБАНК», БИК 045773705, счёт 40807810100157518600), 3 185 868,00 ₽, {VO11100} «Оплата по контракту № GUEL-23/07 от 23.07.2026 г. за крахмал картофельный. В рамках агентского договора № 0503-26/1 от 05.03.2026 г.» — тело по Поручению №22. | ПЛАТЕЖНОЕ ПОРУЧЕНИЕ № 117 от 23.12.2026: тот же плательщик → тот же получатель, 46 500,42 ₽, {VO21100} «Оплата за услугу по агентскому договору № 0503-26/1 от 05.03.2026, агентское вознаграждение» — агентское по Поручению №22. rubles_received = 3 185 868,00 / 46 500,42; цвет 🔴 не меняется. | 🏦 23.12.2026 (выписка АО АКИБ «ПОЧТОБАНК» 23.12.2026, счёт 40807810100157518600, предварительная): Кт ПП №116 — 3 185 868,00 ₽ и Кт ПП №117 — 46 500,42 ₽ от ИП Осипенко В.П. — подтверждает rubles_received = 3 185 868,00 / 46 500,42. Дебет ПП №805 2 445 756,69 ₽ (Альмено, заявка 161), ПП №804 3 476 769,10 ₽ (Альмено, заявка 160), ПП №806 2 515 430,99 ₽ (перевод собственных средств в ЧК «Al Safi Bank») — ок. | 💸 23.12.2026 (📨 Отправки рублей ПП., «с Блэкшарк почто на Аль сафи, сумма 3 232 368,42 — перевод собственных средств», папка O:\\_обмен\\СВЕРКИ\\СВЕРКИ ОКСАНЫ\\ВЭД\\БлэкШарк\\ИП ОСИПЕНКО\\вход 23.12.26, ИП ОСИПЕНКО) — перевод собственных средств Блэкшарк Трейд (Почтабанк) → Al Safi Bank: 3 232 368,42 ₽ = rubles_received строки (тело + агентское). sendKind = internal_transfer; Al Safi — наш банк, не обменник, exchange_to не заполняется; sent_rubles_vdx фиксируется только в notes (прецедент main-000724).",
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "Proforma Invoice 2413080 от 09.12.2026",
-      "file": "Proforma Invoice 0002413080.pdf",
-      "date": "2026-12-09",
-      "messageId": null
-    },
-    "rowId": "main-000783",
     "sendKind": "internal_transfer"
   },
   {
@@ -3706,100 +3706,6 @@
   },
   {
     "row": 93,
-    "date": "2026-12-24",
-    "sum": 260000,
-    "currency": "CNY",
-    "company": "PQ18",
-    "color": "FFFFFFFF",
-    "clientName": "Константин (Просто группа)",
-    "costFormula": "39 306,00",
-    "extra": "📄 24.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «1 (4).pdf») — INVOICE № INV X26298 от 25.11.2026: JIANGSU GOOSTARS HOMETEXTILES CO., LTD (CHANGSHU RURAL COMMERCIAL BANK, счёт 0145797441120100089038, SWIFT CSCBCNSHXXX) → PQ18 Limited (DBS Bank (Hong Kong) Limited, счёт 79807119597, SWIFT DHBKHKHH). Товар: FABRIC A 75gsm polyster 29 608 M; TTL AMOUNT RMB 260 000,00; FROM SHANGHAI, CHINA. Компания PQ18 — ⬜. Клиент не назван — уточняется.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": 39419.24,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "INVOICE INV X26298 от 25.11.2026, 260 000 CNY",
-      "file": "1 (4).pdf",
-      "date": "2026-11-25",
-      "messageId": null
-    },
-    "rowId": "main-000792",
-    "companySource": {
-      "source": "invoice",
-      "date": "2026-11-25",
-      "ref": "INV X26298",
-      "file": "1 (4).pdf"
-    },
-    "companyProvisional": true,
-    "companyVerified": false,
-    "costSource": "operator",
-    "costSourceRef": {
-      "ref": "оператор (msg 73534), себестоимость не менялась — правка received_usdt по расчёту Scream msg 73549",
-      "date": "2026-12-25"
-    },
-    "payment_facts": [
-      {
-        "entryId": "IN_47322_25.12.2026_1798182532779",
-        "ref": "b41985d26fd0888f65a65952346d4183bfc5bfc5956380133e805a011b24f826",
-        "txid": "b41985d26fd0888f65a65952346d4183bfc5bfc5956380133e805a011b24f826",
-        "bobrAlertId": null,
-        "date": "25.12.2026",
-        "direction": "IN",
-        "amount": 47322,
-        "rowId": "main-000792"
-      }
-    ]
-  },
-  {
-    "row": 94,
-    "date": "2026-12-24",
-    "sum": 165000,
-    "currency": "CNY",
-    "company": "PQ18",
-    "color": "FFFFFFFF",
-    "clientName": "Константин (Просто группа)",
-    "costFormula": "24 968,00",
-    "extra": "📄 24.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «2 (5).pdf») — COMMERCIAL INVOICE No. CH1012 от 10/12/2026: CHANGXING AIFUTE TEXTILE CO., LTD (1102A, 11th floor, Block A, Senfu Building, No.2787-1, Zhong Yang Avenue, Taihu Street, Changxing County, Huzhou City, Zhejiang, China; ZHEJIANG RURAL COMMERCIAL UNITED BANK CO., LTD, счёт 201000269703648, SWIFT ZJRCCN2N) → PQ18 Limited (DBS Bank (Hong Kong) Limited, счёт 79807119597, SWIFT DHBKHKHH). Товар: 100% polyester microfiber pigment printing 55 gsm × 220 cm, 107 828 M; TOTAL 107 828 M, RMB 165 000,00. Компания PQ18 — ⬜. Клиент не назван — уточняется.",
-    "rubles_received": null,
-    "statementRef": null,
-    "sent_rubles_vdx": null,
-    "exchange_to": null,
-    "vdx_rate": null,
-    "received_usdt": 25052.8,
-    "sent_usdt": null,
-    "notes": null,
-    "calc": null,
-    "sumSource": {
-      "source": "invoice",
-      "ref": "COMMERCIAL INVOICE CH1012 от 10.12.2026, 165 000 CNY",
-      "file": "2 (5).pdf",
-      "date": "2026-12-10",
-      "messageId": null
-    },
-    "rowId": "main-000793",
-    "companySource": {
-      "source": "invoice",
-      "date": "2026-12-10",
-      "ref": "CH1012",
-      "file": "2 (5).pdf"
-    },
-    "companyProvisional": true,
-    "companyVerified": false,
-    "costSource": "operator",
-    "costSourceRef": {
-      "ref": "settlement 24968 USDT — таблица оператора (скрин, msg 73534), 2026-12-25",
-      "date": "2026-12-25"
-    }
-  },
-  {
-    "row": 95,
     "date": "2026-12-25",
     "sum": 627616,
     "currency": "RUB",
@@ -3830,7 +3736,7 @@
     "refundReason": "частичный возврат средств по поручению №4 от 03.09.2026 (Блэкшарк ЭТБ → А-РГО)"
   },
   {
-    "row": 96,
+    "row": 94,
     "date": "2026-12-28",
     "sum": 52864,
     "currency": "USD",
@@ -3866,7 +3772,7 @@
     "companyVerified": false
   },
   {
-    "row": 97,
+    "row": 95,
     "date": "2026-12-28",
     "sum": 2156015.4,
     "currency": "RUB",
@@ -3895,7 +3801,7 @@
     "sendKind": "internal_transfer"
   },
   {
-    "row": 98,
+    "row": 96,
     "date": "2026-12-28",
     "sum": 50000,
     "currency": "USD",
@@ -3923,7 +3829,7 @@
     "rowId": "main-000802"
   },
   {
-    "row": 99,
+    "row": 97,
     "date": "2026-12-29",
     "sum": 130000,
     "currency": "USD",

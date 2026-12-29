@@ -641,6 +641,100 @@
   {
     "row": 14,
     "date": "2026-12-24",
+    "sum": 165000,
+    "currency": "CNY",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": "24 968,00",
+    "extra": "📄 24.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «2 (5).pdf») — COMMERCIAL INVOICE No. CH1012 от 10/12/2026: CHANGXING AIFUTE TEXTILE CO., LTD (1102A, 11th floor, Block A, Senfu Building, No.2787-1, Zhong Yang Avenue, Taihu Street, Changxing County, Huzhou City, Zhejiang, China; ZHEJIANG RURAL COMMERCIAL UNITED BANK CO., LTD, счёт 201000269703648, SWIFT ZJRCCN2N) → PQ18 Limited (DBS Bank (Hong Kong) Limited, счёт 79807119597, SWIFT DHBKHKHH). Товар: 100% polyester microfiber pigment printing 55 gsm × 220 cm, 107 828 M; TOTAL 107 828 M, RMB 165 000,00. Компания PQ18 — ⬜. Клиент не назван — уточняется.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": 25052.8,
+    "sent_usdt": null,
+    "notes": "🔗 2026-12-29 (Scream: «клиент определён: Константин (Просто группа) — main-000793 165000 CNY CH1012») — строка перенесена из таблицы Main (была row 93, rowId main-000793) в Konstantin (rowId kon-000177).",
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "COMMERCIAL INVOICE CH1012 от 10.12.2026, 165 000 CNY",
+      "file": "2 (5).pdf",
+      "date": "2026-12-10",
+      "messageId": null
+    },
+    "rowId": "kon-000177",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-12-10",
+      "ref": "CH1012",
+      "file": "2 (5).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "settlement 24968 USDT — таблица оператора (скрин, msg 73534), 2026-12-25",
+      "date": "2026-12-25"
+    }
+  },
+  {
+    "row": 15,
+    "date": "2026-12-24",
+    "sum": 260000,
+    "currency": "CNY",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Константин (Просто группа)",
+    "costFormula": "39 306,00",
+    "extra": "📄 24.12.2026 (📨 Заявки и ПП PQ18 BAXS, файл «1 (4).pdf») — INVOICE № INV X26298 от 25.11.2026: JIANGSU GOOSTARS HOMETEXTILES CO., LTD (CHANGSHU RURAL COMMERCIAL BANK, счёт 0145797441120100089038, SWIFT CSCBCNSHXXX) → PQ18 Limited (DBS Bank (Hong Kong) Limited, счёт 79807119597, SWIFT DHBKHKHH). Товар: FABRIC A 75gsm polyster 29 608 M; TTL AMOUNT RMB 260 000,00; FROM SHANGHAI, CHINA. Компания PQ18 — ⬜. Клиент не назван — уточняется.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": 39419.24,
+    "sent_usdt": null,
+    "notes": "🔗 2026-12-29 (Scream: «клиент определён: Константин (Просто группа) — main-000792 260000 CNY X26298») — строка перенесена из таблицы Main (была row 93, rowId main-000792) в Konstantin (rowId kon-000176).",
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE INV X26298 от 25.11.2026, 260 000 CNY",
+      "file": "1 (4).pdf",
+      "date": "2026-11-25",
+      "messageId": null
+    },
+    "rowId": "kon-000176",
+    "companySource": {
+      "source": "invoice",
+      "date": "2026-11-25",
+      "ref": "INV X26298",
+      "file": "1 (4).pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false,
+    "costSource": "operator",
+    "costSourceRef": {
+      "ref": "оператор (msg 73534), себестоимость не менялась — правка received_usdt по расчёту Scream msg 73549",
+      "date": "2026-12-25"
+    },
+    "payment_facts": [
+      {
+        "entryId": "IN_47322_25.12.2026_1798182532779",
+        "ref": "b41985d26fd0888f65a65952346d4183bfc5bfc5956380133e805a011b24f826",
+        "txid": "b41985d26fd0888f65a65952346d4183bfc5bfc5956380133e805a011b24f826",
+        "bobrAlertId": null,
+        "date": "25.12.2026",
+        "direction": "IN",
+        "amount": 47322,
+        "rowId": "kon-000176"
+      }
+    ]
+  },
+  {
+    "row": 16,
+    "date": "2026-12-24",
     "sum": 76000,
     "currency": "USD",
     "company": "PQ18",
