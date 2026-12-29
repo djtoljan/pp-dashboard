@@ -2187,7 +2187,7 @@
     "date": "2026-12-11",
     "sum": 10950,
     "currency": "USD",
-    "company": null,
+    "company": "PQ18",
     "color": "FFFF0000",
     "clientName": "ВТС",
     "costFormula": null,
@@ -2213,7 +2213,16 @@
     "vdxRateSource": {
       "kind": "scream-order",
       "ref": "telegram:7206154434 склейка r54 (курс перенесён с источником, распоряжение владельца 14.11.2026)"
-    }
+    },
+    "companySource": {
+      "source": "foreign_pp",
+      "file": "5079_10950.00.pdf",
+      "txid": "O2132382409059074048536",
+      "ref": null,
+      "date": null
+    },
+    "companyProvisional": false,
+    "companyVerified": true
   },
   {
     "row": 55,
