@@ -4961,8 +4961,8 @@
     "exchange_to": "VDX",
     "vdx_rate": 82.4,
     "received_usdt": 48137.3,
-    "sent_usdt": null,
-    "notes": "ПП на VDX №5803 от 25.12.2026 (3 970 484,01 ₽ — номер из документа ПП) | 🏦 25.12.2026 (📨 Молодежь · t17722 · 311 974,00 CNY Фри Лайнс, файл «3.970.484,01.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5803 от 25.12.2026, проведено 25.12.2026 (АО ЮНИКРЕДИТ БАНК г. Москва, БИК 044525545): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО «БАНК ПСБ» г. Ярославль, БИК 044525555, счёт 40807810500000015710), 3 970 484,01 ₽ {VO21200} «(ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services», НДС не облагается. Прямой платёж клиента на обменник VDX; сумма сделки 311 974,00 CNY; 3 970 484,01 / 311 974 = 12,7270 ₽/CNY. sent_rubles_vdx = 3 970 484,01, exchange_to = VDX. Цвет по рублям не меняется — ⬜. | 💳 29.12.2026 (📨 Заявки и ПП PQ18 BAXS · скрин msg 74088): settlement-таблица BAXS — Order PQ18-29122601, C AND H CHINA LIMITED, CNH 311 974, settlement 47 136 USDT (формула =(H136/6.651+65)/0.9965). Расчёт оператора → costFormula 47 136,00, costSource=operator; sent_usdt не менялось (выплаты по строке нет).",
+    "sent_usdt": 47136,
+    "notes": "ПП на VDX №5803 от 25.12.2026 (3 970 484,01 ₽ — номер из документа ПП) | 🏦 25.12.2026 (📨 Молодежь · t17722 · 311 974,00 CNY Фри Лайнс, файл «3.970.484,01.pdf») — ПЛАТЕЖНОЕ ПОРУЧЕНИЕ №5803 от 25.12.2026, проведено 25.12.2026 (АО ЮНИКРЕДИТ БАНК г. Москва, БИК 044525545): АО «Фри Лайнс Компани» (ИНН 9727130961, КПП 770801001, счёт 40702810720010003274) → R3 Limited (ИНН 9909762500, КПП 772887001, ПАО «БАНК ПСБ» г. Ярославль, БИК 044525555, счёт 40807810500000015710), 3 970 484,01 ₽ {VO21200} «(ALKID KIMYA SANAYI ANONIM SIRKETI) Payment according to contract \"ADL-230223-FLC\" от 23.02.2023 for forwarding services», НДС не облагается. Прямой платёж клиента на обменник VDX; сумма сделки 311 974,00 CNY; 3 970 484,01 / 311 974 = 12,7270 ₽/CNY. sent_rubles_vdx = 3 970 484,01, exchange_to = VDX. Цвет по рублям не меняется — ⬜. | 💳 29.12.2026 (📨 Заявки и ПП PQ18 BAXS · скрин msg 74088): settlement-таблица BAXS — Order PQ18-29122601, C AND H CHINA LIMITED, CNH 311 974, settlement 47 136 USDT (формула =(H136/6.651+65)/0.9965). Расчёт оператора → costFormula 47 136,00, costSource=operator; sent_usdt не менялось (выплаты по строке нет). |  | 💸 29.12.2026 (Bobr OUT, Рабочий 5 → TNZ2uy1BC7bfgpU1ZTYrSufbSRzLSFN8La): 47 136 USDT — settlement PQ18-29122601 (invoice 100), Q9 отправлен, леджер OUT_47136_29.12.2026; txid 2ad06069b039c5328d9576f4ebbd20f5a102f1917c088bb58dee84dcfb7cbd85; sent_usdt = 47 136.",
     "calc": null,
     "sumSource": {
       "source": "order",
@@ -4987,7 +4987,19 @@
     },
     "pp_on_exchanger": "5803",
     "directToExchanger": true,
-    "topicKey": "молодежь:t17722"
+    "topicKey": "молодежь:t17722",
+    "payment_facts": [
+      {
+        "entryId": "OUT_47136_29.12.2026_1798528456158",
+        "ref": "2ad06069b039c5328d9576f4ebbd20f5a102f1917c088bb58dee84dcfb7cbd85",
+        "txid": "2ad06069b039c5328d9576f4ebbd20f5a102f1917c088bb58dee84dcfb7cbd85",
+        "bobrAlertId": null,
+        "date": "29.12.2026",
+        "direction": "OUT",
+        "amount": 47136,
+        "rowId": "mol-000544"
+      }
+    ]
   },
   {
     "row": 116,
