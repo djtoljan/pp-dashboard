@@ -1357,7 +1357,7 @@
     "sum": 12600,
     "currency": "CNY",
     "company": "PQ18",
-    "color": "FFFFFF00",
+    "color": "FF92D050",
     "clientName": "Оникс (Движение 78)",
     "costFormula": "12600 CNY / 6.5732 = 1916.87; 1916.87 + 100.50 = 2017.37; 50.00 / 0.9950 = 50.25; итого 2067.62",
     "extra": null,
