@@ -5597,5 +5597,34 @@
     "directPayeeAccount": "40807810500000015710",
     "topicKey": "молодежь:t17881",
     "rowId": "mol-000560"
+  },
+  {
+    "row": 130,
+    "date": "2026-12-29",
+    "sum": 5620.5,
+    "currency": "USD",
+    "company": null,
+    "color": "FFFFFFFF",
+    "clientName": null,
+    "costFormula": null,
+    "extra": "📩 📨 Молодежь · t17972",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "invoice BLPR005",
+      "file": null,
+      "date": null,
+      "messageId": null
+    },
+    "rowId": "mol-000561",
+    "topicKey": "молодежь:t17972"
   }
 ]
