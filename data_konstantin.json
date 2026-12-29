@@ -448,6 +448,16 @@
         "direction": "IN",
         "amount": 118540.98,
         "rowId": "kon-000162"
+      },
+      {
+        "entryId": "OUT_118472.13_09.12.2026_1796819276017",
+        "ref": "69565",
+        "txid": null,
+        "bobrAlertId": "69565",
+        "date": "09.12.2026",
+        "direction": "OUT",
+        "amount": 118472.13,
+        "rowId": "kon-000162"
       }
     ]
   },
@@ -494,6 +504,16 @@
         "txid": "c2328c67d693bfd9edc5843e5968c2c8489df68dd7653faa593a8aaf716ec925",
         "date": "14.12.2026",
         "direction": "OUT"
+      },
+      {
+        "entryId": "IN_118540.98_14.12.2026_1797242159750",
+        "ref": "be59d9b318de52616b0cfdccae65398f282a75d280cef2d39eff9601a8601ace",
+        "txid": "be59d9b318de52616b0cfdccae65398f282a75d280cef2d39eff9601a8601ace",
+        "bobrAlertId": null,
+        "date": "14.12.2026",
+        "direction": "IN",
+        "amount": 118540.98,
+        "rowId": "kon-000163"
       }
     ]
   },
@@ -547,6 +567,16 @@
         "direction": "OUT",
         "amount": 10725,
         "rowId": "kon-000167"
+      },
+      {
+        "entryId": "IN_10826.52_15.12.2026_1797348599201",
+        "ref": "2b52e137e44f6225929c23809a51ef3b9b74f049a53bdc17ea5fae6d505d7ca4",
+        "txid": "2b52e137e44f6225929c23809a51ef3b9b74f049a53bdc17ea5fae6d505d7ca4",
+        "bobrAlertId": null,
+        "date": "15.12.2026",
+        "direction": "IN",
+        "amount": 10826.52,
+        "rowId": "kon-000167"
       }
     ]
   },
@@ -594,6 +624,16 @@
         "date": "16.12.2026",
         "direction": "IN",
         "amount": 118034.19,
+        "rowId": "kon-000168"
+      },
+      {
+        "entryId": "OUT_117965.85_16.12.2026_1797419212132",
+        "ref": "d7d345882196a8f516c896a88fe50c34bbb04fac5834778fdc3f3e6247b7fd5c",
+        "txid": "d7d345882196a8f516c896a88fe50c34bbb04fac5834778fdc3f3e6247b7fd5c",
+        "bobrAlertId": null,
+        "date": "16.12.2026",
+        "direction": "OUT",
+        "amount": 117965.85,
         "rowId": "kon-000168"
       }
     ],
