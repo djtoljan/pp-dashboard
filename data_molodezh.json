@@ -5542,8 +5542,8 @@
   {
     "row": 129,
     "date": "2026-12-28",
-    "sum": null,
-    "currency": null,
+    "sum": 25282.65,
+    "currency": "USD",
     "company": null,
     "color": "FF4FC3F7",
     "clientName": "Фри Лайнс Компани (Молодёжь)",
@@ -5556,14 +5556,13 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": "ПП на VDX №5833 от 28.12.2026 (2 137 268,54 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 2 137 268,54 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
+    "notes": "ПП на VDX №5833 от 28.12.2026 (2 137 268,54 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 2 137 268,54 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. | 📄 29.12.2026 (📨 Молодежь · t17881 · 25 282,65 USD Фрилайнс, файл «payment order 5.docx») — PAYMENT ORDER от 29.12.2026: AMOUNT 25 282,65 USD; PAYMENT METHOD 100 % after payment; BENEFICIARY KMP FREIGHT PRIVATE LIMITED (Plot No 23A, 2nd Main Road, Ramachandra Nagar, Gerugambakkam, Chennai, Tamil Nadu 600122); HDFC BANK (Arcot Road, Lakshmi Nagar, Chennai 600116), счёт 50200056837301 (USD), SWIFT HDFCINBBCHE; PAYMENT PURPOSE: Payment for transport service under invoice number 1118266471003332 dd 2026-11-09. Заявка к прямой строке 129 (ПП на VDX №5833, 2 137 268,54 ₽) — сумма и валюта совпадают. | 📄 29.12.2026 (📨 Молодежь · t17881, файл «KMP.pdf») — TAX INVOICE KMP FREIGHT PRIVATE LIMITED № 1118266471003332 от 09.11.2026: Customer IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, The Cloud, 111 Tung Chau St., Tai Kok Tsui, Kowloon, HK); Shipper COIMBATORE COTTON CONCEPTS DESIGNS PVT LTD (GST 33AAFCC7855F1ZN); Transport service 24 835,65 + 447,00 = Total 25 282,65 USD; HSN 996713; IGST 0% (LUT, AD330326104673D); HDFC BANK, A/C 50200056837301 (USD), SWIFT HDFCINBBCHE; GST 33AAICK4726C1ZU, PAN AAICK4726C. Совпадает с payment order 5.docx и строкой 129.",
     "calc": null,
     "sumSource": {
-      "source": "pp",
-      "ref": "5833",
-      "file": "2.137.268_54.pdf",
-      "date": "2026-12-28",
-      "messageId": null
+      "source": "order",
+      "ref": "документ ",
+      "file": null,
+      "date": "2026-12-29"
     },
     "directToExchanger": true,
     "pp_on_exchanger": "5833",
