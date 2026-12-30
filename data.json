@@ -3875,5 +3875,27 @@
         "rowId": "main-000803"
       }
     ]
+  },
+  {
+    "row": 98,
+    "date": "2026-12-29",
+    "sum": null,
+    "currency": null,
+    "company": null,
+    "color": "FF4FC3F7",
+    "clientName": "ФИНИНВЕСТ",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": "2623304.77",
+    "statementRef": "Почтабанк 40807810100157518600, предварительная выписка 29–30.12.2026, Кт ПП №139 от 29.12.2026",
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": "🏦 приход по выписке: Почтабанк 40807810100157518600, предварительная выписка 29–30.12.2026, Кт ПП №139 от 29.12.2026",
+    "calc": null,
+    "sumSource": null,
+    "rowId": "main-000804"
   }
 ]
