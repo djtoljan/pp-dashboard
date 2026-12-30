@@ -4780,7 +4780,7 @@
     "vdx_rate": 82.45,
     "received_usdt": 48260.37,
     "sent_usdt": null,
-    "notes": "ПП на VDX №5767 от 23.12.2026 (3 983 050,47 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 3 983 050,47 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены.",
+    "notes": "ПП на VDX №5767 от 23.12.2026 (3 983 050,47 ₽ — номер из документа ПП) | АО \"Фри Лайнс Компани\" → VDX, 3 983 050,47 ₽. ⚠️ Ждёт распределения по заявкам — заявки не определены. |  | 30.12.2026 (📨 Заявки и ПП PQ18 BAXS · Receipt Update, Order PQ18-25122608, файл «C AND H CHINA LIMITED-311974CNH.pdf») — TRANSFER RECEIPT Status Completed: Payer IMPEX SOLUTIONS LIMITED → C AND H CHINA LIMITED (NANYANG COMMERCIAL BANK LTD, счёт 043494600006426), 311 974 CNH, Transaction Date 2026-12-25, Ref FO2612251011000001, UETR bf9c0592-7f7d-49c3-8c04-a432c12059e7, Remarks «INV #100 dated 08/12/2026». 🟢 по квитанции Completed (⬜→🟢, PQ18).",
     "calc": null,
     "sumSource": {
       "source": "order",
