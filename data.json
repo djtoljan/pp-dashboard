@@ -3920,5 +3920,41 @@
     "calc": null,
     "sumSource": null,
     "rowId": "main-000805"
+  },
+  {
+    "row": 100,
+    "date": "2026-12-30",
+    "sum": 40000,
+    "currency": "USD",
+    "company": "BAHARI",
+    "color": "FFFFFFFF",
+    "clientName": "Tez iz",
+    "costFormula": null,
+    "extra": "📄 30.12.2026 (📨 Ордера и Расчеты, «Payment from BAHARI❗️», файл «INV 40 000,00 USD (4).pdf») — ордер на платёж по INVOICE VTOP GROUP LTD № R26122203 от 22.12.2026 (PO# ES-002961, итог 170 000,00 USD): Beneficiary VTOP GROUP LIMITED (RM18, 27/F, Ho King Comm Ctr, 2-16 Fayuen St, Mong Kok, Hong Kong); The Bank Of East Asia Limited, 10 Des Voeux Road, Central, Hong Kong, SWIFT BEASHKHH, счёт 015-256-68-13214-7; Payment details: INV R26122203 dd 22.12.26; Amount 40 000,00 USD, OUR. Частичная оплата остатка инвойса R26122203 (130 000,00 USD оплачено — Main r97, 🟢; остаток 40 000,00 USD). Компания BAHARI.",
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "order",
+      "ref": "R26122203",
+      "file": null,
+      "date": "30.12.2026",
+      "messageId": null
+    },
+    "rowId": "main-000806",
+    "companySource": {
+      "source": "order",
+      "date": "30.12.2026",
+      "ref": "R26122203",
+      "messageId": null
+    },
+    "companyProvisional": false,
+    "companyVerified": false
   }
 ]
