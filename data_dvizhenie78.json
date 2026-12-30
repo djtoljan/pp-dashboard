@@ -1498,7 +1498,7 @@
   {
     "row": 32,
     "date": "2026-12-30",
-    "sum": null,
+    "sum": 24700,
     "currency": "USD",
     "company": "PQ18",
     "color": "FFFFFFFF",
@@ -1512,14 +1512,16 @@
     "vdx_rate": null,
     "received_usdt": null,
     "sent_usdt": null,
-    "notes": null,
+    "notes": "📄 30.12.2026 (📨 Движение 78 · t2475, msg 2929, файл «Application for transfer 24 700_00.docx») — ЗАЯВЛЕНИЕ О ПЕРЕВОДЕ: Currency USD; Amount 24 700,00; Beneficiary YAHAI CONTAINER LIMITED (Unit 06, 11/F, Lemmi Centre, No. 50 Hoi Yuen Road, Kwun Tong, Kowloon); HSBC Hong Kong, счёт 147-297022-838, SWIFT HSBCHKHHHKH; Purpose «prepayment container provision INVOICE YAHAI261230-24 Dt. 30.12.2026»; Remark ООО «Балтик Лэнд». Сумма сделки 24 700,00 USD (заявление, приоритет №1). | 📄 30.12.2026 (msg 2930, файл «YAHAI261230-24.pdf») — INVOICE № YAHAI261230-24 от 30.12.2026: Supplier YAHAI CONTAINER LIMITED → BILL TO IMPEX SOLUTIONS LIMITED (RM 1710, 17/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, HONG KONG); Container provision — 1 × 24 700,00 USD; Total / Balance Due 24 700,00 USD; Terms: Due on Receipt; Beneficiary HSBC Hong Kong, счёт 147-297022-838, SWIFT HSBCHKHHHKH. Сумма совпадает с заявлением (24 700,00 USD). Компания PQ18 (IMPEX SOLUTIONS LIMITED = PQ18).",
     "calc": null,
     "sumSource": {
-      "source": "invoice",
-      "ref": "INVOICE YAHAI261230-24 от 30.12.2026 BILL TO IMPEX SOLUTIONS LIMITED (PQ18)",
-      "file": "YAHAI261230-24.pdf",
-      "date": "30.12.2026",
-      "messageId": null
+      "source": "order",
+      "ref": "Application for transfer YAHAI261230-24 (оригинал: input-Application_for_transfer_24_700_00---14ad3543-5950-419e-9d21-a136e246fbf7.docx)",
+      "file": null,
+      "date": "2026-12-30",
+      "docType": "Application for transfer",
+      "docFile": "input-Application_for_transfer_24_700_00---14ad3543-5950-419e-9d21-a136e246fbf7.docx",
+      "docSha256": "5f76af90800c164874a71cea2158267cbadd290fa3b80edfc3d5b632799c176f"
     },
     "docDate": "30.12.2026",
     "rowId": "d78-000136",
@@ -1531,6 +1533,11 @@
       "file": "YAHAI261230-24.pdf"
     },
     "companyProvisional": true,
-    "companyVerified": false
+    "companyVerified": false,
+    "appLink": {
+      "ref": "prepayment container provision INVOICE YAHAI261230-24 Dt. 30.12.2026",
+      "doc": "input-Application_for_transfer_24_700_00---14ad3543-5950-419e-9d21-a136e246fbf7.docx",
+      "date": "2026-12-30"
+    }
   }
 ]
