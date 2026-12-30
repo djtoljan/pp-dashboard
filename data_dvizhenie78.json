@@ -1494,5 +1494,43 @@
       "ref": "Settlement Update, msg 73591 (скрин): PQ18-25122604 HG SHIPPING LINE 18 254 USDT",
       "date": "2026-12-25"
     }
+  },
+  {
+    "row": 32,
+    "date": "2026-12-30",
+    "sum": null,
+    "currency": "USD",
+    "company": "PQ18",
+    "color": "FFFFFFFF",
+    "clientName": "Балтик Лэнд (Движение 78)",
+    "costFormula": null,
+    "extra": null,
+    "rubles_received": null,
+    "statementRef": null,
+    "sent_rubles_vdx": null,
+    "exchange_to": null,
+    "vdx_rate": null,
+    "received_usdt": null,
+    "sent_usdt": null,
+    "notes": null,
+    "calc": null,
+    "sumSource": {
+      "source": "invoice",
+      "ref": "INVOICE YAHAI261230-24 от 30.12.2026 BILL TO IMPEX SOLUTIONS LIMITED (PQ18)",
+      "file": "YAHAI261230-24.pdf",
+      "date": "30.12.2026",
+      "messageId": null
+    },
+    "docDate": "30.12.2026",
+    "rowId": "d78-000136",
+    "topicKey": "движение 78:t2475",
+    "companySource": {
+      "source": "invoice",
+      "date": "30.12.2026",
+      "ref": "INVOICE YAHAI261230-24 от 30.12.2026 BILL TO IMPEX SOLUTIONS LIMITED (PQ18)",
+      "file": "YAHAI261230-24.pdf"
+    },
+    "companyProvisional": true,
+    "companyVerified": false
   }
 ]
